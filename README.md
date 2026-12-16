@@ -4,26 +4,14 @@
 
 # DisDev IPL
 
-[![Interiors](https://img.shields.io/badge/interiors-270-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-ipl/interiors/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-7C3AED?style=for-the-badge)](LICENSE)
-[![Standalone](https://img.shields.io/badge/framework-standalone-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-ipl/)
-[![Documentation](https://img.shields.io/badge/docs-14%20languages-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-ipl/)
-[![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
-[![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
-
-[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/releases)
-[![Downloads](https://img.shields.io/github/downloads/Skyrise-Off/disdev-ipl/total?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl)
-[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/commits/main)
-[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/issues)
-[![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/forks)
-[![Repository size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl)
-[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/graphs/contributors)
-[![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-ipl.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/disdev-ipl/)
-
 **Every GTA V and GTA Online interior and map state in one free FiveM resource, synced by the server.**
 
-[Documentation](https://skyrise-off.github.io/disdev-ipl/) · [Install](#install) · [Use it in your scripts](#use-it-in-your-scripts) · [Why DisDev IPL](#why-disdev-ipl-instead-of-bob74_ipl) · [Known limits](#known-limits) · [Discord](https://discord.gg/DrSNm7w7tP) · [Patreon](https://www.patreon.com/disdevoff) · [Français](README.fr.md)
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-ipl?style=for-the-badge&color=7C3AED&label=release)](https://github.com/Skyrise-Off/disdev-ipl/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-7C3AED?style=for-the-badge)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
+[![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
+
+[Documentation](https://skyrise-off.github.io/disdev-ipl/) · [Install](#install) · [Use it in your scripts](#use-it-in-your-scripts) · [Why DisDev IPL](#why-disdev-ipl-instead-of-bob74_ipl) · [Known limits](#known-limits) · [Français](README.fr.md)
 
 </div>
 
