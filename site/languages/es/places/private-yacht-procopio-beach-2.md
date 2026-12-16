@@ -1,0 +1,59 @@
+---
+title: "Private yacht (Procopio Beach 2)"
+parent: "Yachts"
+grand_parent: "Lugares"
+nav_exclude: true
+nav_url: "/es/interiors/yacht.html"
+permalink: "/es/places/private-yacht-procopio-beach-2.html"
+lang: "es"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Private yacht (Procopio Beach 2)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Forma parte de «Executives and Other Criminals» (Yachts).</p></div>
+
+<p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
+
+## Dónde está {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordenadas</dt><dd><span class="dd-code"><code>vector3(2011.598, 6906.005, 9.708)</code><button type="button" class="vcopy" data-copy="vector3(2011.598, 6906.005, 9.708)" data-done="Copiado" aria-label="Copiar vector3(2011.598, 6906.005, 9.708)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punto de entrada</dt><dd><span class="dd-code"><code>vector4(2011.598, 6906.005, 9.708, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(2011.598, 6906.005, 9.708, 0.0)" data-done="Copiado" aria-label="Copiar vector4(2011.598, 6906.005, 9.708, 0.0)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">aún no registrado: este vector4 usa heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>yacht.private.32</code><button type="button" class="vcopy" data-copy="yacht.private.32" data-done="Copiado" aria-label="Copiar yacht.private.32" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Posición del yate</dt><dd><span class="dd-code"><code>vector4(2004.46, 6907.16, 5.43, 6.955)</code><button type="button" class="vcopy" data-copy="vector4(2004.46, 6907.16, 5.43, 6.955)" data-done="Copiado" aria-label="Copiar vector4(2004.46, 6907.16, 5.43, 6.955)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Lo que puedes cambiar {#change}
+
+Aquí no hay nada que ajustar, salvo encenderlo o apagarlo.
+
+### Encenderlo o apagarlo
+
+Cargado por defecto: No.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('yacht.private.32', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('yacht.private.32', true)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('yacht.private.32', true)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Ejemplo completo {#example}
+
+```lua
+-- config.lua: tus elecciones, aplicadas en cada inicio
+Config.Interiors['yacht.private.32'] = {
+    -- nada que elegir aquí, solo encender o apagar
+}
+
+-- servidor: las mismas opciones para todos los jugadores, conservadas tras un reinicio
+exports['disdev-ipl']:SetEnabled('yacht.private.32', true)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalles técnicos</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupo</dt><dd><code>online</code></dd></div><div><dt>Pack DLC</dt><dd><code>mpapartment</code> <span class="muted">Executives and Other Criminals</span></dd></div><div><dt>Build mínima</dt><dd><code>1604</code></dd></div><div><dt>Cargado por defecto</dt><dd>No</dd></div><div><dt>Se puede desactivar</dt><dd>Sí</dd></div><div><dt>Arquetipo</dt><dd><code>apa_mpapa_yacht</code></dd></div><div><dt>Radio</dt><dd><code>200</code></dd></div><div><dt>Comprobado en el juego</dt><dd><span class="muted">Aún no probado en el juego</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">no está en bob74_ipl</span></dd></div></dl>
+
+**IPL**
+
+- Siempre cargados: <code>apa_yacht_grp11_2</code> <code>apa_yacht_grp11_2_int</code>
+
+- Notas: Not in bob74. Yacht 31 of the game table (S5 mp_prop_special_global_block: position 2004.46, 6907.16, 5.43, heading 6.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from &quot;yacht&quot;, see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought.
+- Fuentes: <code>S1</code> <code>S2</code> <code>S5:freemode</code> <code>S5:mp_prop_special_global_block</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Private%20yacht" target="_blank" rel="noopener">Imágenes en la GTA Wiki</a>
+
+</details>

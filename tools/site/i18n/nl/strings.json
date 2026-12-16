@@ -21,20 +21,11 @@
     "command": "Consolecommando",
     "api": "Developer-API",
     "debug": "Debugtool",
-    "catalogue": "Interiors",
     "migrate": "Overstappen van bob74_ipl",
     "faq": "FAQ",
-    "menu": "Menu in de game"
-  },
-  "cards": {
-    "install": "Twee minuten: één map, één regel in server.cfg.",
-    "catalogue": "Elke interior met id, coördinaten, stijlen en entity sets.",
-    "api": "Server- en client-exports, elk met een Lua-voorbeeld.",
-    "migrate": "Welke disdev-ipl-id elk bob74_ipl-object vervangt.",
-    "menu": "Het menu /ipl: wijzig elke plek in de game, met afbeeldingen.",
-    "debug": "Plekken in de game controleren: dump, ingangspunt, teleport.",
-    "config": "Optioneel: groepen plekken, stijlen en plekken die met rust blijven.",
-    "command": "Wijzig elke plek vanuit de serverconsole."
+    "menu": "Menu in de game",
+    "first": "Je eerste wijziging",
+    "places": "Plekken"
   },
   "words": {
     "copy": "Kopiëren",
@@ -52,9 +43,6 @@
     "menuCaption": "Het menu in een testweergave in de browser: de afbeeldingen van de game bestaan alleen in de game, hier zijn het plaatshouders."
   },
   "cat": {
-    "intro": "@@COUNT@@ interiors in @@FAMILIES@@ families, gelezen uit de catalogus van de resource (<code>disdev-ipl/data/*.json</code>). De namen blijven de Engelse namen uit de game. Kies een familie:",
-    "familyIntro": "DLC-pakket: @@PACKS@@. Minimale game-build: @@BUILD@@.",
-    "notTested": "Het menu en plekken uit meerdere families zijn in de game gecontroleerd, niet alle @@COUNT@@. De entity sets komen uit bob74_ipl en de scripts van de game.",
     "switchOff": "Kan worden uitgezet",
     "alwaysOnMap": "hoort altijd bij de kaart",
     "partOfPlace": "hoort bij {ID}",
@@ -105,8 +93,7 @@
     "objects": "Objecten",
     "onlyStyles": "alleen in",
     "yacht": "Positie van het jacht",
-    "pictureCredit": "Afbeelding: GTA Wiki, artikel @@PAGE@@ (CC BY-SA 3.0)",
-    "allFamilies": "Alle families"
+    "pictureCredit": "Afbeelding: GTA Wiki, artikel @@PAGE@@ (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "Verwijder in `server.cfg` `ensure bob74_ipl` en voeg `ensure disdev-ipl` toe: elke plek van de normale wereld wordt met zijn standaardstijl geladen, verder niets te doen. De objecten van bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) hebben geen kopie met dezelfde naam: elk komt overeen met een catalogus-id, en `SetStyle(id, choices)` vervangt de stijlaanroepen. De [overstappagina](migrate-from-bob74.md) geeft het id van elk object."
   },
   "home": {
-    "installTitle": "Installeren in 2 minuten",
+    "installTitle": "Installeren in 3 stappen",
     "kindsTitle": "Bladeren per soort plek",
-    "kindsText": "Zeven soorten plekken, van de basisgame tot de nieuwste GTA Online-update. Open er een om de families te zien, daarna elke plek met id, stijlen en code om te kopiëren.",
-    "docsTitle": "Documentatie",
-    "lead": "Elke interior en kaartstatus van GTA V en GTA Online in één gratis FiveM-resource. Voeg hem toe en elke interior van de normale wereld wordt geladen met een nette standaardstijl. Eén server-API verandert de stijl van elke interior, en alle spelers zien hetzelfde."
+    "kindsText": "Elke familie van het /ipl-menu, in dezelfde volgorde. Open er een om de plekken te zien en dan een plek om alles te zien wat je kunt wijzigen.",
+    "lead": "Elke interior en kaartstatus van GTA V en GTA Online in één gratis FiveM-resource. Voeg hem toe en elke interior van de normale wereld wordt geladen met een nette standaardstijl. Eén server-API verandert de stijl van elke interior, en alle spelers zien hetzelfde.",
+    "step1": "Kopieer de map `disdev-ipl` naar je map `resources`.",
+    "step2": "Verwijder `ensure bob74_ipl` (of een andere IPL-lader) uit `server.cfg` en voeg deze regel toe:",
+    "step3": "Start de server. Elk interieur van de normale wereld laadt met een nette standaardstijl.",
+    "searchTitle": "Een plek vinden",
+    "searchText": "Gebruik het zoekveld bovenaan de pagina en typ wat je weet: een naam (nachtclub, Trevors caravan, bunker), de naam van een update, een id zoals `afterhours.nightclub.main` of een bob74_ipl-naam.",
+    "moreTitle": "Verder gaan",
+    "linksTitle": "Links",
+    "linkGithub": "Download en broncode",
+    "linkDiscord": "Hulp en nieuws (open een ticket)",
+    "linkPatreon": "Steun de gratis resources",
+    "linkDocs": "Meer GTA V-gegevens voor ontwikkelaars"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Clubs, arena en casino",
       "text": "Nachtclubs, de arena van Arena War en het Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Aan de slag",
+    "places": "Plekken",
+    "more": "Verder gaan"
+  },
+  "first": {
+    "lead": "Voorbeeld: de stijl van de nachtclub wijzigen, in het spel of in een bestand.",
+    "s1Title": "In het spel",
+    "s1Text": "Typ `/ipl` in het spel, zoek \"Nachtclub\" en kies een stijl. De wijziging geldt direct voor alle spelers en blijft na een herstart behouden. Het onderdeel \"Code\" geeft de regel van je keuze.",
+    "s2Title": "In het bestand config.lua",
+    "s2Text": "Open `disdev-ipl/config.lua` en voeg deze regel toe:",
+    "s3Title": "Toepassen",
+    "s3Text": "Herstart de resource met `restart disdev-ipl` in de serverconsole. Een wijziging via het menu of met een commando blijft sterker dan `config.lua` tot je op \"Resetten\" drukt.",
+    "next": "Hierna: de pagina van elke plek toont alles wat je kunt wijzigen, met een regel om te kopiëren."
+  },
+  "pl": {
+    "sentence": "Onderdeel van \"@@UPDATE@@\" (@@FAMILY@@).",
+    "warn": "Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.",
+    "where": "Waar het is",
+    "coords": "Coördinaten",
+    "name": "Naam",
+    "colDefault": "Standaard geladen",
+    "sameChoices": "Alle locaties hieronder bieden dezelfde keuzes.",
+    "useId": "Vervang in de regels op deze pagina de ID door die van jouw locatie (tabel hierboven).",
+    "nLocations": "@@N@@ locaties",
+    "canChange": "Wat je kunt wijzigen",
+    "nothing": "Hier valt niets in te stellen, behalve aan of uit zetten.",
+    "always": "Deze plek maakt altijd deel uit van de kaart: er is geen schakelaar om hem uit te zetten.",
+    "onOff": "Aan of uit zetten",
+    "onOffText": "Standaard geladen: @@STATE@@.",
+    "oneAtATime": "Elke regel hieronder is één keuze. Zet hem tussen de accolades van `Config.Interiors['id'] = { }` in `config.lua`; het volledige voorbeeld voegt ze samen.",
+    "copyLine": "Regel om te kopiëren",
+    "values": "Waarden",
+    "none": "Geen",
+    "signText": "De tekst op het bord van deze plek (maximaal 32 tekens).",
+    "example": "Volledig voorbeeld",
+    "exCfg": "config.lua: jouw keuzes, bij elke start toegepast",
+    "exNone": "hier valt niets te kiezen, alleen aan of uit",
+    "details": "Technische details",
+    "nameEn": "Naam in het Engels",
+    "smallTitle": "Plekken zonder instellingen",
+    "smallIntro": "Deze plekken hebben alleen een aan/uit-schakelaar, of geen. Elke plek heeft zijn coördinaten en zijn regel om te kopiëren.",
+    "hubText": "Zeven soorten plekken. Kies er een en dan de plek met zijn naam."
   }
 }

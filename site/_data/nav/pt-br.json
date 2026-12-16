@@ -1,0 +1,192 @@
+[
+ {
+  "title": "Começar",
+  "items": [
+   {
+    "title": "Início",
+    "url": "/pt-br/",
+    "icon": "home"
+   },
+   {
+    "title": "Instalação",
+    "url": "/pt-br/installation.html",
+    "icon": "package"
+   },
+   {
+    "title": "Menu no jogo",
+    "url": "/pt-br/menu.html",
+    "icon": "layout-grid"
+   },
+   {
+    "title": "Sua primeira alteração",
+    "url": "/pt-br/first-change.html",
+    "icon": "target"
+   }
+  ]
+ },
+ {
+  "title": "Lugares",
+  "url": "/pt-br/interiors/",
+  "items": [
+   {
+    "title": "Base game world",
+    "url": "/pt-br/interiors/world.html"
+   },
+   {
+    "title": "Story mode",
+    "url": "/pt-br/interiors/story.html"
+   },
+   {
+    "title": "North Yankton",
+    "url": "/pt-br/interiors/northyankton.html"
+   },
+   {
+    "title": "GTA Online apartments",
+    "url": "/pt-br/interiors/gtao.html"
+   },
+   {
+    "title": "High Life apartments",
+    "url": "/pt-br/interiors/highlife.html"
+   },
+   {
+    "title": "Heists",
+    "url": "/pt-br/interiors/heist.html"
+   },
+   {
+    "title": "Penthouses and stilt houses",
+    "url": "/pt-br/interiors/apartment.html"
+   },
+   {
+    "title": "Executive offices",
+    "url": "/pt-br/interiors/executive.html"
+   },
+   {
+    "title": "Bikers",
+    "url": "/pt-br/interiors/biker.html"
+   },
+   {
+    "title": "Import/Export",
+    "url": "/pt-br/interiors/importexport.html"
+   },
+   {
+    "title": "Bunkers",
+    "url": "/pt-br/interiors/gunrunning.html"
+   },
+   {
+    "title": "Hangars",
+    "url": "/pt-br/interiors/smuggler.html"
+   },
+   {
+    "title": "Facilities",
+    "url": "/pt-br/interiors/doomsday.html"
+   },
+   {
+    "title": "Nightclubs",
+    "url": "/pt-br/interiors/afterhours.html"
+   },
+   {
+    "title": "Arena War",
+    "url": "/pt-br/interiors/arena.html"
+   },
+   {
+    "title": "Diamond Casino",
+    "url": "/pt-br/interiors/casino.html"
+   },
+   {
+    "title": "The Diamond Casino Heist",
+    "url": "/pt-br/interiors/casinoheist.html"
+   },
+   {
+    "title": "Los Santos Summer Special",
+    "url": "/pt-br/interiors/summer.html"
+   },
+   {
+    "title": "Cayo Perico",
+    "url": "/pt-br/interiors/cayoperico.html"
+   },
+   {
+    "title": "Los Santos Tuners",
+    "url": "/pt-br/interiors/tuner.html"
+   },
+   {
+    "title": "The Contract",
+    "url": "/pt-br/interiors/contract.html"
+   },
+   {
+    "title": "Yachts",
+    "url": "/pt-br/interiors/yacht.html"
+   },
+   {
+    "title": "The Criminal Enterprises",
+    "url": "/pt-br/interiors/enterprises.html"
+   },
+   {
+    "title": "Los Santos Drug Wars",
+    "url": "/pt-br/interiors/drugwars.html"
+   },
+   {
+    "title": "San Andreas Mercenaries",
+    "url": "/pt-br/interiors/mercenaries.html"
+   },
+   {
+    "title": "Agents of Sabotage",
+    "url": "/pt-br/interiors/sabotage.html"
+   },
+   {
+    "title": "Money Fronts",
+    "url": "/pt-br/interiors/moneyfronts.html"
+   },
+   {
+    "title": "A Safehouse in the Hills",
+    "url": "/pt-br/interiors/mansions.html"
+   },
+   {
+    "title": "The Kortz Center Heist",
+    "url": "/pt-br/interiors/kortz.html"
+   },
+   {
+    "title": "The Chop Shop",
+    "url": "/pt-br/interiors/chopshop.html"
+   },
+   {
+    "title": "Bottom Dollar Bounties",
+    "url": "/pt-br/interiors/bounties.html"
+   }
+  ]
+ },
+ {
+  "title": "Ir além",
+  "items": [
+   {
+    "title": "Configuração",
+    "url": "/pt-br/configuration.html",
+    "icon": "tool"
+   },
+   {
+    "title": "Comando de console",
+    "url": "/pt-br/console-command.html",
+    "icon": "list-details"
+   },
+   {
+    "title": "API para desenvolvedores",
+    "url": "/pt-br/api.html",
+    "icon": "code"
+   },
+   {
+    "title": "Ferramenta de debug",
+    "url": "/pt-br/debug-tool.html",
+    "icon": "target"
+   },
+   {
+    "title": "Migrar do bob74_ipl",
+    "url": "/pt-br/migrate-from-bob74.html",
+    "icon": "truck-delivery"
+   },
+   {
+    "title": "Perguntas frequentes",
+    "url": "/pt-br/faq.html",
+    "icon": "book"
+   }
+  ]
+ }
+]

@@ -1,0 +1,59 @@
+---
+title: "Aircraft carrier (Bottom Dollar Bounties)"
+parent: "Bottom Dollar Bounties"
+grand_parent: "Locuri"
+nav_exclude: true
+nav_url: "/ro/interiors/bounties.html"
+permalink: "/ro/places/aircraft-carrier-bottom-dollar-bounties.html"
+lang: "ro"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Aircraft carrier (Bottom Dollar Bounties)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „Bottom Dollar Bounties” (Bottom Dollar Bounties).</p></div>
+
+<p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
+
+## Unde se află {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordonate</dt><dd><span class="dd-code"><code>vector3(-3208.03, 3954.54, 14.0)</code><button type="button" class="vcopy" data-copy="vector3(-3208.03, 3954.54, 14.0)" data-done="Copiat" aria-label="Copiază vector3(-3208.03, 3954.54, 14.0)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punct de intrare</dt><dd><span class="dd-code"><code>vector4(-3233.3, 3959.8, 7.1, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-3233.3, 3959.8, 7.1, 0.0)" data-done="Copiat" aria-label="Copiază vector4(-3233.3, 3959.8, 7.1, 0.0)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punct candidat luat din fișierele jocului, încă nemăsurat în joc</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>bounties.carrier.main</code><button type="button" class="vcopy" data-copy="bounties.carrier.main" data-done="Copiat" aria-label="Copiază bounties.carrier.main" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Ce poți schimba {#change}
+
+Aici nu e nimic de reglat, în afară de pornire sau oprire.
+
+### Pornește-l sau oprește-l
+
+Încărcat implicit: Da.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('bounties.carrier.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('bounties.carrier.main', false)" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetEnabled('bounties.carrier.main', false)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Exemplu complet {#example}
+
+```lua
+-- config.lua: alegerile tale, aplicate la fiecare pornire
+Config.Interiors['bounties.carrier.main'] = {
+    -- nu e nimic de ales aici, doar pornit sau oprit
+}
+
+-- server: aceleași alegeri pentru toți jucătorii, păstrate după repornire
+exports['disdev-ipl']:SetEnabled('bounties.carrier.main', false)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalii tehnice</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grup</dt><dd><code>online</code></dd></div><div><dt>Pachet DLC</dt><dd><code>mp2024_01</code> <span class="muted">Bottom Dollar Bounties</span></dd></div><div><dt>Build minim</dt><dd><code>3258</code></dd></div><div><dt>Încărcat implicit</dt><dd>Da</dd></div><div><dt>Poate fi dezactivat</dt><dd>Da</dd></div><div><dt>Archetype</dt><dd><span class="muted">neînregistrat (fără verificare MLO pentru acest interior)</span></dd></div><div><dt>Rază</dt><dd><code>300</code></dd></div><div><dt>Verificat în joc</dt><dd><span class="muted">Netestat încă în joc</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetSummerCarrierObject</code></dd></div></dl>
+
+**IPL-uri**
+
+- Mereu încărcate: <code>m24_1_carrier</code> <code>m24_1_carrier_int1</code> <code>m24_1_carrier_int2</code> <code>m24_1_carrier_int3</code> <code>m24_1_carrier_int4</code> <code>m24_1_carrier_int5</code> <code>m24_1_carrier_int6</code> <code>m24_1_carrier_ladders</code>
+
+- Note: Six interiors (m24_1_int_mph_carrierhang1-3, carrierupper, carriercontrol1-2, S1 MloName); no entity set managed.
+- Surse: <code>S1</code> <code>S6:bob74_ipl/dlc_bounties/carrier</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Aircraft%20carrier" target="_blank" rel="noopener">Imagini pe GTA Wiki</a>
+
+</details>

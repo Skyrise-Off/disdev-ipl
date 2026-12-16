@@ -1,0 +1,153 @@
+---
+title: "Agency (Rockford Hills)"
+parent: "The Contract"
+grand_parent: "Miejsca"
+nav_exclude: true
+nav_url: "/pl/interiors/contract.html"
+permalink: "/pl/places/agency-rockford-hills.html"
+lang: "pl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Agency (Rockford Hills)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Część „The Contract” (The Contract).</p></div>
+
+<p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
+
+## Gdzie jest {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Współrzędne</dt><dd><span class="dd-code"><code>vector3(-1021.8608, -427.7456, 68.9576)</code><button type="button" class="vcopy" data-copy="vector3(-1021.8608, -427.7456, 68.9576)" data-done="Skopiowano" aria-label="Kopiuj vector3(-1021.8608, -427.7456, 68.9576)" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punkt wejścia</dt><dd><span class="dd-code"><code>vector4(-1033.16, -435.54, 72.46, 300.6)</code><button type="button" class="vcopy" data-copy="vector4(-1033.16, -435.54, 72.46, 300.6)" data-done="Skopiowano" aria-label="Kopiuj vector4(-1033.16, -435.54, 72.46, 300.6)" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punkt kandydujący z plików gry, jeszcze niezmierzony w grze</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>contract.agency.rockford</code><button type="button" class="vcopy" data-copy="contract.agency.rockford" data-done="Skopiowano" aria-label="Kopiuj contract.agency.rockford" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Co możesz zmienić {#change}
+
+### Włącz lub wyłącz
+
+Ładowane domyślnie: Tak.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('contract.agency.rockford', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('contract.agency.rockford', false)" data-done="Skopiowano" aria-label="Kopiuj exports['disdev-ipl']:SetEnabled('contract.agency.rockford', false)" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Każda linia poniżej to jeden wybór. Wstaw ją między nawiasy klamrowe `Config.Interiors['id'] = { }` w `config.lua`; pełny przykład je łączy.
+
+### Styl
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">domyślny</span><button type="button" class="vcopy" data-copy="style = 'standard'" data-done="Skopiowano" aria-label="Kopiuj style = 'standard'" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Armory<button type="button" class="vcopy" data-copy="style = 'armoury'" data-done="Skopiowano" aria-label="Kopiuj style = 'armoury'" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Warianty
+
+**Wallpaper**
+
+<div class="dd-values"><span class="dd-value">Wallpaper 1<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper1' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper1' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 2<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper2' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper2' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 3<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper3' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper3' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 4<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper4' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper4' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 5<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper5' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper5' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 6<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper6' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper6' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 7<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper7' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper7' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Wallpaper 8 <span class="dd-tag">domyślny</span><button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper8' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper8' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 9<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper9' }" data-done="Skopiowano" aria-label="Kopiuj variants = { wallpaper = 'wpaper9' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Record**
+
+<div class="dd-values"><span class="dd-value is-default">Record 1 <span class="dd-tag">domyślny</span><button type="button" class="vcopy" data-copy="variants = { disc = 'disc01' }" data-done="Skopiowano" aria-label="Kopiuj variants = { disc = 'disc01' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 2<button type="button" class="vcopy" data-copy="variants = { disc = 'disc02' }" data-done="Skopiowano" aria-label="Kopiuj variants = { disc = 'disc02' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 3<button type="button" class="vcopy" data-copy="variants = { disc = 'disc03' }" data-done="Skopiowano" aria-label="Kopiuj variants = { disc = 'disc03' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 4<button type="button" class="vcopy" data-copy="variants = { disc = 'disc04' }" data-done="Skopiowano" aria-label="Kopiuj variants = { disc = 'disc04' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 5<button type="button" class="vcopy" data-copy="variants = { disc = 'disc05' }" data-done="Skopiowano" aria-label="Kopiuj variants = { disc = 'disc05' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 6<button type="button" class="vcopy" data-copy="variants = { disc = 'disc06' }" data-done="Skopiowano" aria-label="Kopiuj variants = { disc = 'disc06' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Artwork**
+
+<div class="dd-values"><span class="dd-value is-default">Artwork 1 <span class="dd-tag">domyślny</span><button type="button" class="vcopy" data-copy="variants = { art = 'art1' }" data-done="Skopiowano" aria-label="Kopiuj variants = { art = 'art1' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Artwork 2<button type="button" class="vcopy" data-copy="variants = { art = 'art2' }" data-done="Skopiowano" aria-label="Kopiuj variants = { art = 'art2' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Artwork 3<button type="button" class="vcopy" data-copy="variants = { art = 'art3' }" data-done="Skopiowano" aria-label="Kopiuj variants = { art = 'art3' }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opcje
+
+| Opcja | Ładowane domyślnie | Linia do skopiowania |
+|---|---|---|
+| Area closed | Nie | <span class="dd-code"><code>options = { blocker = true }</code><button type="button" class="vcopy" data-copy="options = { blocker = true }" data-done="Skopiowano" aria-label="Kopiuj options = { blocker = true }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Moving boxes | Tak | <span class="dd-code"><code>options = { moving = false }</code><button type="button" class="vcopy" data-copy="options = { moving = false }" data-done="Skopiowano" aria-label="Kopiuj options = { moving = false }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Agency tint | Tak | <span class="dd-code"><code>options = { tint_ag = false }</code><button type="button" class="vcopy" data-copy="options = { tint_ag = false }" data-done="Skopiowano" aria-label="Kopiuj options = { tint_ag = false }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Spare seats | Tak | <span class="dd-code"><code>options = { spareseats = false }</code><button type="button" class="vcopy" data-copy="options = { spareseats = false }" data-done="Skopiowano" aria-label="Kopiuj options = { spareseats = false }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Player seats | Tak | <span class="dd-code"><code>options = { playerseats = false }</code><button type="button" class="vcopy" data-copy="options = { playerseats = false }" data-done="Skopiowano" aria-label="Kopiuj options = { playerseats = false }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Player desk | Tak | <span class="dd-code"><code>options = { playerdesk = false }</code><button type="button" class="vcopy" data-copy="options = { playerdesk = false }" data-done="Skopiowano" aria-label="Kopiuj options = { playerdesk = false }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Mission props | Tak | <span class="dd-code"><code>options = { missions = false }</code><button type="button" class="vcopy" data-copy="options = { missions = false }" data-done="Skopiowano" aria-label="Kopiuj options = { missions = false }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Pełny przykład {#example}
+
+```lua
+-- config.lua: Twoje wybory, stosowane przy każdym starcie
+Config.Interiors['contract.agency.rockford'] = {
+    style = 'standard', -- Styl: Standard / Armory
+    variants = {
+        wallpaper = 'wpaper8', -- Wallpaper: 9 wartości
+        disc = 'disc01', -- Record: Record 1 / Record 2 / Record 3 / Record 4 / Record 5 / Record 6
+        art = 'art1', -- Artwork: Artwork 1 / Artwork 2 / Artwork 3
+    },
+    options = {
+        blocker = false, -- Area closed
+        moving = true, -- Moving boxes
+        tint_ag = true, -- Agency tint
+        spareseats = true, -- Spare seats
+        playerseats = true, -- Player seats
+        playerdesk = true, -- Player desk
+        missions = true, -- Mission props
+    },
+}
+
+-- serwer: te same wybory dla każdego gracza, zachowane po restarcie
+exports['disdev-ipl']:SetStyle('contract.agency.rockford', { style = 'standard' })
+
+-- klient: umieść własne obiekty, gdy wnętrze jest gotowe
+exports['disdev-ipl']:OnReady('contract.agency.rockford', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Szczegóły techniczne</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupa</dt><dd><code>online</code></dd></div><div><dt>Paczka DLC</dt><dd><code>mpsecurity</code> <span class="muted">The Contract</span></dd></div><div><dt>Minimalny build</dt><dd><code>2545</code></dd></div><div><dt>Ładowane domyślnie</dt><dd>Tak</dd></div><div><dt>Można wyłączyć</dt><dd>Tak</dd></div><div><dt>Archetyp</dt><dd><code>sf_dlc_office_sec</code></dd></div><div><dt>Promień</dt><dd><code>80</code></dd></div><div><dt>Sprawdzone w grze</dt><dd><span class="muted">Jeszcze nie przetestowano w grze</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMpSecurityOffice1Object</code></dd></div></dl>
+
+**IPL-e**
+
+- Zawsze ładowane: <code>sf_fixeroffice_bh1_05</code>
+
+**Style**
+
+| Styl | Entity sety |
+|---|---|
+| <code>standard</code> <span class="dd-tag">domyślny</span> | <code>Entity_Set_Standard_Office</code> |
+| <code>armoury</code> | <code>Entity_Set_Armoury</code> |
+
+<details markdown="1">
+<summary>Warianty (18)</summary>
+
+| Grupa | Wartości | Entity sety |
+|---|---|---|
+| <code>wallpaper</code> | <code>wpaper1</code> | <code>Entity_Set_Wpaper_1</code> |
+|  | <code>wpaper2</code> | <code>Entity_Set_Wpaper_2</code> |
+|  | <code>wpaper3</code> | <code>Entity_Set_Wpaper_3</code> |
+|  | <code>wpaper4</code> | <code>Entity_Set_Wpaper_4</code> |
+|  | <code>wpaper5</code> | <code>Entity_Set_Wpaper_5</code> |
+|  | <code>wpaper6</code> | <code>Entity_Set_Wpaper_6</code> |
+|  | <code>wpaper7</code> | <code>Entity_Set_Wpaper_7</code> |
+|  | <code>wpaper8</code> <span class="dd-tag">domyślny</span> | <code>Entity_Set_Wpaper_8</code> |
+|  | <code>wpaper9</code> | <code>Entity_Set_Wpaper_9</code> |
+| <code>disc</code> | <code>disc01</code> <span class="dd-tag">domyślny</span> | <code>Entity_set_disc_01</code> |
+|  | <code>disc02</code> | <code>Entity_set_disc_02</code> |
+|  | <code>disc03</code> | <code>Entity_set_disc_03</code> |
+|  | <code>disc04</code> | <code>Entity_set_disc_04</code> |
+|  | <code>disc05</code> | <code>Entity_set_disc_05</code> |
+|  | <code>disc06</code> | <code>Entity_set_disc_06</code> |
+| <code>art</code> | <code>art1</code> <span class="dd-tag">domyślny</span> | <code>Entity_Set_Art_1</code> |
+|  | <code>art2</code> | <code>Entity_Set_Art_2</code> |
+|  | <code>art3</code> | <code>Entity_Set_Art_3</code> |
+
+</details>
+
+**Opcje**
+
+| Opcja | Ładowane domyślnie | Entity sety |
+|---|---|---|
+| <code>blocker</code> | Nie | <code>Entity_Set_Blocker</code> |
+| <code>moving</code> | Tak | <code>Entity_Set_Moving</code> |
+| <code>tint_ag</code> | Tak | <code>Entity_Set_Tint_AG</code> |
+| <code>spareseats</code> | Tak | <code>Entity_Set_Spare_Seats</code> |
+| <code>playerseats</code> | Tak | <code>Entity_Set_Player_Seats</code> |
+| <code>playerdesk</code> | Tak | <code>Entity_Set_Player_Desk</code> |
+| <code>missions</code> | Tak | <code>Entity_Set_M_Golf_Intro</code> <code>Entity_Set_M_Setup</code> <code>Entity_Set_M_Nightclub</code> <code>Entity_Set_M_Yacht</code> <code>Entity_Set_M_Promoter</code> <code>Entity_Set_M_Limo_Photo</code> <code>Entity_Set_M_Limo_Wallet</code> <code>Entity_Set_M_The_Way</code> <code>Entity_Set_M_Billionaire</code> <code>Entity_Set_M_Families</code> <code>Entity_Set_M_Ballas</code> <code>Entity_Set_M_Hood</code> <code>Entity_Set_M_Fire_Booth</code> <code>Entity_Set_M_50</code> <code>Entity_Set_M_Taxi</code> <code>Entity_Set_M_Gone_Golfing</code> <code>Entity_Set_M_Motel</code> <code>Entity_Set_M_Construction</code> <code>Entity_Set_M_Hit_List</code> <code>Entity_Set_M_Tuner</code> <code>Entity_Set_M_Attack</code> <code>Entity_Set_M_Vehicles</code> <code>Entity_Set_M_Trip_01</code> <code>Entity_Set_M_Trip_02</code> <code>Entity_Set_M_Trip_03</code> |
+
+- Zachowanie specjalne: <code>exteriorCull:bh1_05_build1</code> <code>exteriorCull:bh1_05_em</code>
+- Uwagi: The 'missions' option groups the 25 Entity_Set_M_* mission trophies (all on in bob74).
+- Źródła: <code>S1</code> <code>S6:bob74_ipl/dlc_security/office1</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Agency" target="_blank" rel="noopener">Zdjęcia na GTA Wiki</a>
+
+</details>

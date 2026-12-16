@@ -1,0 +1,58 @@
+---
+title: "Morgue (coroner)"
+parent: "Base game world"
+grand_parent: "Helyek"
+nav_exclude: true
+nav_url: "/hu/interiors/world.html"
+permalink: "/hu/places/morgue-coroner.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Morgue (coroner)
+
+<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Los_Santos_County_Coroner_Office" target="_blank" rel="noopener" title="Los Santos County Coroner Office (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/89/LosSantosCountyCoronerOffice-GTAV.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">A(z) „Base game” része (Base game world).</p></div>
+
+<p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
+
+## Hol van {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordináták</dt><dd><span class="dd-code"><code>vector3(249.72, -1368.73, 33.24)</code><button type="button" class="vcopy" data-copy="vector3(249.72, -1368.73, 33.24)" data-done="Másolva" aria-label="Másolás vector3(249.72, -1368.73, 33.24)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Belépési pont</dt><dd><span class="dd-code"><code>vector4(240.74, -1379.18, 33.55, 147.4)</code><button type="button" class="vcopy" data-copy="vector4(240.74, -1379.18, 33.55, 147.4)" data-done="Másolva" aria-label="Másolás vector4(240.74, -1379.18, 33.55, 147.4)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">a játék fájljaiból vett jelölt pont, a játékban még nem mérték</span></dd></div><div><dt>Azonosító</dt><dd><span class="dd-code"><code>world.fix.morgue</code><button type="button" class="vcopy" data-copy="world.fix.morgue" data-done="Másolva" aria-label="Másolás world.fix.morgue" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Mit módosíthatsz {#change}
+
+Itt nincs mit beállítani, csak be- vagy kikapcsolni lehet.
+
+### Be- vagy kikapcsolás
+
+Alapból betöltve: Igen.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.fix.morgue', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.fix.morgue', false)" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetEnabled('world.fix.morgue', false)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Teljes példa {#example}
+
+```lua
+-- config.lua: a választásaid, minden indításkor alkalmazva
+Config.Interiors['world.fix.morgue'] = {
+    -- itt nincs mit választani, csak be- vagy kikapcsolni
+}
+
+-- szerver: ugyanaz a választás minden játékosnak, újraindítás után is megmarad
+exports['disdev-ipl']:SetEnabled('world.fix.morgue', false)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Technikai részletek</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Csoport</dt><dd><code>world</code></dd></div><div><dt>DLC-csomag</dt><dd><code>basegame</code> <span class="muted">Base game</span></dd></div><div><dt>Minimális build</dt><dd><code>1</code></dd></div><div><dt>Alapból betöltve</dt><dd>Igen</dd></div><div><dt>Kikapcsolható</dt><dd>Igen</dd></div><div><dt>Archetype</dt><dd><code>v_coroner</code></dd></div><div><dt>Sugár</dt><dd><code>60</code></dd></div><div><dt>Játékban ellenőrizve</dt><dd><span class="muted">Játékban még nem tesztelve</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">a bob74_ipl export nélkül tölti be (gtav/base.lua)</span></dd></div></dl>
+
+**IPL-ek**
+
+- Mindig betöltve: <code>Coroner_Int_on</code> <code>coronertrash</code>
+
+- Források: <code>S1</code> <code>S2</code> <code>S6:bob74_ipl/gtav/base</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Morgue" target="_blank" rel="noopener">Képek a GTA Wikin</a>
+
+</details>

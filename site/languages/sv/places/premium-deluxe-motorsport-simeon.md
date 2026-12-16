@@ -1,0 +1,99 @@
+---
+title: "Premium Deluxe Motorsport (Simeon)"
+parent: "Story mode"
+grand_parent: "Platser"
+nav_exclude: true
+nav_url: "/sv/interiors/story.html"
+permalink: "/sv/places/premium-deluxe-motorsport-simeon.html"
+lang: "sv"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Premium Deluxe Motorsport (Simeon)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Del av ”Base game” (Story mode).</p></div>
+
+<p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
+
+## Var den finns {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordinater</dt><dd><span class="dd-code"><code>vector3(-41.4, -1097.78, 25.42)</code><button type="button" class="vcopy" data-copy="vector3(-41.4, -1097.78, 25.42)" data-done="Kopierat" aria-label="Kopiera vector3(-41.4, -1097.78, 25.42)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Ingångspunkt</dt><dd><span class="dd-code"><code>vector4(-57.66, -1097.6, 26.42, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-57.66, -1097.6, 26.42, 0.0)" data-done="Kopierat" aria-label="Kopiera vector4(-57.66, -1097.6, 26.42, 0.0)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">kandidatpunkt från spelfilerna, ännu inte uppmätt i spelet</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>story.showroom.simeon</code><button type="button" class="vcopy" data-copy="story.showroom.simeon" data-done="Kopierat" aria-label="Kopiera story.showroom.simeon" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Vad du kan ändra {#change}
+
+### Slå på eller av
+
+Laddas som standard: Ja.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('story.showroom.simeon', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('story.showroom.simeon', false)" data-done="Kopierat" aria-label="Kopiera exports['disdev-ipl']:SetEnabled('story.showroom.simeon', false)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Varje rad nedan är ett val. Lägg den mellan klammerparenteserna i `Config.Interiors['id'] = { }` i `config.lua`; det fullständiga exemplet samlar dem.
+
+### Stil
+
+<div class="dd-values"><span class="dd-value is-default">Before the mission <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="style = 'beforemission'" data-done="Kopierat" aria-label="Kopiera style = 'beforemission'" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">During the mission<button type="button" class="vcopy" data-copy="style = 'inmission'" data-done="Kopierat" aria-label="Kopiera style = 'inmission'" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">After the mission (A)<button type="button" class="vcopy" data-copy="style = 'aftermissiona'" data-done="Kopierat" aria-label="Kopiera style = 'aftermissiona'" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">After the mission (B)<button type="button" class="vcopy" data-copy="style = 'aftermissionb'" data-done="Kopierat" aria-label="Kopiera style = 'aftermissionb'" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Varianter
+
+**Shutter**
+
+<div class="dd-values"><span class="dd-value is-default">Open <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { shutter = 'open' }" data-done="Kopierat" aria-label="Kopiera variants = { shutter = 'open' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Closed<button type="button" class="vcopy" data-copy="variants = { shutter = 'closed' }" data-done="Kopierat" aria-label="Kopiera variants = { shutter = 'closed' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Shop window**
+
+<div class="dd-values"><span class="dd-value">Broken<button type="button" class="vcopy" data-copy="variants = { facade = 'broken' }" data-done="Kopierat" aria-label="Kopiera variants = { facade = 'broken' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Boarded up<button type="button" class="vcopy" data-copy="variants = { facade = 'boarded' }" data-done="Kopierat" aria-label="Kopiera variants = { facade = 'boarded' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Ingen <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { facade = false }" data-done="Kopierat" aria-label="Kopiera variants = { facade = false }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+## Fullständigt exempel {#example}
+
+```lua
+-- config.lua: dina val, tillämpade vid varje start
+Config.Interiors['story.showroom.simeon'] = {
+    style = 'beforemission', -- Stil: Before the mission / During the mission / After the mission (A) / After the mission (B)
+    variants = {
+        shutter = 'open', -- Shutter: Open / Closed
+        facade = false, -- Shop window: Broken / Boarded up
+    },
+}
+
+-- server: samma val för alla spelare, behålls efter en omstart
+exports['disdev-ipl']:SetStyle('story.showroom.simeon', { style = 'beforemission' })
+
+-- klient: placera dina egna objekt när interiören är redo
+exports['disdev-ipl']:OnReady('story.showroom.simeon', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Tekniska detaljer</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupp</dt><dd><code>world</code></dd></div><div><dt>DLC-paket</dt><dd><code>basegame</code> <span class="muted">Base game</span></dd></div><div><dt>Lägsta build</dt><dd><code>1</code></dd></div><div><dt>Laddas som standard</dt><dd>Ja</dd></div><div><dt>Kan stängas av</dt><dd>Ja</dd></div><div><dt>Archetype</dt><dd><code>v_carshowroom</code></dd></div><div><dt>Radie</dt><dd><code>60</code></dd></div><div><dt>Kontrollerad i spelet</dt><dd><span class="muted">Inte testad i spelet ännu</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetSimeonObject</code></dd></div></dl>
+
+**IPL:er**
+
+- Alltid laddade: <code>shr_int</code>
+
+**Stilar**
+
+| Stil | Entity sets |
+|---|---|
+| <code>beforemission</code> <span class="dd-tag">standard</span> | <code>csr_beforeMission</code> |
+| <code>inmission</code> | <code>csr_inMission</code> |
+| <code>aftermissiona</code> | <code>csr_afterMissionA</code> |
+| <code>aftermissionb</code> | <code>csr_afterMissionB</code> |
+
+**Varianter**
+
+| Grupp | Värden | Entity sets |
+|---|---|---|
+| <code>shutter</code> | <code>open</code> <span class="dd-tag">standard</span> | <code>shutter_open</code> |
+|  | <code>closed</code> | <code>shutter_closed</code> |
+| <code>facade</code><br><span class="muted">Standard: ingen</span> | <code>broken</code> | IPL:er: <code>carshowroom_broken</code> |
+|  | <code>boarded</code> | IPL:er: <code>carshowroom_boarded</code> |
+
+- Anteckningar: Often replaced by a PDM MLO (bob74 issues #135, #137, #139): the archetype check must leave it alone. Shop window (S5 building_controller): intact, broken (carshowroom_broken) or boarded up (carshowroom_boarded) after the mission.
+- Källor: <code>S1</code> <code>S2</code> <code>S6:bob74_ipl/gtav/simeon</code> <code>S5:building_controller</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Premium%20Deluxe%20Motorsport" target="_blank" rel="noopener">Bilder på GTA Wiki</a>
+
+</details>

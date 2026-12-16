@@ -21,20 +21,11 @@
     "command": "Konzolparancs",
     "api": "Fejlesztői API",
     "debug": "Hibakereső eszköz",
-    "catalogue": "Belső terek",
     "migrate": "Áttérés a bob74_ipl-ről",
     "faq": "GYIK",
-    "menu": "Játékon belüli menü"
-  },
-  "cards": {
-    "install": "Két perc: egy mappa, egy sor a server.cfg-ben.",
-    "catalogue": "Minden belső tér azonosítóval, koordinátákkal, stílusokkal és entity setekkel.",
-    "api": "Szerver- és kliensexportok, mindegyikhez egy Lua-példával.",
-    "migrate": "Melyik disdev-ipl azonosító váltja ki az egyes bob74_ipl objektumokat.",
-    "menu": "Az /ipl menü: módosíts bármely helyet a játékban, képekkel.",
-    "debug": "Helyek ellenőrzése a játékban: dump, belépési pont, teleportálás.",
-    "config": "Választható: helycsoportok, stílusok és a békén hagyandó helyek.",
-    "command": "Módosíts bármely helyet a szerver konzoljáról."
+    "menu": "Játékon belüli menü",
+    "first": "Az első módosításod",
+    "places": "Helyek"
   },
   "words": {
     "copy": "Másolás",
@@ -52,9 +43,6 @@
     "menuCaption": "A menü böngészős teszt-megjelenítésben: a játék képei csak a játékban léteznek, itt helyőrzők."
   },
   "cat": {
-    "intro": "@@COUNT@@ belső tér @@FAMILIES@@ családban, az erőforrás katalógusából olvasva (<code>disdev-ipl/data/*.json</code>). A nevek a játék angol nevei maradnak. Válassz egy családot:",
-    "familyIntro": "DLC-csomag: @@PACKS@@. Minimális játék build: @@BUILD@@.",
-    "notTested": "A menüt és több család helyeit ellenőriztük játékban, de nem mind a @@COUNT@@ helyet. Az entity setek a bob74_ipl-ből és a játék scriptjeiből származnak.",
     "switchOff": "Kikapcsolható",
     "alwaysOnMap": "mindig a térkép része",
     "partOfPlace": "ehhez tartozik: {ID}",
@@ -105,8 +93,7 @@
     "objects": "Objektumok",
     "onlyStyles": "csak ebben:",
     "yacht": "A jacht helyzete",
-    "pictureCredit": "Kép: GTA Wiki, @@PAGE@@ cikk (CC BY-SA 3.0)",
-    "allFamilies": "Minden család"
+    "pictureCredit": "Kép: GTA Wiki, @@PAGE@@ cikk (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "A `server.cfg` fájlban töröld az `ensure bob74_ipl` sort, és add hozzá az `ensure disdev-ipl` sort: a normál világ minden helyszíne az alapértelmezett stílusával töltődik be, más teendő nincs. A bob74_ipl objektumainak (`exports.bob74_ipl:GetXxxObject()`) nincs azonos nevű másolata: mindegyik egy katalógusazonosítónak felel meg, és a `SetStyle(id, choices)` váltja fel a stílushívásait. Az [átállási oldal](migrate-from-bob74.md) megadja minden objektum azonosítóját."
   },
   "home": {
-    "installTitle": "Telepítés 2 perc alatt",
+    "installTitle": "Telepítés 3 lépésben",
     "kindsTitle": "Böngészés a helyek fajtája szerint",
-    "kindsText": "Hétféle hely, az alapjátéktól a GTA Online legújabb frissítéséig. Nyisd meg valamelyiket a családjaiért, majd az egyes helyekért azonosítóval, stílusokkal és másolható kóddal.",
-    "docsTitle": "Dokumentáció",
-    "lead": "A GTA V és a GTA Online minden belső tere és térképállapota egyetlen ingyenes FiveM erőforrásban. Add hozzá, és a normál világ minden belső tere letöltődik egy tiszta alapstílussal. Egy szerver-API bármelyik belső tér stílusát megváltoztatja, és minden játékos ugyanazt látja."
+    "kindsText": "A /ipl menü minden családja, ugyanabban a sorrendben. Nyiss meg egyet a helyei megtekintéséhez, majd egy helyet, hogy lásd, mit módosíthatsz.",
+    "lead": "A GTA V és a GTA Online minden belső tere és térképállapota egyetlen ingyenes FiveM erőforrásban. Add hozzá, és a normál világ minden belső tere letöltődik egy tiszta alapstílussal. Egy szerver-API bármelyik belső tér stílusát megváltoztatja, és minden játékos ugyanazt látja.",
+    "step1": "Másold a `disdev-ipl` mappát a `resources` mappádba.",
+    "step2": "Töröld a `server.cfg` fájlból az `ensure bob74_ipl` sort (vagy bármely más IPL-betöltőt), majd add hozzá ezt a sort:",
+    "step3": "Indítsd el a szervert. A normál világ minden belső tere tiszta alapértelmezett stílussal töltődik be.",
+    "searchTitle": "Hely keresése",
+    "searchText": "Használd az oldal tetején lévő keresőmezőt, és írd be, amit tudsz: egy nevet (éjszakai klub, Trevor lakókocsija, bunker), egy frissítés nevét, egy azonosítót, például `afterhours.nightclub.main`, vagy egy bob74_ipl-nevet.",
+    "moreTitle": "Tovább",
+    "linksTitle": "Hivatkozások",
+    "linkGithub": "Letöltés és forráskód",
+    "linkDiscord": "Segítség és hírek (nyiss jegyet)",
+    "linkPatreon": "A szabad erőforrások támogatása",
+    "linkDocs": "További GTA V-adatok fejlesztőknek"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Klubok, aréna és kaszinó",
       "text": "Éjszakai klubok, az Arena War aréna és a Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Első lépések",
+    "places": "Helyek",
+    "more": "Tovább"
+  },
+  "first": {
+    "lead": "Példa: az éjszakai klub stílusának módosítása a játékban vagy egy fájlban.",
+    "s1Title": "A játékban",
+    "s1Text": "Írd be a játékban a `/ipl` parancsot, keresd meg az „Éjszakai klub” helyet, és válassz stílust. A módosítás azonnal érvényes minden játékosnak, és újraindítás után is megmarad. A „Kód” rész megadja a választásodhoz tartozó sort.",
+    "s2Title": "A config.lua fájlban",
+    "s2Text": "Nyisd meg a `disdev-ipl/config.lua` fájlt, és add hozzá ezt a sort:",
+    "s3Title": "Alkalmazás",
+    "s3Text": "Indítsd újra az erőforrást a szerverkonzolon a `restart disdev-ipl` paranccsal. A menüből vagy paranccsal végzett módosítás erősebb a `config.lua` fájlnál, amíg meg nem nyomod a „Visszaállítás” gombot.",
+    "next": "Következő lépés: minden hely oldala felsorolja, mit módosíthatsz, egy másolható sorral."
+  },
+  "pl": {
+    "sentence": "A(z) „@@UPDATE@@” része (@@FAMILY@@).",
+    "warn": "A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.",
+    "where": "Hol van",
+    "coords": "Koordináták",
+    "name": "Név",
+    "colDefault": "Alapból betöltve",
+    "sameChoices": "Az alábbi helyszínek mind ugyanazokat a választási lehetőségeket kínálják.",
+    "useId": "Az oldal soraiban cseréld ki az azonosítót a saját helyszíned azonosítójára (fenti táblázat).",
+    "nLocations": "@@N@@ helyszín",
+    "canChange": "Mit módosíthatsz",
+    "nothing": "Itt nincs mit beállítani, csak be- vagy kikapcsolni lehet.",
+    "always": "Ez a hely mindig a térkép része: nincs kapcsoló a kikapcsolásához.",
+    "onOff": "Be- vagy kikapcsolás",
+    "onOffText": "Alapból betöltve: @@STATE@@.",
+    "oneAtATime": "Az alábbi sorok mindegyike egy választás. Tedd a `config.lua` fájlban a `Config.Interiors['id'] = { }` kapcsos zárójelei közé; a teljes példa összefogja őket.",
+    "copyLine": "Másolható sor",
+    "values": "Értékek",
+    "none": "Nincs",
+    "signText": "A hely tábláján megjelenő szöveg (legfeljebb 32 karakter).",
+    "example": "Teljes példa",
+    "exCfg": "config.lua: a választásaid, minden indításkor alkalmazva",
+    "exNone": "itt nincs mit választani, csak be- vagy kikapcsolni",
+    "details": "Technikai részletek",
+    "nameEn": "Név angolul",
+    "smallTitle": "Beállítás nélküli helyek",
+    "smallIntro": "Ezeknek a helyeknek csak be/ki kapcsolójuk van, vagy az sem. Mindegyiknek megvan a saját koordinátája és másolható sora.",
+    "hubText": "Hétféle hely. Válassz egyet, majd a helyet a nevével."
   }
 }

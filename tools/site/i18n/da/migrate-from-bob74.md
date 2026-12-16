@@ -27,3 +27,5 @@ Navne på stilarter, indstillinger og varianter står på hver interiørside; ma
 Fra bob74_ipl version 2.7.1. Ét bob74_ipl-objekt kan dække flere disdev-ipl-interiører (for eksempel de tre niveauer og værkstedet i en CEO-garage).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

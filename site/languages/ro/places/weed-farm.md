@@ -1,0 +1,255 @@
+---
+title: "Weed Farm"
+parent: "Bikers"
+grand_parent: "Locuri"
+nav_exclude: true
+nav_url: "/ro/interiors/biker.html"
+permalink: "/ro/places/weed-farm.html"
+lang: "ro"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Weed Farm
+
+<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „Bikers” (Bikers).</p></div>
+
+<p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
+
+## Unde se află {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordonate</dt><dd><span class="dd-code"><code>vector3(1051.491, -3196.536, -39.1484)</code><button type="button" class="vcopy" data-copy="vector3(1051.491, -3196.536, -39.1484)" data-done="Copiat" aria-label="Copiază vector3(1051.491, -3196.536, -39.1484)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punct de intrare</dt><dd><span class="dd-code"><code>vector4(1049.6, -3196.6, -38.5, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(1049.6, -3196.6, -38.5, 0.0)" data-done="Copiat" aria-label="Copiază vector4(1049.6, -3196.6, -38.5, 0.0)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punct candidat luat din fișierele jocului, încă nemăsurat în joc</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>biker.lab.weed</code><button type="button" class="vcopy" data-copy="biker.lab.weed" data-done="Copiat" aria-label="Copiază biker.lab.weed" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Ce poți schimba {#change}
+
+### Pornește-l sau oprește-l
+
+Încărcat implicit: Da.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('biker.lab.weed', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('biker.lab.weed', false)" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetEnabled('biker.lab.weed', false)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.
+
+### Stil
+
+<div class="dd-values"><span class="dd-value">Standard<button type="button" class="vcopy" data-copy="style = 'standard'" data-done="Copiat" aria-label="Copiază style = 'standard'" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Upgraded <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="style = 'upgrade'" data-done="Copiat" aria-label="Copiază style = 'upgrade'" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Variante
+
+**Security**
+
+<div class="dd-values"><span class="dd-value is-default">Basic <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { security = 'basic' }" data-done="Copiat" aria-label="Copiază variants = { security = 'basic' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { security = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { security = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row A**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_a = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_a = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Medium <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_a = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_a = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Fully grown<button type="button" class="vcopy" data-copy="variants = { plant_a = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_a = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row B**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_b = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_b = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { plant_b = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_b = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Fully grown <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_b = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_b = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row C**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_c = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_c = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Medium <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_c = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_c = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Fully grown<button type="button" class="vcopy" data-copy="variants = { plant_c = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_c = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row D**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_d = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_d = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { plant_d = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_d = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Fully grown <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_d = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_d = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row E**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_e = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_e = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Medium <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_e = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_e = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Fully grown<button type="button" class="vcopy" data-copy="variants = { plant_e = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_e = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row F**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_f = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_f = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { plant_f = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_f = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Fully grown <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_f = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_f = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row G**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_g = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_g = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Medium <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_g = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_g = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Fully grown<button type="button" class="vcopy" data-copy="variants = { plant_g = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_g = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row H**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_h = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_h = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { plant_h = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_h = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Fully grown <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_h = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_h = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Plant row I**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { plant_i = 'small' }" data-done="Copiat" aria-label="Copiază variants = { plant_i = 'small' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { plant_i = 'medium' }" data-done="Copiat" aria-label="Copiază variants = { plant_i = 'medium' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Fully grown <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { plant_i = 'full' }" data-done="Copiat" aria-label="Copiază variants = { plant_i = 'full' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row A**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_a = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_a = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_a = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_a = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row B**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_b = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_b = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_b = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_b = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row C**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_c = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_c = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_c = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_c = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row D**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_d = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_d = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_d = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_d = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row E**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_e = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_e = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_e = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_e = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row F**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_f = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_f = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_f = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_f = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row G**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_g = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_g = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_g = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_g = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row H**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_h = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_h = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_h = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_h = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lights, row I**
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { light_i = 'standard' }" data-done="Copiat" aria-label="Copiază variants = { light_i = 'standard' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Upgraded<button type="button" class="vcopy" data-copy="variants = { light_i = 'upgrade' }" data-done="Copiat" aria-label="Copiază variants = { light_i = 'upgrade' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opțiuni
+
+| Opțiune | Încărcat implicit | Linie de copiat |
+|---|---|---|
+| Hoses | Nu | <span class="dd-code"><code>options = { hoses = true }</code><button type="button" class="vcopy" data-copy="options = { hoses = true }" data-done="Copiat" aria-label="Copiază options = { hoses = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Production | Nu | <span class="dd-code"><code>options = { production = true }</code><button type="button" class="vcopy" data-copy="options = { production = true }" data-done="Copiat" aria-label="Copiază options = { production = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Set up | Nu | <span class="dd-code"><code>options = { setup = true }</code><button type="button" class="vcopy" data-copy="options = { setup = true }" data-done="Copiat" aria-label="Copiază options = { setup = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Drying | Nu | <span class="dd-code"><code>options = { drying = true }</code><button type="button" class="vcopy" data-copy="options = { drying = true }" data-done="Copiat" aria-label="Copiază options = { drying = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Chairs | Nu | <span class="dd-code"><code>options = { chairs = true }</code><button type="button" class="vcopy" data-copy="options = { chairs = true }" data-done="Copiat" aria-label="Copiază options = { chairs = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Exemplu complet {#example}
+
+```lua
+-- config.lua: alegerile tale, aplicate la fiecare pornire
+Config.Interiors['biker.lab.weed'] = {
+    style = 'upgrade', -- Stil: Standard / Upgraded
+    variants = {
+        security = 'basic', -- Security: Basic / Upgraded
+        plant_a = 'medium', -- Plant row A: Small / Medium / Fully grown
+        plant_b = 'full', -- Plant row B: Small / Medium / Fully grown
+        plant_c = 'medium', -- Plant row C: Small / Medium / Fully grown
+        plant_d = 'full', -- Plant row D: Small / Medium / Fully grown
+        plant_e = 'medium', -- Plant row E: Small / Medium / Fully grown
+        plant_f = 'full', -- Plant row F: Small / Medium / Fully grown
+        plant_g = 'medium', -- Plant row G: Small / Medium / Fully grown
+        plant_h = 'full', -- Plant row H: Small / Medium / Fully grown
+        plant_i = 'full', -- Plant row I: Small / Medium / Fully grown
+        light_a = 'standard', -- Lights, row A: Standard / Upgraded
+        light_b = 'standard', -- Lights, row B: Standard / Upgraded
+        light_c = 'standard', -- Lights, row C: Standard / Upgraded
+        light_d = 'standard', -- Lights, row D: Standard / Upgraded
+        light_e = 'standard', -- Lights, row E: Standard / Upgraded
+        light_f = 'standard', -- Lights, row F: Standard / Upgraded
+        light_g = 'standard', -- Lights, row G: Standard / Upgraded
+        light_h = 'standard', -- Lights, row H: Standard / Upgraded
+        light_i = 'standard', -- Lights, row I: Standard / Upgraded
+    },
+    options = {
+        hoses = false, -- Hoses
+        production = false, -- Production
+        setup = false, -- Set up
+        drying = false, -- Drying
+        chairs = false, -- Chairs
+    },
+}
+
+-- server: aceleași alegeri pentru toți jucătorii, păstrate după repornire
+exports['disdev-ipl']:SetStyle('biker.lab.weed', { style = 'upgrade' })
+
+-- client: pune-ți propriile obiecte când interiorul este gata
+exports['disdev-ipl']:OnReady('biker.lab.weed', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalii tehnice</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grup</dt><dd><code>online</code></dd></div><div><dt>Pachet DLC</dt><dd><code>mpbiker</code> <span class="muted">Bikers</span></dd></div><div><dt>Build minim</dt><dd><code>1604</code></dd></div><div><dt>Încărcat implicit</dt><dd>Da</dd></div><div><dt>Poate fi dezactivat</dt><dd>Da</dd></div><div><dt>Archetype</dt><dd><code>bkr_biker_dlc_int_ware02</code></dd></div><div><dt>Rază</dt><dd><code>60</code></dd></div><div><dt>Verificat în joc</dt><dd><span class="muted">Netestat încă în joc</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetBikerWeedFarmObject</code></dd></div></dl>
+
+**IPL-uri**
+
+- Mereu încărcate: <code>bkr_biker_interior_placement_interior_3_biker_dlc_int_ware02_milo_</code>
+
+**Stiluri**
+
+| Stil | Entity set-uri |
+|---|---|
+| <code>standard</code> | <code>weed_standard_equip</code> |
+| <code>upgrade</code> <span class="dd-tag">implicit</span> | <code>weed_upgrade_equip</code> |
+
+<details markdown="1">
+<summary>Variante (47)</summary>
+
+| Grup | Valori | Entity set-uri |
+|---|---|---|
+| <code>security</code> | <code>basic</code> <span class="dd-tag">implicit</span> | <code>weed_low_security</code> |
+|  | <code>upgrade</code> | <code>weed_security_upgrade</code> |
+| <code>plant_a</code> | <code>small</code> | <code>weed_growtha_stage1</code> |
+|  | <code>medium</code> <span class="dd-tag">implicit</span> | <code>weed_growtha_stage1</code> <code>weed_growtha_stage2</code> |
+|  | <code>full</code> | <code>weed_growtha_stage1</code> <code>weed_growtha_stage2</code> <code>weed_growtha_stage3</code> |
+| <code>plant_b</code> | <code>small</code> | <code>weed_growthb_stage1</code> |
+|  | <code>medium</code> | <code>weed_growthb_stage1</code> <code>weed_growthb_stage2</code> |
+|  | <code>full</code> <span class="dd-tag">implicit</span> | <code>weed_growthb_stage1</code> <code>weed_growthb_stage2</code> <code>weed_growthb_stage3</code> |
+| <code>plant_c</code> | <code>small</code> | <code>weed_growthc_stage1</code> |
+|  | <code>medium</code> <span class="dd-tag">implicit</span> | <code>weed_growthc_stage1</code> <code>weed_growthc_stage2</code> |
+|  | <code>full</code> | <code>weed_growthc_stage1</code> <code>weed_growthc_stage2</code> <code>weed_growthc_stage3</code> |
+| <code>plant_d</code> | <code>small</code> | <code>weed_growthd_stage1</code> |
+|  | <code>medium</code> | <code>weed_growthd_stage1</code> <code>weed_growthd_stage2</code> |
+|  | <code>full</code> <span class="dd-tag">implicit</span> | <code>weed_growthd_stage1</code> <code>weed_growthd_stage2</code> <code>weed_growthd_stage3</code> |
+| <code>plant_e</code> | <code>small</code> | <code>weed_growthe_stage1</code> |
+|  | <code>medium</code> <span class="dd-tag">implicit</span> | <code>weed_growthe_stage1</code> <code>weed_growthe_stage2</code> |
+|  | <code>full</code> | <code>weed_growthe_stage1</code> <code>weed_growthe_stage2</code> <code>weed_growthe_stage3</code> |
+| <code>plant_f</code> | <code>small</code> | <code>weed_growthf_stage1</code> |
+|  | <code>medium</code> | <code>weed_growthf_stage1</code> <code>weed_growthf_stage2</code> |
+|  | <code>full</code> <span class="dd-tag">implicit</span> | <code>weed_growthf_stage1</code> <code>weed_growthf_stage2</code> <code>weed_growthf_stage3</code> |
+| <code>plant_g</code> | <code>small</code> | <code>weed_growthg_stage1</code> |
+|  | <code>medium</code> <span class="dd-tag">implicit</span> | <code>weed_growthg_stage1</code> <code>weed_growthg_stage2</code> |
+|  | <code>full</code> | <code>weed_growthg_stage1</code> <code>weed_growthg_stage2</code> <code>weed_growthg_stage3</code> |
+| <code>plant_h</code> | <code>small</code> | <code>weed_growthh_stage1</code> |
+|  | <code>medium</code> | <code>weed_growthh_stage1</code> <code>weed_growthh_stage2</code> |
+|  | <code>full</code> <span class="dd-tag">implicit</span> | <code>weed_growthh_stage1</code> <code>weed_growthh_stage2</code> <code>weed_growthh_stage3</code> |
+| <code>plant_i</code> | <code>small</code> | <code>weed_growthi_stage1</code> |
+|  | <code>medium</code> | <code>weed_growthi_stage1</code> <code>weed_growthi_stage2</code> |
+|  | <code>full</code> <span class="dd-tag">implicit</span> | <code>weed_growthi_stage1</code> <code>weed_growthi_stage2</code> <code>weed_growthi_stage3</code> |
+| <code>light_a</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growtha_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growtha_stage23_upgrade</code> |
+| <code>light_b</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthb_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthb_stage23_upgrade</code> |
+| <code>light_c</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthc_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthc_stage23_upgrade</code> |
+| <code>light_d</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthd_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthd_stage23_upgrade</code> |
+| <code>light_e</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthe_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthe_stage23_upgrade</code> |
+| <code>light_f</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthf_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthf_stage23_upgrade</code> |
+| <code>light_g</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthg_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthg_stage23_upgrade</code> |
+| <code>light_h</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthh_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthh_stage23_upgrade</code> |
+| <code>light_i</code> | <code>standard</code> <span class="dd-tag">implicit</span> | <code>light_growthi_stage23_standard</code> |
+|  | <code>upgrade</code> | <code>light_growthi_stage23_upgrade</code> |
+
+</details>
+
+**Opțiuni**
+
+| Opțiune | Încărcat implicit | Entity set-uri |
+|---|---|---|
+| <code>hoses</code> | Nu | <code>weed_hosea</code> <code>weed_hoseb</code> <code>weed_hosec</code> <code>weed_hosed</code> <code>weed_hosee</code> <code>weed_hosef</code> <code>weed_hoseg</code> <code>weed_hoseh</code> <code>weed_hosei</code> |
+| <code>production</code> | Nu | <code>weed_production</code> |
+| <code>setup</code> | Nu | <code>weed_set_up</code> |
+| <code>drying</code> | Nu | <code>weed_drying</code> |
+| <code>chairs</code> | Nu | <code>weed_chairs</code> |
+
+- Note: S4 (R1): growth stages are cumulative; timecycles mp_bkr_ware02_standard / _upgrade / _dry used by the game (not applied: the timecycles field needs a room id).
+- Surse: <code>S2</code> <code>S4:am_mp_biker_warehouse</code> <code>S6:bob74_ipl/dlc_bikers/weed</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Weed%20farm" target="_blank" rel="noopener">Imagini pe GTA Wiki</a>
+
+</details>

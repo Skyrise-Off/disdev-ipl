@@ -3,76 +3,162 @@ title: "Úvod"
 icon: "home"
 nav_order: 1
 permalink: "/cs/"
-cards_kinds:
-  - title: "Základní hra a příběh"
-    url: "/cs/interiors/#base"
+cards_families:
+  - title: "Base game world"
+    url: "/cs/interiors/world.html"
+    text: "Base game, Heists, Lowriders, Bikers"
+    badge: "52 interiérů"
     image: "https://static.wikia.nocookie.net/gtawiki/images/0/0f/Vangelico_GTA_V.png/revision/latest/scale-to-width-down/480"
-    text: "Opravy mapy, obchody, nemocnice, domy příběhového režimu a North Yankton."
-    badge: "62 interiérů"
-  - title: "Bydlení"
-    url: "/cs/interiors/#homes"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/2c/ASafehouseInTheHills-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
-    text: "Byty, byty High Life, penthousy, domy na kůlech a úkryty."
-    badge: "31 interiérů"
-  - title: "Jachty"
-    url: "/cs/interiors/#yachts"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/480"
-    text: "Každá soukromá jachta z GTA Online s jejími styly a vybavením."
-    badge: "42 interiérů"
-  - title: "Kanceláře a agentury"
-    url: "/cs/interiors/#offices"
+  - title: "Story mode"
+    url: "/cs/interiors/story.html"
+    text: "Base game"
+    badge: "9 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f1/DeSantaResidence-GTAV.png/revision/latest/scale-to-width-down/480"
+  - title: "North Yankton"
+    url: "/cs/interiors/northyankton.html"
+    text: "Base game"
+    badge: "1 interiér"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg/revision/latest/scale-to-width-down/480"
+  - title: "GTA Online apartments"
+    url: "/cs/interiors/gtao.html"
+    text: "Base game, Heists"
+    badge: "4 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/3/30/Executives_And_Other_Criminals.jpg/revision/latest/scale-to-width-down/480"
+  - title: "High Life apartments"
+    url: "/cs/interiors/highlife.html"
+    text: "The Business Update"
+    badge: "6 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9f/TheHighLifeUpdate-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Heists"
+    url: "/cs/interiors/heist.html"
+    text: "Heists"
+    badge: "5 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/0/02/HeistsUpdate-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Penthouses and stilt houses"
+    url: "/cs/interiors/apartment.html"
+    text: "Executives and Other Criminals"
+    badge: "11 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/3/30/Executives_And_Other_Criminals.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Executive offices"
+    url: "/cs/interiors/executive.html"
+    text: "Further Adventures in Finance and Felony"
+    badge: "7 interiérů"
     image: "https://static.wikia.nocookie.net/gtawiki/images/7/7c/GTAOFAFF-Artwork-GTAO.jpg/revision/latest/scale-to-width-down/480"
-    text: "Kanceláře CEO, agentury, sklady a místa z aktualizace Money Fronts."
-    badge: "26 interiérů"
-  - title: "Zločinecké podniky"
-    url: "/cs/interiors/#business"
+  - title: "Bikers"
+    url: "/cs/interiors/biker.html"
+    text: "Bikers"
+    badge: "8 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9c/GTAOnlineBikers-Artwork-GTAO.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Import/Export"
+    url: "/cs/interiors/importexport.html"
+    text: "Import/Export"
+    badge: "18 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/de/ImportExport-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Bunkers"
+    url: "/cs/interiors/gunrunning.html"
+    text: "Gunrunning"
+    badge: "3 interiérů"
     image: "https://static.wikia.nocookie.net/gtawiki/images/3/39/Gunrunning-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Kluby motorkářů, garáže, bunkry, hangáry, dílny a laboratoře."
-    badge: "51 interiérů"
-  - title: "Loupeže a základny"
-    url: "/cs/interiors/#heists"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/5/55/TheCayoPericoHeist-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Plánovací místnosti loupeží, zařízení Doomsday, trezor kasina, Cayo Perico a Kortz Center."
-    badge: "48 interiérů"
-  - title: "Kluby, aréna a kasino"
-    url: "/cs/interiors/#venues"
+  - title: "Hangars"
+    url: "/cs/interiors/smuggler.html"
+    text: "Smuggler’s Run"
+    badge: "1 interiér"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/62/SmugglersRun-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "Facilities"
+    url: "/cs/interiors/doomsday.html"
+    text: "The Doomsday Heist"
+    badge: "6 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a3/TheDoomsdayHeist-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "Nightclubs"
+    url: "/cs/interiors/afterhours.html"
+    text: "After Hours"
+    badge: "3 interiérů"
     image: "https://static.wikia.nocookie.net/gtawiki/images/1/1c/AfterHours-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Noční kluby, aréna z Arena War a Diamond Casino."
+  - title: "Arena War"
+    url: "/cs/interiors/arena.html"
+    text: "Arena War"
+    badge: "4 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/28/ArenaWar-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Diamond Casino"
+    url: "/cs/interiors/casino.html"
+    text: "The Diamond Casino & Resort"
+    badge: "3 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Diamond Casino Heist"
+    url: "/cs/interiors/casinoheist.html"
+    text: "The Diamond Casino Heist"
     badge: "10 interiérů"
-cards:
-  - title: "Instalace"
-    url: "/cs/installation.html"
-    placeholder: "basics"
-    text: "Dvě minuty: jedna složka, jeden řádek v server.cfg."
-  - title: "Menu ve hře"
-    url: "/cs/menu.html"
-    placeholder: "tool"
-    text: "Menu /ipl: měň libovolné místo ve hře, s obrázky."
-  - title: "API pro vývojáře"
-    url: "/cs/api.html"
-    image: "/assets/images/cards/natives.webp"
-    text: "Exporty serveru a klienta, ke každému příklad v Lua."
-  - title: "Ladicí nástroj"
-    url: "/cs/debug-tool.html"
-    placeholder: "tutorial"
-    text: "Kontrola míst ve hře: výpis, vstupní bod, teleport."
-  - title: "Interiéry"
-    url: "/cs/interiors/"
-    image: "/assets/images/cards/places.webp"
-    text: "Každý interiér s id, souřadnicemi, styly a entity sety."
-    badge: "270"
-  - title: "Přechod z bob74_ipl"
-    url: "/cs/migrate-from-bob74.html"
-    placeholder: "compare"
-    text: "Které id z disdev-ipl nahrazuje každý objekt z bob74_ipl."
-  - title: "Konfigurace"
-    url: "/cs/configuration.html"
-    placeholder: "resource"
-    text: "Volitelné: skupiny míst, styly a místa, kterých se nedotknout."
-  - title: "Příkaz konzole"
-    url: "/cs/console-command.html"
-    placeholder: "library"
-    text: "Měň libovolné místo z konzole serveru."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Summer Special"
+    url: "/cs/interiors/summer.html"
+    text: "Los Santos Summer Special"
+    badge: "1 interiér"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/e/ef/LosSantosSummerSpecial-GTAO.png/revision/latest/scale-to-width-down/480"
+  - title: "Cayo Perico"
+    url: "/cs/interiors/cayoperico.html"
+    text: "The Cayo Perico Heist"
+    badge: "10 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/5/55/TheCayoPericoHeist-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Tuners"
+    url: "/cs/interiors/tuner.html"
+    text: "Los Santos Tuners"
+    badge: "3 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/68/GTAOnline-LosSantosTuners-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Contract"
+    url: "/cs/interiors/contract.html"
+    text: "The Contract"
+    badge: "9 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTAOnline-TheContract-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Yachts"
+    url: "/cs/interiors/yacht.html"
+    text: "Executives and Other Criminals, The Cayo Perico Heist, The Contract"
+    badge: "41 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Criminal Enterprises"
+    url: "/cs/interiors/enterprises.html"
+    text: "The Criminal Enterprises"
+    badge: "3 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/de/TheCriminalEnterprises-GTAOe-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Drug Wars"
+    url: "/cs/interiors/drugwars.html"
+    text: "Los Santos Drug Wars"
+    badge: "5 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/7/7d/LosSantosDrugWars-GTAOe-AnnouncementArtwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "San Andreas Mercenaries"
+    url: "/cs/interiors/mercenaries.html"
+    text: "San Andreas Mercenaries"
+    badge: "4 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/17/SanAndreasMercenaries-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Agents of Sabotage"
+    url: "/cs/interiors/sabotage.html"
+    text: "Agents of Sabotage"
+    badge: "6 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/24/AgentsOfSabotage-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Money Fronts"
+    url: "/cs/interiors/moneyfronts.html"
+    text: "Money Fronts"
+    badge: "7 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/61/MoneyFronts-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "A Safehouse in the Hills"
+    url: "/cs/interiors/mansions.html"
+    text: "A Safehouse in the Hills"
+    badge: "10 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/2c/ASafehouseInTheHills-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "The Kortz Center Heist"
+    url: "/cs/interiors/kortz.html"
+    text: "The Kortz Center Heist"
+    badge: "7 interiérů"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "The Chop Shop"
+    url: "/cs/interiors/chopshop.html"
+    text: "The Chop Shop, The Chop Shop (Enhanced)"
+    badge: "9 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c5/TheChopShop-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Bottom Dollar Bounties"
+    url: "/cs/interiors/bounties.html"
+    text: "Bottom Dollar Bounties, Bottom Dollar Bounties (Enhanced)"
+    badge: "4 interiérů"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9c/BottomDollarBounties-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
 lang: "cs"
 generated: true
 ---
@@ -83,72 +169,42 @@ generated: true
 <img class="dd-hero-bg" src="{{ '/assets/images/cards/places.webp' | relative_url }}" alt="" width="960" height="540" fetchpriority="high" decoding="async">
 <div class="dd-hero-brand"><img src="{{ '/assets/images/brand/logo-128.png' | relative_url }}" alt="" width="56" height="56"><h1>DisDev IPL</h1></div>
 <p>Každý interiér a každý stav mapy z GTA V a GTA Online v jednom bezplatném resourcu pro FiveM. Přidej ho a každý interiér běžného světa se načte s čistým výchozím stylem. Jedno API serveru změní styl libovolného interiéru a každý hráč vidí totéž.</p>
-<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '/cs/installation.html' | relative_url }}">Instalace</a><a class="btn btn-outline" href="{{ '/cs/interiors/' | relative_url }}">Interiéry</a><a class="btn btn-outline" href="https://github.com/Skyrise-Off/disdev-ipl">GitHub</a></div>
+<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '/cs/installation.html' | relative_url }}">Instalace</a><a class="btn btn-outline" href="{{ '/cs/interiors/' | relative_url }}">Místa</a><a class="btn btn-outline" href="https://github.com/Skyrise-Off/disdev-ipl">GitHub</a></div>
 <ul class="dd-hero-stats"><li><b>270</b>interiérů</li><li><b>31</b>rodin</li><li><b>14</b>jazyků</li><li><b>MIT</b>licence</li></ul>
 </div>
 
-- **270 interiérů** v 31 rodinách, od základní hry po The Kortz Center Heist (build hry 3889).
-- **Samostatný**: funguje s ESX, QBCore, Qbox, jiným frameworkem i bez něj. Bez databáze, bez závislostí.
-- **Synchronizovaný serverem**: hráči, kteří se připojí později, vidí stejné styly; pohledy pro jednotlivé hráče pro skripty bydlení.
-- **Zdarma a open source** pod licencí MIT, použitelný i v placených skriptech.
+## Instalace ve 3 krocích
+
+1. Zkopírujte složku `disdev-ipl` do své složky `resources`.
+2. Odstraňte ze `server.cfg` řádek `ensure bob74_ipl` (nebo jiný nahrávač IPL) a přidejte tento řádek:
+
+   ```cfg
+   ensure disdev-ipl
+   ```
+
+3. Spusťte server. Každý interiér běžného světa se načte s čistým výchozím stylem.
+
+[Instalace](installation.md) · [Vaše první změna](first-change.md)
+
+## Najděte místo
+
+Použijte vyhledávací pole v horní části stránky a napište, co víte: název (noční klub, Trevorův přívěs, bunkr), název aktualizace, id jako `afterhours.nightclub.main` nebo název z bob74_ipl.
 
 ## Procházet podle druhu místa
 
-Sedm druhů míst, od základní hry po nejnovější aktualizaci GTA Online. Otevři jeden a uvidíš jeho rodiny, pak každé místo s id, styly a kódem ke zkopírování.
+Každá rodina z nabídky /ipl ve stejném pořadí. Otevřete jednu, uvidíte její místa, a potom místo, uvidíte vše, co můžete změnit.
 
-{% include cards.html items=page.cards_kinds %}
+{% include cards.html items=page.cards_families %}
 
-## Dokumentace
+## Dále
 
-{% include cards.html items=page.cards %}
-
-## Instalace za 2 minuty
-
-Dej složku `disdev-ipl` do složky `resources`, potom v `server.cfg` (po odstranění `ensure bob74_ipl` nebo jiného loaderu IPL):
-
-```cfg
-ensure disdev-ipl
-```
-
-Podrobnosti: [Instalace](installation.md).
-
-## Proč DisDev IPL místo bob74_ipl
-
-[bob74_ipl](https://github.com/Bob74/bob74_ipl) od Bob74 je historický loader IPL pro FiveM a reference, kterou jsme prostudovali místo po místě. DisDev IPL zachovává to, co dělá, a přidává následující. Čísla spočítaná v našem katalogu a v bob74_ipl 2.7.1 (2026-12-15).
-
-|  | bob74_ipl | DisDev IPL | Jak jsme počítali |
-|---|---:|---:|---|
-| **Místa** | 172 | **270** (+98) | Položky našeho katalogu; u bob74_ipl ty, jejichž zdroje uvádějí soubor bob74_ipl (otevřené pull requesty nepočítány). |
-| **Entity sety** | 870 | **1292** (+422) | Různé názvy entity setů našeho katalogu; u bob74_ipl ty, které jsou zapsané i v jeho souborech Lua. |
-| **Názvy IPL** | 363 | **679** (+316) | Různé názvy IPL našeho katalogu; u bob74_ipl ty, které jsou zapsané i v jeho souborech Lua. |
-| **Jachty** | 2 | **44** (+42) | Místa se slovem „yacht“ v id; u bob74_ipl ta, která načítá. |
-| **Stavy světa z příběhu** | 0 | **12** (+12) | Místa <code>world.state.*</code> (stavy mapy nastavené příběhovými misemi); u bob74_ipl ta, která načítá. |
-
-### Co DisDev IPL přidává
-
-- **Menu ve hře `/ipl`**: každé místo s obrázky ze hry (galerie), panel na místě pro úpravy a kód ke zkopírování do vlastního skriptu.
-- **Nastavení ukládá server**: co zvolíš v menu, konzoli nebo API, zůstane i po restartu, bez úpravy souborů.
-- **Více míst**: soukromé jachty, Terrorbyte, Avenger, ponorka, silo a IAA z Doomsday, sídlo na Cayo Perico, aréna a dílna Arena War, zázemí loupeže v Diamond Casinu, automaty v herně, stavy světa z příběhu.
-- **Zdroje ze hry u každého místa**: každá položka uvádí, odkud jsou její data (soubory a skripty hry), a automatické kontroly (formát katalogu, místa, offline testy) běží při každé změně.
-- **Možnosti jen ve správném stylu**: možnost, kterou hra má jen v některých stylech, se nabízí jen v nich.
-- **Teleport na podlahu**: změřený vstupní bod, jinak podlaha nalezená pod místem.
-- **Zdokumentované exporty**: 9 serverových a 10 klientských exportů, jedna podoba pro všechna místa, každý s podpisem a příkladem na stránce [API pro vývojáře](api.md).
-- **Ladicí nástroje**: `/ipldebug` s `dump` (stav každého místa kolem tebe), `entry` (změření vstupního bodu), `find` (nejbližší objekt mapy daného modelu) a `pictures`.
-- **Web s dokumentací ve 14 jazycích**; menu ve hře v angličtině a francouzštině.
-
-### Přechod z bob74_ipl za 2 minuty
-
-V `server.cfg` odstraň `ensure bob74_ipl` a přidej `ensure disdev-ipl`: každé místo běžného světa se načte s výchozím stylem, nic dalšího není třeba. Objekty bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) nemají kopii se stejným názvem: každý odpovídá id z katalogu a `SetStyle(id, choices)` nahrazuje jeho volání stylu. [Stránka přechodu](migrate-from-bob74.md) uvádí id každého objektu.
+[Konfigurace](configuration.md) · [Příkaz konzole](console-command.md) · [API pro vývojáře](api.md) · [Ladicí nástroj](debug-tool.md) · [Přechod z bob74_ipl](migrate-from-bob74.md) · [FAQ](faq.md)
 
 ## Odkazy
 
-- Zdrojový kód a vydání: [GitHub](https://github.com/Skyrise-Off/disdev-ipl)
-- Pomoc a novinky: [Discord](https://discord.gg/DrSNm7w7tP) (otevři ticket)
-- Podpoř bezplatné resourcy: [Patreon](https://www.patreon.com/disdevoff)
+- Stažení a zdrojový kód: [GitHub](https://github.com/Skyrise-Off/disdev-ipl/releases)
+- Pomoc a novinky (otevřete tiket): [Discord](https://discord.gg/DrSNm7w7tP)
+- Podpořte bezplatné zdroje: [Patreon](https://www.patreon.com/disdevoff)
 - Další data o GTA V pro vývojáře: [DisDev GTA Docs](https://skyrise-off.github.io/disdev-gta-docs/)
-
-## Upozornění
-
-DisDev IPL není spojen s Rockstar Games ani Take-Two Interactive, není jimi schválen, sponzorován ani podporován. Neobsahuje žádný soubor hry: každý IPL, interiér a entity set se načítá podle názvu z vlastní hry hráče. Obrázky se na tomto webu nikdy neukládají; odkazy vedou na GTA Wiki.
 
 <p class="dd-note-small">Ilustrace banneru a karet byly vytvořeny pomocí AI (ChatGPT): nejsou to grafiky Rockstaru. Obrázky jsou odkazovány z GTA Wiki (její texty jsou pod CC BY-SA 3.0) a nikdy se neukládají na tento web. Patří společnosti Rockstar Games.</p>

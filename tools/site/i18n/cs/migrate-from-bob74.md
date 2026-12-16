@@ -27,3 +27,5 @@ Názvy stylů, voleb a variant jsou na stránce každého interiéru; mnohé zac
 Z bob74_ipl verze 2.7.1. Jeden objekt bob74_ipl může pokrývat několik interiérů disdev-ipl (například tři patra a dílnu garáže CEO).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

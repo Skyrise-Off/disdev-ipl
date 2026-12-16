@@ -1,0 +1,58 @@
+---
+title: "Lifeinvader lobby"
+parent: "Base game world"
+grand_parent: "Lugares"
+nav_exclude: true
+nav_url: "/pt-br/interiors/world.html"
+permalink: "/pt-br/places/lifeinvader-lobby.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Lifeinvader lobby
+
+<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Lifeinvader_Office" target="_blank" rel="noopener" title="Lifeinvader Office (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/df/LifeinvaderOffice-GTAV.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Faz parte de &quot;Base game&quot; (Base game world).</p></div>
+
+<p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
+
+## Onde fica {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordenadas</dt><dd><span class="dd-code"><code>vector3(-1074.85, -250.4, 36.74)</code><button type="button" class="vcopy" data-copy="vector3(-1074.85, -250.4, 36.74)" data-done="Copiado" aria-label="Copiar vector3(-1074.85, -250.4, 36.74)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Ponto de entrada</dt><dd><span class="dd-code"><code>vector4(-1074.85, -250.4, 36.74, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-1074.85, -250.4, 36.74, 0.0)" data-done="Copiado" aria-label="Copiar vector4(-1074.85, -250.4, 36.74, 0.0)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">ainda não registrado: este vector4 usa heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>world.fix.lifeinvader</code><button type="button" class="vcopy" data-copy="world.fix.lifeinvader" data-done="Copiado" aria-label="Copiar world.fix.lifeinvader" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## O que você pode mudar {#change}
+
+Aqui não há nada a ajustar, só ligar ou desligar.
+
+### Ligar ou desligar
+
+Carregado por padrão: Sim.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.fix.lifeinvader', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.fix.lifeinvader', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('world.fix.lifeinvader', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Exemplo completo {#example}
+
+```lua
+-- config.lua: suas escolhas, aplicadas a cada inicialização
+Config.Interiors['world.fix.lifeinvader'] = {
+    -- nada a escolher aqui, só ligar ou desligar
+}
+
+-- servidor: as mesmas escolhas para todos os jogadores, mantidas após uma reinicialização
+exports['disdev-ipl']:SetEnabled('world.fix.lifeinvader', false)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalhes técnicos</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupo</dt><dd><code>world</code></dd></div><div><dt>Pacote DLC</dt><dd><code>basegame</code> <span class="muted">Base game</span></dd></div><div><dt>Build mínima</dt><dd><code>1</code></dd></div><div><dt>Carregado por padrão</dt><dd>Sim</dd></div><div><dt>Pode ser desativado</dt><dd>Sim</dd></div><div><dt>Archetype</dt><dd><code>v_faceoffice</code></dd></div><div><dt>Raio</dt><dd><code>60</code></dd></div><div><dt>Verificado no jogo</dt><dd><span class="muted">Ainda não testado no jogo</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">carregado pelo bob74_ipl sem export (gtav/base.lua)</span></dd></div></dl>
+
+**IPLs**
+
+- Sempre carregados: <code>facelobby</code>
+
+- Fontes: <code>S1</code> <code>S2</code> <code>S6:bob74_ipl/gtav/base</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Lifeinvader%20lobby" target="_blank" rel="noopener">Imagens na GTA Wiki</a>
+
+</details>

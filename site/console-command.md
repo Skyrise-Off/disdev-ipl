@@ -1,7 +1,7 @@
 ---
 title: "Console command"
 icon: "list-details"
-nav_order: 5
+nav_order: 7
 lang: "en"
 generated: true
 ---

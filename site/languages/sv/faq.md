@@ -1,7 +1,7 @@
 ---
 title: "Vanliga frågor"
 icon: "book"
-nav_order: 10
+nav_order: 11
 permalink: "/sv/faq.html"
 lang: "sv"
 generated: true

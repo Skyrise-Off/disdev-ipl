@@ -31,6 +31,7 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 // No picture at all: monochrome glyph (Tabler photo-off) in the muted text colour of the current theme.
 .dd-noimg { width: auto; height: 38%; aspect-ratio: 1; color: $dd-muted; }
 .dd-card-noimg { display: contents; }
+.dd-glyph { width: auto; height: 38%; aspect-ratio: 1; color: $dd-muted; }
 .dd-card-num { position: absolute; right: 10px; bottom: 8px; min-width: 1.6rem; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; line-height: 1.4; text-align: center; color: #fff; background: linear-gradient(135deg, #3b5bff, #8b3dff); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); }
 .dd-card-body { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 10px 6px 6px; }
 .dd-card-title { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 1rem; line-height: 1.3; color: $dd-strong; }
@@ -370,6 +371,21 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .dd-place-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .dd-place-head .dd-pills { flex: 1; min-width: 12rem; min-height: 0; margin: 0; }
 .dd-place-head .dd-pill { font-size: 0.75rem; }
+// Place pages: one sentence next to the picture, one discreet warning, one folded block of technical details.
+.dd-place-sentence { flex: 1; min-width: 12rem; margin: 0; font-size: 1.05rem; line-height: 1.5; color: $dd-strong; }
+.dd-warn-small { margin: 0 0 1rem; padding: 6px 12px; border-left: 3px solid $dd-edge; border-radius: 4px; font-size: 0.8rem; line-height: 1.5; color: $dd-muted; }
+.main-content details.dd-tech { margin: 2rem 0 1rem; padding: 10px 16px; border: 1px solid $dd-edge; border-radius: 12px; background: $dd-soft; }
+.main-content details.dd-tech > summary { padding: 4px 0; }
+.main-content details.dd-tech[open] > summary { margin-bottom: 0.75rem; }
+.main-content h3 + table, .main-content h3 + p { margin-top: 0.5rem; }
+.site-nav .nav-category a { color: inherit; text-decoration: none; }
+.dd-values { display: flex; flex-wrap: wrap; gap: 6px; margin: 0.25rem 0 1.1rem; }
+.dd-value { display: inline-flex; align-items: center; gap: 2px; padding: 1px 3px 1px 11px; border: 1px solid $dd-edge-strong; border-radius: 999px; font-size: 0.85rem; background: $dd-surface; }
+.dd-value.is-default { border-color: rgba($link-color, 0.6); }
+.dd-value .dd-tag { margin-left: 2px; }
+.dd-pcard-thumb--none { display: flex; align-items: center; justify-content: center; }
+.dd-pcard-thumb--none .dd-glyph { height: 60%; }
+.dd-steps-links { margin-top: 0.5rem; }
 .dd-pill--warn { border-color: rgba(255, 170, 60, 0.55); color: $dd-strong; }
 
 // ---- Capture of the in-game menu (menu page) ----

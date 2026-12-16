@@ -13,6 +13,9 @@ window.GTADOCS_LANG = '{{ page.lang | default: site.lang }}';
 {%- if page.nav_url %}
 window.GTADOCS_NAV = '{{ page.nav_url | relative_url }}'; // page left out of the menu: its nearest listed ancestor is shown as current
 {%- endif %}
+{%- if page.old_anchors %}
+(function () { var m = {{ page.old_anchors }}; var t = m[location.hash.slice(1)]; if (t) location.replace("{{ '/' | relative_url }}" + t.replace(/^\//, "")); })(); /* old #anchors of the catalogue go to the page of the place */
+{%- endif %}
 window.GTADOCS = { lbClose: {{ i18n.lbClose | jsonify }}, lbPrev: {{ i18n.lbPrev | jsonify }}, lbNext: {{ i18n.lbNext | jsonify }}, lbOpen: {{ i18n.lbOpen | jsonify }}, lbImage: {{ i18n.lbImage | jsonify }} };
 </script>
 <script>

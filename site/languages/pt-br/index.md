@@ -3,76 +3,162 @@ title: "Início"
 icon: "home"
 nav_order: 1
 permalink: "/pt-br/"
-cards_kinds:
-  - title: "Jogo base e história"
-    url: "/pt-br/interiors/#base"
+cards_families:
+  - title: "Base game world"
+    url: "/pt-br/interiors/world.html"
+    text: "Base game, Heists, Lowriders, Bikers"
+    badge: "52 interiores"
     image: "https://static.wikia.nocookie.net/gtawiki/images/0/0f/Vangelico_GTA_V.png/revision/latest/scale-to-width-down/480"
-    text: "Correções do mapa, lojas, hospitais, as casas do modo história e North Yankton."
-    badge: "62 interiores"
-  - title: "Moradias"
-    url: "/pt-br/interiors/#homes"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/2c/ASafehouseInTheHills-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
-    text: "Apartamentos, flats High Life, coberturas, casas sobre palafitas e esconderijos."
-    badge: "31 interiores"
-  - title: "Iates"
-    url: "/pt-br/interiors/#yachts"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/480"
-    text: "Cada iate privado do GTA Online, com seus estilos e acabamentos."
-    badge: "42 interiores"
-  - title: "Escritórios e agências"
-    url: "/pt-br/interiors/#offices"
+  - title: "Story mode"
+    url: "/pt-br/interiors/story.html"
+    text: "Base game"
+    badge: "9 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f1/DeSantaResidence-GTAV.png/revision/latest/scale-to-width-down/480"
+  - title: "North Yankton"
+    url: "/pt-br/interiors/northyankton.html"
+    text: "Base game"
+    badge: "1 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg/revision/latest/scale-to-width-down/480"
+  - title: "GTA Online apartments"
+    url: "/pt-br/interiors/gtao.html"
+    text: "Base game, Heists"
+    badge: "4 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/3/30/Executives_And_Other_Criminals.jpg/revision/latest/scale-to-width-down/480"
+  - title: "High Life apartments"
+    url: "/pt-br/interiors/highlife.html"
+    text: "The Business Update"
+    badge: "6 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9f/TheHighLifeUpdate-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Heists"
+    url: "/pt-br/interiors/heist.html"
+    text: "Heists"
+    badge: "5 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/0/02/HeistsUpdate-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Penthouses and stilt houses"
+    url: "/pt-br/interiors/apartment.html"
+    text: "Executives and Other Criminals"
+    badge: "11 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/3/30/Executives_And_Other_Criminals.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Executive offices"
+    url: "/pt-br/interiors/executive.html"
+    text: "Further Adventures in Finance and Felony"
+    badge: "7 interiores"
     image: "https://static.wikia.nocookie.net/gtawiki/images/7/7c/GTAOFAFF-Artwork-GTAO.jpg/revision/latest/scale-to-width-down/480"
-    text: "Escritórios de CEO, agências, armazéns e os lugares da atualização Money Fronts."
-    badge: "26 interiores"
-  - title: "Negócios criminosos"
-    url: "/pt-br/interiors/#business"
+  - title: "Bikers"
+    url: "/pt-br/interiors/biker.html"
+    text: "Bikers"
+    badge: "8 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9c/GTAOnlineBikers-Artwork-GTAO.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Import/Export"
+    url: "/pt-br/interiors/importexport.html"
+    text: "Import/Export"
+    badge: "18 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/de/ImportExport-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Bunkers"
+    url: "/pt-br/interiors/gunrunning.html"
+    text: "Gunrunning"
+    badge: "3 interiores"
     image: "https://static.wikia.nocookie.net/gtawiki/images/3/39/Gunrunning-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Sedes de motoqueiros, garagens, bunkers, hangares, oficinas e laboratórios."
-    badge: "51 interiores"
-  - title: "Assaltos e bases"
-    url: "/pt-br/interiors/#heists"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/5/55/TheCayoPericoHeist-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Salas de planejamento dos assaltos, a instalação Doomsday, o cofre do Casino, Cayo Perico e o Kortz Center."
-    badge: "48 interiores"
-  - title: "Clubes, arena e cassino"
-    url: "/pt-br/interiors/#venues"
+  - title: "Hangars"
+    url: "/pt-br/interiors/smuggler.html"
+    text: "Smuggler’s Run"
+    badge: "1 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/62/SmugglersRun-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "Facilities"
+    url: "/pt-br/interiors/doomsday.html"
+    text: "The Doomsday Heist"
+    badge: "6 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a3/TheDoomsdayHeist-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "Nightclubs"
+    url: "/pt-br/interiors/afterhours.html"
+    text: "After Hours"
+    badge: "3 interiores"
     image: "https://static.wikia.nocookie.net/gtawiki/images/1/1c/AfterHours-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Casas noturnas, a arena do Arena War e o Diamond Casino."
+  - title: "Arena War"
+    url: "/pt-br/interiors/arena.html"
+    text: "Arena War"
+    badge: "4 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/28/ArenaWar-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Diamond Casino"
+    url: "/pt-br/interiors/casino.html"
+    text: "The Diamond Casino & Resort"
+    badge: "3 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Diamond Casino Heist"
+    url: "/pt-br/interiors/casinoheist.html"
+    text: "The Diamond Casino Heist"
     badge: "10 interiores"
-cards:
-  - title: "Instalação"
-    url: "/pt-br/installation.html"
-    placeholder: "basics"
-    text: "Dois minutos: uma pasta, uma linha no server.cfg."
-  - title: "Menu no jogo"
-    url: "/pt-br/menu.html"
-    placeholder: "tool"
-    text: "O menu /ipl: altere qualquer lugar no jogo, com imagens."
-  - title: "API para desenvolvedores"
-    url: "/pt-br/api.html"
-    image: "/assets/images/cards/natives.webp"
-    text: "Exports de servidor e de cliente, com um exemplo em Lua para cada um."
-  - title: "Ferramenta de debug"
-    url: "/pt-br/debug-tool.html"
-    placeholder: "tutorial"
-    text: "Verificar lugares no jogo: dump, ponto de entrada, teletransporte."
-  - title: "Interiores"
-    url: "/pt-br/interiors/"
-    image: "/assets/images/cards/places.webp"
-    text: "Cada interior com seu id, coordenadas, estilos e entity sets."
-    badge: "270"
-  - title: "Migrar do bob74_ipl"
-    url: "/pt-br/migrate-from-bob74.html"
-    placeholder: "compare"
-    text: "Qual id do disdev-ipl substitui cada objeto do bob74_ipl."
-  - title: "Configuração"
-    url: "/pt-br/configuration.html"
-    placeholder: "resource"
-    text: "Opcional: grupos de lugares, estilos e lugares que ficam intocados."
-  - title: "Comando de console"
-    url: "/pt-br/console-command.html"
-    placeholder: "library"
-    text: "Altere qualquer lugar pelo console do servidor."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Summer Special"
+    url: "/pt-br/interiors/summer.html"
+    text: "Los Santos Summer Special"
+    badge: "1 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/e/ef/LosSantosSummerSpecial-GTAO.png/revision/latest/scale-to-width-down/480"
+  - title: "Cayo Perico"
+    url: "/pt-br/interiors/cayoperico.html"
+    text: "The Cayo Perico Heist"
+    badge: "10 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/5/55/TheCayoPericoHeist-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Tuners"
+    url: "/pt-br/interiors/tuner.html"
+    text: "Los Santos Tuners"
+    badge: "3 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/68/GTAOnline-LosSantosTuners-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Contract"
+    url: "/pt-br/interiors/contract.html"
+    text: "The Contract"
+    badge: "9 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTAOnline-TheContract-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Yachts"
+    url: "/pt-br/interiors/yacht.html"
+    text: "Executives and Other Criminals, The Cayo Perico Heist, The Contract"
+    badge: "41 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Criminal Enterprises"
+    url: "/pt-br/interiors/enterprises.html"
+    text: "The Criminal Enterprises"
+    badge: "3 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/de/TheCriminalEnterprises-GTAOe-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Drug Wars"
+    url: "/pt-br/interiors/drugwars.html"
+    text: "Los Santos Drug Wars"
+    badge: "5 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/7/7d/LosSantosDrugWars-GTAOe-AnnouncementArtwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "San Andreas Mercenaries"
+    url: "/pt-br/interiors/mercenaries.html"
+    text: "San Andreas Mercenaries"
+    badge: "4 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/17/SanAndreasMercenaries-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Agents of Sabotage"
+    url: "/pt-br/interiors/sabotage.html"
+    text: "Agents of Sabotage"
+    badge: "6 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/24/AgentsOfSabotage-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Money Fronts"
+    url: "/pt-br/interiors/moneyfronts.html"
+    text: "Money Fronts"
+    badge: "7 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/61/MoneyFronts-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "A Safehouse in the Hills"
+    url: "/pt-br/interiors/mansions.html"
+    text: "A Safehouse in the Hills"
+    badge: "10 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/2c/ASafehouseInTheHills-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "The Kortz Center Heist"
+    url: "/pt-br/interiors/kortz.html"
+    text: "The Kortz Center Heist"
+    badge: "7 interiores"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "The Chop Shop"
+    url: "/pt-br/interiors/chopshop.html"
+    text: "The Chop Shop, The Chop Shop (Enhanced)"
+    badge: "9 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c5/TheChopShop-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Bottom Dollar Bounties"
+    url: "/pt-br/interiors/bounties.html"
+    text: "Bottom Dollar Bounties, Bottom Dollar Bounties (Enhanced)"
+    badge: "4 interiores"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9c/BottomDollarBounties-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
 lang: "pt-br"
 generated: true
 ---
@@ -83,72 +169,42 @@ generated: true
 <img class="dd-hero-bg" src="{{ '/assets/images/cards/places.webp' | relative_url }}" alt="" width="960" height="540" fetchpriority="high" decoding="async">
 <div class="dd-hero-brand"><img src="{{ '/assets/images/brand/logo-128.png' | relative_url }}" alt="" width="56" height="56"><h1>DisDev IPL</h1></div>
 <p>Todos os interiores e estados do mapa do GTA V e do GTA Online em um único recurso gratuito do FiveM. Adicione-o e cada interior do mundo normal é carregado com um estilo padrão limpo. Uma API de servidor muda o estilo de qualquer interior e todos os jogadores veem a mesma coisa.</p>
-<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '/pt-br/installation.html' | relative_url }}">Instalação</a><a class="btn btn-outline" href="{{ '/pt-br/interiors/' | relative_url }}">Interiores</a><a class="btn btn-outline" href="https://github.com/Skyrise-Off/disdev-ipl">GitHub</a></div>
+<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '/pt-br/installation.html' | relative_url }}">Instalação</a><a class="btn btn-outline" href="{{ '/pt-br/interiors/' | relative_url }}">Lugares</a><a class="btn btn-outline" href="https://github.com/Skyrise-Off/disdev-ipl">GitHub</a></div>
 <ul class="dd-hero-stats"><li><b>270</b>interiores</li><li><b>31</b>famílias</li><li><b>14</b>idiomas</li><li><b>MIT</b>licença</li></ul>
 </div>
 
-- **270 interiores** em 31 famílias, do jogo base até The Kortz Center Heist (build 3889 do jogo).
-- **Independente**: funciona com ESX, QBCore, Qbox, qualquer outro framework ou nenhum. Sem banco de dados, sem dependências.
-- **Sincronizado pelo servidor**: os jogadores que entram depois veem os mesmos estilos; visões por jogador para scripts de moradia.
-- **Gratuito e de código aberto** sob a licença MIT, utilizável em scripts pagos.
+## Instalar em 3 passos
+
+1. Copie a pasta `disdev-ipl` para a sua pasta `resources`.
+2. Remova `ensure bob74_ipl` (ou qualquer outro carregador de IPL) do `server.cfg` e adicione esta linha:
+
+   ```cfg
+   ensure disdev-ipl
+   ```
+
+3. Inicie o servidor. Todos os interiores do mundo normal são carregados com um estilo padrão limpo.
+
+[Instalação](installation.md) · [Sua primeira alteração](first-change.md)
+
+## Encontrar um lugar
+
+Use a caixa de busca no topo da página e digite o que você sabe: um nome (boate, trailer do Trevor, bunker), o nome de uma atualização, um id como `afterhours.nightclub.main` ou um nome do bob74_ipl.
 
 ## Explorar por tipo de lugar
 
-Sete tipos de lugares, do jogo base à última atualização do GTA Online. Abra um para ver suas famílias e depois cada lugar com seu id, seus estilos e o código para copiar.
+Cada família do menu /ipl, na mesma ordem. Abra uma para ver seus lugares e depois um lugar para ver tudo o que você pode mudar.
 
-{% include cards.html items=page.cards_kinds %}
+{% include cards.html items=page.cards_families %}
 
-## Documentação
+## Ir além
 
-{% include cards.html items=page.cards %}
-
-## Instalar em 2 minutos
-
-Coloque a pasta `disdev-ipl` na sua pasta `resources` e, no `server.cfg` (depois de remover `ensure bob74_ipl` ou qualquer outro carregador de IPL):
-
-```cfg
-ensure disdev-ipl
-```
-
-Detalhes: [Instalação](installation.md).
-
-## Por que DisDev IPL em vez de bob74_ipl
-
-[bob74_ipl](https://github.com/Bob74/bob74_ipl), de Bob74, é o carregador de IPL histórico do FiveM e a referência que estudamos lugar por lugar. O DisDev IPL mantém o que ele faz e acrescenta o seguinte. Números contados no nosso catálogo e no bob74_ipl 2.7.1 (2026-12-15).
-
-|  | bob74_ipl | DisDev IPL | Como contamos |
-|---|---:|---:|---|
-| **Lugares** | 172 | **270** (+98) | Entradas do nosso catálogo; para o bob74_ipl, as que citam um arquivo do bob74_ipl nas fontes (pull requests abertos não contados). |
-| **Entity sets** | 870 | **1292** (+422) | Nomes distintos de entity sets do nosso catálogo; para o bob74_ipl, os que também aparecem nos arquivos Lua dele. |
-| **Nomes de IPL** | 363 | **679** (+316) | Nomes distintos de IPL do nosso catálogo; para o bob74_ipl, os que também aparecem nos arquivos Lua dele. |
-| **Iates** | 2 | **44** (+42) | Lugares com "yacht" no id; para o bob74_ipl, os que ele carrega. |
-| **Estados do mundo da história** | 0 | **12** (+12) | Lugares <code>world.state.*</code> (estados do mapa definidos pelas missões da história); para o bob74_ipl, os que ele carrega. |
-
-### O que o DisDev IPL acrescenta
-
-- **Menu no jogo `/ipl`**: cada lugar com imagens do jogo (galeria), um painel no local para alterá-lo e o código para copiar no seu próprio script.
-- **Ajustes salvos pelo servidor**: o que você escolhe no menu, no console ou na API continua após um reinício, sem editar nenhum arquivo.
-- **Mais lugares**: iates privados, Terrorbyte, Avenger, submarino, silo e IAA do Doomsday, o complexo de Cayo Perico, arena e oficina da Arena War, as áreas dos fundos do golpe do Diamond Casino, máquinas do fliperama, estados do mundo da história.
-- **Fontes do jogo para cada lugar**: cada entrada diz de onde vêm seus dados (arquivos e scripts do jogo), e verificações automáticas (formato do catálogo, lugares, testes offline) rodam a cada mudança.
-- **Opções só no estilo certo**: uma opção que o jogo só tem em alguns estilos só é oferecida nesses estilos.
-- **Teleporte sobre um piso**: o ponto de entrada medido, senão um piso encontrado sob o lugar.
-- **Exports documentados**: 9 exports de servidor e 10 de cliente, uma só forma para todos os lugares, cada um com assinatura e exemplo na página [API para desenvolvedores](api.md).
-- **Ferramentas de debug**: `/ipldebug` com `dump` (estado de cada lugar ao seu redor), `entry` (medir um ponto de entrada), `find` (objeto do mapa mais próximo de um modelo) e `pictures`.
-- **Site de documentação em 14 idiomas**; menu no jogo em inglês e francês.
-
-### Migrar do bob74_ipl em 2 minutos
-
-No `server.cfg`, remova `ensure bob74_ipl` e adicione `ensure disdev-ipl`: cada lugar do mundo normal é carregado com seu estilo padrão, nada mais a fazer. Os objetos do bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) não têm cópia com o mesmo nome: cada um corresponde a um id do catálogo, e `SetStyle(id, choices)` substitui suas chamadas de estilo. A [página de migração](migrate-from-bob74.md) dá o id de cada objeto.
+[Configuração](configuration.md) · [Comando de console](console-command.md) · [API para desenvolvedores](api.md) · [Ferramenta de debug](debug-tool.md) · [Migrar do bob74_ipl](migrate-from-bob74.md) · [Perguntas frequentes](faq.md)
 
 ## Links
 
-- Código-fonte e versões: [GitHub](https://github.com/Skyrise-Off/disdev-ipl)
-- Ajuda e novidades: [Discord](https://discord.gg/DrSNm7w7tP) (abra um ticket)
+- Download e código-fonte: [GitHub](https://github.com/Skyrise-Off/disdev-ipl/releases)
+- Ajuda e novidades (abra um ticket): [Discord](https://discord.gg/DrSNm7w7tP)
 - Apoie os recursos gratuitos: [Patreon](https://www.patreon.com/disdevoff)
-- Mais dados do GTA V para desenvolvedores: [DisDev GTA Docs](https://skyrise-off.github.io/disdev-gta-docs/)
-
-## Aviso
-
-O DisDev IPL não é afiliado, aprovado, patrocinado nem endossado pela Rockstar Games ou pela Take-Two Interactive. Ele não inclui nenhum arquivo do jogo: cada IPL, interior e entity set é carregado pelo nome a partir do próprio jogo do jogador. As imagens nunca são armazenadas neste site; os links apontam para a GTA Wiki.
+- Mais dados de GTA V para desenvolvedores: [DisDev GTA Docs](https://skyrise-off.github.io/disdev-gta-docs/)
 
 <p class="dd-note-small">As ilustrações do banner e dos cartões foram geradas com IA (ChatGPT): não são arte da Rockstar. As imagens são vinculadas da GTA Wiki (seus textos estão sob CC BY-SA 3.0) e nunca são armazenadas neste site. Pertencem à Rockstar Games.</p>

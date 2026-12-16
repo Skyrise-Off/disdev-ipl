@@ -1,7 +1,7 @@
 ---
 title: "Konzolparancs"
 icon: "list-details"
-nav_order: 5
+nav_order: 7
 permalink: "/hu/console-command.html"
 lang: "hu"
 generated: true

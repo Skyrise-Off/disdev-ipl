@@ -1,0 +1,192 @@
+[
+ {
+  "title": "Első lépések",
+  "items": [
+   {
+    "title": "Főoldal",
+    "url": "/hu/",
+    "icon": "home"
+   },
+   {
+    "title": "Telepítés",
+    "url": "/hu/installation.html",
+    "icon": "package"
+   },
+   {
+    "title": "Játékon belüli menü",
+    "url": "/hu/menu.html",
+    "icon": "layout-grid"
+   },
+   {
+    "title": "Az első módosításod",
+    "url": "/hu/first-change.html",
+    "icon": "target"
+   }
+  ]
+ },
+ {
+  "title": "Helyek",
+  "url": "/hu/interiors/",
+  "items": [
+   {
+    "title": "Base game world",
+    "url": "/hu/interiors/world.html"
+   },
+   {
+    "title": "Story mode",
+    "url": "/hu/interiors/story.html"
+   },
+   {
+    "title": "North Yankton",
+    "url": "/hu/interiors/northyankton.html"
+   },
+   {
+    "title": "GTA Online apartments",
+    "url": "/hu/interiors/gtao.html"
+   },
+   {
+    "title": "High Life apartments",
+    "url": "/hu/interiors/highlife.html"
+   },
+   {
+    "title": "Heists",
+    "url": "/hu/interiors/heist.html"
+   },
+   {
+    "title": "Penthouses and stilt houses",
+    "url": "/hu/interiors/apartment.html"
+   },
+   {
+    "title": "Executive offices",
+    "url": "/hu/interiors/executive.html"
+   },
+   {
+    "title": "Bikers",
+    "url": "/hu/interiors/biker.html"
+   },
+   {
+    "title": "Import/Export",
+    "url": "/hu/interiors/importexport.html"
+   },
+   {
+    "title": "Bunkers",
+    "url": "/hu/interiors/gunrunning.html"
+   },
+   {
+    "title": "Hangars",
+    "url": "/hu/interiors/smuggler.html"
+   },
+   {
+    "title": "Facilities",
+    "url": "/hu/interiors/doomsday.html"
+   },
+   {
+    "title": "Nightclubs",
+    "url": "/hu/interiors/afterhours.html"
+   },
+   {
+    "title": "Arena War",
+    "url": "/hu/interiors/arena.html"
+   },
+   {
+    "title": "Diamond Casino",
+    "url": "/hu/interiors/casino.html"
+   },
+   {
+    "title": "The Diamond Casino Heist",
+    "url": "/hu/interiors/casinoheist.html"
+   },
+   {
+    "title": "Los Santos Summer Special",
+    "url": "/hu/interiors/summer.html"
+   },
+   {
+    "title": "Cayo Perico",
+    "url": "/hu/interiors/cayoperico.html"
+   },
+   {
+    "title": "Los Santos Tuners",
+    "url": "/hu/interiors/tuner.html"
+   },
+   {
+    "title": "The Contract",
+    "url": "/hu/interiors/contract.html"
+   },
+   {
+    "title": "Yachts",
+    "url": "/hu/interiors/yacht.html"
+   },
+   {
+    "title": "The Criminal Enterprises",
+    "url": "/hu/interiors/enterprises.html"
+   },
+   {
+    "title": "Los Santos Drug Wars",
+    "url": "/hu/interiors/drugwars.html"
+   },
+   {
+    "title": "San Andreas Mercenaries",
+    "url": "/hu/interiors/mercenaries.html"
+   },
+   {
+    "title": "Agents of Sabotage",
+    "url": "/hu/interiors/sabotage.html"
+   },
+   {
+    "title": "Money Fronts",
+    "url": "/hu/interiors/moneyfronts.html"
+   },
+   {
+    "title": "A Safehouse in the Hills",
+    "url": "/hu/interiors/mansions.html"
+   },
+   {
+    "title": "The Kortz Center Heist",
+    "url": "/hu/interiors/kortz.html"
+   },
+   {
+    "title": "The Chop Shop",
+    "url": "/hu/interiors/chopshop.html"
+   },
+   {
+    "title": "Bottom Dollar Bounties",
+    "url": "/hu/interiors/bounties.html"
+   }
+  ]
+ },
+ {
+  "title": "Tovább",
+  "items": [
+   {
+    "title": "Beállítás",
+    "url": "/hu/configuration.html",
+    "icon": "tool"
+   },
+   {
+    "title": "Konzolparancs",
+    "url": "/hu/console-command.html",
+    "icon": "list-details"
+   },
+   {
+    "title": "Fejlesztői API",
+    "url": "/hu/api.html",
+    "icon": "code"
+   },
+   {
+    "title": "Hibakereső eszköz",
+    "url": "/hu/debug-tool.html",
+    "icon": "target"
+   },
+   {
+    "title": "Áttérés a bob74_ipl-ről",
+    "url": "/hu/migrate-from-bob74.html",
+    "icon": "truck-delivery"
+   },
+   {
+    "title": "GYIK",
+    "url": "/hu/faq.html",
+    "icon": "book"
+   }
+  ]
+ }
+]

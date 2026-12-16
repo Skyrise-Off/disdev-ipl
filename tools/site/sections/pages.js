@@ -5,9 +5,11 @@
 // Hand-written pages (texts in tools/site/i18n/<lang>/*.md), with the generated parts put in place of the
 // @@TOKENS@@: counts, the bob74_ipl comparison (@@WHY@@) and the bob74_ipl -> disdev-ipl table.
 const fs = require('fs'), path = require('path');
-const { REPO, LANGS, interiors, FAMILIES, CATEGORIES, BOB74, bob74Of, esc, wikiImg, familyPicture, LINKS } = require('../lib/data.js');
-const { page, link } = require('../lib/writer.js');
-const { interiorLink, code, fill, familyCards } = require('./catalogue.js');
+const { REPO, LANGS, interiors, FAMILIES, CATEGORIES, BOB74, bob74Of, esc, anchor, wikiImg, familyPicture, LINKS, GTA_DOCS } = require('../lib/data.js');
+const { page, link, writeNav } = require('../lib/writer.js');
+const { code, fill } = require('../lib/html.js');
+const P = require('../lib/places.js');
+const { familyGlyph } = require('../lib/glyphs.js');
 
 // ---------- bob74_ipl comparison: every figure counted here, from the catalogue and tools/site/data/bob74.json ----------
 // Exports declared by a file of the resource: the names of its `for _, name in ipairs({ ... }) do exports(name` list.
@@ -75,7 +77,7 @@ function bob74Table(M) {
     else byDefault.push([b, e]);
   }
   withExport.sort((a, b) => order.get(a[0].name) - order.get(b[0].name));
-  const idCell = e => `[${code(e.id)}](${interiorLink(e, 'interiors/')})`;
+  const idCell = e => `[${code(e.id)}](${P.mdPathOfId(e.id)})`;
   const head = `| ${M.cols.join(' | ')} |\n|---|---|---|`;
   const main = withExport.map(([b, e], i) => `| ${i > 0 && withExport[i - 1][0].name === b.name ? '' : code(b.name) + (b.pr ? ` (PR #${b.pr})` : '')} | ${idCell(e)} | ${esc(e.name)} |`);
   // Sign objects of bob74_ipl (organisation and club names) = the `sign` choice of the interiors with that sign.
@@ -88,7 +90,7 @@ function bob74Table(M) {
   return [`${head}\n${main.join('\n')}`, `### ${M.defaultTitle}`, short(byDefault.map(x => x[1])), `### ${M.newTitle}`, short(none)].join('\n\n');
 }
 
-// ---------- home: banner, kinds of places, documentation cards ----------
+// ---------- home: banner, install in 3 steps, search, kinds of places ----------
 function hero(lang, s) {
   const { S, T, W } = s;
   const l = p => link(lang, p);
@@ -98,39 +100,102 @@ function hero(lang, s) {
     '<img class="dd-hero-bg" src="{{ \'/assets/images/cards/places.webp\' | relative_url }}" alt="" width="960" height="540" fetchpriority="high" decoding="async">',
     '<div class="dd-hero-brand"><img src="{{ \'/assets/images/brand/logo-128.png\' | relative_url }}" alt="" width="56" height="56"><h1>DisDev IPL</h1></div>',
     `<p>${esc(S.home.lead)}</p>`,
-    `<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '${l('/installation.html')}' | relative_url }}">${esc(T.install)}</a><a class="btn btn-outline" href="{{ '${l('/interiors/')}' | relative_url }}">${esc(T.catalogue)}</a><a class="btn btn-outline" href="${LINKS.github}">GitHub</a></div>`,
+    `<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '${l('/installation.html')}' | relative_url }}">${esc(T.install)}</a><a class="btn btn-outline" href="{{ '${l('/interiors/')}' | relative_url }}">${esc(T.places)}</a><a class="btn btn-outline" href="${LINKS.github}">GitHub</a></div>`,
     `<ul class="dd-hero-stats">${stat(interiors.length, W.interiors)}${stat(FAMILIES.length, W.families)}${stat(LANGS.length, W.languages)}${stat('MIT', W.license)}</ul>`,
     '</div>',
   ].join('\n');
 }
-const countOf = c => c.families.reduce((n, id) => n + FAMILIES.find(f => f.id === id).list.length, 0);
-function kindCards(lang, s) {
-  const { S, W } = s;
-  return CATEGORIES.map(c => ({
-    title: S.categories[c.id].name,
-    url: link(lang, `/interiors/#${c.id}`),
-    image: wikiImg(familyPicture(c.picture).file, 480),
-    text: S.categories[c.id].text,
-    badge: `${countOf(c)} ${W.interiors}`,
-  }));
+// Cards of the families, in the order of the in-game menu: picture of the update, else the glyph of the family.
+function familyCards(lang, s) {
+  const { W } = s;
+  return FAMILIES.map(f => {
+    const pic = familyPicture(f.id);
+    const card = { title: P.familyTitle(lang, f), url: link(lang, `/interiors/${f.id}.html`), text: [...new Set(f.packs.map(p => P.updateName(lang, p)))].join(', '), badge: `${f.list.length} ${f.list.length === 1 ? W.interior : W.interiors}` };
+    if (pic) card.image = wikiImg(pic.file, 480); else card.glyph = familyGlyph(f.id);
+    return card;
+  });
 }
-function docCards(lang, s) {
+function homeBody(lang, s) {
   const { S, T } = s;
-  const l = p => link(lang, p);
-  return [
-    { title: T.install, url: l('/installation.html'), placeholder: 'basics', text: S.cards.install },
-    { title: T.menu, url: l('/menu.html'), placeholder: 'tool', text: S.cards.menu },
-    { title: T.api, url: l('/api.html'), image: '/assets/images/cards/natives.webp', text: S.cards.api },
-    { title: T.debug, url: l('/debug-tool.html'), placeholder: 'tutorial', text: S.cards.debug },
-    { title: T.catalogue, url: l('/interiors/'), image: '/assets/images/cards/places.webp', text: S.cards.catalogue, badge: String(interiors.length) },
-    { title: T.migrate, url: l('/migrate-from-bob74.html'), placeholder: 'compare', text: S.cards.migrate },
-    { title: T.config, url: l('/configuration.html'), placeholder: 'resource', text: S.cards.config },
-    { title: T.command, url: l('/console-command.html'), placeholder: 'library', text: S.cards.command },
-  ];
+  const H = S.home;
+  const a = (p, label) => `[${label}](${p})`;
+  return `@@HERO@@
+
+## ${H.installTitle}
+
+1. ${H.step1}
+2. ${H.step2}
+
+   \`\`\`cfg
+   ensure disdev-ipl
+   \`\`\`
+
+3. ${H.step3}
+
+${a('installation.md', T.install)} · ${a('first-change.md', T.first)}
+
+## ${H.searchTitle}
+
+${H.searchText}
+
+## ${H.kindsTitle}
+
+${H.kindsText}
+
+{% include cards.html items=page.cards_families %}
+
+## ${H.moreTitle}
+
+${[['config', 'configuration.md'], ['command', 'console-command.md'], ['api', 'api.md'], ['debug', 'debug-tool.md'], ['migrate', 'migrate-from-bob74.md'], ['faq', 'faq.md']].map(([k, f]) => a(f, T[k])).join(' · ')}
+
+## ${H.linksTitle}
+
+- ${S.home.linkGithub}: [GitHub](${LINKS.github}/releases)
+- ${S.home.linkDiscord}: [Discord](${LINKS.discord})
+- ${S.home.linkPatreon}: [Patreon](${LINKS.patreon})
+- ${S.home.linkDocs}: [DisDev GTA Docs](${GTA_DOCS}/)
+
+@@NOTES@@`;
+}
+// Your first change: the same change by menu, then in config.lua.
+function firstBody(s) {
+  const F = s.S.first;
+  return `# ${s.T.first}
+
+${F.lead}
+
+## 1. ${F.s1Title}
+
+${F.s1Text}
+
+## 2. ${F.s2Title}
+
+${F.s2Text}
+
+\`\`\`lua
+Config.Interiors['afterhours.nightclub.main'] = { style = 'glam' }
+\`\`\`
+
+## 3. ${F.s3Title}
+
+${F.s3Text}
+
+{: .note }
+${F.next}`;
 }
 
+// ---------- side menu: three parts ----------
+function navGroups(lang, s) {
+  const { S, T } = s;
+  const it = (key, file, extra) => ({ title: T[key], url: link(lang, '/' + file.replace(/\.md$/, '.html')), icon: NAV_ICONS[key], ...extra });
+  const families = FAMILIES.map(f => ({ title: P.familyTitle(lang, f), url: link(lang, `/interiors/${f.id}.html`) }));
+  return [
+    { title: S.nav.start, items: [it('home', 'index.md'), it('install', 'installation.md'), it('menu', 'menu.md'), it('first', 'first-change.md')].map(x => (x.url === link(lang, '/index.html') ? { ...x, url: link(lang, '/') } : x)) },
+    { title: S.nav.places, url: link(lang, '/interiors/'), items: families },
+    { title: S.nav.more, items: [it('config', 'configuration.md'), it('command', 'console-command.md'), it('api', 'api.md'), it('debug', 'debug-tool.md'), it('migrate', 'migrate-from-bob74.md'), it('faq', 'faq.md')] },
+  ];
+}
 const PAGES = [
-  ['home', 'index.md'],
   ['install', 'installation.md'],
   ['menu', 'menu.md'],
   ['config', 'configuration.md'],
@@ -143,7 +208,7 @@ const PAGES = [
 
 // Icon of each page in the side menu (names of site/assets/images/icons.svg).
 const NAV_ICONS = {
-  home: 'home', install: 'package', menu: 'layout-grid', config: 'tool', command: 'list-details',
+  home: 'home', install: 'package', menu: 'layout-grid', first: 'target', config: 'tool', command: 'list-details',
   api: 'code', debug: 'target', migrate: 'truck-delivery', faq: 'book',
 };
 
@@ -151,21 +216,16 @@ module.exports = function buildPages(lang, s) {
   const { T, S, md, nav } = s;
   const vars = {
     COUNT: interiors.length, FAMILIES: FAMILIES.length, WHY: whySection(S.why), BOB74_TABLE: bob74Table(S.migrate),
-    HERO: hero(lang, s), INSTALL_TITLE: S.home.installTitle,
+    HERO: hero(lang, s),
     MENUSHOT: `<figure class="dd-shot"><img src="{{ '/assets/images/menu-${lang === 'fr' ? 'fr' : 'en'}.png' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><figcaption>${esc(S.words.menuCaption)}</figcaption></figure>`,
     NOTES: `<p class="dd-note-small">${S.words.aiNote} ${S.words.picturesNote}</p>`,
-    KINDS: `## ${S.home.kindsTitle}\n\n${S.home.kindsText}\n\n{% include cards.html items=page.cards_kinds %}`,
-    DOCS: `## ${S.home.docsTitle}\n\n{% include cards.html items=page.cards %}`,
   };
-  for (const [key, rel] of PAGES) {
-    const front = { title: T[key], icon: NAV_ICONS[key], nav_order: nav[key] };
-    if (key === 'home') {
-      front.permalink = link(lang, '/');
-      front.cards_kinds = kindCards(lang, s);
-      front.cards = docCards(lang, s);
-    }
-    page(lang, rel, front, fill(md(rel), vars));
-  }
+  page(lang, 'index.md', { title: T.home, icon: NAV_ICONS.home, nav_order: nav.home, permalink: link(lang, '/'), cards_families: familyCards(lang, s) }, fill(homeBody(lang, s), vars));
+  page(lang, 'first-change.md', { title: T.first, icon: NAV_ICONS.first, nav_order: nav.first }, firstBody(s));
+  for (const [key, rel] of PAGES) page(lang, rel, { title: T[key], icon: NAV_ICONS[key], nav_order: nav[key] }, fill(md(rel), vars));
+  page(lang, 'interiors/index.md', { title: T.places, icon: 'building-store', nav_order: nav.places, has_children: true, has_toc: false, cards_families: familyCards(lang, s), old_anchors: JSON.stringify(Object.fromEntries(CATEGORIES.map(c => [c.id, `/interiors/${c.families[0]}.html`]))) },
+    `# ${T.places}\n\n${S.home.kindsText}\n\n{% include cards.html items=page.cards_families %}`);
+  writeNav(lang, navGroups(lang, s));
 };
 
 // The same comparison for the READMEs of the repository (between <!-- why:start --> and <!-- why:end -->), with the

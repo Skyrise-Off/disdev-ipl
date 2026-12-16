@@ -1,7 +1,10 @@
 ---
 title: "Money Fronts"
-parent: "Intérieurs"
-nav_order: 27
+parent: "Lieux"
+has_children: true
+has_toc: false
+nav_url: "/fr/interiors/moneyfronts.html"
+old_anchors: "{\"moneyfronts-fix-base\":\"/places/money-fronts-map-fixes-and-additions.html\",\"moneyfronts-carwash-main\":\"/places/hands-on-car-wash-back-office.html\",\"moneyfronts-office-main\":\"/places/money-fronts-office-higgins-helitours-smoke-on-the-water.html\",\"moneyfronts-event-construction-vinewood\":\"/places/construction-site-vinewood-hills-before-the-mansion.html\",\"moneyfronts-event-construction-richman\":\"/places/construction-site-richman-before-the-mansion.html\",\"moneyfronts-studio-low\":\"/places/money-fronts-studio-low.html\",\"moneyfronts-studio-mid\":\"/places/money-fronts-studio-middle.html\"}"
 permalink: "/fr/interiors/moneyfronts.html"
 lang: "fr"
 generated: true
@@ -13,201 +16,14 @@ generated: true
 
 <figure class="dd-banner"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/61/MoneyFronts-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="270" decoding="async"><figcaption>Image : GTA Wiki, article <a href="https://gta.fandom.com/wiki/GTA_Online:_Money_Fronts" target="_blank" rel="noopener">GTA Online: Money Fronts</a> (CC BY-SA 3.0)</figcaption></figure>
 
-Pack DLC : <code>mp2025_01</code> (Money Fronts). Build du jeu minimum : <code>3570</code>.
+Pack DLC: Money Fronts
 
 <ul class="dd-pcards">
-<li><a class="dd-pcard" href="#moneyfronts-fix-base"><span class="dd-pcard-body"><span class="dd-pcard-name">Money Fronts map fixes and additions</span><span class="dd-pcard-id">moneyfronts.fix.base</span></span></a></li>
-<li><a class="dd-pcard" href="#moneyfronts-carwash-main"><span class="dd-pcard-body"><span class="dd-pcard-name">Hands On Car Wash (back office)</span><span class="dd-pcard-id">moneyfronts.carwash.main</span></span></a></li>
-<li><a class="dd-pcard" href="#moneyfronts-office-main"><span class="dd-pcard-body"><span class="dd-pcard-name">Money Fronts office (Higgins Helitours / Smoke on the Water)</span><span class="dd-pcard-id">moneyfronts.office.main</span></span></a></li>
-<li><a class="dd-pcard" href="#moneyfronts-event-construction-vinewood"><span class="dd-pcard-body"><span class="dd-pcard-name">Construction site (Vinewood Hills, before the mansion)</span><span class="dd-pcard-id">moneyfronts.event.construction.vinewood</span></span></a></li>
-<li><a class="dd-pcard" href="#moneyfronts-event-construction-richman"><span class="dd-pcard-body"><span class="dd-pcard-name">Construction site (Richman, before the mansion)</span><span class="dd-pcard-id">moneyfronts.event.construction.richman</span></span></a></li>
-<li><a class="dd-pcard" href="#moneyfronts-studio-low"><span class="dd-pcard-body"><span class="dd-pcard-name">Money Fronts studio (low, unmanaged by bob74)</span><span class="dd-pcard-id">moneyfronts.studio.low</span></span></a></li>
-<li><a class="dd-pcard" href="#moneyfronts-studio-mid"><span class="dd-pcard-body"><span class="dd-pcard-name">Money Fronts studio (mid, unmanaged by bob74)</span><span class="dd-pcard-id">moneyfronts.studio.mid</span></span></a></li>
+<li><a class="dd-pcard" href="{{ '/fr/places/money-fronts-map-fixes-and-additions.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Corrections et ajouts de la carte (Money Fronts)</span><span class="dd-pcard-id">Money Fronts</span></span></a></li>
+<li><a class="dd-pcard" href="{{ '/fr/places/hands-on-car-wash-back-office.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Hands On Car Wash (arrière-boutique)</span><span class="dd-pcard-id">Money Fronts</span></span></a></li>
+<li><a class="dd-pcard" href="{{ '/fr/places/money-fronts-office-higgins-helitours-smoke-on-the-water.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Bureau (Higgins Helitours / Smoke on the Water)</span><span class="dd-pcard-id">Money Fronts</span></span></a></li>
+<li><a class="dd-pcard" href="{{ '/fr/places/construction-site-vinewood-hills-before-the-mansion.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Chantier (Vinewood Hills, avant le manoir)</span><span class="dd-pcard-id">Money Fronts</span></span></a></li>
+<li><a class="dd-pcard" href="{{ '/fr/places/construction-site-richman-before-the-mansion.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Chantier (Richman, avant le manoir)</span><span class="dd-pcard-id">Money Fronts</span></span></a></li>
+<li><a class="dd-pcard" href="{{ '/fr/places/money-fronts-studio-low.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Studio (Money Fronts, bas)</span><span class="dd-pcard-id">Money Fronts</span></span></a></li>
+<li><a class="dd-pcard" href="{{ '/fr/places/money-fronts-studio-middle.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Studio (Money Fronts, milieu)</span><span class="dd-pcard-id">Money Fronts</span></span></a></li>
 </ul>
-
-<h2 id="moneyfronts-fix-base">Money Fronts map fixes and additions</h2>
-
-<div class="dd-place-head"><span class="dd-pills"><span class="dd-pill"><code>mp2025_01</code> Money Fronts</span><span class="dd-pill">Build minimum <code>3570</code></span><span class="dd-pill dd-pill--warn">Pas encore testé en jeu</span></span></div>
-
-<dl class="dd-facts dd-facts--interior"><div><dt>ID</dt><dd><span class="dd-code"><code>moneyfronts.fix.base</code><button type="button" class="vcopy" data-copy="moneyfronts.fix.base" data-done="Copié" aria-label="Copier moneyfronts.fix.base" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Groupe</dt><dd><code>world</code></dd></div><div><dt>Pack DLC</dt><dd><code>mp2025_01</code> <span class="muted">Money Fronts</span></dd></div><div><dt>Build minimum</dt><dd><code>3570</code></dd></div><div><dt>Chargé par défaut</dt><dd>Oui</dd></div><div><dt>Désactivable</dt><dd>Oui</dd></div><div><dt>Coordonnées</dt><dd><span class="dd-code"><code>vector3(928.5667, 1634.6355, 34.8689)</code><button type="button" class="vcopy" data-copy="vector3(928.5667, 1634.6355, 34.8689)" data-done="Copié" aria-label="Copier vector3(928.5667, 1634.6355, 34.8689)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Point d'entrée</dt><dd><span class="dd-code"><code>vector4(928.5667, 1634.6355, 34.8689, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(928.5667, 1634.6355, 34.8689, 0.0)" data-done="Copié" aria-label="Copier vector4(928.5667, 1634.6355, 34.8689, 0.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">pas encore enregistré : ce vector4 utilise un cap de 0.0</span></dd></div><div><dt>Archétype</dt><dd><span class="muted">non enregistré (pas de contrôle MLO pour cet intérieur)</span></dd></div><div><dt>Rayon</dt><dd><code>60</code></dd></div><div><dt>Vérifié en jeu</dt><dd><span class="muted">Pas encore testé en jeu</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">chargé par bob74_ipl sans export (dlc_money/base.lua)</span></dd></div></dl>
-
-**IPL**
-
-- Toujours chargés: <code>m25_1_legacy_fixes</code> <code>m25_1_bobcat</code> <code>m25_1_garage</code> <code>m25_1_quikpharma</code>
-
-- Notes: IPLs spread over the map; coords = m25_1_legacy_fixes centre (site only). m25_1_mp2025_01_additions removed (in no dump and no game script): the other IPLs S5 building_controller loads with the legacy fixes (car wash, heli tours, Smoke on the Water) belong to moneyfronts.carwash.main and moneyfronts.office.main (option exteriors).
-- Sources: <code>S1</code> <code>S5:building_controller</code> <code>S6:bob74_ipl/dlc_money/base</code>
-- [Images sur le GTA Wiki](https://gta.fandom.com/wiki/Special:Search?query=Money%20Fronts%20map%20fixes%20and%20additions)
-
-**Exemple**
-
-```lua
--- serveur : mêmes choix pour tous les joueurs, conservés après un redémarrage
-exports['disdev-ipl']:SetEnabled('moneyfronts.fix.base', false)
-```
-
-<hr>
-
-<h2 id="moneyfronts-carwash-main">Hands On Car Wash (back office)</h2>
-
-<div class="dd-place-head"><span class="dd-pills"><span class="dd-pill"><code>mp2025_01</code> Money Fronts</span><span class="dd-pill">Build minimum <code>3570</code></span><span class="dd-pill">Options 1</span><span class="dd-pill dd-pill--warn">Pas encore testé en jeu</span></span></div>
-
-<dl class="dd-facts dd-facts--interior"><div><dt>ID</dt><dd><span class="dd-code"><code>moneyfronts.carwash.main</code><button type="button" class="vcopy" data-copy="moneyfronts.carwash.main" data-done="Copié" aria-label="Copier moneyfronts.carwash.main" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Groupe</dt><dd><code>online</code></dd></div><div><dt>Pack DLC</dt><dd><code>mp2025_01</code> <span class="muted">Money Fronts</span></dd></div><div><dt>Build minimum</dt><dd><code>3570</code></dd></div><div><dt>Chargé par défaut</dt><dd>Oui</dd></div><div><dt>Désactivable</dt><dd>Oui</dd></div><div><dt>Coordonnées</dt><dd><span class="dd-code"><code>vector3(26.074, -1398.979, -75.0)</code><button type="button" class="vcopy" data-copy="vector3(26.074, -1398.979, -75.0)" data-done="Copié" aria-label="Copier vector3(26.074, -1398.979, -75.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Point d'entrée</dt><dd><span class="dd-code"><code>vector4(24.82, -1388.48, -73.53, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(24.82, -1388.48, -73.53, 0.0)" data-done="Copié" aria-label="Copier vector4(24.82, -1388.48, -73.53, 0.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">point candidat tiré des fichiers du jeu, pas encore mesuré en jeu</span></dd></div><div><dt>Archétype</dt><dd><code>m25_1_int_tycoon_car_wash</code></dd></div><div><dt>Rayon</dt><dd><code>60</code></dd></div><div><dt>Vérifié en jeu</dt><dd><span class="muted">Pas encore testé en jeu</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMoneyCarwash</code></dd></div></dl>
-
-**IPL**
-
-- Toujours chargés: <code>m25_1_carwash</code>
-
-**Options**
-
-| Option | Chargé par défaut | Entity sets |
-|---|---|---|
-| <code>tints</code> | Oui | <code>set_carwash_tints</code> |
-
-- Notes: Business name from GTA Online (S7, to check). The car wash exterior IPL m25_1_carwash sits next to the base map Carwash_with_spinners (world.fix.misc).
-- Sources: <code>S2</code> <code>S6:bob74_ipl/dlc_money/carwash</code>
-- [Images sur le GTA Wiki](https://gta.fandom.com/wiki/Special:Search?query=Hands%20On%20Car%20Wash)
-
-**Exemple**
-
-```lua
--- serveur : mêmes choix pour tous les joueurs, conservés après un redémarrage
-exports['disdev-ipl']:SetStyle('moneyfronts.carwash.main', { options = { tints = false } })
-
--- client : placez vos propres objets une fois l'intérieur prêt
-exports['disdev-ipl']:OnReady('moneyfronts.carwash.main', function(interior)
-end)
-```
-
-<hr>
-
-<h2 id="moneyfronts-office-main">Money Fronts office (Higgins Helitours / Smoke on the Water)</h2>
-
-<div class="dd-place-head"><span class="dd-pills"><span class="dd-pill"><code>mp2025_01</code> Money Fronts</span><span class="dd-pill">Build minimum <code>3570</code></span><span class="dd-pill">Styles 2</span><span class="dd-pill">Options 1</span><span class="dd-pill dd-pill--warn">Pas encore testé en jeu</span></span></div>
-
-<dl class="dd-facts dd-facts--interior"><div><dt>ID</dt><dd><span class="dd-code"><code>moneyfronts.office.main</code><button type="button" class="vcopy" data-copy="moneyfronts.office.main" data-done="Copié" aria-label="Copier moneyfronts.office.main" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Groupe</dt><dd><code>online</code></dd></div><div><dt>Pack DLC</dt><dd><code>mp2025_01</code> <span class="muted">Money Fronts</span></dd></div><div><dt>Build minimum</dt><dd><code>3570</code></dd></div><div><dt>Chargé par défaut</dt><dd>Oui</dd></div><div><dt>Désactivable</dt><dd>Oui</dd></div><div><dt>Coordonnées</dt><dd><span class="dd-code"><code>vector3(-1160.493, -1538.932, -50.0)</code><button type="button" class="vcopy" data-copy="vector3(-1160.493, -1538.932, -50.0)" data-done="Copié" aria-label="Copier vector3(-1160.493, -1538.932, -50.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Point d'entrée</dt><dd><span class="dd-code"><code>vector4(-1164.21, -1541.17, -49.0, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-1164.21, -1541.17, -49.0, 0.0)" data-done="Copié" aria-label="Copier vector4(-1164.21, -1541.17, -49.0, 0.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">point candidat tiré des fichiers du jeu, pas encore mesuré en jeu</span></dd></div><div><dt>Archétype</dt><dd><code>m25_1_int_tycoon_smoke_heli</code></dd></div><div><dt>Rayon</dt><dd><code>60</code></dd></div><div><dt>Vérifié en jeu</dt><dd><span class="muted">Pas encore testé en jeu</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMoneyOffice</code></dd></div></dl>
-
-**IPL**
-
-- Pièce chargée par le jeu (retirée quand on désactive): <code>m25_1_int_placement_interior_int_tycoon_smoke_heli_milo_</code>
-
-**Styles**
-
-| Style | Entity sets |
-|---|---|
-| <code>heli</code> <span class="dd-tag">par défaut</span> | <code>set_heli</code> <code>set_heli_tint</code> |
-| <code>smoke</code> | <code>set_smoke</code> <code>set_smoke_tint</code> |
-
-**Options**
-
-| Option | Chargé par défaut | Entity sets |
-|---|---|---|
-| <code>exteriors</code> | Oui | IPL: <code>m25_1_helitours</code> <code>m25_1_smokeonthewater</code> |
-
-- Sources: <code>S2</code> <code>S1</code> <code>S6:bob74_ipl/dlc_money/office</code>
-- [Images sur le GTA Wiki](https://gta.fandom.com/wiki/Special:Search?query=Money%20Fronts%20office)
-
-**Exemple**
-
-```lua
--- serveur : mêmes choix pour tous les joueurs, conservés après un redémarrage
-exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { style = 'heli', options = { exteriors = false } })
-
--- client : placez vos propres objets une fois l'intérieur prêt
-exports['disdev-ipl']:OnReady('moneyfronts.office.main', function(interior)
-end)
-```
-
-<hr>
-
-<h2 id="moneyfronts-event-construction-vinewood">Construction site (Vinewood Hills, before the mansion)</h2>
-
-<div class="dd-place-head"><span class="dd-pills"><span class="dd-pill"><code>mp2025_01</code> Money Fronts</span><span class="dd-pill">Build minimum <code>3570</code></span><span class="dd-pill dd-pill--warn">Pas encore testé en jeu</span></span></div>
-
-<dl class="dd-facts dd-facts--interior"><div><dt>ID</dt><dd><span class="dd-code"><code>moneyfronts.event.construction.vinewood</code><button type="button" class="vcopy" data-copy="moneyfronts.event.construction.vinewood" data-done="Copié" aria-label="Copier moneyfronts.event.construction.vinewood" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Groupe</dt><dd><code>world</code></dd></div><div><dt>Pack DLC</dt><dd><code>mp2025_01</code> <span class="muted">Money Fronts</span></dd></div><div><dt>Build minimum</dt><dd><code>3570</code></dd></div><div><dt>Chargé par défaut</dt><dd>Non</dd></div><div><dt>Désactivable</dt><dd>Oui</dd></div><div><dt>Coordonnées</dt><dd><span class="dd-code"><code>vector3(678.04, 769.674, 205.0)</code><button type="button" class="vcopy" data-copy="vector3(678.04, 769.674, 205.0)" data-done="Copié" aria-label="Copier vector3(678.04, 769.674, 205.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Point d'entrée</dt><dd><span class="dd-code"><code>vector4(649.42, 771.81, 205.06, 269.0)</code><button type="button" class="vcopy" data-copy="vector4(649.42, 771.81, 205.06, 269.0)" data-done="Copié" aria-label="Copier vector4(649.42, 771.81, 205.06, 269.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">point candidat tiré des fichiers du jeu, pas encore mesuré en jeu</span></dd></div><div><dt>Archétype</dt><dd><span class="muted">non enregistré (pas de contrôle MLO pour cet intérieur)</span></dd></div><div><dt>Rayon</dt><dd><code>120</code></dd></div><div><dt>Vérifié en jeu</dt><dd><span class="muted">Pas encore testé en jeu</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMoneyConstruction</code></dd></div></dl>
-
-**IPL**
-
-- Toujours chargés: <code>m25_1_ch2_04_construction</code>
-
-- Même lieu que: [<code>mansions.villa.vinewood</code>](mansions.md#mansions-villa-vinewood)
-- Notes: Never loaded by bob74's client.lua. Same site as the Vinewood Residence (mp2025_02).
-- Sources: <code>S1</code> <code>S6:bob74_ipl/dlc_money/construction</code>
-- [Images sur le GTA Wiki](https://gta.fandom.com/wiki/Special:Search?query=Construction%20site)
-
-**Exemple**
-
-```lua
--- serveur : mêmes choix pour tous les joueurs, conservés après un redémarrage
-exports['disdev-ipl']:SetEnabled('moneyfronts.event.construction.vinewood', true)
-```
-
-<hr>
-
-<h2 id="moneyfronts-event-construction-richman">Construction site (Richman, before the mansion)</h2>
-
-<div class="dd-place-head"><span class="dd-pills"><span class="dd-pill"><code>mp2025_01</code> Money Fronts</span><span class="dd-pill">Build minimum <code>3570</code></span><span class="dd-pill dd-pill--warn">Pas encore testé en jeu</span></span></div>
-
-<dl class="dd-facts dd-facts--interior"><div><dt>ID</dt><dd><span class="dd-code"><code>moneyfronts.event.construction.richman</code><button type="button" class="vcopy" data-copy="moneyfronts.event.construction.richman" data-done="Copié" aria-label="Copier moneyfronts.event.construction.richman" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Groupe</dt><dd><code>world</code></dd></div><div><dt>Pack DLC</dt><dd><code>mp2025_01</code> <span class="muted">Money Fronts</span></dd></div><div><dt>Build minimum</dt><dd><code>3570</code></dd></div><div><dt>Chargé par défaut</dt><dd>Non</dd></div><div><dt>Désactivable</dt><dd>Oui</dd></div><div><dt>Coordonnées</dt><dd><span class="dd-code"><code>vector3(-1671.08, 494.0945, 128.0)</code><button type="button" class="vcopy" data-copy="vector3(-1671.08, 494.0945, 128.0)" data-done="Copié" aria-label="Copier vector3(-1671.08, 494.0945, 128.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Point d'entrée</dt><dd><span class="dd-code"><code>vector4(-1671.08, 494.0945, 128.0, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-1671.08, 494.0945, 128.0, 0.0)" data-done="Copié" aria-label="Copier vector4(-1671.08, 494.0945, 128.0, 0.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">pas encore enregistré : ce vector4 utilise un cap de 0.0</span></dd></div><div><dt>Archétype</dt><dd><span class="muted">non enregistré (pas de contrôle MLO pour cet intérieur)</span></dd></div><div><dt>Rayon</dt><dd><code>120</code></dd></div><div><dt>Vérifié en jeu</dt><dd><span class="muted">Pas encore testé en jeu</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMoneyConstruction</code></dd></div></dl>
-
-**IPL**
-
-- Toujours chargés: <code>m25_1_cs1_06e_construction</code>
-
-- Même lieu que: [<code>mansions.villa.richman</code>](mansions.md#mansions-villa-richman)
-- Notes: Never loaded by bob74's client.lua. Same site as the Richman Villa (mp2025_02).
-- Sources: <code>S1</code> <code>S6:bob74_ipl/dlc_money/construction</code>
-- [Images sur le GTA Wiki](https://gta.fandom.com/wiki/Special:Search?query=Construction%20site)
-
-**Exemple**
-
-```lua
--- serveur : mêmes choix pour tous les joueurs, conservés après un redémarrage
-exports['disdev-ipl']:SetEnabled('moneyfronts.event.construction.richman', true)
-```
-
-<hr>
-
-<h2 id="moneyfronts-studio-low">Money Fronts studio (low, unmanaged by bob74)</h2>
-
-<div class="dd-place-head"><span class="dd-pills"><span class="dd-pill"><code>mp2025_01</code> Money Fronts</span><span class="dd-pill">Build minimum <code>3570</code></span><span class="dd-pill dd-pill--warn">Pas encore testé en jeu</span></span></div>
-
-<dl class="dd-facts dd-facts--interior"><div><dt>ID</dt><dd><span class="dd-code"><code>moneyfronts.studio.low</code><button type="button" class="vcopy" data-copy="moneyfronts.studio.low" data-done="Copié" aria-label="Copier moneyfronts.studio.low" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Groupe</dt><dd><code>online</code></dd></div><div><dt>Pack DLC</dt><dd><code>mp2025_01</code> <span class="muted">Money Fronts</span></dd></div><div><dt>Build minimum</dt><dd><code>3570</code></dd></div><div><dt>Chargé par défaut</dt><dd>Oui</dd></div><div><dt>Désactivable</dt><dd>Oui</dd></div><div><dt>Coordonnées</dt><dd><span class="dd-code"><code>vector3(-24.589, -73.7997, -75.0)</code><button type="button" class="vcopy" data-copy="vector3(-24.589, -73.7997, -75.0)" data-done="Copié" aria-label="Copier vector3(-24.589, -73.7997, -75.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Point d'entrée</dt><dd><span class="dd-code"><code>vector4(-24.589, -73.7997, -75.0, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-24.589, -73.7997, -75.0, 0.0)" data-done="Copié" aria-label="Copier vector4(-24.589, -73.7997, -75.0, 0.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">pas encore enregistré : ce vector4 utilise un cap de 0.0</span></dd></div><div><dt>Archétype</dt><dd><code>m25_1_int_tycoon_studio_lo</code></dd></div><div><dt>Rayon</dt><dd><code>60</code></dd></div><div><dt>Vérifié en jeu</dt><dd><span class="muted">Pas encore testé en jeu</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">absent de bob74_ipl</span></dd></div></dl>
-
-**IPL**
-
-- Pièce chargée par le jeu (retirée quand on désactive): <code>m25_1_int_placement_interior_int_tycoon_studio_lo_milo_</code>
-
-- Notes: Listed for the site and the conflict check; role and entity sets to extract from S5.
-- Sources: <code>S2</code>
-- [Images sur le GTA Wiki](https://gta.fandom.com/wiki/Special:Search?query=Money%20Fronts%20studio)
-
-**Exemple**
-
-```lua
--- serveur : mêmes choix pour tous les joueurs, conservés après un redémarrage
-exports['disdev-ipl']:SetEnabled('moneyfronts.studio.low', false)
-```
-
-<hr>
-
-<h2 id="moneyfronts-studio-mid">Money Fronts studio (mid, unmanaged by bob74)</h2>
-
-<div class="dd-place-head"><span class="dd-pills"><span class="dd-pill"><code>mp2025_01</code> Money Fronts</span><span class="dd-pill">Build minimum <code>3570</code></span><span class="dd-pill dd-pill--warn">Pas encore testé en jeu</span></span></div>
-
-<dl class="dd-facts dd-facts--interior"><div><dt>ID</dt><dd><span class="dd-code"><code>moneyfronts.studio.mid</code><button type="button" class="vcopy" data-copy="moneyfronts.studio.mid" data-done="Copié" aria-label="Copier moneyfronts.studio.mid" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Groupe</dt><dd><code>online</code></dd></div><div><dt>Pack DLC</dt><dd><code>mp2025_01</code> <span class="muted">Money Fronts</span></dd></div><div><dt>Build minimum</dt><dd><code>3570</code></dd></div><div><dt>Chargé par défaut</dt><dd>Oui</dd></div><div><dt>Désactivable</dt><dd>Oui</dd></div><div><dt>Coordonnées</dt><dd><span class="dd-code"><code>vector3(60.3697, -80.9182, -75.0)</code><button type="button" class="vcopy" data-copy="vector3(60.3697, -80.9182, -75.0)" data-done="Copié" aria-label="Copier vector3(60.3697, -80.9182, -75.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Point d'entrée</dt><dd><span class="dd-code"><code>vector4(60.3697, -80.9182, -75.0, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(60.3697, -80.9182, -75.0, 0.0)" data-done="Copié" aria-label="Copier vector4(60.3697, -80.9182, -75.0, 0.0)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">pas encore enregistré : ce vector4 utilise un cap de 0.0</span></dd></div><div><dt>Archétype</dt><dd><code>m25_1_int_tycoon_studio_mid</code></dd></div><div><dt>Rayon</dt><dd><code>60</code></dd></div><div><dt>Vérifié en jeu</dt><dd><span class="muted">Pas encore testé en jeu</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">absent de bob74_ipl</span></dd></div></dl>
-
-**IPL**
-
-- Pièce chargée par le jeu (retirée quand on désactive): <code>m25_1_int_placement_interior_int_tycoon_studio_mid_milo_</code>
-
-- Notes: Listed for the site and the conflict check; role and entity sets to extract from S5.
-- Sources: <code>S2</code>
-- [Images sur le GTA Wiki](https://gta.fandom.com/wiki/Special:Search?query=Money%20Fronts%20studio)
-
-**Exemple**
-
-```lua
--- serveur : mêmes choix pour tous les joueurs, conservés après un redémarrage
-exports['disdev-ipl']:SetEnabled('moneyfronts.studio.mid', false)
-```

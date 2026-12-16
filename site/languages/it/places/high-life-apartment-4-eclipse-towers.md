@@ -1,0 +1,101 @@
+---
+title: "High Life apartment 4 (Eclipse Towers)"
+parent: "High Life apartments"
+grand_parent: "Luoghi"
+nav_exclude: true
+nav_url: "/it/interiors/highlife.html"
+permalink: "/it/places/high-life-apartment-4-eclipse-towers.html"
+lang: "it"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# High Life apartment 4 (Eclipse Towers)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Parte di «The Business Update» (High Life apartments).</p></div>
+
+<p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
+
+## Dove si trova {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordinate</dt><dd><span class="dd-code"><code>vector3(-778.5061, 331.316, 210.3972)</code><button type="button" class="vcopy" data-copy="vector3(-778.5061, 331.316, 210.3972)" data-done="Copiato" aria-label="Copia vector3(-778.5061, 331.316, 210.3972)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punto di ingresso</dt><dd><span class="dd-code"><code>vector4(-774.12, 331.18, 207.62, 356.3)</code><button type="button" class="vcopy" data-copy="vector4(-774.12, 331.18, 207.62, 356.3)" data-done="Copiato" aria-label="Copia vector4(-774.12, 331.18, 207.62, 356.3)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punto candidato preso dai file del gioco, non ancora misurato in gioco</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>highlife.apartment.4</code><button type="button" class="vcopy" data-copy="highlife.apartment.4" data-done="Copiato" aria-label="Copia highlife.apartment.4" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Cosa puoi cambiare {#change}
+
+### Accenderlo o spegnerlo
+
+Caricato per impostazione predefinita: Sì.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('highlife.apartment.4', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('highlife.apartment.4', false)" data-done="Copiato" aria-label="Copia exports['disdev-ipl']:SetEnabled('highlife.apartment.4', false)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Ogni riga qui sotto è una scelta. Mettila tra le graffe di `Config.Interiors['id'] = { }` in `config.lua`; l'esempio completo le riunisce.
+
+### Opzioni
+
+| Opzione | Caricato di default | Riga da copiare |
+|---|---|---|
+| Stripper clothes A | No | <span class="dd-code"><code>options = { strip_a = true }</code><button type="button" class="vcopy" data-copy="options = { strip_a = true }" data-done="Copiato" aria-label="Copia options = { strip_a = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Stripper clothes B | No | <span class="dd-code"><code>options = { strip_b = true }</code><button type="button" class="vcopy" data-copy="options = { strip_b = true }" data-done="Copiato" aria-label="Copia options = { strip_b = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Stripper clothes C | No | <span class="dd-code"><code>options = { strip_c = true }</code><button type="button" class="vcopy" data-copy="options = { strip_c = true }" data-done="Copiato" aria-label="Copia options = { strip_c = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Drinks A | No | <span class="dd-code"><code>options = { booze_a = true }</code><button type="button" class="vcopy" data-copy="options = { booze_a = true }" data-done="Copiato" aria-label="Copia options = { booze_a = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Drinks B | No | <span class="dd-code"><code>options = { booze_b = true }</code><button type="button" class="vcopy" data-copy="options = { booze_b = true }" data-done="Copiato" aria-label="Copia options = { booze_b = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Drinks C | No | <span class="dd-code"><code>options = { booze_c = true }</code><button type="button" class="vcopy" data-copy="options = { booze_c = true }" data-done="Copiato" aria-label="Copia options = { booze_c = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cigarettes A | No | <span class="dd-code"><code>options = { smoke_a = true }</code><button type="button" class="vcopy" data-copy="options = { smoke_a = true }" data-done="Copiato" aria-label="Copia options = { smoke_a = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cigarettes B | No | <span class="dd-code"><code>options = { smoke_b = true }</code><button type="button" class="vcopy" data-copy="options = { smoke_b = true }" data-done="Copiato" aria-label="Copia options = { smoke_b = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cigarettes C | No | <span class="dd-code"><code>options = { smoke_c = true }</code><button type="button" class="vcopy" data-copy="options = { smoke_c = true }" data-done="Copiato" aria-label="Copia options = { smoke_c = true }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Esempio completo {#example}
+
+```lua
+-- config.lua: le tue scelte, applicate a ogni avvio
+Config.Interiors['highlife.apartment.4'] = {
+    options = {
+        strip_a = false, -- Stripper clothes A
+        strip_b = false, -- Stripper clothes B
+        strip_c = false, -- Stripper clothes C
+        booze_a = false, -- Drinks A
+        booze_b = false, -- Drinks B
+        booze_c = false, -- Drinks C
+        smoke_a = false, -- Cigarettes A
+        smoke_b = false, -- Cigarettes B
+        smoke_c = false, -- Cigarettes C
+    },
+}
+
+-- server: stesse scelte per tutti i giocatori, mantenute dopo un riavvio
+exports['disdev-ipl']:SetEnabled('highlife.apartment.4', false)
+
+-- client: posiziona i tuoi oggetti quando l'interno è pronto
+exports['disdev-ipl']:OnReady('highlife.apartment.4', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Dettagli tecnici</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Gruppo</dt><dd><code>online</code></dd></div><div><dt>Pacchetto DLC</dt><dd><code>mpbusiness</code> <span class="muted">The Business Update</span></dd></div><div><dt>Build minima</dt><dd><code>1604</code></dd></div><div><dt>Caricato di default</dt><dd>Sì</dd></div><div><dt>Disattivabile</dt><dd>Sì</dd></div><div><dt>Archetipo</dt><dd><span class="muted">non registrato (nessun controllo MLO per questo interno)</span></dd></div><div><dt>Raggio</dt><dd><code>40</code></dd></div><div><dt>Verificato in gioco</dt><dd><span class="muted">Non ancora testato in gioco</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetHLApartment4Object</code></dd></div></dl>
+
+**IPL**
+
+- Stanza caricata dal gioco (rimossa quando si disattiva): <code>hei_hw1_blimp_interior_31_dlc_apart_high2_new_milo_</code>
+
+**Opzioni**
+
+| Opzione | Caricato di default | Entity set |
+|---|---|---|
+| <code>strip_a</code> | No | <code>Apart_Hi_Strip_A</code> |
+| <code>strip_b</code> | No | <code>Apart_Hi_Strip_B</code> |
+| <code>strip_c</code> | No | <code>Apart_Hi_Strip_C</code> |
+| <code>booze_a</code> | No | <code>Apart_Hi_Booze_A</code> |
+| <code>booze_b</code> | No | <code>Apart_Hi_Booze_B</code> |
+| <code>booze_c</code> | No | <code>Apart_Hi_Booze_C</code> |
+| <code>smoke_a</code> | No | <code>Apart_Hi_Smokes_A</code> |
+| <code>smoke_b</code> | No | <code>Apart_Hi_Smokes_B</code> |
+| <code>smoke_c</code> | No | <code>Apart_Hi_Smokes_C</code> |
+
+- Note: Building name deduced from the coords; to check.
+- Fonti: <code>S6:bob74_ipl/dlc_high_life/apartment4</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=High%20Life%20apartment%204" target="_blank" rel="noopener">Immagini sul GTA Wiki</a>
+
+</details>

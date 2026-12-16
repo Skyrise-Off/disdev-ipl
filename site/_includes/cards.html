@@ -19,7 +19,7 @@ number (small step number over the placeholder, tutorials), text, badge.
 {%- endif -%}
 <a class="dd-card" href="{{ item.url | relative_url }}">
 <span class="dd-card-media dd-card-media--{{ card_fit }}{% if item.fit == 'logo' %} dd-logo{% endif %}{% if item.tone == 'dark' %} dd-logo--dark{% endif %}">
-{%- if card_img -%}<img src="{{ card_img }}" alt=""{% if item.fit == 'logo' %} style="--logo-w: {{ item.logo_w | default: 50 }}%"{% endif %}{% if forloop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">{%- else -%}<span class="dd-card-noimg">{%- include no-image.html -%}</span>{%- endif -%}
+{%- if card_img -%}<img src="{{ card_img }}" alt=""{% if item.fit == 'logo' %} style="--logo-w: {{ item.logo_w | default: 50 }}%"{% endif %}{% if forloop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">{%- else -%}<span class="dd-card-noimg">{%- if item.glyph -%}{{ item.glyph }}{%- else -%}{%- include no-image.html -%}{%- endif -%}</span>{%- endif -%}
 {%- if item.number -%}<span class="dd-card-num" aria-hidden="true">{{ item.number }}</span>{%- endif -%}
 </span>
 <span class="dd-card-body"><span class="dd-card-title">{%- if item.icon -%}{%- include icon.html name=item.icon -%}{%- endif -%}{{ item.title }}</span>

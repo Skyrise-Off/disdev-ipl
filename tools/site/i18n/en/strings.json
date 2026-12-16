@@ -21,20 +21,11 @@
     "command": "Console command",
     "api": "Developer API",
     "debug": "Debug tool",
-    "catalogue": "Interiors",
     "migrate": "Migrate from bob74_ipl",
     "faq": "FAQ",
-    "menu": "In-game menu"
-  },
-  "cards": {
-    "install": "Two minutes: one folder, one line in server.cfg.",
-    "catalogue": "Every interior with its id, coordinates, styles and entity sets.",
-    "api": "Server and client exports, with a Lua example for each.",
-    "migrate": "Which disdev-ipl id replaces each bob74_ipl object.",
-    "menu": "The /ipl menu: change any place in game, with pictures.",
-    "debug": "Check places in game: dump, entry point, teleport.",
-    "config": "Optional: groups of places, styles and places to leave alone.",
-    "command": "Change any place from the server console."
+    "menu": "In-game menu",
+    "first": "Your first change",
+    "places": "Places"
   },
   "words": {
     "copy": "Copy",
@@ -52,9 +43,6 @@
     "menuCaption": "The menu in a browser test render: the pictures of the game only exist in game, here they are placeholders."
   },
   "cat": {
-    "intro": "@@COUNT@@ interiors in @@FAMILIES@@ families, read from the catalogue of the resource (<code>disdev-ipl/data/*.json</code>). Names stay the English names of the game. Pick a family:",
-    "familyIntro": "DLC pack: @@PACKS@@. Minimum game build: @@BUILD@@.",
-    "notTested": "The menu and places of several families were checked in game, not all @@COUNT@@. Entity sets come from bob74_ipl and the game scripts.",
     "switchOff": "Can be switched off",
     "alwaysOnMap": "always part of the map",
     "partOfPlace": "comes with {ID}",
@@ -105,8 +93,7 @@
     "objects": "Objects",
     "onlyStyles": "only in",
     "yacht": "Yacht position",
-    "pictureCredit": "Picture: GTA Wiki, article @@PAGE@@ (CC BY-SA 3.0)",
-    "allFamilies": "All families"
+    "pictureCredit": "Picture: GTA Wiki, article @@PAGE@@ (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "In `server.cfg`, remove `ensure bob74_ipl` and add `ensure disdev-ipl`: every place of the normal world is loaded with its default style, nothing else to do. The bob74_ipl objects (`exports.bob74_ipl:GetXxxObject()`) have no copy with the same name: each one matches a catalogue id, and `SetStyle(id, choices)` replaces its style calls. The [migration page](migrate-from-bob74.md) gives the id of every object."
   },
   "home": {
-    "installTitle": "Install in 2 minutes",
+    "installTitle": "Install in 3 steps",
     "kindsTitle": "Browse by kind of place",
-    "kindsText": "Seven kinds of places, from the base game to the latest GTA Online update. Open one to see its families, then each place with its id, styles and code to copy.",
-    "docsTitle": "Documentation",
-    "lead": "Every GTA V and GTA Online interior and map state in one free FiveM resource. Add it and every interior of the normal world is loaded with a clean default style. One server API changes the style of any interior, and every player sees the same thing."
+    "kindsText": "Every family of the /ipl menu, in the same order. Open one to see its places, then a place to see everything you can change.",
+    "lead": "Every GTA V and GTA Online interior and map state in one free FiveM resource. Add it and every interior of the normal world is loaded with a clean default style. One server API changes the style of any interior, and every player sees the same thing.",
+    "step1": "Copy the `disdev-ipl` folder into your `resources` folder.",
+    "step2": "Remove `ensure bob74_ipl` (or any other IPL loader) from `server.cfg`, then add this line:",
+    "step3": "Start the server. Every interior of the normal world loads with a clean default style.",
+    "searchTitle": "Find a place",
+    "searchText": "Use the search box at the top of the page and type what you know: a name (nightclub, Trevor's trailer, bunker), the name of an update, an id such as `afterhours.nightclub.main` or a bob74_ipl name.",
+    "moreTitle": "Go further",
+    "linksTitle": "Links",
+    "linkGithub": "Download and source code",
+    "linkDiscord": "Help and news (open a ticket)",
+    "linkPatreon": "Support the free resources",
+    "linkDocs": "More GTA V data for developers"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Clubs, arena and casino",
       "text": "Nightclubs, the Arena War arena and the Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Get started",
+    "places": "Places",
+    "more": "Go further"
+  },
+  "first": {
+    "lead": "Example: change the style of the nightclub, in game or in a file.",
+    "s1Title": "In game",
+    "s1Text": "Type `/ipl` in the game, search for \"Nightclub\" and pick a style. The change applies at once for every player and is kept after a restart. The \"Code\" part gives you the line of your choice.",
+    "s2Title": "In config.lua",
+    "s2Text": "Open `disdev-ipl/config.lua` and add this line:",
+    "s3Title": "Apply it",
+    "s3Text": "Restart the resource with `restart disdev-ipl` in the server console. A change made in the menu or with a command stays stronger than `config.lua` until you press \"Reset\".",
+    "next": "Next: the page of each place lists everything you can change, with a line to copy."
+  },
+  "pl": {
+    "sentence": "Part of \"@@UPDATE@@\" (@@FAMILY@@).",
+    "warn": "Not tested in game yet. The data comes from the game files and from bob74_ipl: try it on a test server first.",
+    "where": "Where it is",
+    "coords": "Coordinates",
+    "name": "Name",
+    "colDefault": "Loaded by default",
+    "sameChoices": "Every location below offers the same choices.",
+    "useId": "In the lines of this page, replace the ID with the one of your location (table above).",
+    "nLocations": "@@N@@ locations",
+    "canChange": "What you can change",
+    "nothing": "There is nothing to adjust here except turning it on or off.",
+    "always": "This place is always part of the map: there is no switch to turn it off.",
+    "onOff": "Turn it on or off",
+    "onOffText": "Loaded by default: @@STATE@@.",
+    "oneAtATime": "Each line below is one choice. Put it between the braces of `Config.Interiors['id'] = { }` in `config.lua`; the complete example groups them.",
+    "copyLine": "Line to copy",
+    "values": "Values",
+    "none": "None",
+    "signText": "The text shown on the sign of this place (32 characters at most).",
+    "example": "Complete example",
+    "exCfg": "config.lua: your choices, applied at every start",
+    "exNone": "nothing to choose here, only on or off",
+    "details": "Technical details",
+    "nameEn": "Name in English",
+    "smallTitle": "Places with nothing to adjust",
+    "smallIntro": "These places only have an on/off switch, or none. Each one has its coordinates and its line to copy.",
+    "hubText": "Seven kinds of places. Pick one, then the place by its name."
   }
 }

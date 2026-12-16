@@ -27,3 +27,5 @@ Nazwy stylów, opcji i wariantów są na stronie każdego wnętrza; wiele z nich
 Z bob74_ipl w wersji 2.7.1. Jeden obiekt bob74_ipl może obejmować kilka wnętrz disdev-ipl (na przykład trzy poziomy i warsztat garażu CEO).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

@@ -1,0 +1,113 @@
+---
+title: "Richman Villa basement"
+parent: "A Safehouse in the Hills"
+grand_parent: "Platser"
+nav_exclude: true
+nav_url: "/sv/interiors/mansions.html"
+permalink: "/sv/places/richman-villa-basement.html"
+lang: "sv"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Richman Villa basement
+
+<div class="dd-place-head"><p class="dd-place-sentence">Del av ”A Safehouse in the Hills” (A Safehouse in the Hills).</p></div>
+
+<p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
+
+## Var den finns {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordinater</dt><dd><span class="dd-code"><code>vector3(-1649.63, 480.9779, 117.3645)</code><button type="button" class="vcopy" data-copy="vector3(-1649.63, 480.9779, 117.3645)" data-done="Kopierat" aria-label="Kopiera vector3(-1649.63, 480.9779, 117.3645)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Ingångspunkt</dt><dd><span class="dd-code"><code>vector4(-1649.63, 480.9779, 117.3645, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-1649.63, 480.9779, 117.3645, 0.0)" data-done="Kopierat" aria-label="Kopiera vector4(-1649.63, 480.9779, 117.3645, 0.0)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">inte registrerad ännu: denna vector4 använder heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>mansions.basement.richman</code><button type="button" class="vcopy" data-copy="mansions.basement.richman" data-done="Kopierat" aria-label="Kopiera mansions.basement.richman" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Vad du kan ändra {#change}
+
+### Slå på eller av
+
+Laddas som standard: Ja.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('mansions.basement.richman', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('mansions.basement.richman', false)" data-done="Kopierat" aria-label="Kopiera exports['disdev-ipl']:SetEnabled('mansions.basement.richman', false)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Varje rad nedan är ett val. Lägg den mellan klammerparenteserna i `Config.Interiors['id'] = { }` i `config.lua`; det fullständiga exemplet samlar dem.
+
+### Varianter
+
+**Vault**
+
+<div class="dd-values"><span class="dd-value is-default">Open <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { vault = 'open' }" data-done="Kopierat" aria-label="Kopiera variants = { vault = 'open' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Closed<button type="button" class="vcopy" data-copy="variants = { vault = 'closed' }" data-done="Kopierat" aria-label="Kopiera variants = { vault = 'closed' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**AI assistant**
+
+<div class="dd-values"><span class="dd-value">OG<button type="button" class="vcopy" data-copy="variants = { assistant = 'og' }" data-done="Kopierat" aria-label="Kopiera variants = { assistant = 'og' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Haviland<button type="button" class="vcopy" data-copy="variants = { assistant = 'haviland' }" data-done="Kopierat" aria-label="Kopiera variants = { assistant = 'haviland' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Angel <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { assistant = 'angel' }" data-done="Kopierat" aria-label="Kopiera variants = { assistant = 'angel' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Decorations**
+
+<div class="dd-values"><span class="dd-value">Christmas<button type="button" class="vcopy" data-copy="variants = { decoration = 'xmas' }" data-done="Kopierat" aria-label="Kopiera variants = { decoration = 'xmas' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Halloween<button type="button" class="vcopy" data-copy="variants = { decoration = 'halloween' }" data-done="Kopierat" aria-label="Kopiera variants = { decoration = 'halloween' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Lunar New Year<button type="button" class="vcopy" data-copy="variants = { decoration = 'lunar' }" data-done="Kopierat" aria-label="Kopiera variants = { decoration = 'lunar' }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Ingen <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { decoration = false }" data-done="Kopierat" aria-label="Kopiera variants = { decoration = false }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Alternativ
+
+| Alternativ | Laddas som standard | Rad att kopiera |
+|---|---|---|
+| Elevator | Ja | <span class="dd-code"><code>options = { elevator = false }</code><button type="button" class="vcopy" data-copy="options = { elevator = false }" data-done="Kopierat" aria-label="Kopiera options = { elevator = false }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Money in the vault | Ja | <span class="dd-code"><code>options = { money = false }</code><button type="button" class="vcopy" data-copy="options = { money = false }" data-done="Kopierat" aria-label="Kopiera options = { money = false }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Fullständigt exempel {#example}
+
+```lua
+-- config.lua: dina val, tillämpade vid varje start
+Config.Interiors['mansions.basement.richman'] = {
+    variants = {
+        vault = 'open', -- Vault: Open / Closed
+        assistant = 'angel', -- AI assistant: OG / Haviland / Angel
+        decoration = false, -- Decorations: Christmas / Halloween / Lunar New Year
+    },
+    options = {
+        elevator = true, -- Elevator
+        money = true, -- Money in the vault
+    },
+}
+
+-- server: samma val för alla spelare, behålls efter en omstart
+exports['disdev-ipl']:SetEnabled('mansions.basement.richman', false)
+
+-- klient: placera dina egna objekt när interiören är redo
+exports['disdev-ipl']:OnReady('mansions.basement.richman', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Tekniska detaljer</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupp</dt><dd><code>online</code></dd></div><div><dt>DLC-paket</dt><dd><code>mp2025_02</code> <span class="muted">A Safehouse in the Hills</span></dd></div><div><dt>Lägsta build</dt><dd><code>3751</code></dd></div><div><dt>Laddas som standard</dt><dd>Ja</dd></div><div><dt>Kan stängas av</dt><dd>Ja</dd></div><div><dt>Archetype</dt><dd><code>m25_2_int_mansion_2</code></dd></div><div><dt>Radie</dt><dd><code>60</code></dd></div><div><dt>Kontrollerad i spelet</dt><dd><span class="muted">Inte testad i spelet ännu</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMansionBasement2</code></dd></div></dl>
+
+**IPL:er**
+
+- Alltid laddade: <code>m25_2_ch1_06e_mansion_interior_c</code>
+- Rum som spelet laddar (tas bort när platsen stängs av): <code>m25_2_ch1_06e_mansion_interior_c</code>
+
+**Varianter**
+
+| Grupp | Värden | Entity sets |
+|---|---|---|
+| <code>vault</code> | <code>open</code> <span class="dd-tag">standard</span> | <code>set_vault_door_open</code> |
+|  | <code>closed</code> | <code>set_vault_door_closed</code> |
+| <code>assistant</code> | <code>og</code> | <code>set_base_ai_tablets_01</code> |
+|  | <code>haviland</code> | <code>set_base_ai_tablets_02</code> |
+|  | <code>angel</code> <span class="dd-tag">standard</span> | <code>set_base_ai_tablets_03</code> |
+| <code>decoration</code><br><span class="muted">Standard: ingen</span> | <code>xmas</code> | <code>set_base_xmas</code> |
+|  | <code>halloween</code> | <code>set_base_halloween</code> |
+|  | <code>lunar</code> | <code>set_base_new_year</code> |
+
+**Alternativ**
+
+| Alternativ | Laddas som standard | Entity sets |
+|---|---|---|
+| <code>elevator</code> | Ja | <code>set_elev_std</code> |
+| <code>money</code> | Ja | <code>set_base_vault_00</code> <code>set_base_vault_01</code> <code>set_base_vault_02</code> <code>set_base_vault_03</code> <code>set_base_vault_04</code> <code>set_base_vault_05</code> <code>set_base_vault_06</code> <code>set_base_vault_07</code> <code>set_base_vault_08</code> <code>set_base_vault_09</code> |
+
+- Anteckningar: IPL m25_2_ch1_06e_mansion_interior_c (loaded by mansions.villa.richman); coords and archetype as freemode resolves the villa interiors (S5: GET_INTERIOR_AT_COORDS_WITH_TYPE at the MLO origin).
+- Källor: <code>S1</code> <code>S5:freemode</code> <code>S5:am_mp_mansion</code> <code>S6:bob74_ipl/dlc_mansions/mansion_basement2</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Richman%20Villa%20basement" target="_blank" rel="noopener">Bilder på GTA Wiki</a>
+
+</details>

@@ -1,7 +1,7 @@
 ---
 title: "Konfiguration"
 icon: "tool"
-nav_order: 4
+nav_order: 6
 permalink: "/da/configuration.html"
 lang: "da"
 generated: true

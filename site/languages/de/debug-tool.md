@@ -1,7 +1,7 @@
 ---
 title: "Debug-Tool"
 icon: "target"
-nav_order: 7
+nav_order: 9
 permalink: "/de/debug-tool.html"
 lang: "de"
 generated: true

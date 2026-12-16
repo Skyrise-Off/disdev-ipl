@@ -1,0 +1,153 @@
+---
+title: "Agency (Rockford Hills)"
+parent: "The Contract"
+grand_parent: "Steder"
+nav_exclude: true
+nav_url: "/da/interiors/contract.html"
+permalink: "/da/places/agency-rockford-hills.html"
+lang: "da"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Agency (Rockford Hills)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Del af »The Contract« (The Contract).</p></div>
+
+<p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
+
+## Hvor det er {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordinater</dt><dd><span class="dd-code"><code>vector3(-1021.8608, -427.7456, 68.9576)</code><button type="button" class="vcopy" data-copy="vector3(-1021.8608, -427.7456, 68.9576)" data-done="Kopieret" aria-label="Kopiér vector3(-1021.8608, -427.7456, 68.9576)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Indgangspunkt</dt><dd><span class="dd-code"><code>vector4(-1033.16, -435.54, 72.46, 300.6)</code><button type="button" class="vcopy" data-copy="vector4(-1033.16, -435.54, 72.46, 300.6)" data-done="Kopieret" aria-label="Kopiér vector4(-1033.16, -435.54, 72.46, 300.6)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">kandidatpunkt fra spilfilerne, endnu ikke målt i spillet</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>contract.agency.rockford</code><button type="button" class="vcopy" data-copy="contract.agency.rockford" data-done="Kopieret" aria-label="Kopiér contract.agency.rockford" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Hvad du kan ændre {#change}
+
+### Slå til eller fra
+
+Indlæses som standard: Ja.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('contract.agency.rockford', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('contract.agency.rockford', false)" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetEnabled('contract.agency.rockford', false)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Hver linje nedenfor er ét valg. Sæt den mellem tuborgklammerne i `Config.Interiors['id'] = { }` i `config.lua`; det komplette eksempel samler dem.
+
+### Stil
+
+<div class="dd-values"><span class="dd-value is-default">Standard <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="style = 'standard'" data-done="Kopieret" aria-label="Kopiér style = 'standard'" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Armory<button type="button" class="vcopy" data-copy="style = 'armoury'" data-done="Kopieret" aria-label="Kopiér style = 'armoury'" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Varianter
+
+**Wallpaper**
+
+<div class="dd-values"><span class="dd-value">Wallpaper 1<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper1' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper1' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 2<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper2' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper2' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 3<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper3' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper3' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 4<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper4' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper4' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 5<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper5' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper5' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 6<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper6' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper6' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 7<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper7' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper7' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Wallpaper 8 <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper8' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper8' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wallpaper 9<button type="button" class="vcopy" data-copy="variants = { wallpaper = 'wpaper9' }" data-done="Kopieret" aria-label="Kopiér variants = { wallpaper = 'wpaper9' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Record**
+
+<div class="dd-values"><span class="dd-value is-default">Record 1 <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { disc = 'disc01' }" data-done="Kopieret" aria-label="Kopiér variants = { disc = 'disc01' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 2<button type="button" class="vcopy" data-copy="variants = { disc = 'disc02' }" data-done="Kopieret" aria-label="Kopiér variants = { disc = 'disc02' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 3<button type="button" class="vcopy" data-copy="variants = { disc = 'disc03' }" data-done="Kopieret" aria-label="Kopiér variants = { disc = 'disc03' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 4<button type="button" class="vcopy" data-copy="variants = { disc = 'disc04' }" data-done="Kopieret" aria-label="Kopiér variants = { disc = 'disc04' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 5<button type="button" class="vcopy" data-copy="variants = { disc = 'disc05' }" data-done="Kopieret" aria-label="Kopiér variants = { disc = 'disc05' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Record 6<button type="button" class="vcopy" data-copy="variants = { disc = 'disc06' }" data-done="Kopieret" aria-label="Kopiér variants = { disc = 'disc06' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Artwork**
+
+<div class="dd-values"><span class="dd-value is-default">Artwork 1 <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="variants = { art = 'art1' }" data-done="Kopieret" aria-label="Kopiér variants = { art = 'art1' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Artwork 2<button type="button" class="vcopy" data-copy="variants = { art = 'art2' }" data-done="Kopieret" aria-label="Kopiér variants = { art = 'art2' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Artwork 3<button type="button" class="vcopy" data-copy="variants = { art = 'art3' }" data-done="Kopieret" aria-label="Kopiér variants = { art = 'art3' }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Indstillinger
+
+| Indstilling | Indlæses som standard | Linje til at kopiere |
+|---|---|---|
+| Area closed | Nej | <span class="dd-code"><code>options = { blocker = true }</code><button type="button" class="vcopy" data-copy="options = { blocker = true }" data-done="Kopieret" aria-label="Kopiér options = { blocker = true }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Moving boxes | Ja | <span class="dd-code"><code>options = { moving = false }</code><button type="button" class="vcopy" data-copy="options = { moving = false }" data-done="Kopieret" aria-label="Kopiér options = { moving = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Agency tint | Ja | <span class="dd-code"><code>options = { tint_ag = false }</code><button type="button" class="vcopy" data-copy="options = { tint_ag = false }" data-done="Kopieret" aria-label="Kopiér options = { tint_ag = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Spare seats | Ja | <span class="dd-code"><code>options = { spareseats = false }</code><button type="button" class="vcopy" data-copy="options = { spareseats = false }" data-done="Kopieret" aria-label="Kopiér options = { spareseats = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Player seats | Ja | <span class="dd-code"><code>options = { playerseats = false }</code><button type="button" class="vcopy" data-copy="options = { playerseats = false }" data-done="Kopieret" aria-label="Kopiér options = { playerseats = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Player desk | Ja | <span class="dd-code"><code>options = { playerdesk = false }</code><button type="button" class="vcopy" data-copy="options = { playerdesk = false }" data-done="Kopieret" aria-label="Kopiér options = { playerdesk = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Mission props | Ja | <span class="dd-code"><code>options = { missions = false }</code><button type="button" class="vcopy" data-copy="options = { missions = false }" data-done="Kopieret" aria-label="Kopiér options = { missions = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Komplet eksempel {#example}
+
+```lua
+-- config.lua: dine valg, anvendt ved hver start
+Config.Interiors['contract.agency.rockford'] = {
+    style = 'standard', -- Stil: Standard / Armory
+    variants = {
+        wallpaper = 'wpaper8', -- Wallpaper: 9 værdier
+        disc = 'disc01', -- Record: Record 1 / Record 2 / Record 3 / Record 4 / Record 5 / Record 6
+        art = 'art1', -- Artwork: Artwork 1 / Artwork 2 / Artwork 3
+    },
+    options = {
+        blocker = false, -- Area closed
+        moving = true, -- Moving boxes
+        tint_ag = true, -- Agency tint
+        spareseats = true, -- Spare seats
+        playerseats = true, -- Player seats
+        playerdesk = true, -- Player desk
+        missions = true, -- Mission props
+    },
+}
+
+-- server: samme valg for alle spillere, beholdes efter en genstart
+exports['disdev-ipl']:SetStyle('contract.agency.rockford', { style = 'standard' })
+
+-- klient: placér dine egne objekter, når interiøren er klar
+exports['disdev-ipl']:OnReady('contract.agency.rockford', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Tekniske detaljer</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Gruppe</dt><dd><code>online</code></dd></div><div><dt>DLC-pakke</dt><dd><code>mpsecurity</code> <span class="muted">The Contract</span></dd></div><div><dt>Laveste build</dt><dd><code>2545</code></dd></div><div><dt>Indlæses som standard</dt><dd>Ja</dd></div><div><dt>Kan slås fra</dt><dd>Ja</dd></div><div><dt>Archetype</dt><dd><code>sf_dlc_office_sec</code></dd></div><div><dt>Radius</dt><dd><code>80</code></dd></div><div><dt>Kontrolleret i spillet</dt><dd><span class="muted">Ikke testet i spillet endnu</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMpSecurityOffice1Object</code></dd></div></dl>
+
+**IPL'er**
+
+- Altid indlæst: <code>sf_fixeroffice_bh1_05</code>
+
+**Stilarter**
+
+| Stil | Entity sets |
+|---|---|
+| <code>standard</code> <span class="dd-tag">standard</span> | <code>Entity_Set_Standard_Office</code> |
+| <code>armoury</code> | <code>Entity_Set_Armoury</code> |
+
+<details markdown="1">
+<summary>Varianter (18)</summary>
+
+| Gruppe | Værdier | Entity sets |
+|---|---|---|
+| <code>wallpaper</code> | <code>wpaper1</code> | <code>Entity_Set_Wpaper_1</code> |
+|  | <code>wpaper2</code> | <code>Entity_Set_Wpaper_2</code> |
+|  | <code>wpaper3</code> | <code>Entity_Set_Wpaper_3</code> |
+|  | <code>wpaper4</code> | <code>Entity_Set_Wpaper_4</code> |
+|  | <code>wpaper5</code> | <code>Entity_Set_Wpaper_5</code> |
+|  | <code>wpaper6</code> | <code>Entity_Set_Wpaper_6</code> |
+|  | <code>wpaper7</code> | <code>Entity_Set_Wpaper_7</code> |
+|  | <code>wpaper8</code> <span class="dd-tag">standard</span> | <code>Entity_Set_Wpaper_8</code> |
+|  | <code>wpaper9</code> | <code>Entity_Set_Wpaper_9</code> |
+| <code>disc</code> | <code>disc01</code> <span class="dd-tag">standard</span> | <code>Entity_set_disc_01</code> |
+|  | <code>disc02</code> | <code>Entity_set_disc_02</code> |
+|  | <code>disc03</code> | <code>Entity_set_disc_03</code> |
+|  | <code>disc04</code> | <code>Entity_set_disc_04</code> |
+|  | <code>disc05</code> | <code>Entity_set_disc_05</code> |
+|  | <code>disc06</code> | <code>Entity_set_disc_06</code> |
+| <code>art</code> | <code>art1</code> <span class="dd-tag">standard</span> | <code>Entity_Set_Art_1</code> |
+|  | <code>art2</code> | <code>Entity_Set_Art_2</code> |
+|  | <code>art3</code> | <code>Entity_Set_Art_3</code> |
+
+</details>
+
+**Indstillinger**
+
+| Indstilling | Indlæses som standard | Entity sets |
+|---|---|---|
+| <code>blocker</code> | Nej | <code>Entity_Set_Blocker</code> |
+| <code>moving</code> | Ja | <code>Entity_Set_Moving</code> |
+| <code>tint_ag</code> | Ja | <code>Entity_Set_Tint_AG</code> |
+| <code>spareseats</code> | Ja | <code>Entity_Set_Spare_Seats</code> |
+| <code>playerseats</code> | Ja | <code>Entity_Set_Player_Seats</code> |
+| <code>playerdesk</code> | Ja | <code>Entity_Set_Player_Desk</code> |
+| <code>missions</code> | Ja | <code>Entity_Set_M_Golf_Intro</code> <code>Entity_Set_M_Setup</code> <code>Entity_Set_M_Nightclub</code> <code>Entity_Set_M_Yacht</code> <code>Entity_Set_M_Promoter</code> <code>Entity_Set_M_Limo_Photo</code> <code>Entity_Set_M_Limo_Wallet</code> <code>Entity_Set_M_The_Way</code> <code>Entity_Set_M_Billionaire</code> <code>Entity_Set_M_Families</code> <code>Entity_Set_M_Ballas</code> <code>Entity_Set_M_Hood</code> <code>Entity_Set_M_Fire_Booth</code> <code>Entity_Set_M_50</code> <code>Entity_Set_M_Taxi</code> <code>Entity_Set_M_Gone_Golfing</code> <code>Entity_Set_M_Motel</code> <code>Entity_Set_M_Construction</code> <code>Entity_Set_M_Hit_List</code> <code>Entity_Set_M_Tuner</code> <code>Entity_Set_M_Attack</code> <code>Entity_Set_M_Vehicles</code> <code>Entity_Set_M_Trip_01</code> <code>Entity_Set_M_Trip_02</code> <code>Entity_Set_M_Trip_03</code> |
+
+- Særlig adfærd: <code>exteriorCull:bh1_05_build1</code> <code>exteriorCull:bh1_05_em</code>
+- Noter: The 'missions' option groups the 25 Entity_Set_M_* mission trophies (all on in bob74).
+- Kilder: <code>S1</code> <code>S6:bob74_ipl/dlc_security/office1</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Agency" target="_blank" rel="noopener">Billeder på GTA Wiki</a>
+
+</details>

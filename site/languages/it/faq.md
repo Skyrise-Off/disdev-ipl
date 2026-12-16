@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 icon: "book"
-nav_order: 10
+nav_order: 11
 permalink: "/it/faq.html"
 lang: "it"
 generated: true

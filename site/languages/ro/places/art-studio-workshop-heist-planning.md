@@ -1,0 +1,135 @@
+---
+title: "Art studio workshop (heist planning)"
+parent: "The Kortz Center Heist"
+grand_parent: "Locuri"
+nav_exclude: true
+nav_url: "/ro/interiors/kortz.html"
+permalink: "/ro/places/art-studio-workshop-heist-planning.html"
+lang: "ro"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Art studio workshop (heist planning)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „The Kortz Center Heist” (The Kortz Center Heist).</p></div>
+
+<p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
+
+## Unde se află {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordonate</dt><dd><span class="dd-code"><code>vector3(2583.9, 5961.4, -49.0)</code><button type="button" class="vcopy" data-copy="vector3(2583.9, 5961.4, -49.0)" data-done="Copiat" aria-label="Copiază vector3(2583.9, 5961.4, -49.0)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punct de intrare</dt><dd><span class="dd-code"><code>vector4(2588.18, 5959.92, -46.94, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(2588.18, 5959.92, -46.94, 0.0)" data-done="Copiat" aria-label="Copiază vector4(2588.18, 5959.92, -46.94, 0.0)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punct candidat luat din fișierele jocului, încă nemăsurat în joc</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>kortz.interior.workshop</code><button type="button" class="vcopy" data-copy="kortz.interior.workshop" data-done="Copiat" aria-label="Copiază kortz.interior.workshop" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Ce poți schimba {#change}
+
+### Pornește-l sau oprește-l
+
+Încărcat implicit: Da.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('kortz.interior.workshop', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('kortz.interior.workshop', false)" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetEnabled('kortz.interior.workshop', false)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.
+
+### Variante
+
+**Hacking**
+
+<div class="dd-values"><span class="dd-value">OG<button type="button" class="vcopy" data-copy="variants = { hacking = 'og' }" data-done="Copiat" aria-label="Copiază variants = { hacking = 'og' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Haviland<button type="button" class="vcopy" data-copy="variants = { hacking = 'haviland' }" data-done="Copiat" aria-label="Copiază variants = { hacking = 'haviland' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Angel <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { hacking = 'angel' }" data-done="Copiat" aria-label="Copiază variants = { hacking = 'angel' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opțiuni
+
+| Opțiune | Încărcat implicit | Linie de copiat |
+|---|---|---|
+| Easel chair | Da | <span class="dd-code"><code>options = { chair_easel = false }</code><button type="button" class="vcopy" data-copy="options = { chair_easel = false }" data-done="Copiat" aria-label="Copiază options = { chair_easel = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Desk chair | Nu | <span class="dd-code"><code>options = { chair_desk = true }</code><button type="button" class="vcopy" data-copy="options = { chair_desk = true }" data-done="Copiat" aria-label="Copiază options = { chair_desk = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Card | Nu | <span class="dd-code"><code>options = { card = true }</code><button type="button" class="vcopy" data-copy="options = { card = true }" data-done="Copiat" aria-label="Copiază options = { card = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Drills | Da | <span class="dd-code"><code>options = { drills = false }</code><button type="button" class="vcopy" data-copy="options = { drills = false }" data-done="Copiat" aria-label="Copiază options = { drills = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Glass cutter | Nu | <span class="dd-code"><code>options = { glasscutter = true }</code><button type="button" class="vcopy" data-copy="options = { glasscutter = true }" data-done="Copiat" aria-label="Copiază options = { glasscutter = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Hacking | Nu | <span class="dd-code"><code>options = { hacking = true }</code><button type="button" class="vcopy" data-copy="options = { hacking = true }" data-done="Copiat" aria-label="Copiază options = { hacking = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Hazmat suits | Da | <span class="dd-code"><code>options = { hazmat = false }</code><button type="button" class="vcopy" data-copy="options = { hazmat = false }" data-done="Copiat" aria-label="Copiază options = { hazmat = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Mail carrier uniforms | Nu | <span class="dd-code"><code>options = { mailsuits = true }</code><button type="button" class="vcopy" data-copy="options = { mailsuits = true }" data-done="Copiat" aria-label="Copiază options = { mailsuits = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Military weapons | Nu | <span class="dd-code"><code>options = { militaryweapons = true }</code><button type="button" class="vcopy" data-copy="options = { militaryweapons = true }" data-done="Copiat" aria-label="Copiază options = { militaryweapons = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Stealth weapons | Nu | <span class="dd-code"><code>options = { stealthweapons = true }</code><button type="button" class="vcopy" data-copy="options = { stealthweapons = true }" data-done="Copiat" aria-label="Copiază options = { stealthweapons = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Street weapons | Nu | <span class="dd-code"><code>options = { streetweapons = true }</code><button type="button" class="vcopy" data-copy="options = { streetweapons = true }" data-done="Copiat" aria-label="Copiază options = { streetweapons = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Tactical gear | Nu | <span class="dd-code"><code>options = { tactical = true }</code><button type="button" class="vcopy" data-copy="options = { tactical = true }" data-done="Copiat" aria-label="Copiază options = { tactical = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Thermite | Nu | <span class="dd-code"><code>options = { thermite = true }</code><button type="button" class="vcopy" data-copy="options = { thermite = true }" data-done="Copiat" aria-label="Copiază options = { thermite = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Tracker | Nu | <span class="dd-code"><code>options = { tracker = true }</code><button type="button" class="vcopy" data-copy="options = { tracker = true }" data-done="Copiat" aria-label="Copiază options = { tracker = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Manhole key | Nu | <span class="dd-code"><code>options = { manholekey = true }</code><button type="button" class="vcopy" data-copy="options = { manholekey = true }" data-done="Copiat" aria-label="Copiază options = { manholekey = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Exemplu complet {#example}
+
+```lua
+-- config.lua: alegerile tale, aplicate la fiecare pornire
+Config.Interiors['kortz.interior.workshop'] = {
+    variants = {
+        hacking = 'angel', -- Hacking: OG / Haviland / Angel
+    },
+    options = {
+        chair_easel = true, -- Easel chair
+        chair_desk = false, -- Desk chair
+        card = false, -- Card
+        drills = true, -- Drills
+        glasscutter = false, -- Glass cutter
+        hacking = false, -- Hacking
+        hazmat = true, -- Hazmat suits
+        mailsuits = false, -- Mail carrier uniforms
+        militaryweapons = false, -- Military weapons
+        stealthweapons = false, -- Stealth weapons
+        streetweapons = false, -- Street weapons
+        tactical = false, -- Tactical gear
+        thermite = false, -- Thermite
+        tracker = false, -- Tracker
+        manholekey = false, -- Manhole key
+    },
+}
+
+-- server: aceleași alegeri pentru toți jucătorii, păstrate după repornire
+exports['disdev-ipl']:SetEnabled('kortz.interior.workshop', false)
+
+-- client: pune-ți propriile obiecte când interiorul este gata
+exports['disdev-ipl']:OnReady('kortz.interior.workshop', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalii tehnice</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grup</dt><dd><code>online</code></dd></div><div><dt>Pachet DLC</dt><dd><code>mp2026_01</code> <span class="muted">The Kortz Center Heist</span></dd></div><div><dt>Build minim</dt><dd><code>3889</code></dd></div><div><dt>Încărcat implicit</dt><dd>Da</dd></div><div><dt>Poate fi dezactivat</dt><dd>Da</dd></div><div><dt>Archetype</dt><dd><code>m26_1_int_art_worshop</code></dd></div><div><dt>Rază</dt><dd><code>80</code></dd></div><div><dt>Verificat în joc</dt><dd><span class="muted">Netestat încă în joc</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetKortzWorkshop</code></dd></div></dl>
+
+**Variante**
+
+| Grup | Valori | Entity set-uri |
+|---|---|---|
+| <code>hacking</code> | <code>og</code> | <code>set_vault_door</code> <code>set_hacking_usb</code> <code>set_vault_hacking_og</code> |
+|  | <code>haviland</code> | <code>set_vault_door</code> <code>set_hacking_usb</code> <code>set_vault_hacking_haviland</code> |
+|  | <code>angel</code> <span class="dd-tag">implicit</span> | <code>set_vault_door</code> <code>set_hacking_usb</code> <code>set_vault_hacking_angel</code> |
+
+<details markdown="1">
+<summary>Opțiuni (15)</summary>
+
+| Opțiune | Încărcat implicit | Entity set-uri |
+|---|---|---|
+| <code>chair_easel</code> | Da | <code>set_chair_easel</code> |
+| <code>chair_desk</code> | Nu | <code>set_chair_desk</code> |
+| <code>card</code> | Nu | <code>set_card</code> |
+| <code>drills</code> | Da | <code>set_drills</code> |
+| <code>glasscutter</code> | Nu | <code>set_glass_cutter</code> |
+| <code>hacking</code> | Nu | <code>set_hacking</code> |
+| <code>hazmat</code> | Da | <code>set_hazmat</code> |
+| <code>mailsuits</code> | Nu | <code>set_mail_suits</code> |
+| <code>militaryweapons</code> | Nu | <code>set_military_weapons</code> |
+| <code>stealthweapons</code> | Nu | <code>set_stealth_weapons</code> |
+| <code>streetweapons</code> | Nu | <code>set_street_weapons</code> |
+| <code>tactical</code> | Nu | <code>set_tactical</code> |
+| <code>thermite</code> | Nu | <code>set_thermite</code> |
+| <code>tracker</code> | Nu | <code>set_tracker</code> |
+| <code>manholekey</code> | Nu | <code>set_manhole</code> |
+
+</details>
+
+- Note: coords and archetype from freemode (S5: GET_INTERIOR_AT_COORDS_WITH_TYPE).
+- Surse: <code>S5:freemode</code> <code>S6:bob74_ipl/dlc_kortz/mansion_workshop</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Art%20studio%20workshop" target="_blank" rel="noopener">Imagini pe GTA Wiki</a>
+
+</details>

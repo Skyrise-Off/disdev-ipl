@@ -27,3 +27,5 @@ Namen van stijlen, opties en varianten staan op elke interior-pagina; veel behou
 Vanaf bob74_ipl versie 2.7.1. Eén bob74_ipl-object kan meerdere disdev-ipl-interiors dekken (bijvoorbeeld de drie niveaus en de werkplaats van een CEO-garage).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

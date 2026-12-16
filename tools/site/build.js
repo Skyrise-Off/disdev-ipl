@@ -20,10 +20,10 @@ const { readmeWhy } = buildPages;
 // DISDEV_IPL_README_ROOT: a copy of the READMEs to write into (tools/site/check-generated.js)
 const README_ROOT = process.env.DISDEV_IPL_README_ROOT || REPO;
 const READMES = { en: 'README.md', fr: 'README.fr.md' };
-const buildCatalogue = require('./sections/catalogue.js');
+const buildPlaces = require('./sections/places.js');
 
 const I18N = path.join(__dirname, 'i18n');
-const NAV = { home: 1, install: 2, menu: 3, config: 4, command: 5, api: 6, debug: 7, catalogue: 8, migrate: 9, faq: 10 };
+const NAV = { home: 1, install: 2, menu: 3, first: 4, places: 5, config: 6, command: 7, api: 8, debug: 9, migrate: 10, faq: 11 };
 const en = JSON.parse(fs.readFileSync(path.join(I18N, 'en', 'strings.json'), 'utf8'));
 
 // Same keys as English; a missing text falls back to English (and is reported) so the build never breaks.
@@ -45,7 +45,7 @@ for (const lang of LANGS) {
   };
   const s = { S, T: S.titles, C: S.cat, W: S.words, md, nav: NAV };
   buildPages(lang, s);
-  buildCatalogue(lang, s);
+  buildPlaces(lang, s);
   writeUiTexts(lang, { ...S.ui, copy: S.words.copy, copied: S.words.copied });
   if (READMES[lang]) {
     const file = path.join(README_ROOT, READMES[lang]);

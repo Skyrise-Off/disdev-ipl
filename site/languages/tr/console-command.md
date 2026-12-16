@@ -1,7 +1,7 @@
 ---
 title: "Konsol komutu"
 icon: "list-details"
-nav_order: 5
+nav_order: 7
 permalink: "/tr/console-command.html"
 lang: "tr"
 generated: true

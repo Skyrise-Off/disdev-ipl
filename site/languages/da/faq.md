@@ -1,7 +1,7 @@
 ---
 title: "Ofte stillede spørgsmål"
 icon: "book"
-nav_order: 10
+nav_order: 11
 permalink: "/da/faq.html"
 lang: "da"
 generated: true

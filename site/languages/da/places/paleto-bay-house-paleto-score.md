@@ -1,0 +1,66 @@
+---
+title: "Paleto Bay house (Paleto Score)"
+parent: "Base game world"
+grand_parent: "Steder"
+nav_exclude: true
+nav_url: "/da/interiors/world.html"
+permalink: "/da/places/paleto-bay-house-paleto-score.html"
+lang: "da"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Paleto Bay house (Paleto Score)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Del af »Base game« (Base game world).</p></div>
+
+<p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
+
+## Hvor det er {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordinater</dt><dd><span class="dd-code"><code>vector3(-162.1, 6430.4, 35.5)</code><button type="button" class="vcopy" data-copy="vector3(-162.1, 6430.4, 35.5)" data-done="Kopieret" aria-label="Kopiér vector3(-162.1, 6430.4, 35.5)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Indgangspunkt</dt><dd><span class="dd-code"><code>vector4(-162.1, 6430.4, 35.5, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-162.1, 6430.4, 35.5, 0.0)" data-done="Kopieret" aria-label="Kopiér vector4(-162.1, 6430.4, 35.5, 0.0)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">ikke registreret endnu: denne vector4 bruger heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>world.state.paletohouse</code><button type="button" class="vcopy" data-copy="world.state.paletohouse" data-done="Kopieret" aria-label="Kopiér world.state.paletohouse" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Hvad du kan ændre {#change}
+
+### Slå til eller fra
+
+Indlæses som standard: Nej.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.state.paletohouse', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.state.paletohouse', true)" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetEnabled('world.state.paletohouse', true)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Hver linje nedenfor er ét valg. Sæt den mellem tuborgklammerne i `Config.Interiors['id'] = { }` i `config.lua`; det komplette eksempel samler dem.
+
+### Stil
+
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">standard</span><button type="button" class="vcopy" data-copy="style = 'normal'" data-done="Kopieret" aria-label="Kopiér style = 'normal'" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Destroyed<button type="button" class="vcopy" data-copy="style = 'destroyed'" data-done="Kopieret" aria-label="Kopiér style = 'destroyed'" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+## Komplet eksempel {#example}
+
+```lua
+-- config.lua: dine valg, anvendt ved hver start
+Config.Interiors['world.state.paletohouse'] = {
+    style = 'normal', -- Stil: Normal / Destroyed
+}
+
+-- server: samme valg for alle spillere, beholdes efter en genstart
+exports['disdev-ipl']:SetStyle('world.state.paletohouse', { style = 'normal' })
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Tekniske detaljer</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Gruppe</dt><dd><code>world</code></dd></div><div><dt>DLC-pakke</dt><dd><code>basegame</code> <span class="muted">Base game</span></dd></div><div><dt>Laveste build</dt><dd><code>1</code></dd></div><div><dt>Indlæses som standard</dt><dd>Nej</dd></div><div><dt>Kan slås fra</dt><dd>Ja</dd></div><div><dt>Archetype</dt><dd><span class="muted">ikke registreret (ingen MLO-kontrol for denne interiør)</span></dd></div><div><dt>Radius</dt><dd><code>60</code></dd></div><div><dt>Kontrolleret i spillet</dt><dd><span class="muted">Ikke testet i spillet endnu</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">findes ikke i bob74_ipl</span></dd></div></dl>
+
+**Stilarter**
+
+| Stil | IPL'er |
+|---|---|
+| <code>normal</code> <span class="dd-tag">standard</span> | <code>bnkheist_apt_norm</code> |
+| <code>destroyed</code> | <code>bnkheist_apt_dest</code> |
+
+- Noter: Not in bob74. S5 building_controller (the states the story missions set; state 0 = the map before the mission). Off by default: turn it on to show one state; the first style is the map as the game shows it before the mission. Buildings 5 of the table. bnkheist_apt_dest_vfx (fire effects, building 196) is left out.
+- Kilder: <code>S1</code> <code>S5:building_controller</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Paleto%20Bay%20house" target="_blank" rel="noopener">Billeder på GTA Wiki</a>
+
+</details>

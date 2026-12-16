@@ -1,7 +1,7 @@
 ---
 title: "Entwickler-API"
 icon: "code"
-nav_order: 6
+nav_order: 8
 permalink: "/de/api.html"
 lang: "de"
 generated: true

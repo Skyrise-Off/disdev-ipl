@@ -1,0 +1,113 @@
+---
+title: "Tongva Estate basement"
+parent: "A Safehouse in the Hills"
+grand_parent: "Helyek"
+nav_exclude: true
+nav_url: "/hu/interiors/mansions.html"
+permalink: "/hu/places/tongva-estate-basement.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Tongva Estate basement
+
+<div class="dd-place-head"><p class="dd-place-sentence">A(z) „A Safehouse in the Hills” része (A Safehouse in the Hills).</p></div>
+
+<p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
+
+## Hol van {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordináták</dt><dd><span class="dd-code"><code>vector3(-2587.496, 1893.193, 155.5183)</code><button type="button" class="vcopy" data-copy="vector3(-2587.496, 1893.193, 155.5183)" data-done="Másolva" aria-label="Másolás vector3(-2587.496, 1893.193, 155.5183)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Belépési pont</dt><dd><span class="dd-code"><code>vector4(-2587.496, 1893.193, 155.5183, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-2587.496, 1893.193, 155.5183, 0.0)" data-done="Másolva" aria-label="Másolás vector4(-2587.496, 1893.193, 155.5183, 0.0)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">még nincs rögzítve: ez a vector4 0.0 heading értéket használ</span></dd></div><div><dt>Azonosító</dt><dd><span class="dd-code"><code>mansions.basement.tongva</code><button type="button" class="vcopy" data-copy="mansions.basement.tongva" data-done="Másolva" aria-label="Másolás mansions.basement.tongva" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Mit módosíthatsz {#change}
+
+### Be- vagy kikapcsolás
+
+Alapból betöltve: Igen.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Az alábbi sorok mindegyike egy választás. Tedd a `config.lua` fájlban a `Config.Interiors['id'] = { }` kapcsos zárójelei közé; a teljes példa összefogja őket.
+
+### Változatok
+
+**Vault**
+
+<div class="dd-values"><span class="dd-value is-default">Open <span class="dd-tag">alapértelmezett</span><button type="button" class="vcopy" data-copy="variants = { vault = 'open' }" data-done="Másolva" aria-label="Másolás variants = { vault = 'open' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Closed<button type="button" class="vcopy" data-copy="variants = { vault = 'closed' }" data-done="Másolva" aria-label="Másolás variants = { vault = 'closed' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**AI assistant**
+
+<div class="dd-values"><span class="dd-value">OG<button type="button" class="vcopy" data-copy="variants = { assistant = 'og' }" data-done="Másolva" aria-label="Másolás variants = { assistant = 'og' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Haviland<button type="button" class="vcopy" data-copy="variants = { assistant = 'haviland' }" data-done="Másolva" aria-label="Másolás variants = { assistant = 'haviland' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Angel <span class="dd-tag">alapértelmezett</span><button type="button" class="vcopy" data-copy="variants = { assistant = 'angel' }" data-done="Másolva" aria-label="Másolás variants = { assistant = 'angel' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Decorations**
+
+<div class="dd-values"><span class="dd-value">Christmas<button type="button" class="vcopy" data-copy="variants = { decoration = 'xmas' }" data-done="Másolva" aria-label="Másolás variants = { decoration = 'xmas' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Halloween<button type="button" class="vcopy" data-copy="variants = { decoration = 'halloween' }" data-done="Másolva" aria-label="Másolás variants = { decoration = 'halloween' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Lunar New Year<button type="button" class="vcopy" data-copy="variants = { decoration = 'lunar' }" data-done="Másolva" aria-label="Másolás variants = { decoration = 'lunar' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Nincs <span class="dd-tag">alapértelmezett</span><button type="button" class="vcopy" data-copy="variants = { decoration = false }" data-done="Másolva" aria-label="Másolás variants = { decoration = false }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opciók
+
+| Opció | Alapból betöltve | Másolható sor |
+|---|---|---|
+| Elevator | Igen | <span class="dd-code"><code>options = { elevator = false }</code><button type="button" class="vcopy" data-copy="options = { elevator = false }" data-done="Másolva" aria-label="Másolás options = { elevator = false }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Money in the vault | Igen | <span class="dd-code"><code>options = { money = false }</code><button type="button" class="vcopy" data-copy="options = { money = false }" data-done="Másolva" aria-label="Másolás options = { money = false }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Teljes példa {#example}
+
+```lua
+-- config.lua: a választásaid, minden indításkor alkalmazva
+Config.Interiors['mansions.basement.tongva'] = {
+    variants = {
+        vault = 'open', -- Vault: Open / Closed
+        assistant = 'angel', -- AI assistant: OG / Haviland / Angel
+        decoration = false, -- Decorations: Christmas / Halloween / Lunar New Year
+    },
+    options = {
+        elevator = true, -- Elevator
+        money = true, -- Money in the vault
+    },
+}
+
+-- szerver: ugyanaz a választás minden játékosnak, újraindítás után is megmarad
+exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)
+
+-- kliens: helyezd el a saját objektumaidat, amint a belső tér kész
+exports['disdev-ipl']:OnReady('mansions.basement.tongva', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Technikai részletek</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Csoport</dt><dd><code>online</code></dd></div><div><dt>DLC-csomag</dt><dd><code>mp2025_02</code> <span class="muted">A Safehouse in the Hills</span></dd></div><div><dt>Minimális build</dt><dd><code>3751</code></dd></div><div><dt>Alapból betöltve</dt><dd>Igen</dd></div><div><dt>Kikapcsolható</dt><dd>Igen</dd></div><div><dt>Archetype</dt><dd><code>m25_2_int_mansion_2</code></dd></div><div><dt>Sugár</dt><dd><code>60</code></dd></div><div><dt>Játékban ellenőrizve</dt><dd><span class="muted">Játékban még nem tesztelve</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMansionBasement3</code></dd></div></dl>
+
+**IPL-ek**
+
+- Mindig betöltve: <code>m25_2_ch1_09_mansion_interior_b</code>
+- A játék által betöltött szoba (kikapcsoláskor eltávolítva): <code>m25_2_ch1_09_mansion_interior_b</code>
+
+**Változatok**
+
+| Csoport | Értékek | Entity setek |
+|---|---|---|
+| <code>vault</code> | <code>open</code> <span class="dd-tag">alapértelmezett</span> | <code>set_vault_door_open</code> |
+|  | <code>closed</code> | <code>set_vault_door_closed</code> |
+| <code>assistant</code> | <code>og</code> | <code>set_base_ai_tablets_01</code> |
+|  | <code>haviland</code> | <code>set_base_ai_tablets_02</code> |
+|  | <code>angel</code> <span class="dd-tag">alapértelmezett</span> | <code>set_base_ai_tablets_03</code> |
+| <code>decoration</code><br><span class="muted">Alapértelmezett: nincs</span> | <code>xmas</code> | <code>set_base_xmas</code> |
+|  | <code>halloween</code> | <code>set_base_halloween</code> |
+|  | <code>lunar</code> | <code>set_base_new_year</code> |
+
+**Opciók**
+
+| Opció | Alapból betöltve | Entity setek |
+|---|---|---|
+| <code>elevator</code> | Igen | <code>set_elev_std</code> |
+| <code>money</code> | Igen | <code>set_base_vault_00</code> <code>set_base_vault_01</code> <code>set_base_vault_02</code> <code>set_base_vault_03</code> <code>set_base_vault_04</code> <code>set_base_vault_05</code> <code>set_base_vault_06</code> <code>set_base_vault_07</code> <code>set_base_vault_08</code> <code>set_base_vault_09</code> |
+
+- Megjegyzések: IPL m25_2_ch1_09_mansion_interior_b (loaded by mansions.villa.tongva); coords and archetype as freemode resolves the villa interiors (S5: GET_INTERIOR_AT_COORDS_WITH_TYPE at the MLO origin).
+- Források: <code>S1</code> <code>S5:freemode</code> <code>S5:am_mp_mansion</code> <code>S6:bob74_ipl/dlc_mansions/mansion_basement3</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Tongva%20Estate%20basement" target="_blank" rel="noopener">Képek a GTA Wikin</a>
+
+</details>

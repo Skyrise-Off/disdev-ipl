@@ -1,7 +1,7 @@
 ---
 title: "Instrument de depanare"
 icon: "target"
-nav_order: 7
+nav_order: 9
 permalink: "/ro/debug-tool.html"
 lang: "ro"
 generated: true

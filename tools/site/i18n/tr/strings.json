@@ -21,20 +21,11 @@
     "command": "Konsol komutu",
     "api": "Geliştirici API'si",
     "debug": "Hata ayıklama aracı",
-    "catalogue": "Interior'lar",
     "migrate": "bob74_ipl'den geçiş",
     "faq": "SSS",
-    "menu": "Oyun içi menü"
-  },
-  "cards": {
-    "install": "İki dakika: bir klasör, server.cfg içinde bir satır.",
-    "catalogue": "Her interior; id'si, koordinatları, stilleri ve entity set'leriyle.",
-    "api": "Sunucu ve istemci export'ları, her biri için bir Lua örneğiyle.",
-    "migrate": "Her bob74_ipl nesnesinin yerini hangi disdev-ipl id'si alır.",
-    "menu": "/ipl menüsü: oyunda her mekânı görsellerle değiştir.",
-    "debug": "Mekânları oyunda denetle: döküm, giriş noktası, ışınlanma.",
-    "config": "İsteğe bağlı: mekân grupları, stiller ve dokunulmayacak mekânlar.",
-    "command": "Her mekânı sunucu konsolundan değiştir."
+    "menu": "Oyun içi menü",
+    "first": "İlk değişikliğiniz",
+    "places": "Mekânlar"
   },
   "words": {
     "copy": "Kopyala",
@@ -52,9 +43,6 @@
     "menuCaption": "Menü, tarayıcıda bir test görüntüsünde: oyunun görselleri yalnızca oyunda bulunur, burada yer tutucudur."
   },
   "cat": {
-    "intro": "@@FAMILIES@@ ailede @@COUNT@@ interior, kaynağın kataloğundan okunur (<code>disdev-ipl/data/*.json</code>). Adlar oyunun İngilizce adları olarak kalır. Bir aile seç:",
-    "familyIntro": "DLC paketi: @@PACKS@@. Minimum oyun build'i: @@BUILD@@.",
-    "notTested": "Menü ve birkaç aileden yerler oyunda kontrol edildi, @@COUNT@@ yerin hepsi değil. Entity set'ler bob74_ipl'den ve oyun script'lerinden gelir.",
     "switchOff": "Kapatılabilir",
     "alwaysOnMap": "her zaman haritanın parçası",
     "partOfPlace": "{ID} ile birlikte gelir",
@@ -105,8 +93,7 @@
     "objects": "Nesneler",
     "onlyStyles": "yalnızca",
     "yacht": "Yatın konumu",
-    "pictureCredit": "Görsel: GTA Wiki, @@PAGE@@ maddesi (CC BY-SA 3.0)",
-    "allFamilies": "Tüm aileler"
+    "pictureCredit": "Görsel: GTA Wiki, @@PAGE@@ maddesi (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "`server.cfg` içinde `ensure bob74_ipl` satırını kaldır ve `ensure disdev-ipl` ekle: normal dünyanın her mekânı varsayılan stiliyle yüklenir, başka bir şey yapmana gerek yok. bob74_ipl nesnelerinin (`exports.bob74_ipl:GetXxxObject()`) aynı adla bir kopyası yoktur: her biri bir katalog kimliğine karşılık gelir ve `SetStyle(id, choices)` stil çağrılarının yerini alır. [Geçiş sayfası](migrate-from-bob74.md) her nesnenin kimliğini verir."
   },
   "home": {
-    "installTitle": "2 dakikada kurulum",
+    "installTitle": "3 adımda kurulum",
     "kindsTitle": "Mekân türüne göre gözat",
-    "kindsText": "Temel oyundan GTA Online’ın son güncellemesine kadar yedi tür mekân. Birini aç, ailelerini gör; ardından her mekânı kimliği, stilleri ve kopyalanacak koduyla inceleyin.",
-    "docsTitle": "Dokümantasyon",
-    "lead": "Tüm GTA V ve GTA Online interior'ları ve harita durumları tek bir ücretsiz FiveM kaynağında. Ekle, normal dünyadaki her interior temiz bir varsayılan stille yüklensin. Tek bir sunucu API'si herhangi bir interior'ın stilini değiştirir ve her oyuncu aynı şeyi görür."
+    "kindsText": "/ipl menüsündeki her aile, aynı sırayla. Mekânlarını görmek için birini açın, ardından değiştirebileceğiniz her şeyi görmek için bir mekân seçin.",
+    "lead": "Tüm GTA V ve GTA Online interior'ları ve harita durumları tek bir ücretsiz FiveM kaynağında. Ekle, normal dünyadaki her interior temiz bir varsayılan stille yüklensin. Tek bir sunucu API'si herhangi bir interior'ın stilini değiştirir ve her oyuncu aynı şeyi görür.",
+    "step1": "`disdev-ipl` klasörünü `resources` klasörünüze kopyalayın.",
+    "step2": "`server.cfg` dosyasından `ensure bob74_ipl` satırını (veya başka bir IPL yükleyicisini) kaldırın ve şu satırı ekleyin:",
+    "step3": "Sunucuyu başlatın. Normal dünyanın tüm interior'ları temiz bir varsayılan stille yüklenir.",
+    "searchTitle": "Bir mekân bulun",
+    "searchText": "Sayfanın üstündeki arama kutusunu kullanın ve bildiğinizi yazın: bir ad (gece kulübü, Trevor'ın karavanı, sığınak), bir güncellemenin adı, `afterhours.nightclub.main` gibi bir kimlik veya bir bob74_ipl adı.",
+    "moreTitle": "Daha fazlası",
+    "linksTitle": "Bağlantılar",
+    "linkGithub": "İndirme ve kaynak kod",
+    "linkDiscord": "Yardım ve haberler (bilet açın)",
+    "linkPatreon": "Ücretsiz kaynakları destekleyin",
+    "linkDocs": "Geliştiriciler için daha fazla GTA V verisi"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Kulüpler, arena ve kumarhane",
       "text": "Gece kulüpleri, Arena War arenası ve Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Başlarken",
+    "places": "Mekânlar",
+    "more": "Daha fazlası"
+  },
+  "first": {
+    "lead": "Örnek: gece kulübünün stilini oyunda veya bir dosyada değiştirmek.",
+    "s1Title": "Oyunda",
+    "s1Text": "Oyunda `/ipl` yazın, \"Gece kulübü\" arayın ve bir stil seçin. Değişiklik tüm oyuncular için hemen geçerli olur ve yeniden başlatmadan sonra korunur. \"Kod\" bölümü seçiminizin satırını verir.",
+    "s2Title": "config.lua içinde",
+    "s2Text": "`disdev-ipl/config.lua` dosyasını açın ve şu satırı ekleyin:",
+    "s3Title": "Uygulayın",
+    "s3Text": "Sunucu konsolunda `restart disdev-ipl` ile kaynağı yeniden başlatın. Menüden veya komutla yapılan değişiklik, \"Sıfırla\"ya basana kadar `config.lua` dosyasından güçlü kalır.",
+    "next": "Sonraki adım: her mekânın sayfası, kopyalanacak bir satırla birlikte değiştirebileceğiniz her şeyi listeler."
+  },
+  "pl": {
+    "sentence": "\"@@UPDATE@@\" güncellemesinin parçası (@@FAMILY@@).",
+    "warn": "Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.",
+    "where": "Nerede",
+    "coords": "Koordinatlar",
+    "name": "Ad",
+    "colDefault": "Varsayılan olarak yüklenir",
+    "sameChoices": "Aşağıdaki tüm konumlar aynı seçenekleri sunar.",
+    "useId": "Bu sayfadaki satırlarda kimliği kendi konumunuzun kimliğiyle değiştirin (yukarıdaki tablo).",
+    "nLocations": "@@N@@ konum",
+    "canChange": "Neleri değiştirebilirsiniz",
+    "nothing": "Burada açıp kapatmaktan başka ayarlanacak bir şey yok.",
+    "always": "Bu mekân her zaman haritanın parçasıdır: kapatmak için bir anahtar yoktur.",
+    "onOff": "Açın veya kapatın",
+    "onOffText": "Varsayılan olarak yüklenir: @@STATE@@.",
+    "oneAtATime": "Aşağıdaki her satır bir seçimdir. Onu `config.lua` içindeki `Config.Interiors['id'] = { }` süslü parantezlerinin arasına koyun; tam örnek hepsini bir araya getirir.",
+    "copyLine": "Kopyalanacak satır",
+    "values": "Değerler",
+    "none": "Yok",
+    "signText": "Bu mekânın tabelasında görünen metin (en fazla 32 karakter).",
+    "example": "Tam örnek",
+    "exCfg": "config.lua: seçimleriniz, her başlangıçta uygulanır",
+    "exNone": "burada seçilecek bir şey yok, yalnızca açık veya kapalı",
+    "details": "Teknik ayrıntılar",
+    "nameEn": "İngilizce adı",
+    "smallTitle": "Ayarı olmayan mekânlar",
+    "smallIntro": "Bu mekânların yalnızca bir aç/kapat anahtarı vardır veya hiç yoktur. Her birinin koordinatları ve kopyalanacak satırı vardır.",
+    "hubText": "Yedi tür mekân. Birini seçin, sonra mekânı adıyla bulun."
   }
 }

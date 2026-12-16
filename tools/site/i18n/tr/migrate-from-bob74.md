@@ -27,3 +27,5 @@ Stil, seçenek ve varyant adları her interior sayfasında yer alır; çoğu bob
 bob74_ipl 2.7.1 sürümünden. Bir bob74_ipl nesnesi birkaç disdev-ipl interior'ını kapsayabilir (örneğin bir CEO garajının üç katı ve atölyesi).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

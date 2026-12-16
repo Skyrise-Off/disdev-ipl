@@ -1,0 +1,59 @@
+---
+title: "Hacker garage"
+parent: "Agents of Sabotage"
+grand_parent: "Luoghi"
+nav_exclude: true
+nav_url: "/it/interiors/sabotage.html"
+permalink: "/it/places/hacker-garage.html"
+lang: "it"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Hacker garage
+
+<div class="dd-place-head"><p class="dd-place-sentence">Parte di «Agents of Sabotage» (Agents of Sabotage).</p></div>
+
+<p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
+
+## Dove si trova {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordinate</dt><dd><span class="dd-code"><code>vector3(750.9006, -990.0551, -67.7538)</code><button type="button" class="vcopy" data-copy="vector3(750.9006, -990.0551, -67.7538)" data-done="Copiato" aria-label="Copia vector3(750.9006, -990.0551, -67.7538)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punto di ingresso</dt><dd><span class="dd-code"><code>vector4(744.47, -1005.1, -63.75, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(744.47, -1005.1, -63.75, 0.0)" data-done="Copiato" aria-label="Copia vector4(744.47, -1005.1, -63.75, 0.0)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punto candidato preso dai file del gioco, non ancora misurato in gioco</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>sabotage.garage.hacker</code><button type="button" class="vcopy" data-copy="sabotage.garage.hacker" data-done="Copiato" aria-label="Copia sabotage.garage.hacker" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Cosa puoi cambiare {#change}
+
+Qui non c'è nulla da regolare, tranne accenderlo o spegnerlo.
+
+### Accenderlo o spegnerlo
+
+Caricato per impostazione predefinita: Sì.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('sabotage.garage.hacker', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('sabotage.garage.hacker', false)" data-done="Copiato" aria-label="Copia exports['disdev-ipl']:SetEnabled('sabotage.garage.hacker', false)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Esempio completo {#example}
+
+```lua
+-- config.lua: le tue scelte, applicate a ogni avvio
+Config.Interiors['sabotage.garage.hacker'] = {
+    -- qui non c'è nulla da scegliere, solo acceso o spento
+}
+
+-- server: stesse scelte per tutti i giocatori, mantenute dopo un riavvio
+exports['disdev-ipl']:SetEnabled('sabotage.garage.hacker', false)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Dettagli tecnici</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Gruppo</dt><dd><code>online</code></dd></div><div><dt>Pacchetto DLC</dt><dd><code>mp2024_02</code> <span class="muted">Agents of Sabotage</span></dd></div><div><dt>Build minima</dt><dd><code>3407</code></dd></div><div><dt>Caricato di default</dt><dd>Sì</dd></div><div><dt>Disattivabile</dt><dd>Sì</dd></div><div><dt>Archetipo</dt><dd><code>m24_2_int_hacker_garage</code></dd></div><div><dt>Raggio</dt><dd><code>80</code></dd></div><div><dt>Verificato in gioco</dt><dd><span class="muted">Non ancora testato in gioco</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">non presente in bob74_ipl</span></dd></div></dl>
+
+**IPL**
+
+- Stanza caricata dal gioco (rimossa quando si disattiva): <code>m24_2_int_placement_interior_int_hacker_garage_milo_</code>
+
+- Note: Under the garment factory. Entity sets to extract from S5.
+- Fonti: <code>S2</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Hacker%20garage" target="_blank" rel="noopener">Immagini sul GTA Wiki</a>
+
+</details>

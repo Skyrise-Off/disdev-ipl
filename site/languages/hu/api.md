@@ -1,7 +1,7 @@
 ---
 title: "Fejlesztői API"
 icon: "code"
-nav_order: 6
+nav_order: 8
 permalink: "/hu/api.html"
 lang: "hu"
 generated: true

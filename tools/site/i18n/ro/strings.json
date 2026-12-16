@@ -21,20 +21,11 @@
     "command": "Comandă de consolă",
     "api": "API pentru dezvoltatori",
     "debug": "Instrument de depanare",
-    "catalogue": "Interioare",
     "migrate": "Migrare de la bob74_ipl",
     "faq": "Întrebări frecvente",
-    "menu": "Meniu în joc"
-  },
-  "cards": {
-    "install": "Două minute: un folder, o linie în server.cfg.",
-    "catalogue": "Fiecare interior cu id-ul, coordonatele, stilurile și entity set-urile lui.",
-    "api": "Export-uri de server și de client, cu un exemplu Lua pentru fiecare.",
-    "migrate": "Ce id disdev-ipl înlocuiește fiecare obiect bob74_ipl.",
-    "menu": "Meniul /ipl: schimbă orice loc în joc, cu imagini.",
-    "debug": "Verifică locurile în joc: dump, punct de intrare, teleportare.",
-    "config": "Opțional: grupuri de locuri, stiluri și locuri care rămân neatinse.",
-    "command": "Schimbă orice loc din consola serverului."
+    "menu": "Meniu în joc",
+    "first": "Prima ta modificare",
+    "places": "Locuri"
   },
   "words": {
     "copy": "Copiază",
@@ -52,9 +43,6 @@
     "menuCaption": "Meniul într-o randare de test în browser: imaginile jocului există doar în joc, aici sunt înlocuitoare."
   },
   "cat": {
-    "intro": "@@COUNT@@ interioare în @@FAMILIES@@ familii, citite din catalogul resursei (<code>disdev-ipl/data/*.json</code>). Numele rămân numele englezești din joc. Alege o familie:",
-    "familyIntro": "Pachet DLC: @@PACKS@@. Build minim al jocului: @@BUILD@@.",
-    "notTested": "Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele @@COUNT@@. Entity set-urile vin din bob74_ipl și din script-urile jocului.",
     "switchOff": "Poate fi dezactivat",
     "alwaysOnMap": "face mereu parte din hartă",
     "partOfPlace": "ține de {ID}",
@@ -105,8 +93,7 @@
     "objects": "Obiecte",
     "onlyStyles": "doar în",
     "yacht": "Poziția iahtului",
-    "pictureCredit": "Imagine: GTA Wiki, articolul @@PAGE@@ (CC BY-SA 3.0)",
-    "allFamilies": "Toate familiile"
+    "pictureCredit": "Imagine: GTA Wiki, articolul @@PAGE@@ (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "În `server.cfg`, scoate `ensure bob74_ipl` și adaugă `ensure disdev-ipl`: fiecare loc al lumii normale se încarcă cu stilul său implicit, nimic altceva de făcut. Obiectele bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) nu au o copie cu același nume: fiecare corespunde unui id din catalog, iar `SetStyle(id, choices)` îi înlocuiește apelurile de stil. [Pagina de migrare](migrate-from-bob74.md) dă id-ul fiecărui obiect."
   },
   "home": {
-    "installTitle": "Instalare în 2 minute",
+    "installTitle": "Instalare în 3 pași",
     "kindsTitle": "Răsfoiește după tipul de loc",
-    "kindsText": "Șapte tipuri de locuri, de la jocul de bază la ultima actualizare GTA Online. Deschide unul ca să vezi familiile lui, apoi fiecare loc cu id, stiluri și cod de copiat.",
-    "docsTitle": "Documentație",
-    "lead": "Toate interioarele și stările hărții din GTA V și GTA Online într-o singură resursă FiveM gratuită. Adaug-o și fiecare interior al lumii normale se încarcă cu un stil implicit curat. Un singur API de server schimbă stilul oricărui interior, iar toți jucătorii văd același lucru."
+    "kindsText": "Fiecare familie din meniul /ipl, în aceeași ordine. Deschide una ca să-i vezi locurile, apoi un loc ca să vezi tot ce poți schimba.",
+    "lead": "Toate interioarele și stările hărții din GTA V și GTA Online într-o singură resursă FiveM gratuită. Adaug-o și fiecare interior al lumii normale se încarcă cu un stil implicit curat. Un singur API de server schimbă stilul oricărui interior, iar toți jucătorii văd același lucru.",
+    "step1": "Copiază folderul `disdev-ipl` în folderul tău `resources`.",
+    "step2": "Elimină `ensure bob74_ipl` (sau orice alt încărcător de IPL) din `server.cfg`, apoi adaugă această linie:",
+    "step3": "Pornește serverul. Fiecare interior al lumii normale se încarcă cu un stil implicit curat.",
+    "searchTitle": "Găsește un loc",
+    "searchText": "Folosește caseta de căutare din partea de sus a paginii și scrie ce știi: un nume (club de noapte, rulota lui Trevor, buncăr), numele unei actualizări, un id precum `afterhours.nightclub.main` sau un nume din bob74_ipl.",
+    "moreTitle": "Mai departe",
+    "linksTitle": "Linkuri",
+    "linkGithub": "Descărcare și cod sursă",
+    "linkDiscord": "Ajutor și noutăți (deschide un tichet)",
+    "linkPatreon": "Susține resursele gratuite",
+    "linkDocs": "Mai multe date GTA V pentru dezvoltatori"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Cluburi, arenă și cazinou",
       "text": "Cluburi de noapte, arena din Arena War și Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Primii pași",
+    "places": "Locuri",
+    "more": "Mai departe"
+  },
+  "first": {
+    "lead": "Exemplu: schimbarea stilului clubului de noapte, în joc sau într-un fișier.",
+    "s1Title": "În joc",
+    "s1Text": "Scrie `/ipl` în joc, caută „Club de noapte” și alege un stil. Schimbarea se aplică imediat pentru toți jucătorii și rămâne după o repornire. Partea „Cod” îți dă linia alegerii tale.",
+    "s2Title": "În config.lua",
+    "s2Text": "Deschide `disdev-ipl/config.lua` și adaugă această linie:",
+    "s3Title": "Aplică",
+    "s3Text": "Repornește resursa cu `restart disdev-ipl` în consola serverului. O schimbare făcută din meniu sau cu o comandă rămâne mai puternică decât `config.lua` până apeși „Resetare”.",
+    "next": "Mai departe: pagina fiecărui loc listează tot ce poți schimba, cu o linie de copiat."
+  },
+  "pl": {
+    "sentence": "Face parte din „@@UPDATE@@” (@@FAMILY@@).",
+    "warn": "Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.",
+    "where": "Unde se află",
+    "coords": "Coordonate",
+    "name": "Nume",
+    "colDefault": "Încărcat implicit",
+    "sameChoices": "Toate locațiile de mai jos oferă aceleași alegeri.",
+    "useId": "În liniile din această pagină, înlocuiește ID-ul cu cel al locației tale (tabelul de mai sus).",
+    "nLocations": "@@N@@ locații",
+    "canChange": "Ce poți schimba",
+    "nothing": "Aici nu e nimic de reglat, în afară de pornire sau oprire.",
+    "always": "Acest loc face mereu parte din hartă: nu există un comutator pentru a-l opri.",
+    "onOff": "Pornește-l sau oprește-l",
+    "onOffText": "Încărcat implicit: @@STATE@@.",
+    "oneAtATime": "Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.",
+    "copyLine": "Linie de copiat",
+    "values": "Valori",
+    "none": "Niciuna",
+    "signText": "Textul afișat pe firma acestui loc (cel mult 32 de caractere).",
+    "example": "Exemplu complet",
+    "exCfg": "config.lua: alegerile tale, aplicate la fiecare pornire",
+    "exNone": "nu e nimic de ales aici, doar pornit sau oprit",
+    "details": "Detalii tehnice",
+    "nameEn": "Nume în engleză",
+    "smallTitle": "Locuri fără setări",
+    "smallIntro": "Aceste locuri au doar un comutator de pornire/oprire, sau niciunul. Fiecare are coordonatele și linia sa de copiat.",
+    "hubText": "Șapte feluri de locuri. Alege unul, apoi locul după nume."
   }
 }

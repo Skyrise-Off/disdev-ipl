@@ -19,7 +19,9 @@ const GTA_DOCS = 'https://skyrise-off.github.io/disdev-gta-docs';
 
 // ---------- catalogue ----------
 // index.json lists the files, previews.json holds the game picture names (client/pictures.lua): not catalogue files
-const files = fs.readdirSync(CATALOGUE_DIR).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== 'previews.json').sort();
+// Same order as the in-game menu: the files of index.json, then the entries of each file.
+const indexFiles = JSON.parse(fs.readFileSync(path.join(CATALOGUE_DIR, 'index.json'), 'utf8')).files;
+const files = indexFiles.filter(f => fs.existsSync(path.join(CATALOGUE_DIR, f)));
 const interiors = [];
 for (const f of files) {
   const list = JSON.parse(fs.readFileSync(path.join(CATALOGUE_DIR, f), 'utf8'));
@@ -33,7 +35,9 @@ const byId = Object.fromEntries(interiors.map(e => [e.id, e]));
 
 // ---------- packs and families ----------
 const PACKS = own('packs.json');
-const packIndex = Object.fromEntries(PACKS.packs.map((p, i) => [p.pack, i]));
+// Order of the updates: Catalogue.PACK_FILES of the resource, the list the menu sorts its families with.
+const packFiles = [...fs.readFileSync(path.join(REPO, 'disdev-ipl', 'shared', 'catalogue.lua'), 'utf8').match(/PACK_FILES = \{([^}]*)\}/)[1].matchAll(/'([\w-]+)'/g)].map(m => m[1]);
+const packIndex = Object.fromEntries(packFiles.map((p, i) => [p, i + 1]));
 const updateOf = pack => (PACKS.packs.find(p => p.pack === pack) || {}).update || pack;
 const BASE_FAMILIES = ['world', 'story', 'northyankton', 'gtao'];
 const familyIds = [...new Set(interiors.map(e => e.family))];
@@ -44,7 +48,7 @@ const familyRank = f => {
   return Math.max(...packs);
 };
 const FAMILIES = familyIds
-  .sort((a, b) => familyRank(a) - familyRank(b) || a.localeCompare(b))
+  .sort((a, b) => familyRank(a) - familyRank(b) || (a < b ? -1 : a > b ? 1 : 0))
   .map(id => {
     const list = interiors.filter(e => e.family === id);
     const packs = [...new Set(list.map(e => e.dlc))].sort((a, b) => (packIndex[a] ?? 999) - (packIndex[b] ?? 999));

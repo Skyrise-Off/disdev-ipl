@@ -1,0 +1,76 @@
+---
+title: "Cartel garage"
+parent: "The Chop Shop"
+grand_parent: "Luoghi"
+nav_exclude: true
+nav_url: "/it/interiors/chopshop.html"
+permalink: "/it/places/cartel-garage.html"
+lang: "it"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Cartel garage
+
+<div class="dd-place-head"><p class="dd-place-sentence">Parte di «The Chop Shop» (The Chop Shop).</p></div>
+
+<p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
+
+## Dove si trova {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordinate</dt><dd><span class="dd-code"><code>vector3(1220.133, -2277.844, -50.0)</code><button type="button" class="vcopy" data-copy="vector3(1220.133, -2277.844, -50.0)" data-done="Copiato" aria-label="Copia vector3(1220.133, -2277.844, -50.0)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punto di ingresso</dt><dd><span class="dd-code"><code>vector4(1222.7, -2268.11, -48.81, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(1222.7, -2268.11, -48.81, 0.0)" data-done="Copiato" aria-label="Copia vector4(1222.7, -2268.11, -48.81, 0.0)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punto candidato preso dai file del gioco, non ancora misurato in gioco</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>chopshop.garage.cartel</code><button type="button" class="vcopy" data-copy="chopshop.garage.cartel" data-done="Copiato" aria-label="Copia chopshop.garage.cartel" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Cosa puoi cambiare {#change}
+
+### Accenderlo o spegnerlo
+
+Caricato per impostazione predefinita: Sì.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" data-done="Copiato" aria-label="Copia exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Ogni riga qui sotto è una scelta. Mettila tra le graffe di `Config.Interiors['id'] = { }` in `config.lua`; l'esempio completo le riunisce.
+
+### Opzioni
+
+| Opzione | Caricato di default | Riga da copiare |
+|---|---|---|
+| Contents | Sì | <span class="dd-code"><code>options = { contents = false }</code><button type="button" class="vcopy" data-copy="options = { contents = false }" data-done="Copiato" aria-label="Copia options = { contents = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Esempio completo {#example}
+
+```lua
+-- config.lua: le tue scelte, applicate a ogni avvio
+Config.Interiors['chopshop.garage.cartel'] = {
+    options = {
+        contents = true, -- Contents
+    },
+}
+
+-- server: stesse scelte per tutti i giocatori, mantenute dopo un riavvio
+exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)
+
+-- client: posiziona i tuoi oggetti quando l'interno è pronto
+exports['disdev-ipl']:OnReady('chopshop.garage.cartel', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Dettagli tecnici</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Gruppo</dt><dd><code>online</code></dd></div><div><dt>Pacchetto DLC</dt><dd><code>mp2023_02</code> <span class="muted">The Chop Shop</span></dd></div><div><dt>Build minima</dt><dd><code>3095</code></dd></div><div><dt>Caricato di default</dt><dd>Sì</dd></div><div><dt>Disattivabile</dt><dd>Sì</dd></div><div><dt>Archetipo</dt><dd><code>m23_2_int_warehouse</code></dd></div><div><dt>Raggio</dt><dd><code>80</code></dd></div><div><dt>Verificato in gioco</dt><dd><span class="muted">Non ancora testato in gioco</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetChopShopCartelGarageObject</code></dd></div></dl>
+
+**IPL**
+
+- Stanza caricata dal gioco (rimossa quando si disattiva): <code>m23_2_int_placement_m23_2_interior_3_int_warehouse_milo_</code>
+
+**Opzioni**
+
+| Opzione | Caricato di default | Entity set |
+|---|---|---|
+| <code>contents</code> | Sì | <code>mp2023_02_dlc_int_6_cb</code> |
+
+- Fonti: <code>S2</code> <code>S6:bob74_ipl/dlc_chopshop/cartel_garage</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Cartel%20garage" target="_blank" rel="noopener">Immagini sul GTA Wiki</a>
+
+</details>

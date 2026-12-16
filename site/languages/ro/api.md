@@ -1,7 +1,7 @@
 ---
 title: "API pentru dezvoltatori"
 icon: "code"
-nav_order: 6
+nav_order: 8
 permalink: "/ro/api.html"
 lang: "ro"
 generated: true

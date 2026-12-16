@@ -21,20 +21,11 @@
     "command": "Konsolkommando",
     "api": "API för utvecklare",
     "debug": "Felsökningsverktyg",
-    "catalogue": "Interiörer",
     "migrate": "Byt från bob74_ipl",
     "faq": "Vanliga frågor",
-    "menu": "Meny i spelet"
-  },
-  "cards": {
-    "install": "Två minuter: en mapp, en rad i server.cfg.",
-    "catalogue": "Varje interiör med id, koordinater, stilar och entity sets.",
-    "api": "Server- och klientexports, med ett Lua-exempel för varje.",
-    "migrate": "Vilket disdev-ipl-id som ersätter varje bob74_ipl-objekt.",
-    "menu": "Menyn /ipl: ändra vilken plats som helst i spelet, med bilder.",
-    "debug": "Kontrollera platser i spelet: dump, ingångspunkt, teleport.",
-    "config": "Valfritt: grupper av platser, stilar och platser som lämnas ifred.",
-    "command": "Ändra vilken plats som helst från serverkonsolen."
+    "menu": "Meny i spelet",
+    "first": "Din första ändring",
+    "places": "Platser"
   },
   "words": {
     "copy": "Kopiera",
@@ -52,9 +43,6 @@
     "menuCaption": "Menyn i en testrendering i webbläsaren: spelets bilder finns bara i spelet, här är de platshållare."
   },
   "cat": {
-    "intro": "@@COUNT@@ interiörer i @@FAMILIES@@ familjer, lästa från resursens katalog (<code>disdev-ipl/data/*.json</code>). Namnen förblir spelets engelska namn. Välj en familj:",
-    "familyIntro": "DLC-paket: @@PACKS@@. Lägsta spelbuild: @@BUILD@@.",
-    "notTested": "Menyn och platser från flera familjer har kontrollerats i spelet, inte alla @@COUNT@@. Entity sets kommer från bob74_ipl och spelets script.",
     "switchOff": "Kan stängas av",
     "alwaysOnMap": "alltid en del av kartan",
     "partOfPlace": "hör till {ID}",
@@ -105,8 +93,7 @@
     "objects": "Objekt",
     "onlyStyles": "bara i",
     "yacht": "Yachtens position",
-    "pictureCredit": "Bild: GTA Wiki, artikeln @@PAGE@@ (CC BY-SA 3.0)",
-    "allFamilies": "Alla familjer"
+    "pictureCredit": "Bild: GTA Wiki, artikeln @@PAGE@@ (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "Ta bort `ensure bob74_ipl` i `server.cfg` och lägg till `ensure disdev-ipl`: varje plats i den vanliga världen laddas med sin standardstil, inget annat behövs. Objekten i bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) har ingen kopia med samma namn: vart och ett motsvarar ett katalog-id, och `SetStyle(id, choices)` ersätter dess stilanrop. [Bytessidan](migrate-from-bob74.md) anger id för varje objekt."
   },
   "home": {
-    "installTitle": "Installera på 2 minuter",
+    "installTitle": "Installera i 3 steg",
     "kindsTitle": "Bläddra efter typ av plats",
-    "kindsText": "Sju typer av platser, från grundspelet till den senaste uppdateringen av GTA Online. Öppna en för att se dess familjer, sedan varje plats med id, stilar och kod att kopiera.",
-    "docsTitle": "Dokumentation",
-    "lead": "Alla interiörer och kartlägen i GTA V och GTA Online i en gratis FiveM-resurs. Lägg till den så laddas varje interiör i den vanliga världen med en ren standardstil. Ett server-API ändrar stilen på vilken interiör som helst, och alla spelare ser samma sak."
+    "kindsText": "Varje familj i menyn /ipl, i samma ordning. Öppna en för att se dess platser och sedan en plats för att se allt du kan ändra.",
+    "lead": "Alla interiörer och kartlägen i GTA V och GTA Online i en gratis FiveM-resurs. Lägg till den så laddas varje interiör i den vanliga världen med en ren standardstil. Ett server-API ändrar stilen på vilken interiör som helst, och alla spelare ser samma sak.",
+    "step1": "Kopiera mappen `disdev-ipl` till din mapp `resources`.",
+    "step2": "Ta bort `ensure bob74_ipl` (eller någon annan IPL-laddare) från `server.cfg` och lägg till den här raden:",
+    "step3": "Starta servern. Varje interiör i den vanliga världen laddas med en ren standardstil.",
+    "searchTitle": "Hitta en plats",
+    "searchText": "Använd sökrutan högst upp på sidan och skriv det du vet: ett namn (nattklubb, Trevors husvagn, bunker), namnet på en uppdatering, ett id som `afterhours.nightclub.main` eller ett bob74_ipl-namn.",
+    "moreTitle": "Gå vidare",
+    "linksTitle": "Länkar",
+    "linkGithub": "Nedladdning och källkod",
+    "linkDiscord": "Hjälp och nyheter (öppna ett ärende)",
+    "linkPatreon": "Stöd de gratis resurserna",
+    "linkDocs": "Mer GTA V-data för utvecklare"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Klubbar, arena och kasino",
       "text": "Nattklubbar, arenan i Arena War och Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Komma igång",
+    "places": "Platser",
+    "more": "Gå vidare"
+  },
+  "first": {
+    "lead": "Exempel: ändra nattklubbens stil, i spelet eller i en fil.",
+    "s1Title": "I spelet",
+    "s1Text": "Skriv `/ipl` i spelet, sök efter ”Nattklubb” och välj en stil. Ändringen gäller direkt för alla spelare och finns kvar efter en omstart. Delen ”Kod” ger dig raden för ditt val.",
+    "s2Title": "I config.lua",
+    "s2Text": "Öppna `disdev-ipl/config.lua` och lägg till den här raden:",
+    "s3Title": "Tillämpa",
+    "s3Text": "Starta om resursen med `restart disdev-ipl` i serverkonsolen. En ändring som görs i menyn eller med ett kommando väger tyngre än `config.lua` tills du trycker på ”Återställ”.",
+    "next": "Nästa steg: sidan för varje plats listar allt du kan ändra, med en rad att kopiera."
+  },
+  "pl": {
+    "sentence": "Del av ”@@UPDATE@@” (@@FAMILY@@).",
+    "warn": "Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.",
+    "where": "Var den finns",
+    "coords": "Koordinater",
+    "name": "Namn",
+    "colDefault": "Laddas som standard",
+    "sameChoices": "Alla platser nedan erbjuder samma val.",
+    "useId": "I raderna på den här sidan ersätter du ID:t med ID:t för din plats (tabellen ovan).",
+    "nLocations": "@@N@@ platser",
+    "canChange": "Vad du kan ändra",
+    "nothing": "Här finns inget att ställa in, förutom att slå på eller av.",
+    "always": "Den här platsen är alltid en del av kartan: det finns ingen strömbrytare för att stänga av den.",
+    "onOff": "Slå på eller av",
+    "onOffText": "Laddas som standard: @@STATE@@.",
+    "oneAtATime": "Varje rad nedan är ett val. Lägg den mellan klammerparenteserna i `Config.Interiors['id'] = { }` i `config.lua`; det fullständiga exemplet samlar dem.",
+    "copyLine": "Rad att kopiera",
+    "values": "Värden",
+    "none": "Ingen",
+    "signText": "Texten som visas på skylten för den här platsen (högst 32 tecken).",
+    "example": "Fullständigt exempel",
+    "exCfg": "config.lua: dina val, tillämpade vid varje start",
+    "exNone": "inget att välja här, bara på eller av",
+    "details": "Tekniska detaljer",
+    "nameEn": "Namn på engelska",
+    "smallTitle": "Platser utan inställningar",
+    "smallIntro": "De här platserna har bara en på/av-knapp, eller ingen alls. Varje plats har sina koordinater och sin rad att kopiera.",
+    "hubText": "Sju sorters platser. Välj en och sedan platsen med sitt namn."
   }
 }

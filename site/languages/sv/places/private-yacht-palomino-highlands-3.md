@@ -1,0 +1,59 @@
+---
+title: "Private yacht (Palomino Highlands 3)"
+parent: "Yachts"
+grand_parent: "Platser"
+nav_exclude: true
+nav_url: "/sv/interiors/yacht.html"
+permalink: "/sv/places/private-yacht-palomino-highlands-3.html"
+lang: "sv"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Private yacht (Palomino Highlands 3)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Del av ”Executives and Other Criminals” (Yachts).</p></div>
+
+<p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
+
+## Var den finns {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordinater</dt><dd><span class="dd-code"><code>vector3(2970.414, -1998.464, 9.708)</code><button type="button" class="vcopy" data-copy="vector3(2970.414, -1998.464, 9.708)" data-done="Kopierat" aria-label="Kopiera vector3(2970.414, -1998.464, 9.708)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Ingångspunkt</dt><dd><span class="dd-code"><code>vector4(2970.414, -1998.464, 9.708, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(2970.414, -1998.464, 9.708, 0.0)" data-done="Kopierat" aria-label="Kopiera vector4(2970.414, -1998.464, 9.708, 0.0)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">inte registrerad ännu: denna vector4 använder heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>yacht.private.21</code><button type="button" class="vcopy" data-copy="yacht.private.21" data-done="Kopierat" aria-label="Kopiera yacht.private.21" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Yachtens position</dt><dd><span class="dd-code"><code>vector4(2976.62, -1994.76, 5.43, -133.045)</code><button type="button" class="vcopy" data-copy="vector4(2976.62, -1994.76, 5.43, -133.045)" data-done="Kopierat" aria-label="Kopiera vector4(2976.62, -1994.76, 5.43, -133.045)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Vad du kan ändra {#change}
+
+Här finns inget att ställa in, förutom att slå på eller av.
+
+### Slå på eller av
+
+Laddas som standard: Nej.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('yacht.private.21', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('yacht.private.21', true)" data-done="Kopierat" aria-label="Kopiera exports['disdev-ipl']:SetEnabled('yacht.private.21', true)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Fullständigt exempel {#example}
+
+```lua
+-- config.lua: dina val, tillämpade vid varje start
+Config.Interiors['yacht.private.21'] = {
+    -- inget att välja här, bara på eller av
+}
+
+-- server: samma val för alla spelare, behålls efter en omstart
+exports['disdev-ipl']:SetEnabled('yacht.private.21', true)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Tekniska detaljer</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupp</dt><dd><code>online</code></dd></div><div><dt>DLC-paket</dt><dd><code>mpapartment</code> <span class="muted">Executives and Other Criminals</span></dd></div><div><dt>Lägsta build</dt><dd><code>1604</code></dd></div><div><dt>Laddas som standard</dt><dd>Nej</dd></div><div><dt>Kan stängas av</dt><dd>Ja</dd></div><div><dt>Archetype</dt><dd><code>apa_mpapa_yacht</code></dd></div><div><dt>Radie</dt><dd><code>200</code></dd></div><div><dt>Kontrollerad i spelet</dt><dd><span class="muted">Inte testad i spelet ännu</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">finns inte i bob74_ipl</span></dd></div></dl>
+
+**IPL:er**
+
+- Alltid laddade: <code>apa_yacht_grp07_3</code> <code>apa_yacht_grp07_3_int</code>
+
+- Anteckningar: Not in bob74. Yacht 20 of the game table (S5 mp_prop_special_global_block: position 2976.62, -1994.76, 5.43, heading -133.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from &quot;yacht&quot;, see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought.
+- Källor: <code>S1</code> <code>S2</code> <code>S5:freemode</code> <code>S5:mp_prop_special_global_block</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Private%20yacht" target="_blank" rel="noopener">Bilder på GTA Wiki</a>
+
+</details>

@@ -1,0 +1,113 @@
+---
+title: "Tongva Estate basement"
+parent: "A Safehouse in the Hills"
+grand_parent: "Plekken"
+nav_exclude: true
+nav_url: "/nl/interiors/mansions.html"
+permalink: "/nl/places/tongva-estate-basement.html"
+lang: "nl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Tongva Estate basement
+
+<div class="dd-place-head"><p class="dd-place-sentence">Onderdeel van &quot;A Safehouse in the Hills&quot; (A Safehouse in the Hills).</p></div>
+
+<p class="dd-warn-small">Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.</p>
+
+## Waar het is {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coördinaten</dt><dd><span class="dd-code"><code>vector3(-2587.496, 1893.193, 155.5183)</code><button type="button" class="vcopy" data-copy="vector3(-2587.496, 1893.193, 155.5183)" data-done="Gekopieerd" aria-label="Kopiëren vector3(-2587.496, 1893.193, 155.5183)" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Ingangspunt</dt><dd><span class="dd-code"><code>vector4(-2587.496, 1893.193, 155.5183, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-2587.496, 1893.193, 155.5183, 0.0)" data-done="Gekopieerd" aria-label="Kopiëren vector4(-2587.496, 1893.193, 155.5183, 0.0)" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">nog niet vastgelegd: deze vector4 gebruikt heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>mansions.basement.tongva</code><button type="button" class="vcopy" data-copy="mansions.basement.tongva" data-done="Gekopieerd" aria-label="Kopiëren mansions.basement.tongva" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Wat je kunt wijzigen {#change}
+
+### Aan of uit zetten
+
+Standaard geladen: Ja.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)" data-done="Gekopieerd" aria-label="Kopiëren exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Elke regel hieronder is één keuze. Zet hem tussen de accolades van `Config.Interiors['id'] = { }` in `config.lua`; het volledige voorbeeld voegt ze samen.
+
+### Varianten
+
+**Vault**
+
+<div class="dd-values"><span class="dd-value is-default">Open <span class="dd-tag">standaard</span><button type="button" class="vcopy" data-copy="variants = { vault = 'open' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { vault = 'open' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Closed<button type="button" class="vcopy" data-copy="variants = { vault = 'closed' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { vault = 'closed' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**AI assistant**
+
+<div class="dd-values"><span class="dd-value">OG<button type="button" class="vcopy" data-copy="variants = { assistant = 'og' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { assistant = 'og' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Haviland<button type="button" class="vcopy" data-copy="variants = { assistant = 'haviland' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { assistant = 'haviland' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Angel <span class="dd-tag">standaard</span><button type="button" class="vcopy" data-copy="variants = { assistant = 'angel' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { assistant = 'angel' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Decorations**
+
+<div class="dd-values"><span class="dd-value">Christmas<button type="button" class="vcopy" data-copy="variants = { decoration = 'xmas' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { decoration = 'xmas' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Halloween<button type="button" class="vcopy" data-copy="variants = { decoration = 'halloween' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { decoration = 'halloween' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Lunar New Year<button type="button" class="vcopy" data-copy="variants = { decoration = 'lunar' }" data-done="Gekopieerd" aria-label="Kopiëren variants = { decoration = 'lunar' }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Geen <span class="dd-tag">standaard</span><button type="button" class="vcopy" data-copy="variants = { decoration = false }" data-done="Gekopieerd" aria-label="Kopiëren variants = { decoration = false }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opties
+
+| Optie | Standaard geladen | Regel om te kopiëren |
+|---|---|---|
+| Elevator | Ja | <span class="dd-code"><code>options = { elevator = false }</code><button type="button" class="vcopy" data-copy="options = { elevator = false }" data-done="Gekopieerd" aria-label="Kopiëren options = { elevator = false }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Money in the vault | Ja | <span class="dd-code"><code>options = { money = false }</code><button type="button" class="vcopy" data-copy="options = { money = false }" data-done="Gekopieerd" aria-label="Kopiëren options = { money = false }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Volledig voorbeeld {#example}
+
+```lua
+-- config.lua: jouw keuzes, bij elke start toegepast
+Config.Interiors['mansions.basement.tongva'] = {
+    variants = {
+        vault = 'open', -- Vault: Open / Closed
+        assistant = 'angel', -- AI assistant: OG / Haviland / Angel
+        decoration = false, -- Decorations: Christmas / Halloween / Lunar New Year
+    },
+    options = {
+        elevator = true, -- Elevator
+        money = true, -- Money in the vault
+    },
+}
+
+-- server: dezelfde keuzes voor elke speler, bewaard na een herstart
+exports['disdev-ipl']:SetEnabled('mansions.basement.tongva', false)
+
+-- client: plaats je eigen objecten zodra de interior gereed is
+exports['disdev-ipl']:OnReady('mansions.basement.tongva', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Technische details</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Groep</dt><dd><code>online</code></dd></div><div><dt>DLC-pakket</dt><dd><code>mp2025_02</code> <span class="muted">A Safehouse in the Hills</span></dd></div><div><dt>Minimale build</dt><dd><code>3751</code></dd></div><div><dt>Standaard geladen</dt><dd>Ja</dd></div><div><dt>Kan worden uitgezet</dt><dd>Ja</dd></div><div><dt>Archetype</dt><dd><code>m25_2_int_mansion_2</code></dd></div><div><dt>Straal</dt><dd><code>60</code></dd></div><div><dt>In de game gecontroleerd</dt><dd><span class="muted">Nog niet getest in de game</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMansionBasement3</code></dd></div></dl>
+
+**IPLs**
+
+- Altijd geladen: <code>m25_2_ch1_09_mansion_interior_b</code>
+- Ruimte geladen door het spel (verwijderd bij uitschakelen): <code>m25_2_ch1_09_mansion_interior_b</code>
+
+**Varianten**
+
+| Groep | Waarden | Entity sets |
+|---|---|---|
+| <code>vault</code> | <code>open</code> <span class="dd-tag">standaard</span> | <code>set_vault_door_open</code> |
+|  | <code>closed</code> | <code>set_vault_door_closed</code> |
+| <code>assistant</code> | <code>og</code> | <code>set_base_ai_tablets_01</code> |
+|  | <code>haviland</code> | <code>set_base_ai_tablets_02</code> |
+|  | <code>angel</code> <span class="dd-tag">standaard</span> | <code>set_base_ai_tablets_03</code> |
+| <code>decoration</code><br><span class="muted">Standaard: geen</span> | <code>xmas</code> | <code>set_base_xmas</code> |
+|  | <code>halloween</code> | <code>set_base_halloween</code> |
+|  | <code>lunar</code> | <code>set_base_new_year</code> |
+
+**Opties**
+
+| Optie | Standaard geladen | Entity sets |
+|---|---|---|
+| <code>elevator</code> | Ja | <code>set_elev_std</code> |
+| <code>money</code> | Ja | <code>set_base_vault_00</code> <code>set_base_vault_01</code> <code>set_base_vault_02</code> <code>set_base_vault_03</code> <code>set_base_vault_04</code> <code>set_base_vault_05</code> <code>set_base_vault_06</code> <code>set_base_vault_07</code> <code>set_base_vault_08</code> <code>set_base_vault_09</code> |
+
+- Opmerkingen: IPL m25_2_ch1_09_mansion_interior_b (loaded by mansions.villa.tongva); coords and archetype as freemode resolves the villa interiors (S5: GET_INTERIOR_AT_COORDS_WITH_TYPE at the MLO origin).
+- Bronnen: <code>S1</code> <code>S5:freemode</code> <code>S5:am_mp_mansion</code> <code>S6:bob74_ipl/dlc_mansions/mansion_basement3</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Tongva%20Estate%20basement" target="_blank" rel="noopener">Afbeeldingen op de GTA Wiki</a>
+
+</details>

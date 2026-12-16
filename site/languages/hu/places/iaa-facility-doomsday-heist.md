@@ -1,0 +1,83 @@
+---
+title: "IAA facility (Doomsday Heist)"
+parent: "Facilities"
+grand_parent: "Helyek"
+nav_exclude: true
+nav_url: "/hu/interiors/doomsday.html"
+permalink: "/hu/places/iaa-facility-doomsday-heist.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# IAA facility (Doomsday Heist)
+
+<div class="dd-place-head"><p class="dd-place-sentence">A(z) „The Doomsday Heist” része (Facilities).</p></div>
+
+<p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
+
+## Hol van {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordináták</dt><dd><span class="dd-code"><code>vector3(2047.0, 2942.0, -62.9)</code><button type="button" class="vcopy" data-copy="vector3(2047.0, 2942.0, -62.9)" data-done="Másolva" aria-label="Másolás vector3(2047.0, 2942.0, -62.9)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Belépési pont</dt><dd><span class="dd-code"><code>vector4(2047.0, 2942.0, -62.9, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(2047.0, 2942.0, -62.9, 0.0)" data-done="Másolva" aria-label="Másolás vector4(2047.0, 2942.0, -62.9, 0.0)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">még nincs rögzítve: ez a vector4 0.0 heading értéket használ</span></dd></div><div><dt>Azonosító</dt><dd><span class="dd-code"><code>doomsday.iaa.main</code><button type="button" class="vcopy" data-copy="doomsday.iaa.main" data-done="Másolva" aria-label="Másolás doomsday.iaa.main" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Mit módosíthatsz {#change}
+
+### Be- vagy kikapcsolás
+
+Alapból betöltve: Igen.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Az alábbi sorok mindegyike egy választás. Tedd a `config.lua` fájlban a `Config.Interiors['id'] = { }` kapcsos zárójelei közé; a teljes példa összefogja őket.
+
+### Opciók
+
+| Opció | Alapból betöltve | Másolható sor |
+|---|---|---|
+| Benches | Igen | <span class="dd-code"><code>options = { benches = false }</code><button type="button" class="vcopy" data-copy="options = { benches = false }" data-done="Másolva" aria-label="Másolás options = { benches = false }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Conference room chairs | Igen | <span class="dd-code"><code>options = { conferencechairs = false }</code><button type="button" class="vcopy" data-copy="options = { conferencechairs = false }" data-done="Másolva" aria-label="Másolás options = { conferencechairs = false }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cover points | Igen | <span class="dd-code"><code>options = { cover = false }</code><button type="button" class="vcopy" data-copy="options = { cover = false }" data-done="Másolva" aria-label="Másolás options = { cover = false }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Teljes példa {#example}
+
+```lua
+-- config.lua: a választásaid, minden indításkor alkalmazva
+Config.Interiors['doomsday.iaa.main'] = {
+    options = {
+        benches = true, -- Benches
+        conferencechairs = true, -- Conference room chairs
+        cover = true, -- Cover points
+    },
+}
+
+-- szerver: ugyanaz a választás minden játékosnak, újraindítás után is megmarad
+exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)
+
+-- kliens: helyezd el a saját objektumaidat, amint a belső tér kész
+exports['disdev-ipl']:OnReady('doomsday.iaa.main', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Technikai részletek</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Csoport</dt><dd><code>online</code></dd></div><div><dt>DLC-csomag</dt><dd><code>mpchristmas2017</code> <span class="muted">The Doomsday Heist</span></dd></div><div><dt>Minimális build</dt><dd><code>1604</code></dd></div><div><dt>Alapból betöltve</dt><dd>Igen</dd></div><div><dt>Kikapcsolható</dt><dd>Igen</dd></div><div><dt>Archetype</dt><dd><code>xm_x17dlc_int_facility</code></dd></div><div><dt>Sugár</dt><dd><code>120</code></dd></div><div><dt>Játékban ellenőrizve</dt><dd><span class="muted">Játékban még nem tesztelve</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">nincs a bob74_ipl-ben</span></dd></div></dl>
+
+**IPL-ek**
+
+- Mindig betöltve: <code>xm_x17dlc_int_placement_interior_4_x17dlc_int_facility_milo_</code>
+
+**Opciók**
+
+| Opció | Alapból betöltve | Entity setek |
+|---|---|---|
+| <code>benches</code> | Igen | <code>iaa_benches</code> |
+| <code>conferencechairs</code> | Igen | <code>iaa_conf2_chairs</code> |
+| <code>cover</code> | Igen | <code>iaa_coverpoints_01</code> |
+
+- Megjegyzések: Not in bob74. Mission interior of the Doomsday Heist. Furniture sets turned on together by the mission content scripts (shared table, interior 57).
+- Források: <code>S2</code> <code>S9</code> <code>S5:fm_content_cargo</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=IAA%20facility" target="_blank" rel="noopener">Képek a GTA Wikin</a>
+
+</details>

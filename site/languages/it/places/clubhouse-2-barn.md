@@ -1,0 +1,226 @@
+---
+title: "Clubhouse 2 (barn)"
+parent: "Bikers"
+grand_parent: "Luoghi"
+nav_exclude: true
+nav_url: "/it/interiors/biker.html"
+permalink: "/it/places/clubhouse-2-barn.html"
+lang: "it"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Clubhouse 2 (barn)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Parte di «Bikers» (Bikers).</p></div>
+
+<p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
+
+## Dove si trova {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordinate</dt><dd><span class="dd-code"><code>vector3(998.4809, -3164.711, -38.9073)</code><button type="button" class="vcopy" data-copy="vector3(998.4809, -3164.711, -38.9073)" data-done="Copiato" aria-label="Copia vector3(998.4809, -3164.711, -38.9073)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punto di ingresso</dt><dd><span class="dd-code"><code>vector4(998.82, -3164.34, -38.91, 266.9)</code><button type="button" class="vcopy" data-copy="vector4(998.82, -3164.34, -38.91, 266.9)" data-done="Copiato" aria-label="Copia vector4(998.82, -3164.34, -38.91, 266.9)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punto candidato preso dai file del gioco, non ancora misurato in gioco</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>biker.clubhouse.2</code><button type="button" class="vcopy" data-copy="biker.clubhouse.2" data-done="Copiato" aria-label="Copia biker.clubhouse.2" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Cosa puoi cambiare {#change}
+
+### Accenderlo o spegnerlo
+
+Caricato per impostazione predefinita: Sì.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('biker.clubhouse.2', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('biker.clubhouse.2', false)" data-done="Copiato" aria-label="Copia exports['disdev-ipl']:SetEnabled('biker.clubhouse.2', false)" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Ogni riga qui sotto è una scelta. Mettila tra le graffe di `Config.Interiors['id'] = { }` in `config.lua`; l'esempio completo le riunisce.
+
+### Stile
+
+<div class="dd-values"><span class="dd-value is-default">Brick <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="style = 'brick'" data-done="Copiato" aria-label="Copia style = 'brick'" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Plain<button type="button" class="vcopy" data-copy="style = 'plain'" data-done="Copiato" aria-label="Copia style = 'plain'" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Tinta
+
+valore da 0 a 9, predefinito 8
+
+<span class="dd-code"><code>tint = 8</code><button type="button" class="vcopy" data-copy="tint = 8" data-done="Copiato" aria-label="Copia tint = 8" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+### Gruppi di tinte
+
+| Gruppo | Valori | Riga da copiare |
+|---|---|---|
+| Lower walls | valore da 0 a 9, predefinito 8 | <span class="dd-code"><code>tints = { lowerwalls = 8 }</code><button type="button" class="vcopy" data-copy="tints = { lowerwalls = 8 }" data-done="Copiato" aria-label="Copia tints = { lowerwalls = 8 }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Furniture | valore da 0 a 9, predefinito 8 | <span class="dd-code"><code>tints = { furnishings = 8 }</code><button type="button" class="vcopy" data-copy="tints = { furnishings = 8 }" data-done="Copiato" aria-label="Copia tints = { furnishings = 8 }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+### Varianti
+
+**Furniture**
+
+<div class="dd-values"><span class="dd-value">Set 1<button type="button" class="vcopy" data-copy="variants = { furnishings = 'set1' }" data-done="Copiato" aria-label="Copia variants = { furnishings = 'set1' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Set 2 <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { furnishings = 'set2' }" data-done="Copiato" aria-label="Copia variants = { furnishings = 'set2' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Decorations**
+
+<div class="dd-values"><span class="dd-value">Set 1<button type="button" class="vcopy" data-copy="variants = { decoration = 'set1' }" data-done="Copiato" aria-label="Copia variants = { decoration = 'set1' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Set 2 <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { decoration = 'set2' }" data-done="Copiato" aria-label="Copia variants = { decoration = 'set2' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Mural**
+
+<div class="dd-values"><span class="dd-value">Mural 1<button type="button" class="vcopy" data-copy="variants = { mural = 'mural01' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural01' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Mural 2<button type="button" class="vcopy" data-copy="variants = { mural = 'mural02' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural02' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Mural 3<button type="button" class="vcopy" data-copy="variants = { mural = 'mural03' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural03' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Mural 4<button type="button" class="vcopy" data-copy="variants = { mural = 'mural04' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural04' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Mural 5<button type="button" class="vcopy" data-copy="variants = { mural = 'mural05' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural05' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Mural 6<button type="button" class="vcopy" data-copy="variants = { mural = 'mural06' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural06' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Mural 7<button type="button" class="vcopy" data-copy="variants = { mural = 'mural07' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural07' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Mural 8<button type="button" class="vcopy" data-copy="variants = { mural = 'mural08' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural08' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Mural 9 <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { mural = 'mural09' }" data-done="Copiato" aria-label="Copia variants = { mural = 'mural09' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Gun locker**
+
+<div class="dd-values"><span class="dd-value">Yes<button type="button" class="vcopy" data-copy="variants = { gunlocker = 'on' }" data-done="Copiato" aria-label="Copia variants = { gunlocker = 'on' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">No <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { gunlocker = 'off' }" data-done="Copiato" aria-label="Copia variants = { gunlocker = 'off' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Mod booth**
+
+<div class="dd-values"><span class="dd-value">Yes<button type="button" class="vcopy" data-copy="variants = { modbooth = 'on' }" data-done="Copiato" aria-label="Copia variants = { modbooth = 'on' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">No <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { modbooth = 'off' }" data-done="Copiato" aria-label="Copia variants = { modbooth = 'off' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Meth stash**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { stash_meth = 'small' }" data-done="Copiato" aria-label="Copia variants = { stash_meth = 'small' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { stash_meth = 'medium' }" data-done="Copiato" aria-label="Copia variants = { stash_meth = 'medium' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Large<button type="button" class="vcopy" data-copy="variants = { stash_meth = 'large' }" data-done="Copiato" aria-label="Copia variants = { stash_meth = 'large' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Nessuno <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { stash_meth = false }" data-done="Copiato" aria-label="Copia variants = { stash_meth = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Cash stash**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { stash_cash = 'small' }" data-done="Copiato" aria-label="Copia variants = { stash_cash = 'small' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { stash_cash = 'medium' }" data-done="Copiato" aria-label="Copia variants = { stash_cash = 'medium' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Large<button type="button" class="vcopy" data-copy="variants = { stash_cash = 'large' }" data-done="Copiato" aria-label="Copia variants = { stash_cash = 'large' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Nessuno <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { stash_cash = false }" data-done="Copiato" aria-label="Copia variants = { stash_cash = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Weed stash**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { stash_weed = 'small' }" data-done="Copiato" aria-label="Copia variants = { stash_weed = 'small' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { stash_weed = 'medium' }" data-done="Copiato" aria-label="Copia variants = { stash_weed = 'medium' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Large<button type="button" class="vcopy" data-copy="variants = { stash_weed = 'large' }" data-done="Copiato" aria-label="Copia variants = { stash_weed = 'large' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Nessuno <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { stash_weed = false }" data-done="Copiato" aria-label="Copia variants = { stash_weed = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Cocaine stash**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { stash_coke = 'small' }" data-done="Copiato" aria-label="Copia variants = { stash_coke = 'small' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { stash_coke = 'medium' }" data-done="Copiato" aria-label="Copia variants = { stash_coke = 'medium' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Large<button type="button" class="vcopy" data-copy="variants = { stash_coke = 'large' }" data-done="Copiato" aria-label="Copia variants = { stash_coke = 'large' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Nessuno <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { stash_coke = false }" data-done="Copiato" aria-label="Copia variants = { stash_coke = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Counterfeit cash stash**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { stash_counterfeit = 'small' }" data-done="Copiato" aria-label="Copia variants = { stash_counterfeit = 'small' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { stash_counterfeit = 'medium' }" data-done="Copiato" aria-label="Copia variants = { stash_counterfeit = 'medium' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Large<button type="button" class="vcopy" data-copy="variants = { stash_counterfeit = 'large' }" data-done="Copiato" aria-label="Copia variants = { stash_counterfeit = 'large' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Nessuno <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { stash_counterfeit = false }" data-done="Copiato" aria-label="Copia variants = { stash_counterfeit = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Forged documents stash**
+
+<div class="dd-values"><span class="dd-value">Small<button type="button" class="vcopy" data-copy="variants = { stash_documents = 'small' }" data-done="Copiato" aria-label="Copia variants = { stash_documents = 'small' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Medium<button type="button" class="vcopy" data-copy="variants = { stash_documents = 'medium' }" data-done="Copiato" aria-label="Copia variants = { stash_documents = 'medium' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Large<button type="button" class="vcopy" data-copy="variants = { stash_documents = 'large' }" data-done="Copiato" aria-label="Copia variants = { stash_documents = 'large' }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Nessuno <span class="dd-tag">predefinito</span><button type="button" class="vcopy" data-copy="variants = { stash_documents = false }" data-done="Copiato" aria-label="Copia variants = { stash_documents = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opzioni
+
+| Opzione | Caricato di default | Riga da copiare |
+|---|---|---|
+| Lower walls | Sì | <span class="dd-code"><code>options = { lowerwalls = false }</code><button type="button" class="vcopy" data-copy="options = { lowerwalls = false }" data-done="Copiato" aria-label="Copia options = { lowerwalls = false }" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+### Insegna
+
+Il testo mostrato sull'insegna di questo luogo (al massimo 32 caratteri).
+
+<span class="dd-code"><code>sign = 'My Company'</code><button type="button" class="vcopy" data-copy="sign = 'My Company'" data-done="Copiato" aria-label="Copia sign = 'My Company'" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Esempio completo {#example}
+
+```lua
+-- config.lua: le tue scelte, applicate a ogni avvio
+Config.Interiors['biker.clubhouse.2'] = {
+    style = 'brick', -- Stile: Brick / Plain
+    tint = 8, -- Tinta: 0-9
+    tints = {
+        lowerwalls = 8, -- Lower walls: 0-9
+        furnishings = 8, -- Furniture: 0-9
+    },
+    variants = {
+        furnishings = 'set2', -- Furniture: Set 1 / Set 2
+        decoration = 'set2', -- Decorations: Set 1 / Set 2
+        mural = 'mural09', -- Mural: 9 valori
+        gunlocker = 'off', -- Gun locker: Yes / No
+        modbooth = 'off', -- Mod booth: Yes / No
+        stash_meth = false, -- Meth stash: Small / Medium / Large
+        stash_cash = false, -- Cash stash: Small / Medium / Large
+        stash_weed = false, -- Weed stash: Small / Medium / Large
+        stash_coke = false, -- Cocaine stash: Small / Medium / Large
+        stash_counterfeit = false, -- Counterfeit cash stash: Small / Medium / Large
+        stash_documents = false, -- Forged documents stash: Small / Medium / Large
+    },
+    options = {
+        lowerwalls = true, -- Lower walls
+    },
+    sign = 'My Company', -- Insegna
+}
+
+-- server: stesse scelte per tutti i giocatori, mantenute dopo un riavvio
+exports['disdev-ipl']:SetStyle('biker.clubhouse.2', { style = 'brick' })
+
+-- client: posiziona i tuoi oggetti quando l'interno è pronto
+exports['disdev-ipl']:OnReady('biker.clubhouse.2', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Dettagli tecnici</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Gruppo</dt><dd><code>online</code></dd></div><div><dt>Pacchetto DLC</dt><dd><code>mpbiker</code> <span class="muted">Bikers</span></dd></div><div><dt>Build minima</dt><dd><code>1604</code></dd></div><div><dt>Caricato di default</dt><dd>Sì</dd></div><div><dt>Disattivabile</dt><dd>Sì</dd></div><div><dt>Archetipo</dt><dd><code>bkr_biker_dlc_int_02</code></dd></div><div><dt>Raggio</dt><dd><code>60</code></dd></div><div><dt>Verificato in gioco</dt><dd><span class="muted">Non ancora testato in gioco</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetBikerClubhouse2Object</code></dd></div></dl>
+
+**IPL**
+
+- Sempre caricati: <code>bkr_biker_interior_placement_interior_1_biker_dlc_int_02_milo_</code>
+
+**Stili**
+
+| Stile | Entity set |
+|---|---|
+| <code>brick</code> <span class="dd-tag">predefinito</span> | <code>walls_01</code> |
+| <code>plain</code> | <code>walls_02</code> |
+
+**Tinta**: <code>walls_01</code> <code>walls_02</code> (valore da 0 a 9, predefinito 8)
+
+**Gruppi di tinte**
+
+| Gruppo | Entity set |
+|---|---|
+| <code>lowerwalls</code> | <code>lower_walls_default</code> (valore da 0 a 9, predefinito 8) |
+| <code>furnishings</code> | <code>furnishings_01</code> <code>furnishings_02</code> (valore da 0 a 9, predefinito 8) |
+
+<details markdown="1">
+<summary>Varianti (35)</summary>
+
+| Gruppo | Valori | Entity set |
+|---|---|---|
+| <code>furnishings</code> | <code>set1</code> | <code>furnishings_01</code> |
+|  | <code>set2</code> <span class="dd-tag">predefinito</span> | <code>furnishings_02</code> |
+| <code>decoration</code> | <code>set1</code> | <code>decorative_01</code> |
+|  | <code>set2</code> <span class="dd-tag">predefinito</span> | <code>decorative_02</code> |
+| <code>mural</code> | <code>mural01</code> | <code>mural_01</code> |
+|  | <code>mural02</code> | <code>mural_02</code> |
+|  | <code>mural03</code> | <code>mural_03</code> |
+|  | <code>mural04</code> | <code>mural_04</code> |
+|  | <code>mural05</code> | <code>mural_05</code> |
+|  | <code>mural06</code> | <code>mural_06</code> |
+|  | <code>mural07</code> | <code>mural_07</code> |
+|  | <code>mural08</code> | <code>mural_08</code> |
+|  | <code>mural09</code> <span class="dd-tag">predefinito</span> | <code>mural_09</code> |
+| <code>gunlocker</code> | <code>on</code> | <code>gun_locker</code> |
+|  | <code>off</code> <span class="dd-tag">predefinito</span> | <code>no_gun_locker</code> |
+| <code>modbooth</code> | <code>on</code> | <code>mod_booth</code> |
+|  | <code>off</code> <span class="dd-tag">predefinito</span> | <code>no_mod_booth</code> |
+| <code>stash_meth</code><br><span class="muted">Predefinito: nessuna</span> | <code>small</code> | <code>meth_small</code> |
+|  | <code>medium</code> | <code>meth_medium</code> |
+|  | <code>large</code> | <code>meth_large</code> |
+| <code>stash_cash</code><br><span class="muted">Predefinito: nessuna</span> | <code>small</code> | <code>cash_small</code> |
+|  | <code>medium</code> | <code>cash_medium</code> |
+|  | <code>large</code> | <code>cash_large</code> |
+| <code>stash_weed</code><br><span class="muted">Predefinito: nessuna</span> | <code>small</code> | <code>weed_small</code> |
+|  | <code>medium</code> | <code>weed_medium</code> |
+|  | <code>large</code> | <code>weed_large</code> |
+| <code>stash_coke</code><br><span class="muted">Predefinito: nessuna</span> | <code>small</code> | <code>coke_small</code> |
+|  | <code>medium</code> | <code>coke_medium</code> |
+|  | <code>large</code> | <code>coke_large</code> |
+| <code>stash_counterfeit</code><br><span class="muted">Predefinito: nessuna</span> | <code>small</code> | <code>counterfeit_small</code> |
+|  | <code>medium</code> | <code>counterfeit_medium</code> |
+|  | <code>large</code> | <code>counterfeit_large</code> |
+| <code>stash_documents</code><br><span class="muted">Predefinito: nessuna</span> | <code>small</code> | <code>id_small</code> |
+|  | <code>medium</code> | <code>id_medium</code> |
+|  | <code>large</code> | <code>id_large</code> |
+
+</details>
+
+**Opzioni**
+
+| Opzione | Caricato di default | Entity set |
+|---|---|---|
+| <code>lowerwalls</code> | Sì | <code>lower_walls_default</code> |
+
+- Insegna: <code>biker_club_name</code>
+- Note: Stash set names (*_small/_medium/_large) and whether they stack: to check against S5.
+- Fonti: <code>S2</code> <code>S6:bob74_ipl/dlc_bikers/clubhouse2</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Biker%20clubhouse%202" target="_blank" rel="noopener">Immagini sul GTA Wiki</a>
+
+</details>

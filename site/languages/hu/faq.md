@@ -1,7 +1,7 @@
 ---
 title: "GYIK"
 icon: "book"
-nav_order: 10
+nav_order: 11
 permalink: "/hu/faq.html"
 lang: "hu"
 generated: true

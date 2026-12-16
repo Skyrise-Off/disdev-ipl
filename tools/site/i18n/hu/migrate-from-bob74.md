@@ -27,3 +27,5 @@ A stílusok, opciók és változatok nevei minden belsőtér-oldalon megtalálha
 A bob74_ipl 2.7.1 verziójából. Egy bob74_ipl objektum több disdev-ipl belső teret is lefedhet (például egy CEO-garázs három szintjét és a műhelyét).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

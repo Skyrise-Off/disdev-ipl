@@ -19,7 +19,32 @@
     </button>
   </div>
 
-  {% include_cached components/site_nav.html lang=page.lang %}
+  {%- comment -%} Three parts (Get started, Places, Go further) written by tools/site/build.js in _data/nav/<lang>.json. {%- endcomment -%}
+  <nav aria-label="Main" id="site-nav" class="site-nav">
+    {%- assign nav_groups = site.data.nav[page.lang] -%}
+    {%- for group in nav_groups -%}
+      <div class="nav-category">{% if group.url %}<a href="{{ group.url | relative_url }}">{{ group.title }}</a>{% else %}{{ group.title }}{% endif %}</div>
+      <ul class="nav-list">
+        {%- for item in group.items -%}
+        <li class="nav-list-item">
+          {%- if item.children -%}
+          <button class="nav-list-expander btn-reset" aria-label="{{ item.title }}" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
+          </button>
+          {%- endif -%}
+          <a href="{{ item.url | relative_url }}" class="nav-list-link">{%- if item.icon -%}{%- include icon.html name=item.icon -%}{%- endif -%}{{ item.title }}</a>
+          {%- if item.children -%}
+          <ul class="nav-list">
+            {%- for child in item.children -%}
+            <li class="nav-list-item"><a href="{{ child.url | relative_url }}" class="nav-list-link">{{ child.title }}</a></li>
+            {%- endfor -%}
+          </ul>
+          {%- endif -%}
+        </li>
+        {%- endfor -%}
+      </ul>
+    {%- endfor -%}
+  </nav>
 
   {%- comment -%}
     note: nav_footer_custom and/or this "site footer" appear in components/footer.html for the mobile view.

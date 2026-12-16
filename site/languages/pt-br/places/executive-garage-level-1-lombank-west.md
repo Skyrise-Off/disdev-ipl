@@ -1,0 +1,116 @@
+---
+title: "Executive garage, level 1 (Lombank West)"
+parent: "Import/Export"
+grand_parent: "Lugares"
+nav_exclude: true
+nav_url: "/pt-br/interiors/importexport.html"
+permalink: "/pt-br/places/executive-garage-level-1-lombank-west.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Executive garage, level 1 (Lombank West)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;Import/Export&quot; (Import/Export).</p></div>
+
+<p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
+
+## Onde fica {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordenadas</dt><dd><span class="dd-code"><code>vector3(-1577.9337, -573.6641, 93.6134)</code><button type="button" class="vcopy" data-copy="vector3(-1577.9337, -573.6641, 93.6134)" data-done="Copiado" aria-label="Copiar vector3(-1577.9337, -573.6641, 93.6134)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Ponto de entrada</dt><dd><span class="dd-code"><code>vector4(-1575.78, -584.69, 91.85, 294.9)</code><button type="button" class="vcopy" data-copy="vector4(-1575.78, -584.69, 91.85, 294.9)" data-done="Copiado" aria-label="Copiar vector4(-1575.78, -584.69, 91.85, 294.9)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">ponto candidato tirado dos arquivos do jogo, ainda não medido no jogo</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>importexport.garage.lombank.a</code><button type="button" class="vcopy" data-copy="importexport.garage.lombank.a" data-done="Copiado" aria-label="Copiar importexport.garage.lombank.a" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## O que você pode mudar {#change}
+
+### Ligar ou desligar
+
+Carregado por padrão: Sim.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('importexport.garage.lombank.a', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('importexport.garage.lombank.a', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('importexport.garage.lombank.a', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Cada linha abaixo é uma escolha. Coloque-a entre as chaves de `Config.Interiors['id'] = { }` no `config.lua`; o exemplo completo as reúne.
+
+### Estilo
+
+<div class="dd-values"><span class="dd-value is-default">Concrete <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="style = 'concrete'" data-done="Copiado" aria-label="Copiar style = 'concrete'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Plain<button type="button" class="vcopy" data-copy="style = 'plain'" data-done="Copiado" aria-label="Copiar style = 'plain'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Marble<button type="button" class="vcopy" data-copy="style = 'marble'" data-done="Copiado" aria-label="Copiar style = 'marble'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Wood<button type="button" class="vcopy" data-copy="style = 'wooden'" data-done="Copiado" aria-label="Copiar style = 'wooden'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Variantes
+
+**Floor numbers**
+
+<div class="dd-values"><span class="dd-value is-default">Style 1 <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { numbering = 'style01' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style01' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 2<button type="button" class="vcopy" data-copy="variants = { numbering = 'style02' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style02' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 3<button type="button" class="vcopy" data-copy="variants = { numbering = 'style03' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style03' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 4<button type="button" class="vcopy" data-copy="variants = { numbering = 'style04' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style04' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 5<button type="button" class="vcopy" data-copy="variants = { numbering = 'style05' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style05' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 6<button type="button" class="vcopy" data-copy="variants = { numbering = 'style06' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style06' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 7<button type="button" class="vcopy" data-copy="variants = { numbering = 'style07' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style07' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 8<button type="button" class="vcopy" data-copy="variants = { numbering = 'style08' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style08' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Style 9<button type="button" class="vcopy" data-copy="variants = { numbering = 'style09' }" data-done="Copiado" aria-label="Copiar variants = { numbering = 'style09' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Lighting**
+
+<div class="dd-values"><span class="dd-value is-default">Option 1 <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { lighting = 'option01' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option01' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 2<button type="button" class="vcopy" data-copy="variants = { lighting = 'option02' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option02' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 3<button type="button" class="vcopy" data-copy="variants = { lighting = 'option03' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option03' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 4<button type="button" class="vcopy" data-copy="variants = { lighting = 'option04' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option04' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 5<button type="button" class="vcopy" data-copy="variants = { lighting = 'option05' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option05' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 6<button type="button" class="vcopy" data-copy="variants = { lighting = 'option06' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option06' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 7<button type="button" class="vcopy" data-copy="variants = { lighting = 'option07' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option07' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 8<button type="button" class="vcopy" data-copy="variants = { lighting = 'option08' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option08' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Option 9<button type="button" class="vcopy" data-copy="variants = { lighting = 'option09' }" data-done="Copiado" aria-label="Copiar variants = { lighting = 'option09' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+## Exemplo completo {#example}
+
+```lua
+-- config.lua: suas escolhas, aplicadas a cada inicialização
+Config.Interiors['importexport.garage.lombank.a'] = {
+    style = 'concrete', -- Estilo: Concrete / Plain / Marble / Wood
+    variants = {
+        numbering = 'style01', -- Floor numbers: 9 valores
+        lighting = 'option01', -- Lighting: 9 valores
+    },
+}
+
+-- servidor: as mesmas escolhas para todos os jogadores, mantidas após uma reinicialização
+exports['disdev-ipl']:SetStyle('importexport.garage.lombank.a', { style = 'concrete' })
+
+-- cliente: coloque seus próprios objetos quando o interior estiver pronto
+exports['disdev-ipl']:OnReady('importexport.garage.lombank.a', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalhes técnicos</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupo</dt><dd><code>online</code></dd></div><div><dt>Pacote DLC</dt><dd><code>mpimportexport</code> <span class="muted">Import/Export</span></dd></div><div><dt>Build mínima</dt><dd><code>1604</code></dd></div><div><dt>Carregado por padrão</dt><dd>Sim</dd></div><div><dt>Pode ser desativado</dt><dd>Sim</dd></div><div><dt>Archetype</dt><dd><code>imp_impexp_int_01</code></dd></div><div><dt>Raio</dt><dd><code>60</code></dd></div><div><dt>Verificado no jogo</dt><dd><span class="muted">Ainda não testado no jogo</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetImportCEOGarage3Object</code></dd></div></dl>
+
+**IPLs**
+
+- Sempre carregados: <code>imp_sm_13_cargarage_a</code>
+
+**Estilos**
+
+| Estilo | Entity sets |
+|---|---|
+| <code>concrete</code> <span class="dd-tag">padrão</span> | <code>garage_decor_01</code> |
+| <code>plain</code> | <code>garage_decor_02</code> |
+| <code>marble</code> | <code>garage_decor_03</code> |
+| <code>wooden</code> | <code>garage_decor_04</code> |
+
+<details markdown="1">
+<summary>Variantes (18)</summary>
+
+| Grupo | Valores | Entity sets |
+|---|---|---|
+| <code>numbering</code> | <code>style01</code> <span class="dd-tag">padrão</span> | <code>numbering_style01_n1</code> |
+|  | <code>style02</code> | <code>numbering_style02_n1</code> |
+|  | <code>style03</code> | <code>numbering_style03_n1</code> |
+|  | <code>style04</code> | <code>numbering_style04_n1</code> |
+|  | <code>style05</code> | <code>numbering_style05_n1</code> |
+|  | <code>style06</code> | <code>numbering_style06_n1</code> |
+|  | <code>style07</code> | <code>numbering_style07_n1</code> |
+|  | <code>style08</code> | <code>numbering_style08_n1</code> |
+|  | <code>style09</code> | <code>numbering_style09_n1</code> |
+| <code>lighting</code> | <code>option01</code> <span class="dd-tag">padrão</span> | <code>lighting_option01</code> |
+|  | <code>option02</code> | <code>lighting_option02</code> |
+|  | <code>option03</code> | <code>lighting_option03</code> |
+|  | <code>option04</code> | <code>lighting_option04</code> |
+|  | <code>option05</code> | <code>lighting_option05</code> |
+|  | <code>option06</code> | <code>lighting_option06</code> |
+|  | <code>option07</code> | <code>lighting_option07</code> |
+|  | <code>option08</code> | <code>lighting_option08</code> |
+|  | <code>option09</code> | <code>lighting_option09</code> |
+
+</details>
+
+- Notas: coords = S1 IPL centre, not checked as a point inside the interior.
+- Fontes: <code>S1</code> <code>S6:bob74_ipl/dlc_import/garage3</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=CEO%20garage%20level%201" target="_blank" rel="noopener">Imagens na GTA Wiki</a>
+
+</details>

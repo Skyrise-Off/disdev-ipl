@@ -27,3 +27,5 @@ Numele stilurilor, opțiunilor și variantelor sunt pe pagina fiecărui interior
 Din versiunea 2.7.1 a bob74_ipl. Un obiect bob74_ipl poate acoperi mai multe interioare disdev-ipl (de exemplu cele trei niveluri și atelierul unui garaj CEO).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

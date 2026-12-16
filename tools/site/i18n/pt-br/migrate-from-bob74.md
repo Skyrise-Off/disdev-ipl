@@ -27,3 +27,5 @@ Os nomes de estilos, opções e variantes estão na página de cada interior; mu
 A partir da versão 2.7.1 do bob74_ipl. Um objeto do bob74_ipl pode cobrir vários interiores do disdev-ipl (por exemplo, os três níveis e a oficina de uma garagem de CEO).
 
 @@BOB74_TABLE@@
+
+@@WHY@@

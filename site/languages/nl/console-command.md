@@ -1,7 +1,7 @@
 ---
 title: "Consolecommando"
 icon: "list-details"
-nav_order: 5
+nav_order: 7
 permalink: "/nl/console-command.html"
 lang: "nl"
 generated: true

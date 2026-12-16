@@ -1,7 +1,7 @@
 ---
 title: "Comando da console"
 icon: "list-details"
-nav_order: 5
+nav_order: 7
 permalink: "/it/console-command.html"
 lang: "it"
 generated: true

@@ -1,0 +1,102 @@
+---
+title: "Avenger (2017 interior)"
+parent: "Facilities"
+grand_parent: "Místa"
+nav_exclude: true
+nav_url: "/cs/interiors/doomsday.html"
+permalink: "/cs/places/avenger-2017-interior.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Avenger (2017 interior)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Součást „The Doomsday Heist“ (Facilities).</p></div>
+
+<p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
+
+## Kde to je {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Souřadnice</dt><dd><span class="dd-code"><code>vector3(520.0, 4750.0, -70.0)</code><button type="button" class="vcopy" data-copy="vector3(520.0, 4750.0, -70.0)" data-done="Zkopírováno" aria-label="Kopírovat vector3(520.0, 4750.0, -70.0)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Bod vstupu</dt><dd><span class="dd-code"><code>vector4(520.0, 4750.0, -70.0, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(520.0, 4750.0, -70.0, 0.0)" data-done="Zkopírováno" aria-label="Kopírovat vector4(520.0, 4750.0, -70.0, 0.0)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">zatím nezaznamenáno: tento vector4 používá heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>doomsday.avenger.main</code><button type="button" class="vcopy" data-copy="doomsday.avenger.main" data-done="Zkopírováno" aria-label="Kopírovat doomsday.avenger.main" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Co můžete změnit {#change}
+
+### Zapnout nebo vypnout
+
+Načteno ve výchozím stavu: Ano.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('doomsday.avenger.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('doomsday.avenger.main', false)" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetEnabled('doomsday.avenger.main', false)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Každý řádek níže je jedna volba. Vložte ji mezi složené závorky `Config.Interiors['id'] = { }` v `config.lua`; úplný příklad je spojuje.
+
+### Varianty
+
+**Cockpit**
+
+<div class="dd-values"><span class="dd-value">Standard<button type="button" class="vcopy" data-copy="variants = { control = 'standard' }" data-done="Zkopírováno" aria-label="Kopírovat variants = { control = 'standard' }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Autopilot <span class="dd-tag">výchozí</span><button type="button" class="vcopy" data-copy="variants = { control = 'autopilot' }" data-done="Zkopírováno" aria-label="Kopírovat variants = { control = 'autopilot' }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Volby
+
+| Volba | Načteno ve výchozím stavu | Řádek ke zkopírování |
+|---|---|---|
+| Shell | Ano | <span class="dd-code"><code>options = { shell = false }</code><button type="button" class="vcopy" data-copy="options = { shell = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { shell = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Weapons | Ano | <span class="dd-code"><code>options = { weapons = false }</code><button type="button" class="vcopy" data-copy="options = { weapons = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { weapons = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Vehicle workshop | Ano | <span class="dd-code"><code>options = { vehicle = false }</code><button type="button" class="vcopy" data-copy="options = { vehicle = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { vehicle = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Gold finish | Ne | <span class="dd-code"><code>options = { gold = true }</code><button type="button" class="vcopy" data-copy="options = { gold = true }" data-done="Zkopírováno" aria-label="Kopírovat options = { gold = true }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Úplný příklad {#example}
+
+```lua
+-- config.lua: vaše volby, použité při každém startu
+Config.Interiors['doomsday.avenger.main'] = {
+    variants = {
+        control = 'autopilot', -- Cockpit: Standard / Autopilot
+    },
+    options = {
+        shell = true, -- Shell
+        weapons = true, -- Weapons
+        vehicle = true, -- Vehicle workshop
+        gold = false, -- Gold finish
+    },
+}
+
+-- server: stejné volby pro každého hráče, uchované po restartu
+exports['disdev-ipl']:SetEnabled('doomsday.avenger.main', false)
+
+-- klient: umísti vlastní objekty, až bude interiér připraven
+exports['disdev-ipl']:OnReady('doomsday.avenger.main', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Technické podrobnosti</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Skupina</dt><dd><code>online</code></dd></div><div><dt>Balíček DLC</dt><dd><code>mpchristmas2017</code> <span class="muted">The Doomsday Heist</span></dd></div><div><dt>Minimální build</dt><dd><code>1604</code></dd></div><div><dt>Načteno ve výchozím stavu</dt><dd>Ano</dd></div><div><dt>Lze vypnout</dt><dd>Ano</dd></div><div><dt>Archetyp</dt><dd><code>xm_x17dlc_int_01</code></dd></div><div><dt>Poloměr</dt><dd><code>80</code></dd></div><div><dt>Ověřeno ve hře</dt><dd><span class="muted">Ještě netestováno ve hře</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">není v bob74_ipl</span></dd></div></dl>
+
+**IPL**
+
+- Vždy načteno: <code>xm_x17dlc_int_placement_interior_9_x17dlc_int_01_milo_</code>
+
+**Varianty**
+
+| Skupina | Hodnoty | Entity sety |
+|---|---|---|
+| <code>control</code> | <code>standard</code> | <code>CONTROL_2</code> |
+|  | <code>autopilot</code> <span class="dd-tag">výchozí</span> | <code>CONTROL_1</code> <code>CONTROL_2</code> <code>CONTROL_3</code> |
+
+**Volby**
+
+| Volba | Načteno ve výchozím stavu | Entity sety |
+|---|---|---|
+| <code>shell</code> | Ano | <code>SHELL_TINT</code> |
+| <code>weapons</code> | Ano | <code>WEAPONS_MOD</code> |
+| <code>vehicle</code> | Ano | <code>VEHICLE_MOD</code> |
+| <code>gold</code> | Ne | <code>GOLD_BLING</code> |
+
+- Poznámky: Not in bob74. S5 (am_mp_armory_aircraft): the game uses this interior unless the San Andreas Mercenaries one is enabled (mercenaries.avenger.main). SHELL_TINT always on; CONTROL_2 alone, or CONTROL_1-3 with the autopilot upgrade; weapon and vehicle workshops; GOLD_BLING. The interior colour is set with SET_TINT_INDEX_CLOSEST_BUILDING_OF_TYPE and a timecycle (mp_x17dlc_int_01_tint&lt;N&gt;), not handled.
+- Zdroje: <code>S2</code> <code>S9</code> <code>S5:am_mp_armory_aircraft</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Avenger" target="_blank" rel="noopener">Obrázky na GTA Wiki</a>
+
+</details>

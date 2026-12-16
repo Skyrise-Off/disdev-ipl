@@ -1,0 +1,59 @@
+---
+title: "IAA facility (lower level)"
+parent: "Facilities"
+grand_parent: "Helyek"
+nav_exclude: true
+nav_url: "/hu/interiors/doomsday.html"
+permalink: "/hu/places/iaa-facility-lower-level.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# IAA facility (lower level)
+
+<div class="dd-place-head"><p class="dd-place-sentence">A(z) „The Doomsday Heist” része (Facilities).</p></div>
+
+<p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
+
+## Hol van {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordináták</dt><dd><span class="dd-code"><code>vector3(2168.09, 2920.89, -85.8)</code><button type="button" class="vcopy" data-copy="vector3(2168.09, 2920.89, -85.8)" data-done="Másolva" aria-label="Másolás vector3(2168.09, 2920.89, -85.8)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Belépési pont</dt><dd><span class="dd-code"><code>vector4(2168.09, 2920.89, -85.8, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(2168.09, 2920.89, -85.8, 0.0)" data-done="Másolva" aria-label="Másolás vector4(2168.09, 2920.89, -85.8, 0.0)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">még nincs rögzítve: ez a vector4 0.0 heading értéket használ</span></dd></div><div><dt>Azonosító</dt><dd><span class="dd-code"><code>doomsday.iaa.lower</code><button type="button" class="vcopy" data-copy="doomsday.iaa.lower" data-done="Másolva" aria-label="Másolás doomsday.iaa.lower" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Mit módosíthatsz {#change}
+
+Itt nincs mit beállítani, csak be- vagy kikapcsolni lehet.
+
+### Be- vagy kikapcsolás
+
+Alapból betöltve: Igen.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('doomsday.iaa.lower', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('doomsday.iaa.lower', false)" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetEnabled('doomsday.iaa.lower', false)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Teljes példa {#example}
+
+```lua
+-- config.lua: a választásaid, minden indításkor alkalmazva
+Config.Interiors['doomsday.iaa.lower'] = {
+    -- itt nincs mit választani, csak be- vagy kikapcsolni
+}
+
+-- szerver: ugyanaz a választás minden játékosnak, újraindítás után is megmarad
+exports['disdev-ipl']:SetEnabled('doomsday.iaa.lower', false)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Technikai részletek</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Csoport</dt><dd><code>online</code></dd></div><div><dt>DLC-csomag</dt><dd><code>mpchristmas2017</code> <span class="muted">The Doomsday Heist</span></dd></div><div><dt>Minimális build</dt><dd><code>1604</code></dd></div><div><dt>Alapból betöltve</dt><dd>Igen</dd></div><div><dt>Kikapcsolható</dt><dd>Igen</dd></div><div><dt>Archetype</dt><dd><code>xm_x17dlc_int_facility2</code></dd></div><div><dt>Sugár</dt><dd><code>120</code></dd></div><div><dt>Játékban ellenőrizve</dt><dd><span class="muted">Játékban még nem tesztelve</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">nincs a bob74_ipl-ben</span></dd></div></dl>
+
+**IPL-ek**
+
+- Mindig betöltve: <code>xm_x17dlc_int_placement_interior_5_x17dlc_int_facility2_milo_</code>
+
+- Megjegyzések: Not in bob74. Second interior of the Doomsday Heist facility (xm_x17dlc_int_facility2). Listing only: no entity set.
+- Források: <code>S2</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=IAA%20facility" target="_blank" rel="noopener">Képek a GTA Wikin</a>
+
+</details>

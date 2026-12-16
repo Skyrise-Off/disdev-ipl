@@ -1,0 +1,192 @@
+[
+ {
+  "title": "Démarrer",
+  "items": [
+   {
+    "title": "Accueil",
+    "url": "/fr/",
+    "icon": "home"
+   },
+   {
+    "title": "Installation",
+    "url": "/fr/installation.html",
+    "icon": "package"
+   },
+   {
+    "title": "Menu en jeu",
+    "url": "/fr/menu.html",
+    "icon": "layout-grid"
+   },
+   {
+    "title": "Votre premier réglage",
+    "url": "/fr/first-change.html",
+    "icon": "target"
+   }
+  ]
+ },
+ {
+  "title": "Lieux",
+  "url": "/fr/interiors/",
+  "items": [
+   {
+    "title": "Monde de base",
+    "url": "/fr/interiors/world.html"
+   },
+   {
+    "title": "Mode histoire",
+    "url": "/fr/interiors/story.html"
+   },
+   {
+    "title": "North Yankton",
+    "url": "/fr/interiors/northyankton.html"
+   },
+   {
+    "title": "Appartements GTA Online",
+    "url": "/fr/interiors/gtao.html"
+   },
+   {
+    "title": "Appartements High Life",
+    "url": "/fr/interiors/highlife.html"
+   },
+   {
+    "title": "Braquages",
+    "url": "/fr/interiors/heist.html"
+   },
+   {
+    "title": "Penthouses et villas",
+    "url": "/fr/interiors/apartment.html"
+   },
+   {
+    "title": "Bureaux de PDG",
+    "url": "/fr/interiors/executive.html"
+   },
+   {
+    "title": "Bikers",
+    "url": "/fr/interiors/biker.html"
+   },
+   {
+    "title": "Import/Export",
+    "url": "/fr/interiors/importexport.html"
+   },
+   {
+    "title": "Bunkers",
+    "url": "/fr/interiors/gunrunning.html"
+   },
+   {
+    "title": "Hangars",
+    "url": "/fr/interiors/smuggler.html"
+   },
+   {
+    "title": "Bases souterraines",
+    "url": "/fr/interiors/doomsday.html"
+   },
+   {
+    "title": "Boîtes de nuit",
+    "url": "/fr/interiors/afterhours.html"
+   },
+   {
+    "title": "Arena War",
+    "url": "/fr/interiors/arena.html"
+   },
+   {
+    "title": "Diamond Casino",
+    "url": "/fr/interiors/casino.html"
+   },
+   {
+    "title": "Braquage du Diamond Casino",
+    "url": "/fr/interiors/casinoheist.html"
+   },
+   {
+    "title": "Los Santos Summer Special",
+    "url": "/fr/interiors/summer.html"
+   },
+   {
+    "title": "Cayo Perico",
+    "url": "/fr/interiors/cayoperico.html"
+   },
+   {
+    "title": "Los Santos Tuners",
+    "url": "/fr/interiors/tuner.html"
+   },
+   {
+    "title": "The Contract",
+    "url": "/fr/interiors/contract.html"
+   },
+   {
+    "title": "Yachts",
+    "url": "/fr/interiors/yacht.html"
+   },
+   {
+    "title": "The Criminal Enterprises",
+    "url": "/fr/interiors/enterprises.html"
+   },
+   {
+    "title": "Los Santos Drug Wars",
+    "url": "/fr/interiors/drugwars.html"
+   },
+   {
+    "title": "San Andreas Mercenaries",
+    "url": "/fr/interiors/mercenaries.html"
+   },
+   {
+    "title": "Agents of Sabotage",
+    "url": "/fr/interiors/sabotage.html"
+   },
+   {
+    "title": "Money Fronts",
+    "url": "/fr/interiors/moneyfronts.html"
+   },
+   {
+    "title": "A Safehouse in the Hills",
+    "url": "/fr/interiors/mansions.html"
+   },
+   {
+    "title": "Braquage du Kortz Center",
+    "url": "/fr/interiors/kortz.html"
+   },
+   {
+    "title": "The Chop Shop",
+    "url": "/fr/interiors/chopshop.html"
+   },
+   {
+    "title": "Bottom Dollar Bounties",
+    "url": "/fr/interiors/bounties.html"
+   }
+  ]
+ },
+ {
+  "title": "Pour aller plus loin",
+  "items": [
+   {
+    "title": "Configuration",
+    "url": "/fr/configuration.html",
+    "icon": "tool"
+   },
+   {
+    "title": "Commande console",
+    "url": "/fr/console-command.html",
+    "icon": "list-details"
+   },
+   {
+    "title": "API développeur",
+    "url": "/fr/api.html",
+    "icon": "code"
+   },
+   {
+    "title": "Outil de debug",
+    "url": "/fr/debug-tool.html",
+    "icon": "target"
+   },
+   {
+    "title": "Migrer depuis bob74_ipl",
+    "url": "/fr/migrate-from-bob74.html",
+    "icon": "truck-delivery"
+   },
+   {
+    "title": "FAQ",
+    "url": "/fr/faq.html",
+    "icon": "book"
+   }
+  ]
+ }
+]

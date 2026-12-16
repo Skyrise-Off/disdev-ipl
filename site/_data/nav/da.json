@@ -1,0 +1,192 @@
+[
+ {
+  "title": "Kom i gang",
+  "items": [
+   {
+    "title": "Forside",
+    "url": "/da/",
+    "icon": "home"
+   },
+   {
+    "title": "Installation",
+    "url": "/da/installation.html",
+    "icon": "package"
+   },
+   {
+    "title": "Menu i spillet",
+    "url": "/da/menu.html",
+    "icon": "layout-grid"
+   },
+   {
+    "title": "Din første ændring",
+    "url": "/da/first-change.html",
+    "icon": "target"
+   }
+  ]
+ },
+ {
+  "title": "Steder",
+  "url": "/da/interiors/",
+  "items": [
+   {
+    "title": "Base game world",
+    "url": "/da/interiors/world.html"
+   },
+   {
+    "title": "Story mode",
+    "url": "/da/interiors/story.html"
+   },
+   {
+    "title": "North Yankton",
+    "url": "/da/interiors/northyankton.html"
+   },
+   {
+    "title": "GTA Online apartments",
+    "url": "/da/interiors/gtao.html"
+   },
+   {
+    "title": "High Life apartments",
+    "url": "/da/interiors/highlife.html"
+   },
+   {
+    "title": "Heists",
+    "url": "/da/interiors/heist.html"
+   },
+   {
+    "title": "Penthouses and stilt houses",
+    "url": "/da/interiors/apartment.html"
+   },
+   {
+    "title": "Executive offices",
+    "url": "/da/interiors/executive.html"
+   },
+   {
+    "title": "Bikers",
+    "url": "/da/interiors/biker.html"
+   },
+   {
+    "title": "Import/Export",
+    "url": "/da/interiors/importexport.html"
+   },
+   {
+    "title": "Bunkers",
+    "url": "/da/interiors/gunrunning.html"
+   },
+   {
+    "title": "Hangars",
+    "url": "/da/interiors/smuggler.html"
+   },
+   {
+    "title": "Facilities",
+    "url": "/da/interiors/doomsday.html"
+   },
+   {
+    "title": "Nightclubs",
+    "url": "/da/interiors/afterhours.html"
+   },
+   {
+    "title": "Arena War",
+    "url": "/da/interiors/arena.html"
+   },
+   {
+    "title": "Diamond Casino",
+    "url": "/da/interiors/casino.html"
+   },
+   {
+    "title": "The Diamond Casino Heist",
+    "url": "/da/interiors/casinoheist.html"
+   },
+   {
+    "title": "Los Santos Summer Special",
+    "url": "/da/interiors/summer.html"
+   },
+   {
+    "title": "Cayo Perico",
+    "url": "/da/interiors/cayoperico.html"
+   },
+   {
+    "title": "Los Santos Tuners",
+    "url": "/da/interiors/tuner.html"
+   },
+   {
+    "title": "The Contract",
+    "url": "/da/interiors/contract.html"
+   },
+   {
+    "title": "Yachts",
+    "url": "/da/interiors/yacht.html"
+   },
+   {
+    "title": "The Criminal Enterprises",
+    "url": "/da/interiors/enterprises.html"
+   },
+   {
+    "title": "Los Santos Drug Wars",
+    "url": "/da/interiors/drugwars.html"
+   },
+   {
+    "title": "San Andreas Mercenaries",
+    "url": "/da/interiors/mercenaries.html"
+   },
+   {
+    "title": "Agents of Sabotage",
+    "url": "/da/interiors/sabotage.html"
+   },
+   {
+    "title": "Money Fronts",
+    "url": "/da/interiors/moneyfronts.html"
+   },
+   {
+    "title": "A Safehouse in the Hills",
+    "url": "/da/interiors/mansions.html"
+   },
+   {
+    "title": "The Kortz Center Heist",
+    "url": "/da/interiors/kortz.html"
+   },
+   {
+    "title": "The Chop Shop",
+    "url": "/da/interiors/chopshop.html"
+   },
+   {
+    "title": "Bottom Dollar Bounties",
+    "url": "/da/interiors/bounties.html"
+   }
+  ]
+ },
+ {
+  "title": "Gå videre",
+  "items": [
+   {
+    "title": "Konfiguration",
+    "url": "/da/configuration.html",
+    "icon": "tool"
+   },
+   {
+    "title": "Konsolkommando",
+    "url": "/da/console-command.html",
+    "icon": "list-details"
+   },
+   {
+    "title": "API til udviklere",
+    "url": "/da/api.html",
+    "icon": "code"
+   },
+   {
+    "title": "Fejlfindingsværktøj",
+    "url": "/da/debug-tool.html",
+    "icon": "target"
+   },
+   {
+    "title": "Skift fra bob74_ipl",
+    "url": "/da/migrate-from-bob74.html",
+    "icon": "truck-delivery"
+   },
+   {
+    "title": "Ofte stillede spørgsmål",
+    "url": "/da/faq.html",
+    "icon": "book"
+   }
+  ]
+ }
+]

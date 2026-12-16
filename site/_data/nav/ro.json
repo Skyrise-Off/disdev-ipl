@@ -1,0 +1,192 @@
+[
+ {
+  "title": "Primii pași",
+  "items": [
+   {
+    "title": "Acasă",
+    "url": "/ro/",
+    "icon": "home"
+   },
+   {
+    "title": "Instalare",
+    "url": "/ro/installation.html",
+    "icon": "package"
+   },
+   {
+    "title": "Meniu în joc",
+    "url": "/ro/menu.html",
+    "icon": "layout-grid"
+   },
+   {
+    "title": "Prima ta modificare",
+    "url": "/ro/first-change.html",
+    "icon": "target"
+   }
+  ]
+ },
+ {
+  "title": "Locuri",
+  "url": "/ro/interiors/",
+  "items": [
+   {
+    "title": "Base game world",
+    "url": "/ro/interiors/world.html"
+   },
+   {
+    "title": "Story mode",
+    "url": "/ro/interiors/story.html"
+   },
+   {
+    "title": "North Yankton",
+    "url": "/ro/interiors/northyankton.html"
+   },
+   {
+    "title": "GTA Online apartments",
+    "url": "/ro/interiors/gtao.html"
+   },
+   {
+    "title": "High Life apartments",
+    "url": "/ro/interiors/highlife.html"
+   },
+   {
+    "title": "Heists",
+    "url": "/ro/interiors/heist.html"
+   },
+   {
+    "title": "Penthouses and stilt houses",
+    "url": "/ro/interiors/apartment.html"
+   },
+   {
+    "title": "Executive offices",
+    "url": "/ro/interiors/executive.html"
+   },
+   {
+    "title": "Bikers",
+    "url": "/ro/interiors/biker.html"
+   },
+   {
+    "title": "Import/Export",
+    "url": "/ro/interiors/importexport.html"
+   },
+   {
+    "title": "Bunkers",
+    "url": "/ro/interiors/gunrunning.html"
+   },
+   {
+    "title": "Hangars",
+    "url": "/ro/interiors/smuggler.html"
+   },
+   {
+    "title": "Facilities",
+    "url": "/ro/interiors/doomsday.html"
+   },
+   {
+    "title": "Nightclubs",
+    "url": "/ro/interiors/afterhours.html"
+   },
+   {
+    "title": "Arena War",
+    "url": "/ro/interiors/arena.html"
+   },
+   {
+    "title": "Diamond Casino",
+    "url": "/ro/interiors/casino.html"
+   },
+   {
+    "title": "The Diamond Casino Heist",
+    "url": "/ro/interiors/casinoheist.html"
+   },
+   {
+    "title": "Los Santos Summer Special",
+    "url": "/ro/interiors/summer.html"
+   },
+   {
+    "title": "Cayo Perico",
+    "url": "/ro/interiors/cayoperico.html"
+   },
+   {
+    "title": "Los Santos Tuners",
+    "url": "/ro/interiors/tuner.html"
+   },
+   {
+    "title": "The Contract",
+    "url": "/ro/interiors/contract.html"
+   },
+   {
+    "title": "Yachts",
+    "url": "/ro/interiors/yacht.html"
+   },
+   {
+    "title": "The Criminal Enterprises",
+    "url": "/ro/interiors/enterprises.html"
+   },
+   {
+    "title": "Los Santos Drug Wars",
+    "url": "/ro/interiors/drugwars.html"
+   },
+   {
+    "title": "San Andreas Mercenaries",
+    "url": "/ro/interiors/mercenaries.html"
+   },
+   {
+    "title": "Agents of Sabotage",
+    "url": "/ro/interiors/sabotage.html"
+   },
+   {
+    "title": "Money Fronts",
+    "url": "/ro/interiors/moneyfronts.html"
+   },
+   {
+    "title": "A Safehouse in the Hills",
+    "url": "/ro/interiors/mansions.html"
+   },
+   {
+    "title": "The Kortz Center Heist",
+    "url": "/ro/interiors/kortz.html"
+   },
+   {
+    "title": "The Chop Shop",
+    "url": "/ro/interiors/chopshop.html"
+   },
+   {
+    "title": "Bottom Dollar Bounties",
+    "url": "/ro/interiors/bounties.html"
+   }
+  ]
+ },
+ {
+  "title": "Mai departe",
+  "items": [
+   {
+    "title": "Configurare",
+    "url": "/ro/configuration.html",
+    "icon": "tool"
+   },
+   {
+    "title": "Comandă de consolă",
+    "url": "/ro/console-command.html",
+    "icon": "list-details"
+   },
+   {
+    "title": "API pentru dezvoltatori",
+    "url": "/ro/api.html",
+    "icon": "code"
+   },
+   {
+    "title": "Instrument de depanare",
+    "url": "/ro/debug-tool.html",
+    "icon": "target"
+   },
+   {
+    "title": "Migrare de la bob74_ipl",
+    "url": "/ro/migrate-from-bob74.html",
+    "icon": "truck-delivery"
+   },
+   {
+    "title": "Întrebări frecvente",
+    "url": "/ro/faq.html",
+    "icon": "book"
+   }
+  ]
+ }
+]

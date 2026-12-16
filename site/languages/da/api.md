@@ -1,7 +1,7 @@
 ---
 title: "API til udviklere"
 icon: "code"
-nav_order: 6
+nav_order: 8
 permalink: "/da/api.html"
 lang: "da"
 generated: true

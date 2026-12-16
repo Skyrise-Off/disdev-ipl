@@ -21,20 +21,11 @@
     "command": "Konsolkommando",
     "api": "API til udviklere",
     "debug": "Fejlfindingsværktøj",
-    "catalogue": "Interiører",
     "migrate": "Skift fra bob74_ipl",
     "faq": "Ofte stillede spørgsmål",
-    "menu": "Menu i spillet"
-  },
-  "cards": {
-    "install": "To minutter: én mappe, én linje i server.cfg.",
-    "catalogue": "Hver interiør med id, koordinater, stilarter og entity sets.",
-    "api": "Server- og klient-exports, med et Lua-eksempel til hver.",
-    "migrate": "Hvilket disdev-ipl-id der erstatter hvert bob74_ipl-objekt.",
-    "menu": "Menuen /ipl: ændr ethvert sted i spillet, med billeder.",
-    "debug": "Kontroller steder i spillet: dump, indgangspunkt, teleport.",
-    "config": "Valgfrit: grupper af steder, stilarter og steder, der skal lades i fred.",
-    "command": "Ændr ethvert sted fra serverkonsollen."
+    "menu": "Menu i spillet",
+    "first": "Din første ændring",
+    "places": "Steder"
   },
   "words": {
     "copy": "Kopiér",
@@ -52,9 +43,6 @@
     "menuCaption": "Menuen i en testgengivelse i browseren: spillets billeder findes kun i spillet, her er de pladsholdere."
   },
   "cat": {
-    "intro": "@@COUNT@@ interiører i @@FAMILIES@@ familier, læst fra ressourcens katalog (<code>disdev-ipl/data/*.json</code>). Navnene forbliver spillets engelske navne. Vælg en familie:",
-    "familyIntro": "DLC-pakke: @@PACKS@@. Laveste spilbuild: @@BUILD@@.",
-    "notTested": "Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle @@COUNT@@. Entity sets stammer fra bob74_ipl og spillets scripts.",
     "switchOff": "Kan slås fra",
     "alwaysOnMap": "altid en del af kortet",
     "partOfPlace": "hører til {ID}",
@@ -105,8 +93,7 @@
     "objects": "Objekter",
     "onlyStyles": "kun i",
     "yacht": "Yachtens position",
-    "pictureCredit": "Billede: GTA Wiki, artiklen @@PAGE@@ (CC BY-SA 3.0)",
-    "allFamilies": "Alle familier"
+    "pictureCredit": "Billede: GTA Wiki, artiklen @@PAGE@@ (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "Fjern `ensure bob74_ipl` i `server.cfg`, og tilføj `ensure disdev-ipl`: hvert sted i den normale verden indlæses med sin standardstil, intet andet at gøre. Objekterne i bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) har ingen kopi med samme navn: hvert svarer til et katalog-id, og `SetStyle(id, choices)` erstatter dets stilkald. [Skiftesiden](migrate-from-bob74.md) giver id for hvert objekt."
   },
   "home": {
-    "installTitle": "Installer på 2 minutter",
+    "installTitle": "Installer i 3 trin",
     "kindsTitle": "Gennemse efter type sted",
-    "kindsText": "Syv typer steder, fra grundspillet til den nyeste opdatering af GTA Online. Åbn en for at se dens familier, derefter hvert sted med id, stilarter og kode til at kopiere.",
-    "docsTitle": "Dokumentation",
-    "lead": "Alle interiører og kortstadier fra GTA V og GTA Online i én gratis FiveM-ressource. Tilføj den, så indlæses hver interiør i den normale verden med en ren standardstil. Ét server-API ændrer stilen på enhver interiør, og alle spillere ser det samme."
+    "kindsText": "Hver familie i menuen /ipl, i samme rækkefølge. Åbn en for at se dens steder og derefter et sted for at se alt, du kan ændre.",
+    "lead": "Alle interiører og kortstadier fra GTA V og GTA Online i én gratis FiveM-ressource. Tilføj den, så indlæses hver interiør i den normale verden med en ren standardstil. Ét server-API ændrer stilen på enhver interiør, og alle spillere ser det samme.",
+    "step1": "Kopiér mappen `disdev-ipl` til din mappe `resources`.",
+    "step2": "Fjern `ensure bob74_ipl` (eller en anden IPL-indlæser) fra `server.cfg`, og tilføj denne linje:",
+    "step3": "Start serveren. Hvert interiør i den almindelige verden indlæses med en ren standardstil.",
+    "searchTitle": "Find et sted",
+    "searchText": "Brug søgefeltet øverst på siden, og skriv det du ved: et navn (natklub, Trevors campingvogn, bunker), navnet på en opdatering, et id som `afterhours.nightclub.main` eller et bob74_ipl-navn.",
+    "moreTitle": "Gå videre",
+    "linksTitle": "Links",
+    "linkGithub": "Download og kildekode",
+    "linkDiscord": "Hjælp og nyheder (åbn en ticket)",
+    "linkPatreon": "Støt de gratis ressourcer",
+    "linkDocs": "Flere GTA V-data til udviklere"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Klubber, arena og kasino",
       "text": "Natklubber, arenaen fra Arena War og Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Kom i gang",
+    "places": "Steder",
+    "more": "Gå videre"
+  },
+  "first": {
+    "lead": "Eksempel: ændr natklubbens stil, i spillet eller i en fil.",
+    "s1Title": "I spillet",
+    "s1Text": "Skriv `/ipl` i spillet, søg efter »Natklub«, og vælg en stil. Ændringen gælder med det samme for alle spillere og bevares efter en genstart. Delen »Kode« giver dig linjen for dit valg.",
+    "s2Title": "I config.lua",
+    "s2Text": "Åbn `disdev-ipl/config.lua`, og tilføj denne linje:",
+    "s3Title": "Anvend",
+    "s3Text": "Genstart ressourcen med `restart disdev-ipl` i serverkonsollen. En ændring lavet i menuen eller med en kommando er stærkere end `config.lua`, indtil du trykker på »Nulstil«.",
+    "next": "Næste: siden for hvert sted viser alt, du kan ændre, med en linje til at kopiere."
+  },
+  "pl": {
+    "sentence": "Del af »@@UPDATE@@« (@@FAMILY@@).",
+    "warn": "Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.",
+    "where": "Hvor det er",
+    "coords": "Koordinater",
+    "name": "Navn",
+    "colDefault": "Indlæses som standard",
+    "sameChoices": "Alle placeringer nedenfor tilbyder de samme valg.",
+    "useId": "I linjerne på denne side erstatter du ID'et med ID'et for din placering (tabellen ovenfor).",
+    "nLocations": "@@N@@ placeringer",
+    "canChange": "Hvad du kan ændre",
+    "nothing": "Her er intet at indstille, bortset fra at slå det til eller fra.",
+    "always": "Dette sted er altid en del af kortet: der er ingen kontakt til at slå det fra.",
+    "onOff": "Slå til eller fra",
+    "onOffText": "Indlæses som standard: @@STATE@@.",
+    "oneAtATime": "Hver linje nedenfor er ét valg. Sæt den mellem tuborgklammerne i `Config.Interiors['id'] = { }` i `config.lua`; det komplette eksempel samler dem.",
+    "copyLine": "Linje til at kopiere",
+    "values": "Værdier",
+    "none": "Ingen",
+    "signText": "Teksten på skiltet på dette sted (højst 32 tegn).",
+    "example": "Komplet eksempel",
+    "exCfg": "config.lua: dine valg, anvendt ved hver start",
+    "exNone": "intet at vælge her, kun til eller fra",
+    "details": "Tekniske detaljer",
+    "nameEn": "Navn på engelsk",
+    "smallTitle": "Steder uden indstillinger",
+    "smallIntro": "Disse steder har kun en til/fra-kontakt, eller ingen. Hvert sted har sine koordinater og sin linje til at kopiere.",
+    "hubText": "Syv slags steder. Vælg en, og find så stedet med dets navn."
   }
 }

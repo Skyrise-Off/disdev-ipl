@@ -21,20 +21,11 @@
     "command": "Comando de console",
     "api": "API para desenvolvedores",
     "debug": "Ferramenta de debug",
-    "catalogue": "Interiores",
     "migrate": "Migrar do bob74_ipl",
     "faq": "Perguntas frequentes",
-    "menu": "Menu no jogo"
-  },
-  "cards": {
-    "install": "Dois minutos: uma pasta, uma linha no server.cfg.",
-    "catalogue": "Cada interior com seu id, coordenadas, estilos e entity sets.",
-    "api": "Exports de servidor e de cliente, com um exemplo em Lua para cada um.",
-    "migrate": "Qual id do disdev-ipl substitui cada objeto do bob74_ipl.",
-    "menu": "O menu /ipl: altere qualquer lugar no jogo, com imagens.",
-    "debug": "Verificar lugares no jogo: dump, ponto de entrada, teletransporte.",
-    "config": "Opcional: grupos de lugares, estilos e lugares que ficam intocados.",
-    "command": "Altere qualquer lugar pelo console do servidor."
+    "menu": "Menu no jogo",
+    "first": "Sua primeira alteração",
+    "places": "Lugares"
   },
   "words": {
     "copy": "Copiar",
@@ -52,9 +43,6 @@
     "menuCaption": "O menu em uma renderização de teste no navegador: as imagens do jogo só existem no jogo, aqui são substitutas."
   },
   "cat": {
-    "intro": "@@COUNT@@ interiores em @@FAMILIES@@ famílias, lidos do catálogo do recurso (<code>disdev-ipl/data/*.json</code>). Os nomes continuam sendo os nomes em inglês do jogo. Escolha uma família:",
-    "familyIntro": "Pacote DLC: @@PACKS@@. Build mínima do jogo: @@BUILD@@.",
-    "notTested": "O menu e lugares de várias famílias foram verificados no jogo, não todos os @@COUNT@@. Os entity sets vêm do bob74_ipl e dos scripts do jogo.",
     "switchOff": "Pode ser desativado",
     "alwaysOnMap": "sempre faz parte do mapa",
     "partOfPlace": "vem com {ID}",
@@ -105,8 +93,7 @@
     "objects": "Objetos",
     "onlyStyles": "só em",
     "yacht": "Posição do iate",
-    "pictureCredit": "Imagem: GTA Wiki, artigo @@PAGE@@ (CC BY-SA 3.0)",
-    "allFamilies": "Todas as famílias"
+    "pictureCredit": "Imagem: GTA Wiki, artigo @@PAGE@@ (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "No `server.cfg`, remova `ensure bob74_ipl` e adicione `ensure disdev-ipl`: cada lugar do mundo normal é carregado com seu estilo padrão, nada mais a fazer. Os objetos do bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) não têm cópia com o mesmo nome: cada um corresponde a um id do catálogo, e `SetStyle(id, choices)` substitui suas chamadas de estilo. A [página de migração](migrate-from-bob74.md) dá o id de cada objeto."
   },
   "home": {
-    "installTitle": "Instalar em 2 minutos",
+    "installTitle": "Instalar em 3 passos",
     "kindsTitle": "Explorar por tipo de lugar",
-    "kindsText": "Sete tipos de lugares, do jogo base à última atualização do GTA Online. Abra um para ver suas famílias e depois cada lugar com seu id, seus estilos e o código para copiar.",
-    "docsTitle": "Documentação",
-    "lead": "Todos os interiores e estados do mapa do GTA V e do GTA Online em um único recurso gratuito do FiveM. Adicione-o e cada interior do mundo normal é carregado com um estilo padrão limpo. Uma API de servidor muda o estilo de qualquer interior e todos os jogadores veem a mesma coisa."
+    "kindsText": "Cada família do menu /ipl, na mesma ordem. Abra uma para ver seus lugares e depois um lugar para ver tudo o que você pode mudar.",
+    "lead": "Todos os interiores e estados do mapa do GTA V e do GTA Online em um único recurso gratuito do FiveM. Adicione-o e cada interior do mundo normal é carregado com um estilo padrão limpo. Uma API de servidor muda o estilo de qualquer interior e todos os jogadores veem a mesma coisa.",
+    "step1": "Copie a pasta `disdev-ipl` para a sua pasta `resources`.",
+    "step2": "Remova `ensure bob74_ipl` (ou qualquer outro carregador de IPL) do `server.cfg` e adicione esta linha:",
+    "step3": "Inicie o servidor. Todos os interiores do mundo normal são carregados com um estilo padrão limpo.",
+    "searchTitle": "Encontrar um lugar",
+    "searchText": "Use a caixa de busca no topo da página e digite o que você sabe: um nome (boate, trailer do Trevor, bunker), o nome de uma atualização, um id como `afterhours.nightclub.main` ou um nome do bob74_ipl.",
+    "moreTitle": "Ir além",
+    "linksTitle": "Links",
+    "linkGithub": "Download e código-fonte",
+    "linkDiscord": "Ajuda e novidades (abra um ticket)",
+    "linkPatreon": "Apoie os recursos gratuitos",
+    "linkDocs": "Mais dados de GTA V para desenvolvedores"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Clubes, arena e cassino",
       "text": "Casas noturnas, a arena do Arena War e o Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Começar",
+    "places": "Lugares",
+    "more": "Ir além"
+  },
+  "first": {
+    "lead": "Exemplo: mudar o estilo da boate, no jogo ou em um arquivo.",
+    "s1Title": "No jogo",
+    "s1Text": "Digite `/ipl` no jogo, procure \"Boate\" e escolha um estilo. A mudança vale na hora para todos os jogadores e é mantida após uma reinicialização. A parte \"Código\" mostra a linha da sua escolha.",
+    "s2Title": "No config.lua",
+    "s2Text": "Abra `disdev-ipl/config.lua` e adicione esta linha:",
+    "s3Title": "Aplicar",
+    "s3Text": "Reinicie o recurso com `restart disdev-ipl` no console do servidor. Uma mudança feita no menu ou por comando prevalece sobre o `config.lua` até você apertar \"Redefinir\".",
+    "next": "Em seguida: a página de cada lugar lista tudo o que você pode mudar, com uma linha para copiar."
+  },
+  "pl": {
+    "sentence": "Faz parte de \"@@UPDATE@@\" (@@FAMILY@@).",
+    "warn": "Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.",
+    "where": "Onde fica",
+    "coords": "Coordenadas",
+    "name": "Nome",
+    "colDefault": "Carregado por padrão",
+    "sameChoices": "Todos os locais abaixo oferecem as mesmas escolhas.",
+    "useId": "Nas linhas desta página, troque o ID pelo do seu local (tabela acima).",
+    "nLocations": "@@N@@ locais",
+    "canChange": "O que você pode mudar",
+    "nothing": "Aqui não há nada a ajustar, só ligar ou desligar.",
+    "always": "Este lugar sempre faz parte do mapa: não há interruptor para desligá-lo.",
+    "onOff": "Ligar ou desligar",
+    "onOffText": "Carregado por padrão: @@STATE@@.",
+    "oneAtATime": "Cada linha abaixo é uma escolha. Coloque-a entre as chaves de `Config.Interiors['id'] = { }` no `config.lua`; o exemplo completo as reúne.",
+    "copyLine": "Linha para copiar",
+    "values": "Valores",
+    "none": "Nenhum",
+    "signText": "O texto exibido na placa deste lugar (no máximo 32 caracteres).",
+    "example": "Exemplo completo",
+    "exCfg": "config.lua: suas escolhas, aplicadas a cada inicialização",
+    "exNone": "nada a escolher aqui, só ligar ou desligar",
+    "details": "Detalhes técnicos",
+    "nameEn": "Nome em inglês",
+    "smallTitle": "Lugares sem ajustes",
+    "smallIntro": "Estes lugares só têm um interruptor de ligar e desligar, ou nenhum. Cada um tem suas coordenadas e sua linha para copiar.",
+    "hubText": "Sete tipos de lugares. Escolha um e depois o lugar pelo nome."
   }
 }

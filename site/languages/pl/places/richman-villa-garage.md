@@ -1,0 +1,53 @@
+---
+title: "Richman Villa garage"
+parent: "A Safehouse in the Hills"
+grand_parent: "Miejsca"
+nav_exclude: true
+nav_url: "/pl/interiors/mansions.html"
+permalink: "/pl/places/richman-villa-garage.html"
+lang: "pl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Richman Villa garage
+
+<div class="dd-place-head"><p class="dd-place-sentence">Część „A Safehouse in the Hills” (A Safehouse in the Hills).</p></div>
+
+<p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
+
+## Gdzie jest {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Współrzędne</dt><dd><span class="dd-code"><code>vector3(-1678.04, 498.81, 117.1)</code><button type="button" class="vcopy" data-copy="vector3(-1678.04, 498.81, 117.1)" data-done="Skopiowano" aria-label="Kopiuj vector3(-1678.04, 498.81, 117.1)" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punkt wejścia</dt><dd><span class="dd-code"><code>vector4(-1678.04, 498.81, 117.1, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-1678.04, 498.81, 117.1, 0.0)" data-done="Skopiowano" aria-label="Kopiuj vector4(-1678.04, 498.81, 117.1, 0.0)" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">jeszcze niezapisany: ten vector4 używa heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>mansions.garage.richman</code><button type="button" class="vcopy" data-copy="mansions.garage.richman" data-done="Skopiowano" aria-label="Kopiuj mansions.garage.richman" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Co możesz zmienić {#change}
+
+Nie ma tu nic do ustawienia poza włączeniem lub wyłączeniem.
+
+### Włącz lub wyłącz
+
+To miejsce zawsze jest częścią mapy: nie ma przełącznika, aby je wyłączyć.
+
+## Pełny przykład {#example}
+
+```lua
+-- config.lua: Twoje wybory, stosowane przy każdym starcie
+Config.Interiors['mansions.garage.richman'] = {
+    -- nie ma tu nic do wyboru, tylko włączenie lub wyłączenie
+}
+
+-- serwer: te same wybory dla każdego gracza, zachowane po restarcie
+local interior = exports['disdev-ipl']:GetInterior('mansions.garage.richman')
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Szczegóły techniczne</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupa</dt><dd><code>online</code></dd></div><div><dt>Paczka DLC</dt><dd><code>mp2025_02</code> <span class="muted">A Safehouse in the Hills</span></dd></div><div><dt>Minimalny build</dt><dd><code>3751</code></dd></div><div><dt>Ładowane domyślnie</dt><dd>Tak</dd></div><div><dt>Można wyłączyć</dt><dd>Nie <span class="muted">(należy do {ID})</span></dd></div><div><dt>Archetyp</dt><dd><code>m25_2_int_mansion_garage</code></dd></div><div><dt>Promień</dt><dd><code>60</code></dd></div><div><dt>Sprawdzone w grze</dt><dd><span class="muted">Jeszcze nie przetestowano w grze</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">brak w bob74_ipl</span></dd></div></dl>
+
+- Uwagi: Not in bob74. Garage of mansions.villa.richman: its IPL is loaded by the villa entry. Listing only: no entity set.
+- Źródła: <code>S2</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Richman%20Villa%20garage" target="_blank" rel="noopener">Zdjęcia na GTA Wiki</a>
+
+</details>

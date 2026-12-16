@@ -1,0 +1,90 @@
+---
+title: "Trevor’s trailer (Sandy Shores)"
+parent: "Story mode"
+grand_parent: "Lugares"
+nav_exclude: true
+nav_url: "/es/interiors/story.html"
+permalink: "/es/places/trevors-trailer-sandy-shores.html"
+lang: "es"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Trevor’s trailer (Sandy Shores)
+
+<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Trevor's_Trailer" target="_blank" rel="noopener" title="Trevor's Trailer (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b2/TrevorTrailer-GTAV.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Forma parte de «Base game» (Story mode).</p></div>
+
+<p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
+
+## Dónde está {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordenadas</dt><dd><span class="dd-code"><code>vector3(1972.75, 3818.13, 32.03)</code><button type="button" class="vcopy" data-copy="vector3(1972.75, 3818.13, 32.03)" data-done="Copiado" aria-label="Copiar vector3(1972.75, 3818.13, 32.03)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punto de entrada</dt><dd><span class="dd-code"><code>vector4(1972.61, 3817.04, 33.43, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(1972.61, 3817.04, 33.43, 0.0)" data-done="Copiado" aria-label="Copiar vector4(1972.61, 3817.04, 33.43, 0.0)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punto candidato sacado de los archivos del juego, aún no medido en el juego</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>story.trailer.trevor</code><button type="button" class="vcopy" data-copy="story.trailer.trevor" data-done="Copiado" aria-label="Copiar story.trailer.trevor" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Lo que puedes cambiar {#change}
+
+### Encenderlo o apagarlo
+
+Cargado por defecto: Sí.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('story.trailer.trevor', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('story.trailer.trevor', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('story.trailer.trevor', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Cada línea de abajo es una elección. Ponla entre las llaves de `Config.Interiors['id'] = { }` en `config.lua`; el ejemplo completo las agrupa.
+
+### Estilo
+
+<div class="dd-values"><span class="dd-value">Tidy<button type="button" class="vcopy" data-copy="style = 'tidy'" data-done="Copiado" aria-label="Copiar style = 'tidy'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value is-default">Messy <span class="dd-tag">por defecto</span><button type="button" class="vcopy" data-copy="style = 'trash'" data-done="Copiado" aria-label="Copiar style = 'trash'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opciones
+
+| Opción | Cargado por defecto | Línea para copiar |
+|---|---|---|
+| Helmet | No | <span class="dd-code"><code>options = { helmet = true }</code><button type="button" class="vcopy" data-copy="options = { helmet = true }" data-done="Copiado" aria-label="Copiar options = { helmet = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Briefcase | No | <span class="dd-code"><code>options = { briefcase = true }</code><button type="button" class="vcopy" data-copy="options = { briefcase = true }" data-done="Copiado" aria-label="Copiar options = { briefcase = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Michael staying over | No | <span class="dd-code"><code>options = { michaelstay = true }</code><button type="button" class="vcopy" data-copy="options = { michaelstay = true }" data-done="Copiado" aria-label="Copiar options = { michaelstay = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Ejemplo completo {#example}
+
+```lua
+-- config.lua: tus elecciones, aplicadas en cada inicio
+Config.Interiors['story.trailer.trevor'] = {
+    style = 'trash', -- Estilo: Tidy / Messy
+    options = {
+        helmet = false, -- Helmet
+        briefcase = false, -- Briefcase
+        michaelstay = false, -- Michael staying over
+    },
+}
+
+-- servidor: las mismas opciones para todos los jugadores, conservadas tras un reinicio
+exports['disdev-ipl']:SetStyle('story.trailer.trevor', { style = 'trash' })
+
+-- cliente: coloca tus propios objetos cuando el interior esté listo
+exports['disdev-ipl']:OnReady('story.trailer.trevor', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalles técnicos</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupo</dt><dd><code>world</code></dd></div><div><dt>Pack DLC</dt><dd><code>basegame</code> <span class="muted">Base game</span></dd></div><div><dt>Build mínima</dt><dd><code>1</code></dd></div><div><dt>Cargado por defecto</dt><dd>Sí</dd></div><div><dt>Se puede desactivar</dt><dd>Sí</dd></div><div><dt>Arquetipo</dt><dd><code>v_trailer</code> <code>v_trailertidy</code> <code>v_trailertrash</code></dd></div><div><dt>Radio</dt><dd><code>60</code></dd></div><div><dt>Comprobado en el juego</dt><dd><span class="muted">Aún no probado en el juego</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetTrevorsTrailerObject</code></dd></div></dl>
+
+**Estilos**
+
+| Estilo | IPL |
+|---|---|
+| <code>tidy</code> | <code>trevorstrailertidy</code> |
+| <code>trash</code> <span class="dd-tag">por defecto</span> | <code>TrevorsTrailerTrash</code> |
+
+**Opciones**
+
+| Opción | Cargado por defecto | Entity sets |
+|---|---|---|
+| <code>helmet</code> | No | <code>V_26_Trevor_Helmet3</code> |
+| <code>briefcase</code> | No | <code>V_24_Trevor_Briefcase3</code> |
+| <code>michaelstay</code> | No | <code>V_26_Michael_Stay3</code> |
+
+- Fuentes: <code>S1</code> <code>S2</code> <code>S6:bob74_ipl/gtav/trevors_trailer</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Trevor's%20trailer" target="_blank" rel="noopener">Imágenes en la GTA Wiki</a>
+
+</details>

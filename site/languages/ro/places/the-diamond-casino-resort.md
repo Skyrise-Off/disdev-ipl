@@ -1,0 +1,93 @@
+---
+title: "The Diamond Casino & Resort"
+parent: "Diamond Casino"
+grand_parent: "Locuri"
+nav_exclude: true
+nav_url: "/ro/interiors/casino.html"
+permalink: "/ro/places/the-diamond-casino-resort.html"
+lang: "ro"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# The Diamond Casino &amp; Resort
+
+<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/GTA_Online:_The_Diamond_Casino_%26_Resort" target="_blank" rel="noopener" title="GTA Online: The Diamond Casino &amp; Resort (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Face parte din „The Diamond Casino &amp; Resort” (Diamond Casino).</p></div>
+
+<p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
+
+## Unde se află {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordonate</dt><dd><span class="dd-code"><code>vector3(1100.0, 220.0, -50.0)</code><button type="button" class="vcopy" data-copy="vector3(1100.0, 220.0, -50.0)" data-done="Copiat" aria-label="Copiază vector3(1100.0, 220.0, -50.0)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punct de intrare</dt><dd><span class="dd-code"><code>vector4(1087.94, 216.98, -49.2, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(1087.94, 216.98, -49.2, 0.0)" data-done="Copiat" aria-label="Copiază vector4(1087.94, 216.98, -49.2, 0.0)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punct candidat luat din fișierele jocului, încă nemăsurat în joc</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>casino.building.main</code><button type="button" class="vcopy" data-copy="casino.building.main" data-done="Copiat" aria-label="Copiază casino.building.main" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Ce poți schimba {#change}
+
+### Pornește-l sau oprește-l
+
+Încărcat implicit: Da.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('casino.building.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('casino.building.main', false)" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetEnabled('casino.building.main', false)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.
+
+### Variante
+
+**aircon**
+
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { aircon = 'normal' }" data-done="Copiat" aria-label="Copiază variants = { aircon = 'normal' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Broken<button type="button" class="vcopy" data-copy="variants = { aircon = 'broken' }" data-done="Copiat" aria-label="Copiază variants = { aircon = 'broken' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opțiuni
+
+| Opțiune | Încărcat implicit | Linie de copiat |
+|---|---|---|
+| Cameras | Da | <span class="dd-code"><code>options = { cameras = false }</code><button type="button" class="vcopy" data-copy="options = { cameras = false }" data-done="Copiat" aria-label="Copiază options = { cameras = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Exemplu complet {#example}
+
+```lua
+-- config.lua: alegerile tale, aplicate la fiecare pornire
+Config.Interiors['casino.building.main'] = {
+    variants = {
+        aircon = 'normal', -- aircon: Normal / Broken
+    },
+    options = {
+        cameras = true, -- Cameras
+    },
+}
+
+-- server: aceleași alegeri pentru toți jucătorii, păstrate după repornire
+exports['disdev-ipl']:SetEnabled('casino.building.main', false)
+
+-- client: pune-ți propriile obiecte când interiorul este gata
+exports['disdev-ipl']:OnReady('casino.building.main', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalii tehnice</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grup</dt><dd><code>online</code></dd></div><div><dt>Pachet DLC</dt><dd><code>mpvinewood</code> <span class="muted">The Diamond Casino &amp; Resort</span></dd></div><div><dt>Build minim</dt><dd><code>2060</code></dd></div><div><dt>Încărcat implicit</dt><dd>Da</dd></div><div><dt>Poate fi dezactivat</dt><dd>Da</dd></div><div><dt>Archetype</dt><dd><span class="muted">neînregistrat (fără verificare MLO pentru acest interior)</span></dd></div><div><dt>Rază</dt><dd><code>150</code></dd></div><div><dt>Verificat în joc</dt><dd><span class="muted">Netestat încă în joc</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetDiamondCasinoObject</code></dd></div></dl>
+
+**IPL-uri**
+
+- Mereu încărcate: <code>hei_dlc_windows_casino</code> <code>vw_dlc_casino_door</code> <code>hei_dlc_casino_door</code> <code>vw_casino_main</code>
+
+**Variante**
+
+| Grup | Valori | Entity set-uri |
+|---|---|---|
+| <code>aircon</code> | <code>normal</code> <span class="dd-tag">implicit</span> | IPL-uri: <code>hei_dlc_casino_aircon</code> |
+|  | <code>broken</code> | IPL-uri: <code>ch_dlc_casino_aircon_broken</code> |
+
+**Opțiuni**
+
+| Opțiune | Încărcat implicit | Entity set-uri |
+|---|---|---|
+| <code>cameras</code> | Da | IPL-uri: <code>ch_h3_casino_cameras</code> |
+
+- Note: coords = casino interior origin used by bob74 for the garage and car park; the main hall point to check with /ipldebug. Roof states of the Diamond Casino Heist, not in bob74 (S1 ipls.json, confirmed by S5): gb_casino_heist (prep mission) removes hei_dlc_casino_aircon and requests ch_dlc_casino_aircon_broken (roof air conditioning sabotaged); fm_mission_controller removes ch_h3_casino_cameras when the crew has disabled the security cameras (present in normal play, so on by default). Not added: hei_dlc_casino_door_broken and hei_vw_dlc_casino_door_replay (S1 only, no game script loads them), ch_cutscene_casino (cutscene only, requested and removed by the scripts around a cutscene), vw_casino_billboard (S1 only, city billboard at 613, -163).
+- Surse: <code>S1</code> <code>S6:bob74_ipl/dlc_casino/casino</code> <code>S5:gb_casino_heist</code> <code>S5:fm_mission_controller</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Diamond%20Casino%20%26%20Resort" target="_blank" rel="noopener">Imagini pe GTA Wiki</a>
+
+</details>

@@ -3,76 +3,162 @@ title: "Ana sayfa"
 icon: "home"
 nav_order: 1
 permalink: "/tr/"
-cards_kinds:
-  - title: "Temel oyun ve hikâye"
-    url: "/tr/interiors/#base"
+cards_families:
+  - title: "Base game world"
+    url: "/tr/interiors/world.html"
+    text: "Base game, Heists, Lowriders, Bikers"
+    badge: "52 interior"
     image: "https://static.wikia.nocookie.net/gtawiki/images/0/0f/Vangelico_GTA_V.png/revision/latest/scale-to-width-down/480"
-    text: "Harita düzeltmeleri, dükkânlar, hastaneler, hikâye evleri ve North Yankton."
-    badge: "62 interior"
-  - title: "Konutlar"
-    url: "/tr/interiors/#homes"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/2c/ASafehouseInTheHills-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
-    text: "Daireler, High Life evleri, çatı katları, kazıklı evler ve sığınaklar."
-    badge: "31 interior"
-  - title: "Yatlar"
-    url: "/tr/interiors/#yachts"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/480"
-    text: "GTA Online’ın her özel yatı, stilleri ve donanımlarıyla."
-    badge: "42 interior"
-  - title: "Ofisler ve ajanslar"
-    url: "/tr/interiors/#offices"
+  - title: "Story mode"
+    url: "/tr/interiors/story.html"
+    text: "Base game"
+    badge: "9 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f1/DeSantaResidence-GTAV.png/revision/latest/scale-to-width-down/480"
+  - title: "North Yankton"
+    url: "/tr/interiors/northyankton.html"
+    text: "Base game"
+    badge: "1 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg/revision/latest/scale-to-width-down/480"
+  - title: "GTA Online apartments"
+    url: "/tr/interiors/gtao.html"
+    text: "Base game, Heists"
+    badge: "4 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/3/30/Executives_And_Other_Criminals.jpg/revision/latest/scale-to-width-down/480"
+  - title: "High Life apartments"
+    url: "/tr/interiors/highlife.html"
+    text: "The Business Update"
+    badge: "6 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9f/TheHighLifeUpdate-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Heists"
+    url: "/tr/interiors/heist.html"
+    text: "Heists"
+    badge: "5 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/0/02/HeistsUpdate-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Penthouses and stilt houses"
+    url: "/tr/interiors/apartment.html"
+    text: "Executives and Other Criminals"
+    badge: "11 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/3/30/Executives_And_Other_Criminals.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Executive offices"
+    url: "/tr/interiors/executive.html"
+    text: "Further Adventures in Finance and Felony"
+    badge: "7 interior"
     image: "https://static.wikia.nocookie.net/gtawiki/images/7/7c/GTAOFAFF-Artwork-GTAO.jpg/revision/latest/scale-to-width-down/480"
-    text: "CEO ofisleri, ajanslar, depolar ve Money Fronts güncellemesinin mekânları."
-    badge: "26 interior"
-  - title: "Suç işletmeleri"
-    url: "/tr/interiors/#business"
+  - title: "Bikers"
+    url: "/tr/interiors/biker.html"
+    text: "Bikers"
+    badge: "8 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9c/GTAOnlineBikers-Artwork-GTAO.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Import/Export"
+    url: "/tr/interiors/importexport.html"
+    text: "Import/Export"
+    badge: "18 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/de/ImportExport-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Bunkers"
+    url: "/tr/interiors/gunrunning.html"
+    text: "Gunrunning"
+    badge: "3 interior"
     image: "https://static.wikia.nocookie.net/gtawiki/images/3/39/Gunrunning-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Motorcu kulüp evleri, garajlar, sığınaklar, hangarlar, atölyeler ve laboratuvarlar."
-    badge: "51 interior"
-  - title: "Soygunlar ve üsler"
-    url: "/tr/interiors/#heists"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/5/55/TheCayoPericoHeist-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Soygun planlama odaları, Doomsday tesisi, Casino kasası, Cayo Perico ve Kortz Center."
-    badge: "48 interior"
-  - title: "Kulüpler, arena ve kumarhane"
-    url: "/tr/interiors/#venues"
+  - title: "Hangars"
+    url: "/tr/interiors/smuggler.html"
+    text: "Smuggler’s Run"
+    badge: "1 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/62/SmugglersRun-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "Facilities"
+    url: "/tr/interiors/doomsday.html"
+    text: "The Doomsday Heist"
+    badge: "6 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a3/TheDoomsdayHeist-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "Nightclubs"
+    url: "/tr/interiors/afterhours.html"
+    text: "After Hours"
+    badge: "3 interior"
     image: "https://static.wikia.nocookie.net/gtawiki/images/1/1c/AfterHours-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
-    text: "Gece kulüpleri, Arena War arenası ve Diamond Casino."
+  - title: "Arena War"
+    url: "/tr/interiors/arena.html"
+    text: "Arena War"
+    badge: "4 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/28/ArenaWar-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Diamond Casino"
+    url: "/tr/interiors/casino.html"
+    text: "The Diamond Casino & Resort"
+    badge: "3 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Diamond Casino Heist"
+    url: "/tr/interiors/casinoheist.html"
+    text: "The Diamond Casino Heist"
     badge: "10 interior"
-cards:
-  - title: "Kurulum"
-    url: "/tr/installation.html"
-    placeholder: "basics"
-    text: "İki dakika: bir klasör, server.cfg içinde bir satır."
-  - title: "Oyun içi menü"
-    url: "/tr/menu.html"
-    placeholder: "tool"
-    text: "/ipl menüsü: oyunda her mekânı görsellerle değiştir."
-  - title: "Geliştirici API'si"
-    url: "/tr/api.html"
-    image: "/assets/images/cards/natives.webp"
-    text: "Sunucu ve istemci export'ları, her biri için bir Lua örneğiyle."
-  - title: "Hata ayıklama aracı"
-    url: "/tr/debug-tool.html"
-    placeholder: "tutorial"
-    text: "Mekânları oyunda denetle: döküm, giriş noktası, ışınlanma."
-  - title: "Interior'lar"
-    url: "/tr/interiors/"
-    image: "/assets/images/cards/places.webp"
-    text: "Her interior; id'si, koordinatları, stilleri ve entity set'leriyle."
-    badge: "270"
-  - title: "bob74_ipl'den geçiş"
-    url: "/tr/migrate-from-bob74.html"
-    placeholder: "compare"
-    text: "Her bob74_ipl nesnesinin yerini hangi disdev-ipl id'si alır."
-  - title: "Yapılandırma"
-    url: "/tr/configuration.html"
-    placeholder: "resource"
-    text: "İsteğe bağlı: mekân grupları, stiller ve dokunulmayacak mekânlar."
-  - title: "Konsol komutu"
-    url: "/tr/console-command.html"
-    placeholder: "library"
-    text: "Her mekânı sunucu konsolundan değiştir."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Summer Special"
+    url: "/tr/interiors/summer.html"
+    text: "Los Santos Summer Special"
+    badge: "1 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/e/ef/LosSantosSummerSpecial-GTAO.png/revision/latest/scale-to-width-down/480"
+  - title: "Cayo Perico"
+    url: "/tr/interiors/cayoperico.html"
+    text: "The Cayo Perico Heist"
+    badge: "10 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/5/55/TheCayoPericoHeist-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Tuners"
+    url: "/tr/interiors/tuner.html"
+    text: "Los Santos Tuners"
+    badge: "3 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/68/GTAOnline-LosSantosTuners-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Contract"
+    url: "/tr/interiors/contract.html"
+    text: "The Contract"
+    badge: "9 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTAOnline-TheContract-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Yachts"
+    url: "/tr/interiors/yacht.html"
+    text: "Executives and Other Criminals, The Cayo Perico Heist, The Contract"
+    badge: "41 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/480"
+  - title: "The Criminal Enterprises"
+    url: "/tr/interiors/enterprises.html"
+    text: "The Criminal Enterprises"
+    badge: "3 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/de/TheCriminalEnterprises-GTAOe-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Los Santos Drug Wars"
+    url: "/tr/interiors/drugwars.html"
+    text: "Los Santos Drug Wars"
+    badge: "5 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/7/7d/LosSantosDrugWars-GTAOe-AnnouncementArtwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "San Andreas Mercenaries"
+    url: "/tr/interiors/mercenaries.html"
+    text: "San Andreas Mercenaries"
+    badge: "4 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/17/SanAndreasMercenaries-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Agents of Sabotage"
+    url: "/tr/interiors/sabotage.html"
+    text: "Agents of Sabotage"
+    badge: "6 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/24/AgentsOfSabotage-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Money Fronts"
+    url: "/tr/interiors/moneyfronts.html"
+    text: "Money Fronts"
+    badge: "7 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/61/MoneyFronts-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "A Safehouse in the Hills"
+    url: "/tr/interiors/mansions.html"
+    text: "A Safehouse in the Hills"
+    badge: "10 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/2c/ASafehouseInTheHills-GTAO-Artwork.png/revision/latest/scale-to-width-down/480"
+  - title: "The Kortz Center Heist"
+    url: "/tr/interiors/kortz.html"
+    text: "The Kortz Center Heist"
+    badge: "7 interior"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "The Chop Shop"
+    url: "/tr/interiors/chopshop.html"
+    text: "The Chop Shop, The Chop Shop (Enhanced)"
+    badge: "9 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c5/TheChopShop-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
+  - title: "Bottom Dollar Bounties"
+    url: "/tr/interiors/bounties.html"
+    text: "Bottom Dollar Bounties, Bottom Dollar Bounties (Enhanced)"
+    badge: "4 interior"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/9c/BottomDollarBounties-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
 lang: "tr"
 generated: true
 ---
@@ -83,72 +169,42 @@ generated: true
 <img class="dd-hero-bg" src="{{ '/assets/images/cards/places.webp' | relative_url }}" alt="" width="960" height="540" fetchpriority="high" decoding="async">
 <div class="dd-hero-brand"><img src="{{ '/assets/images/brand/logo-128.png' | relative_url }}" alt="" width="56" height="56"><h1>DisDev IPL</h1></div>
 <p>Tüm GTA V ve GTA Online interior'ları ve harita durumları tek bir ücretsiz FiveM kaynağında. Ekle, normal dünyadaki her interior temiz bir varsayılan stille yüklensin. Tek bir sunucu API'si herhangi bir interior'ın stilini değiştirir ve her oyuncu aynı şeyi görür.</p>
-<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '/tr/installation.html' | relative_url }}">Kurulum</a><a class="btn btn-outline" href="{{ '/tr/interiors/' | relative_url }}">Interior'lar</a><a class="btn btn-outline" href="https://github.com/Skyrise-Off/disdev-ipl">GitHub</a></div>
+<div class="dd-hero-actions"><a class="btn btn-primary" href="{{ '/tr/installation.html' | relative_url }}">Kurulum</a><a class="btn btn-outline" href="{{ '/tr/interiors/' | relative_url }}">Mekânlar</a><a class="btn btn-outline" href="https://github.com/Skyrise-Off/disdev-ipl">GitHub</a></div>
 <ul class="dd-hero-stats"><li><b>270</b>interior</li><li><b>31</b>aile</li><li><b>14</b>dil</li><li><b>MIT</b>lisans</li></ul>
 </div>
 
-- **270 interior**, 31 ailede; temel oyundan The Kortz Center Heist'e kadar (oyun build'i 3889).
-- **Bağımsız**: ESX, QBCore, Qbox, başka herhangi bir framework ile ya da framework olmadan çalışır. Veritabanı yok, bağımlılık yok.
-- **Sunucu tarafından senkronize edilir**: sonradan katılan oyuncular aynı stilleri görür; ev script'leri için oyuncuya özel görünümler.
-- **Ücretsiz ve açık kaynak**, MIT Lisansı altında, ücretli script'lerde kullanılabilir.
+## 3 adımda kurulum
+
+1. `disdev-ipl` klasörünü `resources` klasörünüze kopyalayın.
+2. `server.cfg` dosyasından `ensure bob74_ipl` satırını (veya başka bir IPL yükleyicisini) kaldırın ve şu satırı ekleyin:
+
+   ```cfg
+   ensure disdev-ipl
+   ```
+
+3. Sunucuyu başlatın. Normal dünyanın tüm interior'ları temiz bir varsayılan stille yüklenir.
+
+[Kurulum](installation.md) · [İlk değişikliğiniz](first-change.md)
+
+## Bir mekân bulun
+
+Sayfanın üstündeki arama kutusunu kullanın ve bildiğinizi yazın: bir ad (gece kulübü, Trevor'ın karavanı, sığınak), bir güncellemenin adı, `afterhours.nightclub.main` gibi bir kimlik veya bir bob74_ipl adı.
 
 ## Mekân türüne göre gözat
 
-Temel oyundan GTA Online’ın son güncellemesine kadar yedi tür mekân. Birini aç, ailelerini gör; ardından her mekânı kimliği, stilleri ve kopyalanacak koduyla inceleyin.
+/ipl menüsündeki her aile, aynı sırayla. Mekânlarını görmek için birini açın, ardından değiştirebileceğiniz her şeyi görmek için bir mekân seçin.
 
-{% include cards.html items=page.cards_kinds %}
+{% include cards.html items=page.cards_families %}
 
-## Dokümantasyon
+## Daha fazlası
 
-{% include cards.html items=page.cards %}
-
-## 2 dakikada kurulum
-
-`disdev-ipl` klasörünü `resources` klasörüne koy, sonra `server.cfg` içine ekle (`ensure bob74_ipl` veya başka bir IPL yükleyiciyi kaldırdıktan sonra):
-
-```cfg
-ensure disdev-ipl
-```
-
-Ayrıntılar: [Kurulum](installation.md).
-
-## Neden bob74_ipl yerine DisDev IPL
-
-Bob74'ün [bob74_ipl](https://github.com/Bob74/bob74_ipl) projesi FiveM'in tarihî IPL yükleyicisi ve mekân mekân incelediğimiz referanstır. DisDev IPL onun yaptıklarını korur ve aşağıdakileri ekler. Sayılar kataloğumuzda ve bob74_ipl 2.7.1 sürümünde sayıldı (2026-12-15).
-
-|  | bob74_ipl | DisDev IPL | Nasıl saydık |
-|---|---:|---:|---|
-| **Mekânlar** | 172 | **270** (+98) | Kataloğumuzdaki girişler; bob74_ipl için kaynakları bir bob74_ipl dosyasını gösterenler (açık pull request'ler sayılmadı). |
-| **Entity set'ler** | 870 | **1292** (+422) | Kataloğumuzdaki farklı entity set adları; bob74_ipl için Lua dosyalarında da yazılı olanlar. |
-| **IPL adları** | 363 | **679** (+316) | Kataloğumuzdaki farklı IPL adları; bob74_ipl için Lua dosyalarında da yazılı olanlar. |
-| **Yatlar** | 2 | **44** (+42) | Kimliğinde "yacht" geçen mekânlar; bob74_ipl için onun yükledikleri. |
-| **Hikâye dünya durumları** | 0 | **12** (+12) | <code>world.state.*</code> mekânları (hikâye görevlerinin belirlediği harita durumları); bob74_ipl için onun yükledikleri. |
-
-### DisDev IPL neler ekler
-
-- **Oyun içi menü `/ipl`**: oyundan görsellerle (galeri) her mekân, yerinde değiştirmek için bir panel ve kendi script'ine kopyalayacağın kod.
-- **Sunucunun kaydettiği ayarlar**: menüde, konsolda veya API'de seçtiklerin yeniden başlatmadan sonra da kalır, hiçbir dosyayı düzenlemeden.
-- **Daha fazla mekân**: özel yatlar, Terrorbyte, Avenger, Doomsday denizaltısı, silosu ve IAA'sı, Cayo Perico malikânesi, Arena War arenası ve atölyesi, Diamond Casino soygununun arka alanları, atari makineleri, hikâye dünya durumları.
-- **Her mekân için oyun kaynakları**: her giriş verilerinin nereden geldiğini (oyun dosyaları ve script'leri) belirtir, otomatik kontroller (katalog biçimi, mekânlar, çevrimdışı testler) her değişiklikte çalışır.
-- **Seçenekler yalnızca doğru stilde**: oyunun yalnızca bazı stillerde sunduğu bir seçenek yalnızca o stillerde sunulur.
-- **Zemine ışınlanma**: ölçülmüş giriş noktası, yoksa mekânın altında bulunan bir zemin.
-- **Belgelenmiş export'lar**: 9 sunucu ve 10 istemci export'u, tüm mekânlar için tek biçim, her biri [Geliştirici API](api.md) sayfasında imzası ve bir örneğiyle.
-- **Hata ayıklama araçları**: `dump` (çevrendeki her mekânın durumu), `entry` (bir giriş noktası ölçme), `find` (bir modelin en yakın harita nesnesi) ve `pictures` ile `/ipldebug`.
-- **14 dilde belge sitesi**; oyun içi menü İngilizce ve Fransızca.
-
-### bob74_ipl'den 2 dakikada geçiş
-
-`server.cfg` içinde `ensure bob74_ipl` satırını kaldır ve `ensure disdev-ipl` ekle: normal dünyanın her mekânı varsayılan stiliyle yüklenir, başka bir şey yapmana gerek yok. bob74_ipl nesnelerinin (`exports.bob74_ipl:GetXxxObject()`) aynı adla bir kopyası yoktur: her biri bir katalog kimliğine karşılık gelir ve `SetStyle(id, choices)` stil çağrılarının yerini alır. [Geçiş sayfası](migrate-from-bob74.md) her nesnenin kimliğini verir.
+[Yapılandırma](configuration.md) · [Konsol komutu](console-command.md) · [Geliştirici API'si](api.md) · [Hata ayıklama aracı](debug-tool.md) · [bob74_ipl'den geçiş](migrate-from-bob74.md) · [SSS](faq.md)
 
 ## Bağlantılar
 
-- Kaynak kod ve sürümler: [GitHub](https://github.com/Skyrise-Off/disdev-ipl)
-- Yardım ve haberler: [Discord](https://discord.gg/DrSNm7w7tP) (ticket aç)
-- Ücretsiz kaynaklara destek ol: [Patreon](https://www.patreon.com/disdevoff)
+- İndirme ve kaynak kod: [GitHub](https://github.com/Skyrise-Off/disdev-ipl/releases)
+- Yardım ve haberler (bilet açın): [Discord](https://discord.gg/DrSNm7w7tP)
+- Ücretsiz kaynakları destekleyin: [Patreon](https://www.patreon.com/disdevoff)
 - Geliştiriciler için daha fazla GTA V verisi: [DisDev GTA Docs](https://skyrise-off.github.io/disdev-gta-docs/)
-
-## Not
-
-DisDev IPL, Rockstar Games veya Take-Two Interactive ile bağlantılı değildir, onlar tarafından onaylanmamış, desteklenmemiş veya tavsiye edilmemiştir. Oyuna ait hiçbir dosya içermez: her IPL, interior ve entity set, oyuncunun kendi oyunundan adıyla yüklenir. Görseller bu sitede asla saklanmaz; bağlantılar GTA Wiki'ye gider.
 
 <p class="dd-note-small">Banner ve kartların illüstrasyonları yapay zekâ (ChatGPT) ile üretildi: Rockstar çalışması değildir. Görseller GTA Wiki’den bağlanır (metinleri CC BY-SA 3.0 altındadır) ve bu sitede asla saklanmaz. Rockstar Games’e aittir.</p>

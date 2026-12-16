@@ -21,20 +21,11 @@
     "command": "Příkaz konzole",
     "api": "API pro vývojáře",
     "debug": "Ladicí nástroj",
-    "catalogue": "Interiéry",
     "migrate": "Přechod z bob74_ipl",
     "faq": "FAQ",
-    "menu": "Menu ve hře"
-  },
-  "cards": {
-    "install": "Dvě minuty: jedna složka, jeden řádek v server.cfg.",
-    "catalogue": "Každý interiér s id, souřadnicemi, styly a entity sety.",
-    "api": "Exporty serveru a klienta, ke každému příklad v Lua.",
-    "migrate": "Které id z disdev-ipl nahrazuje každý objekt z bob74_ipl.",
-    "menu": "Menu /ipl: měň libovolné místo ve hře, s obrázky.",
-    "debug": "Kontrola míst ve hře: výpis, vstupní bod, teleport.",
-    "config": "Volitelné: skupiny míst, styly a místa, kterých se nedotknout.",
-    "command": "Měň libovolné místo z konzole serveru."
+    "menu": "Menu ve hře",
+    "first": "Vaše první změna",
+    "places": "Místa"
   },
   "words": {
     "copy": "Kopírovat",
@@ -52,9 +43,6 @@
     "menuCaption": "Menu v testovacím vykreslení v prohlížeči: obrázky ze hry existují jen ve hře, tady jsou zástupné."
   },
   "cat": {
-    "intro": "@@COUNT@@ interiérů v @@FAMILIES@@ rodinách, načtených z katalogu resourcu (<code>disdev-ipl/data/*.json</code>). Názvy zůstávají anglické, jak jsou ve hře. Vyber rodinu:",
-    "familyIntro": "Balíček DLC: @@PACKS@@. Minimální build hry: @@BUILD@@.",
-    "notTested": "Menu a místa z několika rodin byly ověřeny ve hře, ne všech @@COUNT@@. Entity sety pocházejí z bob74_ipl a skriptů hry.",
     "switchOff": "Lze vypnout",
     "alwaysOnMap": "vždy součástí mapy",
     "partOfPlace": "patří k {ID}",
@@ -105,8 +93,7 @@
     "objects": "Objekty",
     "onlyStyles": "jen ve",
     "yacht": "Poloha jachty",
-    "pictureCredit": "Obrázek: GTA Wiki, článek @@PAGE@@ (CC BY-SA 3.0)",
-    "allFamilies": "Všechny rodiny"
+    "pictureCredit": "Obrázek: GTA Wiki, článek @@PAGE@@ (CC BY-SA 3.0)"
   },
   "migrate": {
     "cols": [
@@ -164,11 +151,21 @@
     "migrate": "V `server.cfg` odstraň `ensure bob74_ipl` a přidej `ensure disdev-ipl`: každé místo běžného světa se načte s výchozím stylem, nic dalšího není třeba. Objekty bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) nemají kopii se stejným názvem: každý odpovídá id z katalogu a `SetStyle(id, choices)` nahrazuje jeho volání stylu. [Stránka přechodu](migrate-from-bob74.md) uvádí id každého objektu."
   },
   "home": {
-    "installTitle": "Instalace za 2 minuty",
+    "installTitle": "Instalace ve 3 krocích",
     "kindsTitle": "Procházet podle druhu místa",
-    "kindsText": "Sedm druhů míst, od základní hry po nejnovější aktualizaci GTA Online. Otevři jeden a uvidíš jeho rodiny, pak každé místo s id, styly a kódem ke zkopírování.",
-    "docsTitle": "Dokumentace",
-    "lead": "Každý interiér a každý stav mapy z GTA V a GTA Online v jednom bezplatném resourcu pro FiveM. Přidej ho a každý interiér běžného světa se načte s čistým výchozím stylem. Jedno API serveru změní styl libovolného interiéru a každý hráč vidí totéž."
+    "kindsText": "Každá rodina z nabídky /ipl ve stejném pořadí. Otevřete jednu, uvidíte její místa, a potom místo, uvidíte vše, co můžete změnit.",
+    "lead": "Každý interiér a každý stav mapy z GTA V a GTA Online v jednom bezplatném resourcu pro FiveM. Přidej ho a každý interiér běžného světa se načte s čistým výchozím stylem. Jedno API serveru změní styl libovolného interiéru a každý hráč vidí totéž.",
+    "step1": "Zkopírujte složku `disdev-ipl` do své složky `resources`.",
+    "step2": "Odstraňte ze `server.cfg` řádek `ensure bob74_ipl` (nebo jiný nahrávač IPL) a přidejte tento řádek:",
+    "step3": "Spusťte server. Každý interiér běžného světa se načte s čistým výchozím stylem.",
+    "searchTitle": "Najděte místo",
+    "searchText": "Použijte vyhledávací pole v horní části stránky a napište, co víte: název (noční klub, Trevorův přívěs, bunkr), název aktualizace, id jako `afterhours.nightclub.main` nebo název z bob74_ipl.",
+    "moreTitle": "Dále",
+    "linksTitle": "Odkazy",
+    "linkGithub": "Stažení a zdrojový kód",
+    "linkDiscord": "Pomoc a novinky (otevřete tiket)",
+    "linkPatreon": "Podpořte bezplatné zdroje",
+    "linkDocs": "Další data o GTA V pro vývojáře"
   },
   "categories": {
     "base": {
@@ -199,5 +196,49 @@
       "name": "Kluby, aréna a kasino",
       "text": "Noční kluby, aréna z Arena War a Diamond Casino."
     }
+  },
+  "nav": {
+    "start": "Začínáme",
+    "places": "Místa",
+    "more": "Dále"
+  },
+  "first": {
+    "lead": "Příklad: změna stylu nočního klubu ve hře nebo v souboru.",
+    "s1Title": "Ve hře",
+    "s1Text": "Napište ve hře `/ipl`, vyhledejte „Noční klub“ a vyberte styl. Změna platí okamžitě pro všechny hráče a zůstane i po restartu. Část „Kód“ vám dá řádek vaší volby.",
+    "s2Title": "V config.lua",
+    "s2Text": "Otevřete `disdev-ipl/config.lua` a přidejte tento řádek:",
+    "s3Title": "Použijte to",
+    "s3Text": "Restartujte zdroj příkazem `restart disdev-ipl` v konzoli serveru. Změna z nabídky nebo příkazem má přednost před `config.lua`, dokud nestisknete „Obnovit“.",
+    "next": "Dále: stránka každého místa uvádí vše, co můžete změnit, s řádkem ke zkopírování."
+  },
+  "pl": {
+    "sentence": "Součást „@@UPDATE@@“ (@@FAMILY@@).",
+    "warn": "Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.",
+    "where": "Kde to je",
+    "coords": "Souřadnice",
+    "name": "Název",
+    "colDefault": "Načteno ve výchozím stavu",
+    "sameChoices": "Všechna umístění níže nabízejí stejné volby.",
+    "useId": "V řádcích na této stránce nahraďte ID ID svého umístění (tabulka výše).",
+    "nLocations": "@@N@@ umístění",
+    "canChange": "Co můžete změnit",
+    "nothing": "Zde není co nastavovat, kromě zapnutí nebo vypnutí.",
+    "always": "Toto místo je vždy součástí mapy: není přepínač, kterým by šlo vypnout.",
+    "onOff": "Zapnout nebo vypnout",
+    "onOffText": "Načteno ve výchozím stavu: @@STATE@@.",
+    "oneAtATime": "Každý řádek níže je jedna volba. Vložte ji mezi složené závorky `Config.Interiors['id'] = { }` v `config.lua`; úplný příklad je spojuje.",
+    "copyLine": "Řádek ke zkopírování",
+    "values": "Hodnoty",
+    "none": "Žádná",
+    "signText": "Text zobrazený na ceduli tohoto místa (nejvýše 32 znaků).",
+    "example": "Úplný příklad",
+    "exCfg": "config.lua: vaše volby, použité při každém startu",
+    "exNone": "zde není co vybírat, jen zapnout nebo vypnout",
+    "details": "Technické podrobnosti",
+    "nameEn": "Název anglicky",
+    "smallTitle": "Místa bez nastavení",
+    "smallIntro": "Tato místa mají jen vypínač, nebo žádný. Každé má své souřadnice a svůj řádek ke zkopírování.",
+    "hubText": "Sedm druhů míst. Vyberte jeden a potom místo podle názvu."
   }
 }

@@ -1,0 +1,192 @@
+[
+ {
+  "title": "Başlarken",
+  "items": [
+   {
+    "title": "Ana sayfa",
+    "url": "/tr/",
+    "icon": "home"
+   },
+   {
+    "title": "Kurulum",
+    "url": "/tr/installation.html",
+    "icon": "package"
+   },
+   {
+    "title": "Oyun içi menü",
+    "url": "/tr/menu.html",
+    "icon": "layout-grid"
+   },
+   {
+    "title": "İlk değişikliğiniz",
+    "url": "/tr/first-change.html",
+    "icon": "target"
+   }
+  ]
+ },
+ {
+  "title": "Mekânlar",
+  "url": "/tr/interiors/",
+  "items": [
+   {
+    "title": "Base game world",
+    "url": "/tr/interiors/world.html"
+   },
+   {
+    "title": "Story mode",
+    "url": "/tr/interiors/story.html"
+   },
+   {
+    "title": "North Yankton",
+    "url": "/tr/interiors/northyankton.html"
+   },
+   {
+    "title": "GTA Online apartments",
+    "url": "/tr/interiors/gtao.html"
+   },
+   {
+    "title": "High Life apartments",
+    "url": "/tr/interiors/highlife.html"
+   },
+   {
+    "title": "Heists",
+    "url": "/tr/interiors/heist.html"
+   },
+   {
+    "title": "Penthouses and stilt houses",
+    "url": "/tr/interiors/apartment.html"
+   },
+   {
+    "title": "Executive offices",
+    "url": "/tr/interiors/executive.html"
+   },
+   {
+    "title": "Bikers",
+    "url": "/tr/interiors/biker.html"
+   },
+   {
+    "title": "Import/Export",
+    "url": "/tr/interiors/importexport.html"
+   },
+   {
+    "title": "Bunkers",
+    "url": "/tr/interiors/gunrunning.html"
+   },
+   {
+    "title": "Hangars",
+    "url": "/tr/interiors/smuggler.html"
+   },
+   {
+    "title": "Facilities",
+    "url": "/tr/interiors/doomsday.html"
+   },
+   {
+    "title": "Nightclubs",
+    "url": "/tr/interiors/afterhours.html"
+   },
+   {
+    "title": "Arena War",
+    "url": "/tr/interiors/arena.html"
+   },
+   {
+    "title": "Diamond Casino",
+    "url": "/tr/interiors/casino.html"
+   },
+   {
+    "title": "The Diamond Casino Heist",
+    "url": "/tr/interiors/casinoheist.html"
+   },
+   {
+    "title": "Los Santos Summer Special",
+    "url": "/tr/interiors/summer.html"
+   },
+   {
+    "title": "Cayo Perico",
+    "url": "/tr/interiors/cayoperico.html"
+   },
+   {
+    "title": "Los Santos Tuners",
+    "url": "/tr/interiors/tuner.html"
+   },
+   {
+    "title": "The Contract",
+    "url": "/tr/interiors/contract.html"
+   },
+   {
+    "title": "Yachts",
+    "url": "/tr/interiors/yacht.html"
+   },
+   {
+    "title": "The Criminal Enterprises",
+    "url": "/tr/interiors/enterprises.html"
+   },
+   {
+    "title": "Los Santos Drug Wars",
+    "url": "/tr/interiors/drugwars.html"
+   },
+   {
+    "title": "San Andreas Mercenaries",
+    "url": "/tr/interiors/mercenaries.html"
+   },
+   {
+    "title": "Agents of Sabotage",
+    "url": "/tr/interiors/sabotage.html"
+   },
+   {
+    "title": "Money Fronts",
+    "url": "/tr/interiors/moneyfronts.html"
+   },
+   {
+    "title": "A Safehouse in the Hills",
+    "url": "/tr/interiors/mansions.html"
+   },
+   {
+    "title": "The Kortz Center Heist",
+    "url": "/tr/interiors/kortz.html"
+   },
+   {
+    "title": "The Chop Shop",
+    "url": "/tr/interiors/chopshop.html"
+   },
+   {
+    "title": "Bottom Dollar Bounties",
+    "url": "/tr/interiors/bounties.html"
+   }
+  ]
+ },
+ {
+  "title": "Daha fazlası",
+  "items": [
+   {
+    "title": "Yapılandırma",
+    "url": "/tr/configuration.html",
+    "icon": "tool"
+   },
+   {
+    "title": "Konsol komutu",
+    "url": "/tr/console-command.html",
+    "icon": "list-details"
+   },
+   {
+    "title": "Geliştirici API'si",
+    "url": "/tr/api.html",
+    "icon": "code"
+   },
+   {
+    "title": "Hata ayıklama aracı",
+    "url": "/tr/debug-tool.html",
+    "icon": "target"
+   },
+   {
+    "title": "bob74_ipl'den geçiş",
+    "url": "/tr/migrate-from-bob74.html",
+    "icon": "truck-delivery"
+   },
+   {
+    "title": "SSS",
+    "url": "/tr/faq.html",
+    "icon": "book"
+   }
+  ]
+ }
+]

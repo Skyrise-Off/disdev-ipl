@@ -1,0 +1,59 @@
+---
+title: "Private yacht (Vespucci Beach 1)"
+parent: "Yachts"
+grand_parent: "Steder"
+nav_exclude: true
+nav_url: "/da/interiors/yacht.html"
+permalink: "/da/places/private-yacht-vespucci-beach-1.html"
+lang: "da"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Private yacht (Vespucci Beach 1)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Del af »Executives and Other Criminals« (Yachts).</p></div>
+
+<p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
+
+## Hvor det er {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Koordinater</dt><dd><span class="dd-code"><code>vector3(-1991.495, -1529.556, 9.708)</code><button type="button" class="vcopy" data-copy="vector3(-1991.495, -1529.556, 9.708)" data-done="Kopieret" aria-label="Kopiér vector3(-1991.495, -1529.556, 9.708)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Indgangspunkt</dt><dd><span class="dd-code"><code>vector4(-1991.495, -1529.556, 9.708, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-1991.495, -1529.556, 9.708, 0.0)" data-done="Kopieret" aria-label="Kopiér vector4(-1991.495, -1529.556, 9.708, 0.0)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">ikke registreret endnu: denne vector4 bruger heading 0.0</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>yacht.private.10</code><button type="button" class="vcopy" data-copy="yacht.private.10" data-done="Kopieret" aria-label="Kopiér yacht.private.10" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Yachtens position</dt><dd><span class="dd-code"><code>vector4(-1995.73, -1523.69, 5.43, -38.045)</code><button type="button" class="vcopy" data-copy="vector4(-1995.73, -1523.69, 5.43, -38.045)" data-done="Kopieret" aria-label="Kopiér vector4(-1995.73, -1523.69, 5.43, -38.045)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Hvad du kan ændre {#change}
+
+Her er intet at indstille, bortset fra at slå det til eller fra.
+
+### Slå til eller fra
+
+Indlæses som standard: Nej.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('yacht.private.10', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('yacht.private.10', true)" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetEnabled('yacht.private.10', true)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+## Komplet eksempel {#example}
+
+```lua
+-- config.lua: dine valg, anvendt ved hver start
+Config.Interiors['yacht.private.10'] = {
+    -- intet at vælge her, kun til eller fra
+}
+
+-- server: samme valg for alle spillere, beholdes efter en genstart
+exports['disdev-ipl']:SetEnabled('yacht.private.10', true)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Tekniske detaljer</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Gruppe</dt><dd><code>online</code></dd></div><div><dt>DLC-pakke</dt><dd><code>mpapartment</code> <span class="muted">Executives and Other Criminals</span></dd></div><div><dt>Laveste build</dt><dd><code>1604</code></dd></div><div><dt>Indlæses som standard</dt><dd>Nej</dd></div><div><dt>Kan slås fra</dt><dd>Ja</dd></div><div><dt>Archetype</dt><dd><code>apa_mpapa_yacht</code></dd></div><div><dt>Radius</dt><dd><code>200</code></dd></div><div><dt>Kontrolleret i spillet</dt><dd><span class="muted">Ikke testet i spillet endnu</span></dd></div><div><dt>bob74_ipl</dt><dd><span class="muted">findes ikke i bob74_ipl</span></dd></div></dl>
+
+**IPL'er**
+
+- Altid indlæst: <code>apa_yacht_grp04_1</code> <code>apa_yacht_grp04_1_int</code>
+
+- Noter: Not in bob74. Yacht 9 of the game table (S5 mp_prop_special_global_block: position -1995.73, -1523.69, 5.43, heading -38.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from &quot;yacht&quot;, see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought.
+- Kilder: <code>S1</code> <code>S2</code> <code>S5:freemode</code> <code>S5:mp_prop_special_global_block</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Private%20yacht" target="_blank" rel="noopener">Billeder på GTA Wiki</a>
+
+</details>

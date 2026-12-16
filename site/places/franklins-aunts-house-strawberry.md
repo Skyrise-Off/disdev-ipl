@@ -1,0 +1,91 @@
+---
+title: "Franklin’s aunt’s house (Strawberry)"
+parent: "Story mode"
+grand_parent: "Places"
+nav_exclude: true
+nav_url: "/interiors/story.html"
+lang: "en"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Franklin’s aunt’s house (Strawberry)
+
+<div class="dd-place-head"><p class="dd-place-sentence">Part of &quot;Base game&quot; (Story mode).</p></div>
+
+<p class="dd-warn-small">Not tested in game yet. The data comes from the game files and from bob74_ipl: try it on a test server first.</p>
+
+## Where it is {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordinates</dt><dd><span class="dd-code"><code>vector3(-9.9656, -1438.54, 31.1015)</code><button type="button" class="vcopy" data-copy="vector3(-9.9656, -1438.54, 31.1015)" data-done="Copied" aria-label="Copy vector3(-9.9656, -1438.54, 31.1015)" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Entry point</dt><dd><span class="dd-code"><code>vector4(-14.38, -1438.51, 31.11, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-14.38, -1438.51, 31.11, 0.0)" data-done="Copied" aria-label="Copy vector4(-14.38, -1438.51, 31.11, 0.0)" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">candidate point from the game files, not measured in game yet</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>story.house.franklinaunt</code><button type="button" class="vcopy" data-copy="story.house.franklinaunt" data-done="Copied" aria-label="Copy story.house.franklinaunt" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## What you can change {#change}
+
+### Turn it on or off
+
+Loaded by default: Yes.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('story.house.franklinaunt', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('story.house.franklinaunt', false)" data-done="Copied" aria-label="Copy exports['disdev-ipl']:SetEnabled('story.house.franklinaunt', false)" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Each line below is one choice. Put it between the braces of `Config.Interiors['id'] = { }` in `config.lua`; the complete example groups them.
+
+### Style
+
+<div class="dd-values"><span class="dd-value is-default">Empty <span class="dd-tag">default</span><button type="button" class="vcopy" data-copy="style = 'empty'" data-done="Copied" aria-label="Copy style = 'empty'" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Franklin’s things<button type="button" class="vcopy" data-copy="style = 'franklinstuff'" data-done="Copied" aria-label="Copy style = 'franklinstuff'" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">After Franklin left<button type="button" class="vcopy" data-copy="style = 'franklinleft'" data-done="Copied" aria-label="Copy style = 'franklinleft'" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Options
+
+| Option | Loaded by default | Line to copy |
+|---|---|---|
+| Gang bandana | No | <span class="dd-code"><code>options = { bandana = true }</code><button type="button" class="vcopy" data-copy="options = { bandana = true }" data-done="Copied" aria-label="Copy options = { bandana = true }" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Safari | No | <span class="dd-code"><code>options = { safari = true }</code><button type="button" class="vcopy" data-copy="options = { safari = true }" data-done="Copied" aria-label="Copy options = { safari = true }" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Complete example {#example}
+
+```lua
+-- config.lua: your choices, applied at every start
+Config.Interiors['story.house.franklinaunt'] = {
+    style = 'empty', -- Style: Empty / Franklin’s things / After Franklin left
+    options = {
+        bandana = false, -- Gang bandana
+        safari = false, -- Safari
+    },
+}
+
+-- server: same choices for every player, kept after a restart
+exports['disdev-ipl']:SetStyle('story.house.franklinaunt', { style = 'empty' })
+
+-- client: place your own objects once the interior is ready
+exports['disdev-ipl']:OnReady('story.house.franklinaunt', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Technical details</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Group</dt><dd><code>world</code></dd></div><div><dt>DLC pack</dt><dd><code>basegame</code> <span class="muted">Base game</span></dd></div><div><dt>Minimum build</dt><dd><code>1</code></dd></div><div><dt>Loaded by default</dt><dd>Yes</dd></div><div><dt>Can be switched off</dt><dd>Yes</dd></div><div><dt>Archetype</dt><dd><code>v_franklins</code></dd></div><div><dt>Radius</dt><dd><code>60</code></dd></div><div><dt>Checked in game</dt><dd><span class="muted">Not tested in game yet</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetFranklinAuntObject</code></dd></div></dl>
+
+**IPLs**
+
+- Room loaded by the game (removed when switched off): <code>lr_sc1_11_interior_v_franklins_milo_</code>
+
+**Styles**
+
+| Style | Entity sets |
+|---|---|
+| <code>empty</code> <span class="dd-tag">default</span> | — |
+| <code>franklinstuff</code> | <code>V_57_FranklinStuff</code> |
+| <code>franklinleft</code> | <code>V_57_Franklin_LEFT</code> |
+
+**Options**
+
+| Option | Loaded by default | Entity sets |
+|---|---|---|
+| <code>bandana</code> | No | <code>V_57_GangBandana</code> |
+| <code>safari</code> | No | <code>V_57_Safari</code> |
+
+- Sources: <code>S2</code> <code>S6:bob74_ipl/gtav/franklin_aunt</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Franklin's%20aunt's%20house" target="_blank" rel="noopener">Pictures on the GTA Wiki</a>
+
+</details>

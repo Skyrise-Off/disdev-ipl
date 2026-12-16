@@ -1,0 +1,112 @@
+---
+title: "Michael’s house"
+parent: "Story mode"
+grand_parent: "Lugares"
+nav_exclude: true
+nav_url: "/es/interiors/story.html"
+permalink: "/es/places/michaels-house.html"
+lang: "es"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Michael’s house
+
+<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/De_Santa_Residence" target="_blank" rel="noopener" title="De Santa Residence (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f1/DeSantaResidence-GTAV.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Forma parte de «Base game» (Story mode).</p></div>
+
+<p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
+
+## Dónde está {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordenadas</dt><dd><span class="dd-code"><code>vector3(-802.311, 175.056, 72.8446)</code><button type="button" class="vcopy" data-copy="vector3(-802.311, 175.056, 72.8446)" data-done="Copiado" aria-label="Copiar vector3(-802.311, 175.056, 72.8446)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Punto de entrada</dt><dd><span class="dd-code"><code>vector4(-813.6, 179.47, 72.15, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-813.6, 179.47, 72.15, 0.0)" data-done="Copiado" aria-label="Copiar vector4(-813.6, 179.47, 72.15, 0.0)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">punto candidato sacado de los archivos del juego, aún no medido en el juego</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>story.house.michael</code><button type="button" class="vcopy" data-copy="story.house.michael" data-done="Copiado" aria-label="Copiar story.house.michael" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## Lo que puedes cambiar {#change}
+
+### Encenderlo o apagarlo
+
+Cargado por defecto: Sí.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('story.house.michael', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('story.house.michael', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('story.house.michael', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Cada línea de abajo es una elección. Ponla entre las llaves de `Config.Interiors['id'] = { }` en `config.lua`; el ejemplo completo las agrupa.
+
+### Estilo
+
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">por defecto</span><button type="button" class="vcopy" data-copy="style = 'normal'" data-done="Copiado" aria-label="Copiar style = 'normal'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">After the family left<button type="button" class="vcopy" data-copy="style = 'moved'" data-done="Copiado" aria-label="Copiar style = 'moved'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Variantes
+
+**Bed**
+
+<div class="dd-values"><span class="dd-value is-default">Tidy <span class="dd-tag">por defecto</span><button type="button" class="vcopy" data-copy="variants = { bed = 'tidy' }" data-done="Copiado" aria-label="Copiar variants = { bed = 'tidy' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Messy<button type="button" class="vcopy" data-copy="variants = { bed = 'messy' }" data-done="Copiado" aria-label="Copiar variants = { bed = 'messy' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opciones
+
+| Opción | Cargado por defecto | Línea para copiar |
+|---|---|---|
+| Premier | No | <span class="dd-code"><code>options = { premier = true }</code><button type="button" class="vcopy" data-copy="options = { premier = true }" data-done="Copiado" aria-label="Copiar options = { premier = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Fame or Shame souvenirs | No | <span class="dd-code"><code>options = { fameshame = true }</code><button type="button" class="vcopy" data-copy="options = { fameshame = true }" data-done="Copiado" aria-label="Copiar options = { fameshame = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Plane ticket | No | <span class="dd-code"><code>options = { planeticket = true }</code><button type="button" class="vcopy" data-copy="options = { planeticket = true }" data-done="Copiado" aria-label="Copiar options = { planeticket = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Jewel heist souvenirs | No | <span class="dd-code"><code>options = { jewelheist = true }</code><button type="button" class="vcopy" data-copy="options = { jewelheist = true }" data-done="Copiado" aria-label="Copiar options = { jewelheist = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Yoga mat | No | <span class="dd-code"><code>options = { yoga = true }</code><button type="button" class="vcopy" data-copy="options = { yoga = true }" data-done="Copiado" aria-label="Copiar options = { yoga = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Ejemplo completo {#example}
+
+```lua
+-- config.lua: tus elecciones, aplicadas en cada inicio
+Config.Interiors['story.house.michael'] = {
+    style = 'normal', -- Estilo: Normal / After the family left
+    variants = {
+        bed = 'tidy', -- Bed: Tidy / Messy
+    },
+    options = {
+        premier = false, -- Premier
+        fameshame = false, -- Fame or Shame souvenirs
+        planeticket = false, -- Plane ticket
+        jewelheist = false, -- Jewel heist souvenirs
+        yoga = false, -- Yoga mat
+    },
+}
+
+-- servidor: las mismas opciones para todos los jugadores, conservadas tras un reinicio
+exports['disdev-ipl']:SetStyle('story.house.michael', { style = 'normal' })
+
+-- cliente: coloca tus propios objetos cuando el interior esté listo
+exports['disdev-ipl']:OnReady('story.house.michael', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalles técnicos</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupo</dt><dd><code>world</code></dd></div><div><dt>Pack DLC</dt><dd><code>basegame</code> <span class="muted">Base game</span></dd></div><div><dt>Build mínima</dt><dd><code>1</code></dd></div><div><dt>Cargado por defecto</dt><dd>Sí</dd></div><div><dt>Se puede desactivar</dt><dd>Sí</dd></div><div><dt>Arquetipo</dt><dd><code>v_michael</code></dd></div><div><dt>Radio</dt><dd><code>80</code></dd></div><div><dt>Comprobado en el juego</dt><dd><span class="muted">Aún no probado en el juego</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetMichaelObject</code></dd></div></dl>
+
+**Estilos**
+
+| Estilo | Entity sets |
+|---|---|
+| <code>normal</code> <span class="dd-tag">por defecto</span> | <code>V_Michael_M_items</code> <code>V_Michael_D_items</code> <code>V_Michael_S_items</code> <code>V_Michael_L_Items</code> |
+| <code>moved</code> | <code>V_Michael_M_moved</code> <code>V_Michael_D_Moved</code> <code>V_Michael_L_Moved</code> <code>V_Michael_S_items_swap</code> <code>V_Michael_M_items_swap</code> |
+
+**Variantes**
+
+| Grupo | Valores | Entity sets |
+|---|---|---|
+| <code>bed</code> | <code>tidy</code> <span class="dd-tag">por defecto</span> | <code>V_Michael_bed_tidy</code> |
+|  | <code>messy</code> | <code>V_Michael_bed_Messy</code> |
+
+**Opciones**
+
+| Opción | Cargado por defecto | Entity sets |
+|---|---|---|
+| <code>premier</code> | No | <code>Michael_premier</code> |
+| <code>fameshame</code> | No | <code>V_Michael_FameShame</code> |
+| <code>planeticket</code> | No | <code>V_Michael_plane_ticket</code> |
+| <code>jewelheist</code> | No | <code>V_Michael_JewelHeist</code> |
+| <code>yoga</code> | No | <code>burgershot_yoga</code> |
+
+- Fuentes: <code>S2</code> <code>S6:bob74_ipl/gtav/michael</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Michael's%20house" target="_blank" rel="noopener">Imágenes en la GTA Wiki</a>
+
+</details>

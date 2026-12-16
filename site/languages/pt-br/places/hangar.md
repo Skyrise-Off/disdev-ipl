@@ -1,0 +1,206 @@
+---
+title: "Hangar"
+parent: "Hangars"
+grand_parent: "Lugares"
+nav_exclude: true
+nav_url: "/pt-br/interiors/smuggler.html"
+permalink: "/pt-br/places/hangar.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Hangar
+
+<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;Smuggler’s Run&quot; (Hangars).</p></div>
+
+<p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
+
+## Onde fica {#where}
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Coordenadas</dt><dd><span class="dd-code"><code>vector3(-1267.0, -3013.135, -49.5)</code><button type="button" class="vcopy" data-copy="vector3(-1267.0, -3013.135, -49.5)" data-done="Copiado" aria-label="Copiar vector3(-1267.0, -3013.135, -49.5)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div><div><dt>Ponto de entrada</dt><dd><span class="dd-code"><code>vector4(-1253.66, -2998.8, -48.49, 0.0)</code><button type="button" class="vcopy" data-copy="vector4(-1253.66, -2998.8, -48.49, 0.0)" data-done="Copiado" aria-label="Copiar vector4(-1253.66, -2998.8, -48.49, 0.0)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><br><span class="muted">ponto candidato tirado dos arquivos do jogo, ainda não medido no jogo</span></dd></div><div><dt>ID</dt><dd><span class="dd-code"><code>smuggler.hangar.main</code><button type="button" class="vcopy" data-copy="smuggler.hangar.main" data-done="Copiado" aria-label="Copiar smuggler.hangar.main" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></dd></div></dl>
+
+## O que você pode mudar {#change}
+
+### Ligar ou desligar
+
+Carregado por padrão: Sim.
+
+<span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('smuggler.hangar.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('smuggler.hangar.main', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('smuggler.hangar.main', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+Cada linha abaixo é uma escolha. Coloque-a entre as chaves de `Config.Interiors['id'] = { }` no `config.lua`; o exemplo completo as reúne.
+
+### Tint
+
+valor de 0 a 9, padrão 1
+
+<span class="dd-code"><code>tint = 1</code><button type="button" class="vcopy" data-copy="tint = 1" data-done="Copiado" aria-label="Copiar tint = 1" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+
+### Grupos de tint
+
+| Grupo | Valores | Linha para copiar |
+|---|---|---|
+| Decal | valor de 0 a 9, padrão 1 | <span class="dd-code"><code>tints = { decal = 1 }</code><button type="button" class="vcopy" data-copy="tints = { decal = 1 }" data-done="Copiado" aria-label="Copiar tints = { decal = 1 }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Crane | valor de 0 a 9, padrão 1 | <span class="dd-code"><code>tints = { crane = 1 }</code><button type="button" class="vcopy" data-copy="tints = { crane = 1 }" data-done="Copiado" aria-label="Copiar tints = { crane = 1 }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Workshop area | valor de 0 a 9, padrão 1 | <span class="dd-code"><code>tints = { modarea = 1 }</code><button type="button" class="vcopy" data-copy="tints = { modarea = 1 }" data-done="Copiado" aria-label="Copiar tints = { modarea = 1 }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Bedroom | valor de 0 a 9, padrão 1 | <span class="dd-code"><code>tints = { bedroom = 1 }</code><button type="button" class="vcopy" data-copy="tints = { bedroom = 1 }" data-done="Copiado" aria-label="Copiar tints = { bedroom = 1 }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Light fittings | valor de 0 a 2, padrão 2 | <span class="dd-code"><code>tints = { fakelights = 2 }</code><button type="button" class="vcopy" data-copy="tints = { fakelights = 2 }" data-done="Copiado" aria-label="Copiar tints = { fakelights = 2 }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+### Variantes
+
+**Floor**
+
+<div class="dd-values"><span class="dd-value is-default">Plain <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { floor = 'plain' }" data-done="Copiado" aria-label="Copiar variants = { floor = 'plain' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Raw<button type="button" class="vcopy" data-copy="variants = { floor = 'raw' }" data-done="Copiado" aria-label="Copiar variants = { floor = 'raw' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Decal**
+
+<div class="dd-values"><span class="dd-value is-default">Decal 1 <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { decal = 'decal1' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal1' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 2<button type="button" class="vcopy" data-copy="variants = { decal = 'decal2' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal2' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 3<button type="button" class="vcopy" data-copy="variants = { decal = 'decal3' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal3' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 4<button type="button" class="vcopy" data-copy="variants = { decal = 'decal4' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal4' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 5<button type="button" class="vcopy" data-copy="variants = { decal = 'decal5' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal5' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 6<button type="button" class="vcopy" data-copy="variants = { decal = 'decal6' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal6' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 7<button type="button" class="vcopy" data-copy="variants = { decal = 'decal7' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal7' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 8<button type="button" class="vcopy" data-copy="variants = { decal = 'decal8' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal8' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Decal 9<button type="button" class="vcopy" data-copy="variants = { decal = 'decal9' }" data-done="Copiado" aria-label="Copiar variants = { decal = 'decal9' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Office**
+
+<div class="dd-values"><span class="dd-value is-default">Basic <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { office = 'basic' }" data-done="Copiado" aria-label="Copiar variants = { office = 'basic' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Modern<button type="button" class="vcopy" data-copy="variants = { office = 'modern' }" data-done="Copiado" aria-label="Copiar variants = { office = 'modern' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Traditional<button type="button" class="vcopy" data-copy="variants = { office = 'traditional' }" data-done="Copiado" aria-label="Copiar variants = { office = 'traditional' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Bedroom**
+
+<div class="dd-values"><span class="dd-value is-default">Modern <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { bedroom = 'modern' }" data-done="Copiado" aria-label="Copiar variants = { bedroom = 'modern' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Traditional<button type="button" class="vcopy" data-copy="variants = { bedroom = 'traditional' }" data-done="Copiado" aria-label="Copiar variants = { bedroom = 'traditional' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Blinds**
+
+<div class="dd-values"><span class="dd-value is-default">Open <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { blinds = 'open' }" data-done="Copiado" aria-label="Copiar variants = { blinds = 'open' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Closed<button type="button" class="vcopy" data-copy="variants = { blinds = 'closed' }" data-done="Copiado" aria-label="Copiar variants = { blinds = 'closed' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Ceiling lights**
+
+<div class="dd-values"><span class="dd-value is-default">Yellow <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { ceilinglights = 'yellow' }" data-done="Copiado" aria-label="Copiar variants = { ceilinglights = 'yellow' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">B<button type="button" class="vcopy" data-copy="variants = { ceilinglights = 'b' }" data-done="Copiado" aria-label="Copiar variants = { ceilinglights = 'b' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">C<button type="button" class="vcopy" data-copy="variants = { ceilinglights = 'c' }" data-done="Copiado" aria-label="Copiar variants = { ceilinglights = 'c' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+**Wall lights**
+
+<div class="dd-values"><span class="dd-value is-default">Neutral <span class="dd-tag">padrão</span><button type="button" class="vcopy" data-copy="variants = { walllights = 'neutral' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'neutral' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 1<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint01' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint01' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 2<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint02' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint02' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 3<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint03' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint03' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 4<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint04' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint04' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 5<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint05' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint05' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 6<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint06' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint06' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 7<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint07' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint07' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 8<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint08' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint08' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Tint 9<button type="button" class="vcopy" data-copy="variants = { walllights = 'tint09' }" data-done="Copiado" aria-label="Copiar variants = { walllights = 'tint09' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+
+### Opções
+
+| Opção | Carregado por padrão | Linha para copiar |
+|---|---|---|
+| Shell | Sim | <span class="dd-code"><code>options = { shell = false }</code><button type="button" class="vcopy" data-copy="options = { shell = false }" data-done="Copiado" aria-label="Copiar options = { shell = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Crane | Sim | <span class="dd-code"><code>options = { crane = false }</code><button type="button" class="vcopy" data-copy="options = { crane = false }" data-done="Copiado" aria-label="Copiar options = { crane = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Workshop area | Sim | <span class="dd-code"><code>options = { modarea = false }</code><button type="button" class="vcopy" data-copy="options = { modarea = false }" data-done="Copiado" aria-label="Copiar options = { modarea = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Bedroom tint | Sim | <span class="dd-code"><code>options = { bedroomtint = false }</code><button type="button" class="vcopy" data-copy="options = { bedroomtint = false }" data-done="Copiado" aria-label="Copiar options = { bedroomtint = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Light fittings | Sim | <span class="dd-code"><code>options = { fakelights = false }</code><button type="button" class="vcopy" data-copy="options = { fakelights = false }" data-done="Copiado" aria-label="Copiar options = { fakelights = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Clutter | Não | <span class="dd-code"><code>options = { clutter = true }</code><button type="button" class="vcopy" data-copy="options = { clutter = true }" data-done="Copiado" aria-label="Copiar options = { clutter = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+
+## Exemplo completo {#example}
+
+```lua
+-- config.lua: suas escolhas, aplicadas a cada inicialização
+Config.Interiors['smuggler.hangar.main'] = {
+    tint = 1, -- Tint: 0-9
+    tints = {
+        decal = 1, -- Decal: 0-9
+        crane = 1, -- Crane: 0-9
+        modarea = 1, -- Workshop area: 0-9
+        bedroom = 1, -- Bedroom: 0-9
+        fakelights = 2, -- Light fittings: 0-2
+    },
+    variants = {
+        floor = 'plain', -- Floor: Plain / Raw
+        decal = 'decal1', -- Decal: 9 valores
+        office = 'basic', -- Office: Basic / Modern / Traditional
+        bedroom = 'modern', -- Bedroom: Modern / Traditional
+        blinds = 'open', -- Blinds: Open / Closed
+        ceilinglights = 'yellow', -- Ceiling lights: Yellow / B / C
+        walllights = 'neutral', -- Wall lights: 10 valores
+    },
+    options = {
+        shell = true, -- Shell
+        crane = true, -- Crane
+        modarea = true, -- Workshop area
+        bedroomtint = true, -- Bedroom tint
+        fakelights = true, -- Light fittings
+        clutter = false, -- Clutter
+    },
+}
+
+-- servidor: as mesmas escolhas para todos os jogadores, mantidas após uma reinicialização
+exports['disdev-ipl']:SetEnabled('smuggler.hangar.main', false)
+
+-- cliente: coloque seus próprios objetos quando o interior estiver pronto
+exports['disdev-ipl']:OnReady('smuggler.hangar.main', function(interior)
+end)
+```
+
+<details class="dd-tech" markdown="1">
+<summary>Detalhes técnicos</summary>
+
+<dl class="dd-facts dd-facts--interior"><div><dt>Grupo</dt><dd><code>online</code></dd></div><div><dt>Pacote DLC</dt><dd><code>mpsmuggler</code> <span class="muted">Smuggler’s Run</span></dd></div><div><dt>Build mínima</dt><dd><code>1604</code></dd></div><div><dt>Carregado por padrão</dt><dd>Sim</dd></div><div><dt>Pode ser desativado</dt><dd>Sim</dd></div><div><dt>Archetype</dt><dd><code>sm_smugdlc_int_01</code></dd></div><div><dt>Raio</dt><dd><code>120</code></dd></div><div><dt>Verificado no jogo</dt><dd><span class="muted">Ainda não testado no jogo</span></dd></div><div><dt>bob74_ipl</dt><dd><code>GetSmugglerHangarObject</code></dd></div></dl>
+
+**IPLs**
+
+- Sempre carregados: <code>sm_smugdlc_interior_placement_interior_0_smugdlc_int_01_milo_</code>
+
+**Tint**: <code>set_tint_shell</code> (valor de 0 a 9, padrão 1)
+
+**Grupos de tint**
+
+| Grupo | Entity sets |
+|---|---|
+| <code>decal</code> | <code>set_floor_decal_1</code> <code>set_floor_decal_2</code> <code>set_floor_decal_3</code> <code>set_floor_decal_4</code> <code>set_floor_decal_5</code> <code>set_floor_decal_6</code> <code>set_floor_decal_7</code> <code>set_floor_decal_8</code> <code>set_floor_decal_9</code> (valor de 0 a 9, padrão 1) |
+| <code>crane</code> | <code>set_crane_tint</code> (valor de 0 a 9, padrão 1) |
+| <code>modarea</code> | <code>set_modarea</code> (valor de 0 a 9, padrão 1) |
+| <code>bedroom</code> | <code>set_bedroom_tint</code> (valor de 0 a 9, padrão 1) |
+| <code>fakelights</code> | <code>set_lighting_tint_props</code> (valor de 0 a 2, padrão 2) |
+
+<details markdown="1">
+<summary>Variantes (31)</summary>
+
+| Grupo | Valores | Entity sets |
+|---|---|---|
+| <code>floor</code> | <code>plain</code> <span class="dd-tag">padrão</span> | <code>set_floor_1</code> |
+|  | <code>raw</code> | <code>set_floor_2</code> |
+| <code>decal</code> | <code>decal1</code> <span class="dd-tag">padrão</span> | <code>set_floor_decal_1</code> |
+|  | <code>decal2</code> | <code>set_floor_decal_2</code> |
+|  | <code>decal3</code> | <code>set_floor_decal_3</code> |
+|  | <code>decal4</code> | <code>set_floor_decal_4</code> |
+|  | <code>decal5</code> | <code>set_floor_decal_5</code> |
+|  | <code>decal6</code> | <code>set_floor_decal_6</code> |
+|  | <code>decal7</code> | <code>set_floor_decal_7</code> |
+|  | <code>decal8</code> | <code>set_floor_decal_8</code> |
+|  | <code>decal9</code> | <code>set_floor_decal_9</code> |
+| <code>office</code> | <code>basic</code> <span class="dd-tag">padrão</span> | <code>set_office_basic</code> |
+|  | <code>modern</code> | <code>set_office_modern</code> |
+|  | <code>traditional</code> | <code>set_office_traditional</code> |
+| <code>bedroom</code> | <code>modern</code> <span class="dd-tag">padrão</span> | <code>set_bedroom_modern</code> |
+|  | <code>traditional</code> | <code>set_bedroom_traditional</code> |
+| <code>blinds</code> | <code>open</code> <span class="dd-tag">padrão</span> | <code>set_bedroom_blinds_open</code> |
+|  | <code>closed</code> | <code>set_bedroom_blinds_closed</code> |
+| <code>ceilinglights</code> | <code>yellow</code> <span class="dd-tag">padrão</span> | <code>set_lighting_hangar_a</code> |
+|  | <code>b</code> | <code>set_lighting_hangar_b</code> |
+|  | <code>c</code> | <code>set_lighting_hangar_c</code> |
+| <code>walllights</code> | <code>neutral</code> <span class="dd-tag">padrão</span> | <code>set_lighting_wall_neutral</code> |
+|  | <code>tint01</code> | <code>set_lighting_wall_tint01</code> |
+|  | <code>tint02</code> | <code>set_lighting_wall_tint02</code> |
+|  | <code>tint03</code> | <code>set_lighting_wall_tint03</code> |
+|  | <code>tint04</code> | <code>set_lighting_wall_tint04</code> |
+|  | <code>tint05</code> | <code>set_lighting_wall_tint05</code> |
+|  | <code>tint06</code> | <code>set_lighting_wall_tint06</code> |
+|  | <code>tint07</code> | <code>set_lighting_wall_tint07</code> |
+|  | <code>tint08</code> | <code>set_lighting_wall_tint08</code> |
+|  | <code>tint09</code> | <code>set_lighting_wall_tint09</code> |
+
+</details>
+
+**Opções**
+
+| Opção | Carregado por padrão | Entity sets |
+|---|---|---|
+| <code>shell</code> | Sim | <code>set_tint_shell</code> |
+| <code>crane</code> | Sim | <code>set_crane_tint</code> |
+| <code>modarea</code> | Sim | <code>set_modarea</code> |
+| <code>bedroomtint</code> | Sim | <code>set_bedroom_tint</code> |
+| <code>fakelights</code> | Sim | <code>set_lighting_tint_props</code> |
+| <code>clutter</code> | Não | <code>set_bedroom_clutter</code> |
+
+- Notas: Shell tint default not recorded from bob74 (1 used). Which floor set is 'plain' to check in game.
+- Fontes: <code>S2</code> <code>S6:bob74_ipl/dlc_smuggler/hangar</code>
+- <a href="https://gta.fandom.com/wiki/Special:Search?query=Aircraft%20hangar" target="_blank" rel="noopener">Imagens na GTA Wiki</a>
+
+</details>
