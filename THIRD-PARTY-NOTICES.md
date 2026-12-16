@@ -27,7 +27,7 @@ The menu page is built with Vite into `disdev-ipl/web/build` (shipped in the rel
 
 - [Inter](https://github.com/rsms/inter) by The Inter Project Authors, through [@fontsource/inter](https://github.com/fontsource/font-files) 5.x, **SIL Open Font License 1.1** (full text below). Latin and Latin Extended subsets, weights 400, 500 and 600, unchanged.
 - [Phosphor Icons](https://github.com/phosphor-icons/core) (`@phosphor-icons/core` 2.x), MIT License, Copyright (c) 2023 Phosphor Icons. The paths of the icons used are copied into the page at build time (`web/scripts/gen-glyphs.mjs`).
-- [React and React DOM](https://github.com/facebook/react) 19.x (with its dependency `scheduler`), MIT License, Copyright (c) Meta Platforms, Inc. and affiliates.
+- [React and React DOM](https://github.com/react/react) 19.x (with its dependency `scheduler`), MIT License, Copyright (c) Meta Platforms, Inc. and affiliates.
 
 ### MIT License (Phosphor Icons, React, React DOM, scheduler)
 
