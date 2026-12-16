@@ -11,7 +11,7 @@ const code = v => `<code>${esc(v)}</code>`;
 const codes = list => (list && list.length ? list.map(code).join(' ') : '—');
 const copyCode = (v, W) => `<span class="dd-code"><code>${esc(v)}</code>${copyBtn(v, W)}</span>`;
 const fill = (s, vars) => s.replace(/@@(\w+)@@/g, (m, k) => (k in vars ? vars[k] : m));
-const fact = (label, html) => `<div><dt>${label}</dt><dd>${html}</dd></div>`;
+const fact = (label, html) => `<div><dt>${label}</dt> <dd>${html}</dd> </div>`;
 const luaStr = v => `'${String(v).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 module.exports = { COPY_ICON, copyBtn, code, codes, copyCode, fill, fact, luaStr };

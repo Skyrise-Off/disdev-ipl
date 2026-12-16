@@ -391,6 +391,11 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .dd-place-angles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 8px; margin-top: 8px; }
 .dd-place-angles img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid $dd-edge; border-radius: 8px; }
 .dd-place-photos figcaption { margin-top: 6px; font-size: 0.75rem; color: $dd-muted; }
+.dd-style-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 10px; margin: 0.5rem 0 1.25rem; }
+.dd-style-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid $dd-edge; border-radius: 12px; background: $dd-surface; }
+.dd-style-card img, .dd-style-none { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: $dd-media; }
+.dd-style-none .dd-glyph { height: 46%; width: auto; aspect-ratio: 1; color: $dd-muted; }
+.dd-style-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 6px 6px 6px 12px; font-size: 0.85rem; font-weight: 600; color: $dd-strong; }
 .dd-steps-links { margin-top: 0.5rem; }
 .dd-pill--warn { border-color: rgba(255, 170, 60, 0.55); color: $dd-strong; }
 

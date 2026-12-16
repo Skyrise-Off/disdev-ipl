@@ -13,9 +13,20 @@ const SRC = path.resolve(process.argv[2] || path.join(__dirname, '..', '..', '..
 const OUT = path.join(__dirname, '..', '..', 'site', 'assets', 'images', 'places');
 (async () => {
   let done = 0;
+  const report = fs.existsSync(path.join(SRC, 'rapport.json')) ? JSON.parse(fs.readFileSync(path.join(SRC, 'rapport.json'), 'utf8')).places || {} : {};
   for (const id of fs.existsSync(SRC) ? fs.readdirSync(SRC) : []) {
     const dir = path.join(SRC, id);
     if (!fs.statSync(dir).isDirectory()) continue;
+    // photos.json: angles (1 to 3) and style -> photo number (4 and more), from rapport.json (photos[n].style)
+    const manifest = { angles: [], styles: {} };
+    const listed = (report[id] && report[id].photos) || [];
+    fs.mkdirSync(path.join(OUT, id), { recursive: true });
+    for (const f of fs.readdirSync(dir).filter(x => /^\d+\.webp$/.test(x))) {
+      const k = +f.replace('.webp', ''), style = listed[k - 1] && listed[k - 1].style;
+      if (k <= 3 || !style) manifest.angles.push(k); else manifest.styles[style] = k;
+    }
+    manifest.angles.sort((a, b) => a - b);
+    fs.writeFileSync(path.join(OUT, id, 'photos.json'), JSON.stringify(manifest) + '\n');
     for (const f of fs.readdirSync(dir).filter(x => /^\d+\.webp$/.test(x))) {
       const n = f.replace('.webp', ''), input = path.join(dir, f);
       fs.mkdirSync(path.join(OUT, id), { recursive: true });

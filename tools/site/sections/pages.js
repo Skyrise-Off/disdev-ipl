@@ -10,7 +10,7 @@ const { page, link, writeNav } = require('../lib/writer.js');
 const { code, fill } = require('../lib/html.js');
 const P = require('../lib/places.js');
 const { familyGlyph } = require('../lib/glyphs.js');
-const { photosOf } = require('../lib/photos.js');
+const { coverOf } = require('../lib/photos.js');
 
 // ---------- bob74_ipl comparison: every figure counted here, from the catalogue and tools/site/data/bob74.json ----------
 // Exports declared by a file of the resource: the names of its `for _, name in ipairs({ ... }) do exports(name` list.
@@ -113,7 +113,7 @@ function familyCards(lang, s) {
   return FAMILIES.map(f => {
     // a place of the family first (game photo, then photo of the wiki), then the poster of the update
     const options = [
-      ...f.list.filter(e => photosOf(e.id).length).map(e => ({ key: photosOf(e.id)[0].card, url: photosOf(e.id)[0].card })),
+      ...f.list.filter(e => coverOf(e.id)).map(e => ({ key: coverOf(e.id).card, url: coverOf(e.id).card })),
       ...f.list.filter(e => placePicture(e.id)).map(e => ({ key: placePicture(e.id).file, url: wikiImg(placePicture(e.id).file, 480) })),
       ...(familyPicture(f.id) ? [{ key: familyPicture(f.id).file, url: wikiImg(familyPicture(f.id).file, 480) }] : []),
     ];

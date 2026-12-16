@@ -9,7 +9,7 @@ const { interiors, FAMILIES, CATEGORIES, updateOf, bob74Of, esc, anchor, num, wi
 const { code, codes, copyCode, copyBtn, fill, fact, luaStr } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 const { familyGlyph } = require('../lib/glyphs.js');
-const { photosOf } = require('../lib/photos.js');
+const { photosOf, coverOf } = require('../lib/photos.js');
 const P = require('../lib/places.js');
 const T = require('./tech.js');
 
@@ -40,7 +40,12 @@ function changes(e, ctx) {
   const { lang, C, W, pl } = ctx, L = k => P.labelOf(lang, k);
   const out = [];
   if (hasStyles(e)) {
-    out.push(`### ${C.style}\n\n${values(e.styles.values.map(v => valueItem(L(v), !ctx.varies && v === e.styles.default, line(e, frag.style(v)), W, C)))}`);
+    const photos = photosOf(e.id);
+    const cardFor = v => photos.styles[v] || (v === e.styles.default && photos.angles[0]) || null; // the default style shows the first angle
+    if (e.styles.values.some(cardFor)) {
+      const cards = e.styles.values.map(v => { const ph = cardFor(v); const isDef = !ctx.varies && v === e.styles.default; return `<div class="dd-style-card">${ph ? `<img src="{{ '${ph.card}' | relative_url }}" alt="" width="480" height="270" loading="lazy" decoding="async">` : `<span class="dd-style-none">${familyGlyph(e.family)}</span>`}<span class="dd-style-foot"><span>${esc(L(v))}${isDef ? tag(C) : ''}</span>${copyBtn(line(e, frag.style(v)), W)}</span></div>`; });
+      out.push(`### ${C.style}\n\n<div class="dd-style-cards">${cards.join('')}</div>`);
+    } else out.push(`### ${C.style}\n\n${values(e.styles.values.map(v => valueItem(L(v), !ctx.varies && v === e.styles.default, line(e, frag.style(v)), W, C)))}`);
   }
   if (e.tint) {
     const t = e.tint;
@@ -161,7 +166,7 @@ function technical(u, ctx) {
 function head(u, ctx) {
   const { lang, C, pl } = ctx;
   const e = P.first(u);
-  const shots = photosOf(e.id);
+  const shots = photosOf(e.id).angles;
   const pic = placePicture(e.id);
   let media = '';
   if (shots.length) {
@@ -223,7 +228,7 @@ function placeBody(u, base) {
 // ---------- cards: image on top, name below (cards.html). Game photo, else the photo of the wiki, else the glyph of the family ----------
 function placeCard(u, lang) {
   const e = P.first(u);
-  const shots = photosOf(e.id), pic = placePicture(e.id);
+  const shots = [coverOf(e.id)].filter(Boolean), pic = placePicture(e.id);
   const card = { title: P.unitTitle(lang, u), url: link(lang, P.unitPath(u)), text: P.updateName(lang, e.dlc) };
   if (shots.length) card.image = shots[0].card;
   else if (pic) card.image = wikiImg(pic.file, 480);

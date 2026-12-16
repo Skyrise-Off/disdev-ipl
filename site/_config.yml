@@ -52,6 +52,8 @@ search_enabled: true
 search:
   heading_level: 2
   previews: 2
+  # Dots also separate words, so an id such as afterhours.nightclub.main finds its sheet
+  tokenizer_separator: /[\s\-/.]+/
 heading_anchors: true
 enable_copy_code_button: true
 callouts_level: loud
