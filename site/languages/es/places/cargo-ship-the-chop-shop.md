@@ -13,7 +13,9 @@ generated: true
 
 # Cargo ship (The Chop Shop)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Forma parte de «The Chop Shop» (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">Forma parte de «The Chop Shop» (The Chop Shop).</p>
 
 <p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
 

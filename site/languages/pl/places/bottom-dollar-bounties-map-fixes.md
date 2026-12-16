@@ -13,7 +13,9 @@ generated: true
 
 # Bottom Dollar Bounties map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „Bottom Dollar Bounties” (Bottom Dollar Bounties).</p></div>
+
+
+<p class="dd-place-sentence">Część „Bottom Dollar Bounties” (Bottom Dollar Bounties).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

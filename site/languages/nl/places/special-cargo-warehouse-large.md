@@ -13,7 +13,9 @@ generated: true
 
 # Special cargo warehouse (large)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Onderdeel van &quot;Further Adventures in Finance and Felony&quot; (Executive offices).</p></div>
+
+
+<p class="dd-place-sentence">Onderdeel van &quot;Further Adventures in Finance and Felony&quot; (Executive offices).</p>
 
 <p class="dd-warn-small">Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.</p>
 

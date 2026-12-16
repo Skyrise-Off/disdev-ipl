@@ -13,7 +13,9 @@ generated: true
 
 # Construction site (Richman, before the mansion)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „Money Fronts” (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">Face parte din „Money Fronts” (Money Fronts).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 

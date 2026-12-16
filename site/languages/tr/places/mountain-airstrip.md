@@ -13,7 +13,9 @@ generated: true
 
 # Mountain airstrip
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Agents of Sabotage&quot; güncellemesinin parçası (Agents of Sabotage).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Agents of Sabotage&quot; güncellemesinin parçası (Agents of Sabotage).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

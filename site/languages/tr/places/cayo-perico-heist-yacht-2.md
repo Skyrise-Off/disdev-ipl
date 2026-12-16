@@ -13,7 +13,9 @@ generated: true
 
 # Cayo Perico Heist yacht (2)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Cayo Perico Heist&quot; güncellemesinin parçası (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Cayo Perico Heist&quot; güncellemesinin parçası (Yachts).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

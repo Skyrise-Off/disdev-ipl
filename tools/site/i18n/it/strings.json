@@ -227,7 +227,7 @@
     "always": "Questo luogo fa sempre parte della mappa: non c'è un interruttore per spegnerlo.",
     "onOff": "Accenderlo o spegnerlo",
     "onOffText": "Caricato per impostazione predefinita: @@STATE@@.",
-    "oneAtATime": "Ogni riga qui sotto è una scelta. Mettila tra le graffe di `Config.Interiors['id'] = { }` in `config.lua`; l'esempio completo le riunisce.",
+    "oneAtATime": "Ogni pulsante copia una riga completa che funziona da sola (script del server, le stesse scelte di config.lua). L'esempio completo qui sotto riunisce tutto.",
     "copyLine": "Riga da copiare",
     "values": "Valori",
     "none": "Nessuno",
@@ -239,6 +239,7 @@
     "nameEn": "Nome in inglese",
     "smallTitle": "Luoghi senza impostazioni",
     "smallIntro": "Questi luoghi hanno solo un interruttore di accensione, o nessuno. Ognuno ha le sue coordinate e la sua riga da copiare.",
-    "hubText": "Sette tipi di luoghi. Scegline uno, poi il luogo dal suo nome."
+    "hubText": "Sette tipi di luoghi. Scegline uno, poi il luogo dal suo nome.",
+    "photoCredit": "Schermate del gioco di DisDev. Contenuti del gioco © Rockstar Games / Take-Two Interactive. Queste immagini non sono sotto licenza MIT."
   }
 }

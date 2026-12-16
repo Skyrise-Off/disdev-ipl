@@ -13,7 +13,9 @@ generated: true
 
 # Lifeinvader lobby
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Lifeinvader_Office" target="_blank" rel="noopener" title="Lifeinvader Office (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/df/LifeinvaderOffice-GTAV.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Teil von „Base game“ (Base game world).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Lifeinvader_Office" target="_blank" rel="noopener" title="Lifeinvader Office (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/LifeinvaderOffice-GTAV.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Bild: GTA Wiki, Artikel Lifeinvader Office (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Teil von „Base game“ (Base game world).</p>
 
 <p class="dd-warn-small">Noch nicht im Spiel getestet. Die Daten stammen aus den Spieldateien und aus bob74_ipl: Probieren Sie es zuerst auf einem Testserver.</p>
 

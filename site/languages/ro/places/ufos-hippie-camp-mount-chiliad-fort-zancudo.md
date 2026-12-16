@@ -13,7 +13,9 @@ generated: true
 
 # UFOs (hippie camp, Mount Chiliad, Fort Zancudo)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „Base game” (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Face parte din „Base game” (Base game world).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 
@@ -29,15 +31,15 @@ generated: true
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.event.ufo', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.event.ufo', true)" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetEnabled('world.event.ufo', true)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.
+Fiecare buton copiază o linie completă care funcționează singură (script de server, aceleași alegeri ca în config.lua). Exemplul complet de mai jos le grupează pe toate.
 
 ### Opțiuni
 
 | Opțiune | Încărcat implicit | Linie de copiat |
 |---|---|---|
-| Hippie camp | Da | <span class="dd-code"><code>options = { hippie = false }</code><button type="button" class="vcopy" data-copy="options = { hippie = false }" data-done="Copiat" aria-label="Copiază options = { hippie = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Mount Chiliad | Da | <span class="dd-code"><code>options = { chiliad = false }</code><button type="button" class="vcopy" data-copy="options = { chiliad = false }" data-done="Copiat" aria-label="Copiază options = { chiliad = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Fort Zancudo | Da | <span class="dd-code"><code>options = { zancudo = false }</code><button type="button" class="vcopy" data-copy="options = { zancudo = false }" data-done="Copiat" aria-label="Copiază options = { zancudo = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Hippie camp | Da | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { hippie = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { hippie = false } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { hippie = false } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Mount Chiliad | Da | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { chiliad = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { chiliad = false } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { chiliad = false } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Fort Zancudo | Da | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { zancudo = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { zancudo = false } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { zancudo = false } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Exemplu complet {#example}
 

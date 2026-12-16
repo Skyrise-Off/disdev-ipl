@@ -13,7 +13,9 @@ generated: true
 
 # Bureau (Higgins Helitours / Smoke on the Water)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Fait partie de « Money Fronts » (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">Fait partie de « Money Fronts » (Money Fronts).</p>
 
 <p class="dd-warn-small">Pas encore testé en jeu. Les données viennent des fichiers du jeu et de bob74_ipl : essayez-le d'abord sur un serveur de test.</p>
 
@@ -29,17 +31,17 @@ Chargé par défaut : Oui.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('moneyfronts.office.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('moneyfronts.office.main', false)" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetEnabled('moneyfronts.office.main', false)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Chaque ligne ci-dessous est un choix. Mettez-la entre les accolades de `Config.Interiors['id'] = { }` dans `config.lua` ; l'exemple complet les regroupe.
+Chaque bouton copie une ligne complète qui fonctionne seule (script serveur, mêmes choix que config.lua). L'exemple complet ci-dessous regroupe le tout.
 
 ### Style
 
-<div class="dd-values"><span class="dd-value is-default">Higgins Helitours <span class="dd-tag">par défaut</span><button type="button" class="vcopy" data-copy="style = 'heli'" data-done="Copié" aria-label="Copier style = 'heli'" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Smoke on the Water<button type="button" class="vcopy" data-copy="style = 'smoke'" data-done="Copié" aria-label="Copier style = 'smoke'" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Higgins Helitours <span class="dd-tag">par défaut</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { style = 'heli' })" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { style = 'heli' })" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Smoke on the Water<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { style = 'smoke' })" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { style = 'smoke' })" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ### Options
 
 | Option | Chargé par défaut | Ligne à copier |
 |---|---|---|
-| Extérieur | Oui | <span class="dd-code"><code>options = { exteriors = false }</code><button type="button" class="vcopy" data-copy="options = { exteriors = false }" data-done="Copié" aria-label="Copier options = { exteriors = false }" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Extérieur | Oui | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { options = { exteriors = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { options = { exteriors = false } })" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetStyle('moneyfronts.office.main', { options = { exteriors = false } })" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Exemple complet {#example}
 

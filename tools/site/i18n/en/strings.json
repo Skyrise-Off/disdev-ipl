@@ -227,7 +227,7 @@
     "always": "This place is always part of the map: there is no switch to turn it off.",
     "onOff": "Turn it on or off",
     "onOffText": "Loaded by default: @@STATE@@.",
-    "oneAtATime": "Each line below is one choice. Put it between the braces of `Config.Interiors['id'] = { }` in `config.lua`; the complete example groups them.",
+    "oneAtATime": "Each button copies one complete line that works on its own (server script, same choices as config.lua). The complete example below groups everything.",
     "copyLine": "Line to copy",
     "values": "Values",
     "none": "None",
@@ -239,6 +239,7 @@
     "nameEn": "Name in English",
     "smallTitle": "Places with nothing to adjust",
     "smallIntro": "These places only have an on/off switch, or none. Each one has its coordinates and its line to copy.",
-    "hubText": "Seven kinds of places. Pick one, then the place by its name."
+    "hubText": "Seven kinds of places. Pick one, then the place by its name.",
+    "photoCredit": "Game screenshots by DisDev. Game content © Rockstar Games / Take-Two Interactive. These pictures are not under the MIT License."
   }
 }

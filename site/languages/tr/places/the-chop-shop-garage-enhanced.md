@@ -13,7 +13,9 @@ generated: true
 
 # The Chop Shop garage (Enhanced)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Chop Shop (Enhanced)&quot; güncellemesinin parçası (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Chop Shop (Enhanced)&quot; güncellemesinin parçası (The Chop Shop).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

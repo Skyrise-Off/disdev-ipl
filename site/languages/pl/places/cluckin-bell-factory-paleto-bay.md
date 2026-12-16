@@ -13,7 +13,9 @@ generated: true
 
 # Cluckin’ Bell factory (Paleto Bay)
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Clucking_Bell_Farms" target="_blank" rel="noopener" title="Clucking Bell Farms (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/CluckingBellFarms-GTAOe-Exterior.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Część „Base game” (Base game world).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Clucking_Bell_Farms" target="_blank" rel="noopener" title="Clucking Bell Farms (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/CluckingBellFarms-GTAOe-Exterior.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Obraz: GTA Wiki, artykuł Clucking Bell Farms (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Część „Base game” (Base game world).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

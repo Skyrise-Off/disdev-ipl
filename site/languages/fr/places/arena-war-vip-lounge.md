@@ -13,7 +13,9 @@ generated: true
 
 # Salon VIP d’Arena War
 
-<div class="dd-place-head"><p class="dd-place-sentence">Fait partie de « Arena War » (Arena War).</p></div>
+
+
+<p class="dd-place-sentence">Fait partie de « Arena War » (Arena War).</p>
 
 <p class="dd-warn-small">Pas encore testé en jeu. Les données viennent des fichiers du jeu et de bob74_ipl : essayez-le d'abord sur un serveur de test.</p>
 

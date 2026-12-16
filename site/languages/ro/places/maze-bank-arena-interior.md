@@ -13,7 +13,9 @@ generated: true
 
 # Maze Bank Arena interior
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Maze_Bank_Arena" target="_blank" rel="noopener" title="Maze Bank Arena (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b8/MazeBankArena-GTAO-ArenaWar.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Face parte din „Base game” (Base game world).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Maze_Bank_Arena" target="_blank" rel="noopener" title="Maze Bank Arena (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b8/MazeBankArena-GTAO-ArenaWar.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Imagine: GTA Wiki, articolul Maze Bank Arena (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Face parte din „Base game” (Base game world).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 

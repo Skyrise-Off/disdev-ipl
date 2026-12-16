@@ -13,7 +13,9 @@ generated: true
 
 # Grille du tunnel de Humane Labs
 
-<div class="dd-place-head"><p class="dd-place-sentence">Fait partie de « Jeu de base » (Monde de base).</p></div>
+
+
+<p class="dd-place-sentence">Fait partie de « Jeu de base » (Monde de base).</p>
 
 <p class="dd-warn-small">Pas encore testé en jeu. Les données viennent des fichiers du jeu et de bob74_ipl : essayez-le d'abord sur un serveur de test.</p>
 
@@ -29,11 +31,11 @@ Chargé par défaut : Non.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.state.chemgrill', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.state.chemgrill', true)" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetEnabled('world.state.chemgrill', true)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Chaque ligne ci-dessous est un choix. Mettez-la entre les accolades de `Config.Interiors['id'] = { }` dans `config.lua` ; l'exemple complet les regroupe.
+Chaque bouton copie une ligne complète qui fonctionne seule (script serveur, mêmes choix que config.lua). L'exemple complet ci-dessous regroupe le tout.
 
 ### Style
 
-<div class="dd-values"><span class="dd-value is-default">Fermé <span class="dd-tag">par défaut</span><button type="button" class="vcopy" data-copy="style = 'closed'" data-done="Copié" aria-label="Copier style = 'closed'" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Ouvert<button type="button" class="vcopy" data-copy="style = 'open'" data-done="Copié" aria-label="Copier style = 'open'" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Fermé <span class="dd-tag">par défaut</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.chemgrill', { style = 'closed' })" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetStyle('world.state.chemgrill', { style = 'closed' })" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Ouvert<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.chemgrill', { style = 'open' })" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetStyle('world.state.chemgrill', { style = 'open' })" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ## Exemple complet {#example}
 

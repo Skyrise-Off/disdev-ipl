@@ -13,7 +13,9 @@ generated: true
 
 # Train crash
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „Los Santos Drug Wars” (Los Santos Drug Wars).</p></div>
+
+
+<p class="dd-place-sentence">Część „Los Santos Drug Wars” (Los Santos Drug Wars).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

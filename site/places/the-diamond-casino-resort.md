@@ -12,7 +12,9 @@ generated: true
 
 # The Diamond Casino &amp; Resort
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/GTA_Online:_The_Diamond_Casino_%26_Resort" target="_blank" rel="noopener" title="GTA Online: The Diamond Casino &amp; Resort (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Part of &quot;The Diamond Casino &amp; Resort&quot; (Diamond Casino).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/GTA_Online:_The_Diamond_Casino_%26_Resort" target="_blank" rel="noopener" title="GTA Online: The Diamond Casino &amp; Resort (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Picture: GTA Wiki, article GTA Online: The Diamond Casino &amp; Resort (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Part of &quot;The Diamond Casino &amp; Resort&quot; (Diamond Casino).</p>
 
 <p class="dd-warn-small">Not tested in game yet. The data comes from the game files and from bob74_ipl: try it on a test server first.</p>
 
@@ -28,19 +30,19 @@ Loaded by default: Yes.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('casino.building.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('casino.building.main', false)" data-done="Copied" aria-label="Copy exports['disdev-ipl']:SetEnabled('casino.building.main', false)" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Each line below is one choice. Put it between the braces of `Config.Interiors['id'] = { }` in `config.lua`; the complete example groups them.
+Each button copies one complete line that works on its own (server script, same choices as config.lua). The complete example below groups everything.
 
 ### Variants
 
 **aircon**
 
-<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">default</span><button type="button" class="vcopy" data-copy="variants = { aircon = 'normal' }" data-done="Copied" aria-label="Copy variants = { aircon = 'normal' }" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Broken<button type="button" class="vcopy" data-copy="variants = { aircon = 'broken' }" data-done="Copied" aria-label="Copy variants = { aircon = 'broken' }" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">default</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'normal' } })" data-done="Copied" aria-label="Copy exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'normal' } })" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Broken<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'broken' } })" data-done="Copied" aria-label="Copy exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'broken' } })" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ### Options
 
 | Option | Loaded by default | Line to copy |
 |---|---|---|
-| Cameras | Yes | <span class="dd-code"><code>options = { cameras = false }</code><button type="button" class="vcopy" data-copy="options = { cameras = false }" data-done="Copied" aria-label="Copy options = { cameras = false }" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cameras | Yes | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('casino.building.main', { options = { cameras = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('casino.building.main', { options = { cameras = false } })" data-done="Copied" aria-label="Copy exports['disdev-ipl']:SetStyle('casino.building.main', { options = { cameras = false } })" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Complete example {#example}
 

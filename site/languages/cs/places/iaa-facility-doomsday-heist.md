@@ -13,7 +13,9 @@ generated: true
 
 # IAA facility (Doomsday Heist)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „The Doomsday Heist“ (Facilities).</p></div>
+
+
+<p class="dd-place-sentence">Součást „The Doomsday Heist“ (Facilities).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 
@@ -29,15 +31,15 @@ Načteno ve výchozím stavu: Ano.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Každý řádek níže je jedna volba. Vložte ji mezi složené závorky `Config.Interiors['id'] = { }` v `config.lua`; úplný příklad je spojuje.
+Každé tlačítko zkopíruje celý řádek, který funguje samostatně (skript serveru, stejné volby jako v config.lua). Úplný příklad níže vše spojuje.
 
 ### Volby
 
 | Volba | Načteno ve výchozím stavu | Řádek ke zkopírování |
 |---|---|---|
-| Benches | Ano | <span class="dd-code"><code>options = { benches = false }</code><button type="button" class="vcopy" data-copy="options = { benches = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { benches = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Conference room chairs | Ano | <span class="dd-code"><code>options = { conferencechairs = false }</code><button type="button" class="vcopy" data-copy="options = { conferencechairs = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { conferencechairs = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Cover points | Ano | <span class="dd-code"><code>options = { cover = false }</code><button type="button" class="vcopy" data-copy="options = { cover = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { cover = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Benches | Ano | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { benches = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { benches = false } })" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { benches = false } })" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Conference room chairs | Ano | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { conferencechairs = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { conferencechairs = false } })" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { conferencechairs = false } })" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cover points | Ano | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { cover = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { cover = false } })" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { cover = false } })" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Úplný příklad {#example}
 

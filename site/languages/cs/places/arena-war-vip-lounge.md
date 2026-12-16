@@ -13,7 +13,9 @@ generated: true
 
 # Arena War VIP lounge
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Arena War“ (Arena War).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Arena War“ (Arena War).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

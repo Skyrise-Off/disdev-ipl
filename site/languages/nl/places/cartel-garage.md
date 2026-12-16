@@ -13,7 +13,9 @@ generated: true
 
 # Cartel garage
 
-<div class="dd-place-head"><p class="dd-place-sentence">Onderdeel van &quot;The Chop Shop&quot; (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">Onderdeel van &quot;The Chop Shop&quot; (The Chop Shop).</p>
 
 <p class="dd-warn-small">Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.</p>
 
@@ -29,13 +31,13 @@ Standaard geladen: Ja.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" data-done="Gekopieerd" aria-label="Kopiëren exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Elke regel hieronder is één keuze. Zet hem tussen de accolades van `Config.Interiors['id'] = { }` in `config.lua`; het volledige voorbeeld voegt ze samen.
+Elke knop kopieert een volledige regel die op zichzelf werkt (serverscript, dezelfde keuzes als config.lua). Het volledige voorbeeld hieronder voegt alles samen.
 
 ### Opties
 
 | Optie | Standaard geladen | Regel om te kopiëren |
 |---|---|---|
-| Contents | Ja | <span class="dd-code"><code>options = { contents = false }</code><button type="button" class="vcopy" data-copy="options = { contents = false }" data-done="Gekopieerd" aria-label="Kopiëren options = { contents = false }" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Contents | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })" data-done="Gekopieerd" aria-label="Kopiëren exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Volledig voorbeeld {#example}
 

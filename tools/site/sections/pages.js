@@ -5,11 +5,12 @@
 // Hand-written pages (texts in tools/site/i18n/<lang>/*.md), with the generated parts put in place of the
 // @@TOKENS@@: counts, the bob74_ipl comparison (@@WHY@@) and the bob74_ipl -> disdev-ipl table.
 const fs = require('fs'), path = require('path');
-const { REPO, LANGS, interiors, FAMILIES, CATEGORIES, BOB74, bob74Of, esc, anchor, wikiImg, familyPicture, LINKS, GTA_DOCS } = require('../lib/data.js');
+const { REPO, LANGS, interiors, FAMILIES, CATEGORIES, BOB74, bob74Of, esc, anchor, wikiImg, familyPicture, placePicture, LINKS, GTA_DOCS } = require('../lib/data.js');
 const { page, link, writeNav } = require('../lib/writer.js');
 const { code, fill } = require('../lib/html.js');
 const P = require('../lib/places.js');
 const { familyGlyph } = require('../lib/glyphs.js');
+const { photosOf } = require('../lib/photos.js');
 
 // ---------- bob74_ipl comparison: every figure counted here, from the catalogue and tools/site/data/bob74.json ----------
 // Exports declared by a file of the resource: the names of its `for _, name in ipairs({ ... }) do exports(name` list.
@@ -108,10 +109,17 @@ function hero(lang, s) {
 // Cards of the families, in the order of the in-game menu: picture of the update, else the glyph of the family.
 function familyCards(lang, s) {
   const { W } = s;
+  const used = new Set(); // two cards never share one picture
   return FAMILIES.map(f => {
-    const pic = familyPicture(f.id);
+    // a place of the family first (game photo, then photo of the wiki), then the poster of the update
+    const options = [
+      ...f.list.filter(e => photosOf(e.id).length).map(e => ({ key: photosOf(e.id)[0].card, url: photosOf(e.id)[0].card })),
+      ...f.list.filter(e => placePicture(e.id)).map(e => ({ key: placePicture(e.id).file, url: wikiImg(placePicture(e.id).file, 480) })),
+      ...(familyPicture(f.id) ? [{ key: familyPicture(f.id).file, url: wikiImg(familyPicture(f.id).file, 480) }] : []),
+    ];
+    const pick = options.find(o => !used.has(o.key));
     const card = { title: P.familyTitle(lang, f), url: link(lang, `/interiors/${f.id}.html`), text: [...new Set(f.packs.map(p => P.updateName(lang, p)))].join(', '), badge: `${f.list.length} ${f.list.length === 1 ? W.interior : W.interiors}` };
-    if (pic) card.image = wikiImg(pic.file, 480); else card.glyph = familyGlyph(f.id);
+    if (pick) { used.add(pick.key); card.image = pick.url; } else card.glyph = familyGlyph(f.id);
     return card;
   });
 }

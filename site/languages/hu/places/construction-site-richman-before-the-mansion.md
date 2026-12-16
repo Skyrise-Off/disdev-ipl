@@ -13,7 +13,9 @@ generated: true
 
 # Construction site (Richman, before the mansion)
 
-<div class="dd-place-head"><p class="dd-place-sentence">A(z) „Money Fronts” része (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">A(z) „Money Fronts” része (Money Fronts).</p>
 
 <p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
 

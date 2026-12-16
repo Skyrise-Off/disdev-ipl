@@ -13,7 +13,9 @@ generated: true
 
 # Zancudo river and Cassidy Creek water
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „Base game” (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Część „Base game” (Base game world).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

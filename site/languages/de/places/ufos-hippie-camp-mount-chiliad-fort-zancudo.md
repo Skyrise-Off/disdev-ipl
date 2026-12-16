@@ -13,7 +13,9 @@ generated: true
 
 # UFOs (hippie camp, Mount Chiliad, Fort Zancudo)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Teil von „Base game“ (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Teil von „Base game“ (Base game world).</p>
 
 <p class="dd-warn-small">Noch nicht im Spiel getestet. Die Daten stammen aus den Spieldateien und aus bob74_ipl: Probieren Sie es zuerst auf einem Testserver.</p>
 
@@ -29,15 +31,15 @@ Standardmäßig geladen: Nein.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.event.ufo', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.event.ufo', true)" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetEnabled('world.event.ufo', true)" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Jede Zeile unten ist eine Auswahl. Setzen Sie sie in die geschweiften Klammern von `Config.Interiors['id'] = { }` in der `config.lua`; das vollständige Beispiel fasst sie zusammen.
+Jeder Button kopiert eine vollständige Zeile, die allein funktioniert (Server-Skript, dieselben Auswahlen wie in config.lua). Das vollständige Beispiel unten fasst alles zusammen.
 
 ### Optionen
 
 | Option | Standardmäßig geladen | Zeile zum Kopieren |
 |---|---|---|
-| Hippie camp | Ja | <span class="dd-code"><code>options = { hippie = false }</code><button type="button" class="vcopy" data-copy="options = { hippie = false }" data-done="Kopiert" aria-label="Kopieren options = { hippie = false }" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Mount Chiliad | Ja | <span class="dd-code"><code>options = { chiliad = false }</code><button type="button" class="vcopy" data-copy="options = { chiliad = false }" data-done="Kopiert" aria-label="Kopieren options = { chiliad = false }" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Fort Zancudo | Ja | <span class="dd-code"><code>options = { zancudo = false }</code><button type="button" class="vcopy" data-copy="options = { zancudo = false }" data-done="Kopiert" aria-label="Kopieren options = { zancudo = false }" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Hippie camp | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { hippie = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { hippie = false } })" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { hippie = false } })" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Mount Chiliad | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { chiliad = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { chiliad = false } })" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { chiliad = false } })" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Fort Zancudo | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { zancudo = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { zancudo = false } })" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetStyle('world.event.ufo', { options = { zancudo = false } })" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Vollständiges Beispiel {#example}
 

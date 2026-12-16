@@ -227,7 +227,7 @@
     "always": "Toto místo je vždy součástí mapy: není přepínač, kterým by šlo vypnout.",
     "onOff": "Zapnout nebo vypnout",
     "onOffText": "Načteno ve výchozím stavu: @@STATE@@.",
-    "oneAtATime": "Každý řádek níže je jedna volba. Vložte ji mezi složené závorky `Config.Interiors['id'] = { }` v `config.lua`; úplný příklad je spojuje.",
+    "oneAtATime": "Každé tlačítko zkopíruje celý řádek, který funguje samostatně (skript serveru, stejné volby jako v config.lua). Úplný příklad níže vše spojuje.",
     "copyLine": "Řádek ke zkopírování",
     "values": "Hodnoty",
     "none": "Žádná",
@@ -239,6 +239,7 @@
     "nameEn": "Název anglicky",
     "smallTitle": "Místa bez nastavení",
     "smallIntro": "Tato místa mají jen vypínač, nebo žádný. Každé má své souřadnice a svůj řádek ke zkopírování.",
-    "hubText": "Sedm druhů míst. Vyberte jeden a potom místo podle názvu."
+    "hubText": "Sedm druhů míst. Vyberte jeden a potom místo podle názvu.",
+    "photoCredit": "Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT."
   }
 }

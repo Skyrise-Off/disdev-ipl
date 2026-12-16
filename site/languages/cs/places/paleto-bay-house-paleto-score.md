@@ -13,7 +13,9 @@ generated: true
 
 # Paleto Bay house (Paleto Score)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Base game“ (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Base game“ (Base game world).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 
@@ -29,11 +31,11 @@ Načteno ve výchozím stavu: Ne.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.state.paletohouse', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.state.paletohouse', true)" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetEnabled('world.state.paletohouse', true)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Každý řádek níže je jedna volba. Vložte ji mezi složené závorky `Config.Interiors['id'] = { }` v `config.lua`; úplný příklad je spojuje.
+Každé tlačítko zkopíruje celý řádek, který funguje samostatně (skript serveru, stejné volby jako v config.lua). Úplný příklad níže vše spojuje.
 
 ### Styl
 
-<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">výchozí</span><button type="button" class="vcopy" data-copy="style = 'normal'" data-done="Zkopírováno" aria-label="Kopírovat style = 'normal'" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Destroyed<button type="button" class="vcopy" data-copy="style = 'destroyed'" data-done="Zkopírováno" aria-label="Kopírovat style = 'destroyed'" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">výchozí</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.paletohouse', { style = 'normal' })" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetStyle('world.state.paletohouse', { style = 'normal' })" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Destroyed<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.paletohouse', { style = 'destroyed' })" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetStyle('world.state.paletohouse', { style = 'destroyed' })" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ## Úplný příklad {#example}
 

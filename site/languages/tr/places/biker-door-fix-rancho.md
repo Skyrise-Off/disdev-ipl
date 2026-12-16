@@ -13,7 +13,9 @@ generated: true
 
 # Biker door fix (Rancho)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Bikers&quot; güncellemesinin parçası (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Bikers&quot; güncellemesinin parçası (Base game world).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

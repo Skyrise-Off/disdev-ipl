@@ -227,7 +227,7 @@
     "always": "Dieser Ort ist immer Teil der Karte: Es gibt keinen Schalter zum Ausschalten.",
     "onOff": "Ein- oder ausschalten",
     "onOffText": "Standardmäßig geladen: @@STATE@@.",
-    "oneAtATime": "Jede Zeile unten ist eine Auswahl. Setzen Sie sie in die geschweiften Klammern von `Config.Interiors['id'] = { }` in der `config.lua`; das vollständige Beispiel fasst sie zusammen.",
+    "oneAtATime": "Jeder Button kopiert eine vollständige Zeile, die allein funktioniert (Server-Skript, dieselben Auswahlen wie in config.lua). Das vollständige Beispiel unten fasst alles zusammen.",
     "copyLine": "Zeile zum Kopieren",
     "values": "Werte",
     "none": "Keine",
@@ -239,6 +239,7 @@
     "nameEn": "Name auf Englisch",
     "smallTitle": "Orte ohne Einstellungen",
     "smallIntro": "Diese Orte haben nur einen Ein-/Aus-Schalter oder gar keinen. Jeder hat seine Koordinaten und seine Zeile zum Kopieren.",
-    "hubText": "Sieben Arten von Orten. Wählen Sie eine aus und dann den Ort mit seinem Namen."
+    "hubText": "Sieben Arten von Orten. Wählen Sie eine aus und dann den Ort mit seinem Namen.",
+    "photoCredit": "Spiel-Screenshots von DisDev. Spielinhalte © Rockstar Games / Take-Two Interactive. Diese Bilder stehen nicht unter der MIT-Lizenz."
   }
 }

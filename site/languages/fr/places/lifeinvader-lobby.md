@@ -13,7 +13,9 @@ generated: true
 
 # Hall de Lifeinvader
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Lifeinvader_Office" target="_blank" rel="noopener" title="Lifeinvader Office (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/df/LifeinvaderOffice-GTAV.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Fait partie de « Jeu de base » (Monde de base).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Lifeinvader_Office" target="_blank" rel="noopener" title="Lifeinvader Office (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/LifeinvaderOffice-GTAV.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Image : GTA Wiki, article Lifeinvader Office (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Fait partie de « Jeu de base » (Monde de base).</p>
 
 <p class="dd-warn-small">Pas encore testé en jeu. Les données viennent des fichiers du jeu et de bob74_ipl : essayez-le d'abord sur un serveur de test.</p>
 

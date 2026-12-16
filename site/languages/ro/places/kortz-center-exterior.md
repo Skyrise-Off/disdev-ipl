@@ -13,7 +13,9 @@ generated: true
 
 # Kortz Center (exterior)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „The Kortz Center Heist” (The Kortz Center Heist).</p></div>
+
+
+<p class="dd-place-sentence">Face parte din „The Kortz Center Heist” (The Kortz Center Heist).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 
@@ -29,19 +31,19 @@ generated: true
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('kortz.museum.exterior', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('kortz.museum.exterior', false)" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetEnabled('kortz.museum.exterior', false)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.
+Fiecare buton copiază o linie completă care funcționează singură (script de server, aceleași alegeri ca în config.lua). Exemplul complet de mai jos le grupează pe toate.
 
 ### Variante
 
 **Lower barriers**
 
-<div class="dd-values"><span class="dd-value is-default">Up <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="variants = { lowerbarriers = 'up' }" data-done="Copiat" aria-label="Copiază variants = { lowerbarriers = 'up' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Down<button type="button" class="vcopy" data-copy="variants = { lowerbarriers = 'down' }" data-done="Copiat" aria-label="Copiază variants = { lowerbarriers = 'down' }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Up <span class="dd-tag">implicit</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'up' } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'up' } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Down<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'down' } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'down' } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ### Opțiuni
 
 | Opțiune | Încărcat implicit | Linie de copiat |
 |---|---|---|
-| Maintenance work | Nu | <span class="dd-code"><code>options = { maintenance = true }</code><button type="button" class="vcopy" data-copy="options = { maintenance = true }" data-done="Copiat" aria-label="Copiază options = { maintenance = true }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Maintenance work | Nu | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { options = { maintenance = true } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { options = { maintenance = true } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { options = { maintenance = true } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Exemplu complet {#example}
 

@@ -13,7 +13,9 @@ generated: true
 
 # Meth lab (Los Santos Tuners)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Teil von „Los Santos Tuners“ (Los Santos Tuners).</p></div>
+
+
+<p class="dd-place-sentence">Teil von „Los Santos Tuners“ (Los Santos Tuners).</p>
 
 <p class="dd-warn-small">Noch nicht im Spiel getestet. Die Daten stammen aus den Spieldateien und aus bob74_ipl: Probieren Sie es zuerst auf einem Testserver.</p>
 
@@ -29,19 +31,19 @@ Standardmäßig geladen: Ja.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('tuner.methlab.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('tuner.methlab.main', false)" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetEnabled('tuner.methlab.main', false)" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Jede Zeile unten ist eine Auswahl. Setzen Sie sie in die geschweiften Klammern von `Config.Interiors['id'] = { }` in der `config.lua`; das vollständige Beispiel fasst sie zusammen.
+Jeder Button kopiert eine vollständige Zeile, die allein funktioniert (Server-Skript, dieselben Auswahlen wie in config.lua). Das vollständige Beispiel unten fasst alles zusammen.
 
 ### Farbton
 
 Wert 0 bis 3, Standard 3
 
-<span class="dd-code"><code>tint = 3</code><button type="button" class="vcopy" data-copy="tint = 3" data-done="Kopiert" aria-label="Kopieren tint = 3" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+<span class="dd-code"><code>exports['disdev-ipl']:SetStyle('tuner.methlab.main', { tint = 3 })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('tuner.methlab.main', { tint = 3 })" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetStyle('tuner.methlab.main', { tint = 3 })" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
 ### Optionen
 
 | Option | Standardmäßig geladen | Zeile zum Kopieren |
 |---|---|---|
-| Walls | Ja | <span class="dd-code"><code>options = { walls = false }</code><button type="button" class="vcopy" data-copy="options = { walls = false }" data-done="Kopiert" aria-label="Kopieren options = { walls = false }" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Walls | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('tuner.methlab.main', { options = { walls = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('tuner.methlab.main', { options = { walls = false } })" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetStyle('tuner.methlab.main', { options = { walls = false } })" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Vollständiges Beispiel {#example}
 

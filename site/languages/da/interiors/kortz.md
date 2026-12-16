@@ -3,6 +3,35 @@ title: "The Kortz Center Heist"
 parent: "Steder"
 has_children: true
 has_toc: false
+cards_places:
+  - title: "Kortz Center Heist additions"
+    url: "/da/places/kortz-center-heist-additions.html"
+    text: "The Kortz Center Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "Kortz Center (exterior)"
+    url: "/da/places/kortz-center-exterior.html"
+    text: "The Kortz Center Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "Kortz Center exhibition hall"
+    url: "/da/places/kortz-center-exhibition-hall.html"
+    text: "The Kortz Center Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "Kortz Center basement (vault)"
+    url: "/da/places/kortz-center-basement-vault.html"
+    text: "The Kortz Center Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "Kortz Center loading bay"
+    url: "/da/places/kortz-center-loading-bay.html"
+    text: "The Kortz Center Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "Kortz Center sewers"
+    url: "/da/places/kortz-center-sewers.html"
+    text: "The Kortz Center Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
+  - title: "Art studio workshop (heist planning)"
+    url: "/da/places/art-studio-workshop-heist-planning.html"
+    text: "The Kortz Center Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z\"/></svg>"
 nav_url: "/da/interiors/kortz.html"
 old_anchors: "{\"kortz-fix-base\":\"/places/kortz-center-heist-additions.html\",\"kortz-museum-exterior\":\"/places/kortz-center-exterior.html\",\"kortz-interior-exhibition\":\"/places/kortz-center-exhibition-hall.html\",\"kortz-interior-basement\":\"/places/kortz-center-basement-vault.html\",\"kortz-interior-loadingbay\":\"/places/kortz-center-loading-bay.html\",\"kortz-interior-sewers\":\"/places/kortz-center-sewers.html\",\"kortz-interior-workshop\":\"/places/art-studio-workshop-heist-planning.html\"}"
 permalink: "/da/interiors/kortz.html"
@@ -16,12 +45,4 @@ generated: true
 
 DLC-pakke: The Kortz Center Heist
 
-<ul class="dd-pcards">
-<li><a class="dd-pcard" href="{{ '/da/places/kortz-center-heist-additions.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Kortz Center Heist additions</span><span class="dd-pcard-id">The Kortz Center Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/da/places/kortz-center-exterior.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Kortz Center (exterior)</span><span class="dd-pcard-id">The Kortz Center Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/da/places/kortz-center-exhibition-hall.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Kortz Center exhibition hall</span><span class="dd-pcard-id">The Kortz Center Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/da/places/kortz-center-basement-vault.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Kortz Center basement (vault)</span><span class="dd-pcard-id">The Kortz Center Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/da/places/kortz-center-loading-bay.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Kortz Center loading bay</span><span class="dd-pcard-id">The Kortz Center Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/da/places/kortz-center-sewers.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Kortz Center sewers</span><span class="dd-pcard-id">The Kortz Center Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/da/places/art-studio-workshop-heist-planning.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H56v16a8,8,0,0,0,16,0V208H184v16a8,8,0,0,0,16,0V208h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,152H40V56H216v64H199.32a48,48,0,1,0,0,16H216v56Zm-50.16-72a16,16,0,1,0,0,16H183a32,32,0,1,1,0-16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Art studio workshop (heist planning)</span><span class="dd-pcard-id">The Kortz Center Heist</span></span></a></li>
-</ul>
+{% include cards.html items=page.cards_places %}

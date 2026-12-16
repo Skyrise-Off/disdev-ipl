@@ -13,7 +13,9 @@ generated: true
 
 # Diamond Casino garage and car park
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Diamond Casino &amp; Resort&quot; güncellemesinin parçası (Diamond Casino).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Diamond Casino &amp; Resort&quot; güncellemesinin parçası (Diamond Casino).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

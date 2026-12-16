@@ -13,7 +13,9 @@ generated: true
 
 # Vespucci Beach scaffolding
 
-<div class="dd-place-head"><p class="dd-place-sentence">A(z) „Base game” része (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">A(z) „Base game” része (Base game world).</p>
 
 <p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
 
@@ -29,11 +31,11 @@ Alapból betöltve: Nem.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.state.scaffolding', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.state.scaffolding', true)" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetEnabled('world.state.scaffolding', true)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Az alábbi sorok mindegyike egy választás. Tedd a `config.lua` fájlban a `Config.Interiors['id'] = { }` kapcsos zárójelei közé; a teljes példa összefogja őket.
+Minden gomb egy teljes, önmagában működő sort másol (szerverszkript, ugyanazok a választások, mint a config.lua-ban). Az alábbi teljes példa mindent összefog.
 
 ### Stílus
 
-<div class="dd-values"><span class="dd-value is-default">Intact <span class="dd-tag">alapértelmezett</span><button type="button" class="vcopy" data-copy="style = 'intact'" data-done="Másolva" aria-label="Másolás style = 'intact'" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Collapsed<button type="button" class="vcopy" data-copy="style = 'collapsed'" data-done="Másolva" aria-label="Másolás style = 'collapsed'" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Intact <span class="dd-tag">alapértelmezett</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.scaffolding', { style = 'intact' })" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetStyle('world.state.scaffolding', { style = 'intact' })" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Collapsed<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.scaffolding', { style = 'collapsed' })" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetStyle('world.state.scaffolding', { style = 'collapsed' })" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ## Teljes példa {#example}
 

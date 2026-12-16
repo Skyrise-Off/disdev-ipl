@@ -13,7 +13,9 @@ generated: true
 
 # Construction site (Vinewood Hills, before the mansion)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”Money Fronts” (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”Money Fronts” (Money Fronts).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 

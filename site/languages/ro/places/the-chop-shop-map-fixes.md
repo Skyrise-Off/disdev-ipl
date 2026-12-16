@@ -13,7 +13,9 @@ generated: true
 
 # The Chop Shop map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „The Chop Shop” (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">Face parte din „The Chop Shop” (The Chop Shop).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 

@@ -13,7 +13,9 @@ generated: true
 
 # Bottom Dollar Bounties workshop (Enhanced)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Parte di «Bottom Dollar Bounties (Enhanced)» (Bottom Dollar Bounties).</p></div>
+
+
+<p class="dd-place-sentence">Parte di «Bottom Dollar Bounties (Enhanced)» (Bottom Dollar Bounties).</p>
 
 <p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
 

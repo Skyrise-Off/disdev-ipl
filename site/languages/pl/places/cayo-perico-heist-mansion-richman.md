@@ -13,7 +13,9 @@ generated: true
 
 # Cayo Perico Heist mansion (Richman)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „The Cayo Perico Heist” (Cayo Perico).</p></div>
+
+
+<p class="dd-place-sentence">Część „The Cayo Perico Heist” (Cayo Perico).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

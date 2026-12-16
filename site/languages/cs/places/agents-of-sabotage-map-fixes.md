@@ -13,7 +13,9 @@ generated: true
 
 # Agents of Sabotage map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Agents of Sabotage“ (Agents of Sabotage).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Agents of Sabotage“ (Agents of Sabotage).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

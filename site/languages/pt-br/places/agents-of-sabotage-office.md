@@ -13,7 +13,9 @@ generated: true
 
 # Agents of Sabotage office
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;Agents of Sabotage&quot; (Agents of Sabotage).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;Agents of Sabotage&quot; (Agents of Sabotage).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 
@@ -29,15 +31,15 @@ Carregado por padrão: Sim.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('sabotage.office.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('sabotage.office.main', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('sabotage.office.main', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Cada linha abaixo é uma escolha. Coloque-a entre as chaves de `Config.Interiors['id'] = { }` no `config.lua`; o exemplo completo as reúne.
+Cada botão copia uma linha completa que funciona sozinha (script de servidor, as mesmas escolhas do config.lua). O exemplo completo abaixo reúne tudo.
 
 ### Opções
 
 | Opção | Carregado por padrão | Linha para copiar |
 |---|---|---|
-| Bed | Sim | <span class="dd-code"><code>options = { bed = false }</code><button type="button" class="vcopy" data-copy="options = { bed = false }" data-done="Copiado" aria-label="Copiar options = { bed = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Laptop | Sim | <span class="dd-code"><code>options = { laptop = false }</code><button type="button" class="vcopy" data-copy="options = { laptop = false }" data-done="Copiado" aria-label="Copiar options = { laptop = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Drinks | Sim | <span class="dd-code"><code>options = { booze = false }</code><button type="button" class="vcopy" data-copy="options = { booze = false }" data-done="Copiado" aria-label="Copiar options = { booze = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Bed | Sim | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { bed = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { bed = false } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { bed = false } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Laptop | Sim | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { laptop = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { laptop = false } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { laptop = false } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Drinks | Sim | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { booze = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { booze = false } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { booze = false } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Exemplo completo {#example}
 

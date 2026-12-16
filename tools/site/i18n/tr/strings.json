@@ -227,7 +227,7 @@
     "always": "Bu mekân her zaman haritanın parçasıdır: kapatmak için bir anahtar yoktur.",
     "onOff": "Açın veya kapatın",
     "onOffText": "Varsayılan olarak yüklenir: @@STATE@@.",
-    "oneAtATime": "Aşağıdaki her satır bir seçimdir. Onu `config.lua` içindeki `Config.Interiors['id'] = { }` süslü parantezlerinin arasına koyun; tam örnek hepsini bir araya getirir.",
+    "oneAtATime": "Her düğme tek başına çalışan tam bir satırı kopyalar (sunucu betiği, config.lua ile aynı seçimler). Aşağıdaki tam örnek hepsini bir araya getirir.",
     "copyLine": "Kopyalanacak satır",
     "values": "Değerler",
     "none": "Yok",
@@ -239,6 +239,7 @@
     "nameEn": "İngilizce adı",
     "smallTitle": "Ayarı olmayan mekânlar",
     "smallIntro": "Bu mekânların yalnızca bir aç/kapat anahtarı vardır veya hiç yoktur. Her birinin koordinatları ve kopyalanacak satırı vardır.",
-    "hubText": "Yedi tür mekân. Birini seçin, sonra mekânı adıyla bulun."
+    "hubText": "Yedi tür mekân. Birini seçin, sonra mekânı adıyla bulun.",
+    "photoCredit": "DisDev tarafından alınan oyun ekran görüntüleri. Oyun içeriği © Rockstar Games / Take-Two Interactive. Bu görseller MIT lisansı kapsamında değildir."
   }
 }

@@ -13,7 +13,9 @@ generated: true
 
 # San Andreas Mercenaries map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”San Andreas Mercenaries” (San Andreas Mercenaries).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”San Andreas Mercenaries” (San Andreas Mercenaries).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 

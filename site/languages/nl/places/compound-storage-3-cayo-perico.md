@@ -13,7 +13,9 @@ generated: true
 
 # Compound storage 3 (Cayo Perico)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Onderdeel van &quot;The Cayo Perico Heist&quot; (Cayo Perico).</p></div>
+
+
+<p class="dd-place-sentence">Onderdeel van &quot;The Cayo Perico Heist&quot; (Cayo Perico).</p>
 
 <p class="dd-warn-small">Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.</p>
 

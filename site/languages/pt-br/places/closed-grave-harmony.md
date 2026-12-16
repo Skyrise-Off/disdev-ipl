@@ -13,7 +13,9 @@ generated: true
 
 # Closed grave (Harmony)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;Lowriders&quot; (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;Lowriders&quot; (Base game world).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 

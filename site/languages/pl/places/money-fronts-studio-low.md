@@ -13,7 +13,9 @@ generated: true
 
 # Money Fronts studio (low)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „Money Fronts” (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">Część „Money Fronts” (Money Fronts).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

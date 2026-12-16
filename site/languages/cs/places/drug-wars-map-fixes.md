@@ -13,7 +13,9 @@ generated: true
 
 # Drug Wars map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Los Santos Drug Wars“ (Los Santos Drug Wars).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Los Santos Drug Wars“ (Los Santos Drug Wars).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

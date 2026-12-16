@@ -13,7 +13,9 @@ generated: true
 
 # IAA facility (Doomsday Heist)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;The Doomsday Heist&quot; (Facilities).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;The Doomsday Heist&quot; (Facilities).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 
@@ -29,15 +31,15 @@ Carregado por padrão: Sim.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('doomsday.iaa.main', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Cada linha abaixo é uma escolha. Coloque-a entre as chaves de `Config.Interiors['id'] = { }` no `config.lua`; o exemplo completo as reúne.
+Cada botão copia uma linha completa que funciona sozinha (script de servidor, as mesmas escolhas do config.lua). O exemplo completo abaixo reúne tudo.
 
 ### Opções
 
 | Opção | Carregado por padrão | Linha para copiar |
 |---|---|---|
-| Benches | Sim | <span class="dd-code"><code>options = { benches = false }</code><button type="button" class="vcopy" data-copy="options = { benches = false }" data-done="Copiado" aria-label="Copiar options = { benches = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Conference room chairs | Sim | <span class="dd-code"><code>options = { conferencechairs = false }</code><button type="button" class="vcopy" data-copy="options = { conferencechairs = false }" data-done="Copiado" aria-label="Copiar options = { conferencechairs = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Cover points | Sim | <span class="dd-code"><code>options = { cover = false }</code><button type="button" class="vcopy" data-copy="options = { cover = false }" data-done="Copiado" aria-label="Copiar options = { cover = false }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Benches | Sim | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { benches = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { benches = false } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { benches = false } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Conference room chairs | Sim | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { conferencechairs = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { conferencechairs = false } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { conferencechairs = false } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cover points | Sim | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { cover = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { cover = false } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('doomsday.iaa.main', { options = { cover = false } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Exemplo completo {#example}
 

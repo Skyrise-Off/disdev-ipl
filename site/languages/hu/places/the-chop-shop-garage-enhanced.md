@@ -13,7 +13,9 @@ generated: true
 
 # The Chop Shop garage (Enhanced)
 
-<div class="dd-place-head"><p class="dd-place-sentence">A(z) „The Chop Shop (Enhanced)” része (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">A(z) „The Chop Shop (Enhanced)” része (The Chop Shop).</p>
 
 <p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
 

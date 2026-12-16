@@ -13,7 +13,9 @@ generated: true
 
 # Crashed cargo plane (Alamo Sea)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Teil von „Base game“ (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Teil von „Base game“ (Base game world).</p>
 
 <p class="dd-warn-small">Noch nicht im Spiel getestet. Die Daten stammen aus den Spieldateien und aus bob74_ipl: Probieren Sie es zuerst auf einem Testserver.</p>
 
@@ -29,11 +31,11 @@ Standardmäßig geladen: Nein.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.state.cargoplane', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.state.cargoplane', true)" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetEnabled('world.state.cargoplane', true)" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Jede Zeile unten ist eine Auswahl. Setzen Sie sie in die geschweiften Klammern von `Config.Interiors['id'] = { }` in der `config.lua`; das vollständige Beispiel fasst sie zusammen.
+Jeder Button kopiert eine vollständige Zeile, die allein funktioniert (Server-Skript, dieselben Auswahlen wie in config.lua). Das vollständige Beispiel unten fasst alles zusammen.
 
 ### Stil
 
-<div class="dd-values"><span class="dd-value is-default">None <span class="dd-tag">Standard</span><button type="button" class="vcopy" data-copy="style = 'none'" data-done="Kopiert" aria-label="Kopieren style = 'none'" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Crashed<button type="button" class="vcopy" data-copy="style = 'crashed'" data-done="Kopiert" aria-label="Kopieren style = 'crashed'" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">None <span class="dd-tag">Standard</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.cargoplane', { style = 'none' })" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetStyle('world.state.cargoplane', { style = 'none' })" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Crashed<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.cargoplane', { style = 'crashed' })" data-done="Kopiert" aria-label="Kopieren exports['disdev-ipl']:SetStyle('world.state.cargoplane', { style = 'crashed' })" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ## Vollständiges Beispiel {#example}
 

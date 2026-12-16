@@ -13,7 +13,9 @@ generated: true
 
 # Paleto Bay gas station
 
-<div class="dd-place-head"><p class="dd-place-sentence">Forma parte de «Base game» (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Forma parte de «Base game» (Base game world).</p>
 
 <p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
 
@@ -29,11 +31,11 @@ Cargado por defecto: No.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.state.paletogas', true)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.state.paletogas', true)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('world.state.paletogas', true)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Cada línea de abajo es una elección. Ponla entre las llaves de `Config.Interiors['id'] = { }` en `config.lua`; el ejemplo completo las agrupa.
+Cada botón copia una línea completa que funciona sola (script de servidor, las mismas opciones que config.lua). El ejemplo completo de abajo lo agrupa todo.
 
 ### Estilo
 
-<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">por defecto</span><button type="button" class="vcopy" data-copy="style = 'normal'" data-done="Copiado" aria-label="Copiar style = 'normal'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Destroyed<button type="button" class="vcopy" data-copy="style = 'destroyed'" data-done="Copiado" aria-label="Copiar style = 'destroyed'" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">por defecto</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.paletogas', { style = 'normal' })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('world.state.paletogas', { style = 'normal' })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Destroyed<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.state.paletogas', { style = 'destroyed' })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('world.state.paletogas', { style = 'destroyed' })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ## Ejemplo completo {#example}
 

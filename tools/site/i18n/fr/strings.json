@@ -227,7 +227,7 @@
     "always": "Ce lieu fait toujours partie de la carte : il n'y a pas d'interrupteur pour l'éteindre.",
     "onOff": "L'allumer ou l'éteindre",
     "onOffText": "Chargé par défaut : @@STATE@@.",
-    "oneAtATime": "Chaque ligne ci-dessous est un choix. Mettez-la entre les accolades de `Config.Interiors['id'] = { }` dans `config.lua` ; l'exemple complet les regroupe.",
+    "oneAtATime": "Chaque bouton copie une ligne complète qui fonctionne seule (script serveur, mêmes choix que config.lua). L'exemple complet ci-dessous regroupe le tout.",
     "copyLine": "Ligne à copier",
     "values": "Valeurs",
     "none": "Aucun",
@@ -239,6 +239,7 @@
     "nameEn": "Nom en anglais",
     "smallTitle": "Lieux sans réglage",
     "smallIntro": "Ces lieux n'ont qu'un interrupteur, ou aucun. Chacun a ses coordonnées et sa ligne à copier.",
-    "hubText": "Sept sortes de lieux. Choisissez-en une, puis le lieu par son nom."
+    "hubText": "Sept sortes de lieux. Choisissez-en une, puis le lieu par son nom.",
+    "photoCredit": "Captures du jeu par DisDev. Contenu du jeu © Rockstar Games / Take-Two Interactive. Ces images ne sont pas sous licence MIT."
   }
 }

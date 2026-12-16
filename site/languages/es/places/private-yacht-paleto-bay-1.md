@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (Paleto Bay 1)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Forma parte de «Executives and Other Criminals» (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Forma parte de «Executives and Other Criminals» (Yachts).</p>
 
 <p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
 

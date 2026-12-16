@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (LSIA 1)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”Executives and Other Criminals” (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”Executives and Other Criminals” (Yachts).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 

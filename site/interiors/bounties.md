@@ -3,6 +3,23 @@ title: "Bottom Dollar Bounties"
 parent: "Places"
 has_children: true
 has_toc: false
+cards_places:
+  - title: "Bottom Dollar Bounties map fixes"
+    url: "/places/bottom-dollar-bounties-map-fixes.html"
+    text: "Bottom Dollar Bounties"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z\"/></svg>"
+  - title: "Aircraft carrier (Bottom Dollar Bounties)"
+    url: "/places/aircraft-carrier-bottom-dollar-bounties.html"
+    text: "Bottom Dollar Bounties"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z\"/></svg>"
+  - title: "Bail office"
+    url: "/places/bail-office.html"
+    text: "Bottom Dollar Bounties"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z\"/></svg>"
+  - title: "Bottom Dollar Bounties workshop (Enhanced)"
+    url: "/places/bottom-dollar-bounties-workshop-enhanced.html"
+    text: "Bottom Dollar Bounties (Enhanced)"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z\"/></svg>"
 nav_url: "/interiors/bounties.html"
 old_anchors: "{\"bounties-fix-base\":\"/places/bottom-dollar-bounties-map-fixes.html\",\"bounties-carrier-main\":\"/places/aircraft-carrier-bottom-dollar-bounties.html\",\"bounties-office-bail\":\"/places/bail-office.html\",\"bounties-workshop-enhanced\":\"/places/bottom-dollar-bounties-workshop-enhanced.html\"}"
 lang: "en"
@@ -17,9 +34,4 @@ generated: true
 
 DLC pack: Bottom Dollar Bounties, Bottom Dollar Bounties (Enhanced)
 
-<ul class="dd-pcards">
-<li><a class="dd-pcard" href="{{ '/places/bottom-dollar-bounties-map-fixes.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Bottom Dollar Bounties map fixes</span><span class="dd-pcard-id">Bottom Dollar Bounties</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/places/aircraft-carrier-bottom-dollar-bounties.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Aircraft carrier (Bottom Dollar Bounties)</span><span class="dd-pcard-id">Bottom Dollar Bounties</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/places/bail-office.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Bail office</span><span class="dd-pcard-id">Bottom Dollar Bounties</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/places/bottom-dollar-bounties-workshop-enhanced.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Bottom Dollar Bounties workshop (Enhanced)</span><span class="dd-pcard-id">Bottom Dollar Bounties (Enhanced)</span></span></a></li>
-</ul>
+{% include cards.html items=page.cards_places %}

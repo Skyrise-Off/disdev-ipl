@@ -13,7 +13,9 @@ generated: true
 
 # Cayo Perico Heist yacht (1)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Teil von „The Cayo Perico Heist“ (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Teil von „The Cayo Perico Heist“ (Yachts).</p>
 
 <p class="dd-warn-small">Noch nicht im Spiel getestet. Die Daten stammen aus den Spieldateien und aus bob74_ipl: Probieren Sie es zuerst auf einem Testserver.</p>
 

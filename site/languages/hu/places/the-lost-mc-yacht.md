@@ -13,7 +13,9 @@ generated: true
 
 # The Lost MC yacht
 
-<div class="dd-place-head"><p class="dd-place-sentence">A(z) „Los Santos Summer Special” része (Los Santos Summer Special).</p></div>
+
+
+<p class="dd-place-sentence">A(z) „Los Santos Summer Special” része (Los Santos Summer Special).</p>
 
 <p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
 

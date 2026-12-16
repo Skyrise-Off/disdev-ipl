@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (Vespucci Beach 1)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Onderdeel van &quot;Executives and Other Criminals&quot; (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Onderdeel van &quot;Executives and Other Criminals&quot; (Yachts).</p>
 
 <p class="dd-warn-small">Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.</p>
 

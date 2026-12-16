@@ -13,7 +13,9 @@ generated: true
 
 # Bottom Dollar Bounties workshop (Enhanced)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Bottom Dollar Bounties (Enhanced)&quot; güncellemesinin parçası (Bottom Dollar Bounties).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Bottom Dollar Bounties (Enhanced)&quot; güncellemesinin parçası (Bottom Dollar Bounties).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

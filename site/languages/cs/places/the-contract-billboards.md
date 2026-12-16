@@ -13,7 +13,9 @@ generated: true
 
 # The Contract billboards
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „The Contract“ (The Contract).</p></div>
+
+
+<p class="dd-place-sentence">Součást „The Contract“ (The Contract).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

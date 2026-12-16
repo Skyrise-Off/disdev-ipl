@@ -13,7 +13,9 @@ generated: true
 
 # FIB fountain (after the construction site)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del af »Base game« (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Del af »Base game« (Base game world).</p>
 
 <p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
 

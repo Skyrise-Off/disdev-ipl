@@ -12,7 +12,9 @@ generated: true
 
 # The Contract yacht (1)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Part of &quot;The Contract&quot; (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Part of &quot;The Contract&quot; (Yachts).</p>
 
 <p class="dd-warn-small">Not tested in game yet. The data comes from the game files and from bob74_ipl: try it on a test server first.</p>
 

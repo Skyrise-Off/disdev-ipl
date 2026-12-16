@@ -13,7 +13,9 @@ generated: true
 
 # Kortz Center Heist additions
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”The Kortz Center Heist” (The Kortz Center Heist).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”The Kortz Center Heist” (The Kortz Center Heist).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 

@@ -13,7 +13,9 @@ generated: true
 
 # Salle du casino (version du braquage)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Fait partie de « Braquage du Diamond Casino » (Braquage du Diamond Casino).</p></div>
+
+
+<p class="dd-place-sentence">Fait partie de « Braquage du Diamond Casino » (Braquage du Diamond Casino).</p>
 
 <p class="dd-warn-small">Pas encore testé en jeu. Les données viennent des fichiers du jeu et de bob74_ipl : essayez-le d'abord sur un serveur de test.</p>
 
@@ -29,13 +31,13 @@ Chargé par défaut : Oui.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('casinoheist.casino.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('casinoheist.casino.main', false)" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetEnabled('casinoheist.casino.main', false)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Chaque ligne ci-dessous est un choix. Mettez-la entre les accolades de `Config.Interiors['id'] = { }` dans `config.lua` ; l'exemple complet les regroupe.
+Chaque bouton copie une ligne complète qui fonctionne seule (script serveur, mêmes choix que config.lua). L'exemple complet ci-dessous regroupe le tout.
 
 ### Options
 
 | Option | Chargé par défaut | Ligne à copier |
 |---|---|---|
-| barchairs | Oui | <span class="dd-code"><code>options = { barchairs = false }</code><button type="button" class="vcopy" data-copy="options = { barchairs = false }" data-done="Copié" aria-label="Copier options = { barchairs = false }" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| barchairs | Oui | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('casinoheist.casino.main', { options = { barchairs = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('casinoheist.casino.main', { options = { barchairs = false } })" data-done="Copié" aria-label="Copier exports['disdev-ipl']:SetStyle('casinoheist.casino.main', { options = { barchairs = false } })" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Exemple complet {#example}
 

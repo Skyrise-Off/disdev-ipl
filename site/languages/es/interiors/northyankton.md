@@ -3,6 +3,11 @@ title: "North Yankton"
 parent: "Lugares"
 has_children: true
 has_toc: false
+cards_places:
+  - title: "North Yankton (Ludendorff)"
+    url: "/es/places/north-yankton-ludendorff.html"
+    text: "Base game"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg/revision/latest/scale-to-width-down/480"
 nav_url: "/es/interiors/northyankton.html"
 old_anchors: "{\"northyankton-map-prologue\":\"/places/north-yankton-ludendorff.html\"}"
 permalink: "/es/interiors/northyankton.html"
@@ -18,6 +23,4 @@ generated: true
 
 Pack DLC: Base game
 
-<ul class="dd-pcards">
-<li><a class="dd-pcard" href="{{ '/es/places/north-yankton-ludendorff.html' | relative_url }}"><span class="dd-pcard-thumb"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg/revision/latest/scale-to-width-down/160" alt="" width="64" height="44" loading="lazy" decoding="async"></span><span class="dd-pcard-body"><span class="dd-pcard-name">North Yankton (Ludendorff)</span><span class="dd-pcard-id">Base game</span></span></a></li>
-</ul>
+{% include cards.html items=page.cards_places %}

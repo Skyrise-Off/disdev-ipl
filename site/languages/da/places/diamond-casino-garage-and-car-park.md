@@ -13,7 +13,9 @@ generated: true
 
 # Diamond Casino garage and car park
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del af »The Diamond Casino &amp; Resort« (Diamond Casino).</p></div>
+
+
+<p class="dd-place-sentence">Del af »The Diamond Casino &amp; Resort« (Diamond Casino).</p>
 
 <p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
 

@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (Procopio Beach 2)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „Executives and Other Criminals” (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Face parte din „Executives and Other Criminals” (Yachts).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 

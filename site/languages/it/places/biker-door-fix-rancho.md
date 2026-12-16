@@ -13,7 +13,9 @@ generated: true
 
 # Biker door fix (Rancho)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Parte di «Bikers» (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Parte di «Bikers» (Base game world).</p>
 
 <p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
 

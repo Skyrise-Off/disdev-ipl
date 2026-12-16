@@ -13,7 +13,9 @@ generated: true
 
 # Construction site (Richman, before the mansion)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;Money Fronts&quot; (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;Money Fronts&quot; (Money Fronts).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 

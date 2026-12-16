@@ -12,7 +12,9 @@ generated: true
 
 # Vangelico jewelry store (open, before the heist)
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Vangelico" target="_blank" rel="noopener" title="Vangelico (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/0/0f/Vangelico_GTA_V.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Part of &quot;Base game&quot; (Base game world).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Vangelico" target="_blank" rel="noopener" title="Vangelico (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/0/0f/Vangelico_GTA_V.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Picture: GTA Wiki, article Vangelico (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Part of &quot;Base game&quot; (Base game world).</p>
 
 <p class="dd-warn-small">Not tested in game yet. The data comes from the game files and from bob74_ipl: try it on a test server first.</p>
 

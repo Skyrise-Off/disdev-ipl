@@ -13,7 +13,9 @@ generated: true
 
 # Kortz Center loading bay
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „The Kortz Center Heist” (The Kortz Center Heist).</p></div>
+
+
+<p class="dd-place-sentence">Część „The Kortz Center Heist” (The Kortz Center Heist).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

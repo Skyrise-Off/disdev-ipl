@@ -13,7 +13,9 @@ generated: true
 
 # Pacific Standard Bank
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Heists“ (Heists).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Heists“ (Heists).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

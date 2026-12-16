@@ -227,7 +227,7 @@
     "always": "Den här platsen är alltid en del av kartan: det finns ingen strömbrytare för att stänga av den.",
     "onOff": "Slå på eller av",
     "onOffText": "Laddas som standard: @@STATE@@.",
-    "oneAtATime": "Varje rad nedan är ett val. Lägg den mellan klammerparenteserna i `Config.Interiors['id'] = { }` i `config.lua`; det fullständiga exemplet samlar dem.",
+    "oneAtATime": "Varje knapp kopierar en komplett rad som fungerar för sig (serverskript, samma val som i config.lua). Det fullständiga exemplet nedan samlar allt.",
     "copyLine": "Rad att kopiera",
     "values": "Värden",
     "none": "Ingen",
@@ -239,6 +239,7 @@
     "nameEn": "Namn på engelska",
     "smallTitle": "Platser utan inställningar",
     "smallIntro": "De här platserna har bara en på/av-knapp, eller ingen alls. Varje plats har sina koordinater och sin rad att kopiera.",
-    "hubText": "Sju sorters platser. Välj en och sedan platsen med sitt namn."
+    "hubText": "Sju sorters platser. Välj en och sedan platsen med sitt namn.",
+    "photoCredit": "Skärmdumpar från spelet av DisDev. Spelinnehåll © Rockstar Games / Take-Two Interactive. Dessa bilder omfattas inte av MIT-licensen."
   }
 }

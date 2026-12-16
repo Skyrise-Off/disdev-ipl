@@ -13,7 +13,9 @@ generated: true
 
 # Casino loading bay
 
-<div class="dd-place-head"><p class="dd-place-sentence">Parte di «The Diamond Casino Heist» (The Diamond Casino Heist).</p></div>
+
+
+<p class="dd-place-sentence">Parte di «The Diamond Casino Heist» (The Diamond Casino Heist).</p>
 
 <p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
 

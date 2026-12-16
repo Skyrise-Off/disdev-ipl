@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (Tataviam Mountains 1)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „Executives and Other Criminals” (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Część „Executives and Other Criminals” (Yachts).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

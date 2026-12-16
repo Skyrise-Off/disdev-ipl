@@ -13,7 +13,9 @@ generated: true
 
 # Richman Villa garage
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;A Safehouse in the Hills&quot; güncellemesinin parçası (A Safehouse in the Hills).</p></div>
+
+
+<p class="dd-place-sentence">&quot;A Safehouse in the Hills&quot; güncellemesinin parçası (A Safehouse in the Hills).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

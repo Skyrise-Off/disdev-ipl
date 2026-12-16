@@ -13,7 +13,9 @@ generated: true
 
 # Meth lab (Los Santos Tuners)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”Los Santos Tuners” (Los Santos Tuners).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”Los Santos Tuners” (Los Santos Tuners).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 
@@ -29,19 +31,19 @@ Laddas som standard: Ja.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('tuner.methlab.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('tuner.methlab.main', false)" data-done="Kopierat" aria-label="Kopiera exports['disdev-ipl']:SetEnabled('tuner.methlab.main', false)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Varje rad nedan är ett val. Lägg den mellan klammerparenteserna i `Config.Interiors['id'] = { }` i `config.lua`; det fullständiga exemplet samlar dem.
+Varje knapp kopierar en komplett rad som fungerar för sig (serverskript, samma val som i config.lua). Det fullständiga exemplet nedan samlar allt.
 
 ### Nyans
 
 värde 0 till 3, standard 3
 
-<span class="dd-code"><code>tint = 3</code><button type="button" class="vcopy" data-copy="tint = 3" data-done="Kopierat" aria-label="Kopiera tint = 3" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
+<span class="dd-code"><code>exports['disdev-ipl']:SetStyle('tuner.methlab.main', { tint = 3 })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('tuner.methlab.main', { tint = 3 })" data-done="Kopierat" aria-label="Kopiera exports['disdev-ipl']:SetStyle('tuner.methlab.main', { tint = 3 })" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
 ### Alternativ
 
 | Alternativ | Laddas som standard | Rad att kopiera |
 |---|---|---|
-| Walls | Ja | <span class="dd-code"><code>options = { walls = false }</code><button type="button" class="vcopy" data-copy="options = { walls = false }" data-done="Kopierat" aria-label="Kopiera options = { walls = false }" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Walls | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('tuner.methlab.main', { options = { walls = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('tuner.methlab.main', { options = { walls = false } })" data-done="Kopierat" aria-label="Kopiera exports['disdev-ipl']:SetStyle('tuner.methlab.main', { options = { walls = false } })" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Fullständigt exempel {#example}
 

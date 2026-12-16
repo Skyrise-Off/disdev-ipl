@@ -13,7 +13,9 @@ generated: true
 
 # Music rooftop (Rockford Hills)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Contract&quot; güncellemesinin parçası (The Contract).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Contract&quot; güncellemesinin parçası (The Contract).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

@@ -13,7 +13,9 @@ generated: true
 
 # Kortz Center (exterior)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Forma parte de «The Kortz Center Heist» (The Kortz Center Heist).</p></div>
+
+
+<p class="dd-place-sentence">Forma parte de «The Kortz Center Heist» (The Kortz Center Heist).</p>
 
 <p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
 
@@ -29,19 +31,19 @@ Cargado por defecto: Sí.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('kortz.museum.exterior', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('kortz.museum.exterior', false)" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetEnabled('kortz.museum.exterior', false)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Cada línea de abajo es una elección. Ponla entre las llaves de `Config.Interiors['id'] = { }` en `config.lua`; el ejemplo completo las agrupa.
+Cada botón copia una línea completa que funciona sola (script de servidor, las mismas opciones que config.lua). El ejemplo completo de abajo lo agrupa todo.
 
 ### Variantes
 
 **Lower barriers**
 
-<div class="dd-values"><span class="dd-value is-default">Up <span class="dd-tag">por defecto</span><button type="button" class="vcopy" data-copy="variants = { lowerbarriers = 'up' }" data-done="Copiado" aria-label="Copiar variants = { lowerbarriers = 'up' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Down<button type="button" class="vcopy" data-copy="variants = { lowerbarriers = 'down' }" data-done="Copiado" aria-label="Copiar variants = { lowerbarriers = 'down' }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Up <span class="dd-tag">por defecto</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'up' } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'up' } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Down<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'down' } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { variants = { lowerbarriers = 'down' } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ### Opciones
 
 | Opción | Cargado por defecto | Línea para copiar |
 |---|---|---|
-| Maintenance work | No | <span class="dd-code"><code>options = { maintenance = true }</code><button type="button" class="vcopy" data-copy="options = { maintenance = true }" data-done="Copiado" aria-label="Copiar options = { maintenance = true }" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Maintenance work | No | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { options = { maintenance = true } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { options = { maintenance = true } })" data-done="Copiado" aria-label="Copiar exports['disdev-ipl']:SetStyle('kortz.museum.exterior', { options = { maintenance = true } })" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Ejemplo completo {#example}
 

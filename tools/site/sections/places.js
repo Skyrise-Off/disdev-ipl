@@ -9,6 +9,7 @@ const { interiors, FAMILIES, CATEGORIES, updateOf, bob74Of, esc, anchor, num, wi
 const { code, codes, copyCode, copyBtn, fill, fact, luaStr } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 const { familyGlyph } = require('../lib/glyphs.js');
+const { photosOf } = require('../lib/photos.js');
 const P = require('../lib/places.js');
 const T = require('./tech.js');
 
@@ -17,7 +18,7 @@ const v3 = e => { const c = e.coords || [0, 0, 0]; return `vector3(${num(c[0])},
 const v4 = e => (e.entry ? `vector4(${e.entry.map(num).join(', ')})` : v3(e).replace('vector3', 'vector4').replace(/\)$/, ', 0.0)'));
 const has = o => !!o && Object.keys(o).length > 0;
 const hasStyles = e => !!(e.styles && e.styles.values && e.styles.values.length);
-const folded = (title, body, count) => (count <= 24 ? body : `<details markdown="1">\n<summary>${esc(title)} (${count})</summary>\n\n${body}\n\n</details>`);
+const folded = (title, body, count) => (count <= 10 ? body : `<details markdown="1">\n<summary>${esc(title)} (${count})</summary>\n\n${body}\n\n</details>`);
 const tag = C => ` <span class="dd-tag">${esc(C.defaultMark)}</span>`;
 
 // ---------- what you can change ----------
@@ -32,34 +33,36 @@ const frag = {
 // A value as a small pill with its copy button (the button copies the line of that value).
 const valueItem = (label, isDefault, fragment, W, C) => `<span class="dd-value${isDefault ? ' is-default' : ''}">${esc(label)}${isDefault ? tag(C) : ''}${copyBtn(fragment, W)}</span>`;
 const values = items => `<div class="dd-values">${items.join('')}</div>`;
+// Every copy button gives a whole line that works alone (server script, same choices as config.lua).
+const line = (e, fragment) => `exports['disdev-ipl']:SetStyle(${luaStr(e.id)}, { ${fragment} })`;
 const fragRow = (label, fragment, W) => `| ${label} | ${copyCode(fragment, W)} |`;
 function changes(e, ctx) {
   const { lang, C, W, pl } = ctx, L = k => P.labelOf(lang, k);
   const out = [];
   if (hasStyles(e)) {
-    out.push(`### ${C.style}\n\n${values(e.styles.values.map(v => valueItem(L(v), !ctx.varies && v === e.styles.default, frag.style(v), W, C)))}`);
+    out.push(`### ${C.style}\n\n${values(e.styles.values.map(v => valueItem(L(v), !ctx.varies && v === e.styles.default, line(e, frag.style(v)), W, C)))}`);
   }
   if (e.tint) {
     const t = e.tint;
-    out.push(`### ${C.tint}\n\n${fill(C.tintRange, { MIN: t.min ?? 0, MAX: t.max, DEFAULT: t.default ?? 0 })}\n\n${copyCode(frag.tint(t.default ?? 0), W)}`);
+    out.push(`### ${C.tint}\n\n${fill(C.tintRange, { MIN: t.min ?? 0, MAX: t.max, DEFAULT: t.default ?? 0 })}\n\n${copyCode(line(e, frag.tint(t.default ?? 0)), W)}`);
   }
   if (has(e.tints)) {
-    const rows = Object.entries(e.tints).map(([g, t]) => `| ${esc(L(g))} | ${fill(C.tintRange, { MIN: t.min ?? 0, MAX: t.max, DEFAULT: t.default ?? 0 })} | ${copyCode(frag.tints(g, t.default ?? 0), W)} |`);
+    const rows = Object.entries(e.tints).map(([g, t]) => `| ${esc(L(g))} | ${fill(C.tintRange, { MIN: t.min ?? 0, MAX: t.max, DEFAULT: t.default ?? 0 })} | ${copyCode(line(e, frag.tints(g, t.default ?? 0)), W)} |`);
     out.push(`### ${C.tints}\n\n| ${C.variantGroup} | ${pl.values} | ${pl.copyLine} |\n|---|---|---|\n${rows.join('\n')}`);
   }
   if (has(e.variants)) {
     const groups = Object.entries(e.variants).map(([g, d]) => {
-      const items = Object.keys(d.values || {}).map(v => valueItem(L(v), !ctx.varies && v === d.default, frag.variant(g, v), W, C));
-      if (!d.default) items.push(valueItem(pl.none, !ctx.varies, frag.variant(g, false), W, C));
+      const items = Object.keys(d.values || {}).map(v => valueItem(L(v), !ctx.varies && v === d.default, line(e, frag.variant(g, v)), W, C));
+      if (!d.default) items.push(valueItem(pl.none, !ctx.varies, line(e, frag.variant(g, false)), W, C));
       return `**${esc(L(g))}**\n\n${values(items)}`;
     });
     out.push(`### ${C.variants}\n\n${groups.join('\n\n')}`);
   }
   if (has(e.options)) {
-    const rows = Object.entries(e.options).map(([n, o]) => `| ${esc(L(n))} | ${o.default ? W.yes : W.no} | ${copyCode(frag.option(n, !o.default), W)} |`);
+    const rows = Object.entries(e.options).map(([n, o]) => `| ${esc(L(n))} | ${o.default ? W.yes : W.no} | ${copyCode(line(e, frag.option(n, !o.default)), W)} |`);
     out.push(`### ${C.options}\n\n${folded(C.options, `| ${C.option} | ${C.default} | ${pl.copyLine} |\n|---|---|---|\n${rows.join('\n')}`, rows.length)}`);
   }
-  if (e.signage) out.push(`### ${C.signage}\n\n${esc(pl.signText)}\n\n${copyCode("sign = 'My Company'", W)}`);
+  if (e.signage) out.push(`### ${C.signage}\n\n${esc(pl.signText)}\n\n${copyCode(line(e, "sign = 'My Company'"), W)}`);
   return out;
 }
 function onOff(e, ctx) {
@@ -72,7 +75,7 @@ function onOff(e, ctx) {
 // ---------- complete example (commented, ready to copy) ----------
 function example(e, ctx) {
   const { lang, C, pl } = ctx, L = k => P.labelOf(lang, k);
-  const list = values => values.map(L).join(' / ');
+  const list = values => (values.length > 6 ? `${values.length} ${pl.values.toLowerCase()}` : values.map(L).join(' / '));
   const lines = [`-- ${pl.exCfg}`, `Config.Interiors[${luaStr(e.id)}] = {`];
   if (hasStyles(e)) lines.push(`    style = ${luaStr(e.styles.default || e.styles.values[0])}, -- ${C.style}: ${list(e.styles.values)}`);
   if (e.tint) lines.push(`    tint = ${e.tint.default ?? 0}, -- ${C.tint}: ${e.tint.min ?? 0}-${e.tint.max}`);
@@ -158,16 +161,21 @@ function technical(u, ctx) {
 function head(u, ctx) {
   const { lang, C, pl } = ctx;
   const e = P.first(u);
+  const shots = photosOf(e.id);
   const pic = placePicture(e.id);
-  const img = pic ? `<a class="dd-place-pic" href="${wikiPage(pic.page)}" target="_blank" rel="noopener" title="${esc(pic.page)} (GTA Wiki)"><img src="${wikiImg(pic.file, 480)}" alt="" width="200" height="113" loading="lazy" decoding="async"></a>` : '';
+  let media = '';
+  if (shots.length) {
+    const hero = `<img class="dd-hero-photo" src="{{ '${shots[0].full}' | relative_url }}" alt="" width="1280" height="720" fetchpriority="high" decoding="async">`;
+    const more = shots.slice(1).map(s => `<a href="{{ '${s.full}' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '${s.card}' | relative_url }}" alt="" width="480" height="270" loading="lazy" decoding="async"></a>`).join('');
+    media = `<figure class="dd-place-photos">${hero}${more ? `<div class="dd-place-angles">${more}</div>` : ''}<figcaption>${esc(pl.photoCredit)}</figcaption></figure>`;
+  } else if (pic) {
+    media = `<figure class="dd-place-photos"><a href="${wikiPage(pic.page)}" target="_blank" rel="noopener" title="${esc(pic.page)} (GTA Wiki)"><img class="dd-hero-photo" src="${wikiImg(pic.file, 960)}" alt="" width="960" height="540" decoding="async"></a><figcaption>${fill(C.pictureCredit, { PAGE: esc(pic.page) })}</figcaption></figure>`;
+  }
   const fam = FAMILIES.find(f => f.id === e.family);
   const sentence = fill(pl.sentence, { UPDATE: P.updateName(lang, e.dlc), FAMILY: P.familyTitle(lang, fam) });
   const warn = u.entries.some(x => !x.verified) ? `<p class="dd-warn-small">${esc(pl.warn)}</p>` : '';
-  return `<div class="dd-place-head">${img}<p class="dd-place-sentence">${esc(sentence)}</p></div>\n\n${warn}`;
+  return `${media}\n\n<p class="dd-place-sentence">${esc(sentence)}</p>\n\n${warn}`;
 }
-
-// Default style and variants of a location, in words (the locations of a series can differ).
-const defaultsText = (lang, e) => [hasStyles(e) && e.styles.default ? P.labelOf(lang, e.styles.default) : null, ...Object.values(e.variants || {}).map(d => (d.default ? P.labelOf(lang, d.default) : null))].filter(Boolean).join(' · ');
 
 // ---------- where it is ----------
 function where(u, ctx) {
@@ -212,14 +220,15 @@ function placeBody(u, base) {
   ].filter(Boolean).join('\n\n');
 }
 
-// ---------- cards: the rows of the in-game menu (picture or the glyph of the family, name, update) ----------
+// ---------- cards: image on top, name below (cards.html). Game photo, else the photo of the wiki, else the glyph of the family ----------
 function placeCard(u, lang) {
   const e = P.first(u);
-  const pic = placePicture(e.id);
-  const thumb = pic
-    ? `<span class="dd-pcard-thumb"><img src="${wikiImg(pic.file, 160)}" alt="" width="64" height="44" loading="lazy" decoding="async"></span>`
-    : `<span class="dd-pcard-thumb dd-pcard-thumb--none">${familyGlyph(e.family)}</span>`;
-  return `<li><a class="dd-pcard" href="{{ '${link(lang, P.unitPath(u))}' | relative_url }}">${thumb}<span class="dd-pcard-body"><span class="dd-pcard-name">${esc(P.unitTitle(lang, u))}</span><span class="dd-pcard-id">${esc(P.updateName(lang, e.dlc))}</span></span></a></li>`;
+  const shots = photosOf(e.id), pic = placePicture(e.id);
+  const card = { title: P.unitTitle(lang, u), url: link(lang, P.unitPath(u)), text: P.updateName(lang, e.dlc) };
+  if (shots.length) card.image = shots[0].card;
+  else if (pic) card.image = wikiImg(pic.file, 480);
+  else card.glyph = familyGlyph(e.family);
+  return card;
 }
 
 // ---------- build: one page per place and one page per family (the list of its places) ----------
@@ -235,9 +244,9 @@ module.exports = function buildPlaces(lang, s) {
     const banner = pic ? `<figure class="dd-banner"><img src="${wikiImg(pic.file, 960)}" alt="" width="960" height="270" decoding="async"><figcaption>${fill(C.pictureCredit, { PAGE: `<a href="${wikiPage(pic.page)}" target="_blank" rel="noopener">${esc(pic.page)}</a>` })}</figcaption></figure>` : '';
     const updates = [...new Set(f.packs.map(p => P.updateName(lang, p)))].join(', ');
     const old = Object.fromEntries(f.list.map(e => [anchor(e.id), P.pathOfId(e.id)]));
-    page(lang, `interiors/${f.id}.md`, { title: P.familyTitle(lang, f), parent: titles.places, has_children: true, has_toc: false, nav_url: link(lang, `/interiors/${f.id}.html`), old_anchors: JSON.stringify(old) }, [
+    page(lang, `interiors/${f.id}.md`, { title: P.familyTitle(lang, f), parent: titles.places, has_children: true, has_toc: false, cards_places: f.list.map(e => placeCard(P.unitOf[e.id], lang)), nav_url: link(lang, `/interiors/${f.id}.html`), old_anchors: JSON.stringify(old) }, [
       `# ${esc(P.familyTitle(lang, f))}`, banner, `${esc(C.pack)}: ${esc(updates)}`,
-      `<ul class="dd-pcards">\n${f.list.map(e => placeCard(P.unitOf[e.id], lang)).join('\n')}\n</ul>`,
+      '{% include cards.html items=page.cards_places %}',
     ].filter(Boolean).join('\n\n'));
   }
 };

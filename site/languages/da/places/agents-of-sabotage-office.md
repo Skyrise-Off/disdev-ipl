@@ -13,7 +13,9 @@ generated: true
 
 # Agents of Sabotage office
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del af »Agents of Sabotage« (Agents of Sabotage).</p></div>
+
+
+<p class="dd-place-sentence">Del af »Agents of Sabotage« (Agents of Sabotage).</p>
 
 <p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
 
@@ -29,15 +31,15 @@ Indlæses som standard: Ja.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('sabotage.office.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('sabotage.office.main', false)" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetEnabled('sabotage.office.main', false)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Hver linje nedenfor er ét valg. Sæt den mellem tuborgklammerne i `Config.Interiors['id'] = { }` i `config.lua`; det komplette eksempel samler dem.
+Hver knap kopierer en komplet linje, der virker for sig selv (serverscript, samme valg som i config.lua). Det komplette eksempel nedenfor samler det hele.
 
 ### Indstillinger
 
 | Indstilling | Indlæses som standard | Linje til at kopiere |
 |---|---|---|
-| Bed | Ja | <span class="dd-code"><code>options = { bed = false }</code><button type="button" class="vcopy" data-copy="options = { bed = false }" data-done="Kopieret" aria-label="Kopiér options = { bed = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Laptop | Ja | <span class="dd-code"><code>options = { laptop = false }</code><button type="button" class="vcopy" data-copy="options = { laptop = false }" data-done="Kopieret" aria-label="Kopiér options = { laptop = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Drinks | Ja | <span class="dd-code"><code>options = { booze = false }</code><button type="button" class="vcopy" data-copy="options = { booze = false }" data-done="Kopieret" aria-label="Kopiér options = { booze = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Bed | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { bed = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { bed = false } })" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { bed = false } })" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Laptop | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { laptop = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { laptop = false } })" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { laptop = false } })" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Drinks | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { booze = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { booze = false } })" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetStyle('sabotage.office.main', { options = { booze = false } })" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Komplet eksempel {#example}
 

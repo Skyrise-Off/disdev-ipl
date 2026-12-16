@@ -227,7 +227,7 @@
     "always": "Deze plek maakt altijd deel uit van de kaart: er is geen schakelaar om hem uit te zetten.",
     "onOff": "Aan of uit zetten",
     "onOffText": "Standaard geladen: @@STATE@@.",
-    "oneAtATime": "Elke regel hieronder is één keuze. Zet hem tussen de accolades van `Config.Interiors['id'] = { }` in `config.lua`; het volledige voorbeeld voegt ze samen.",
+    "oneAtATime": "Elke knop kopieert een volledige regel die op zichzelf werkt (serverscript, dezelfde keuzes als config.lua). Het volledige voorbeeld hieronder voegt alles samen.",
     "copyLine": "Regel om te kopiëren",
     "values": "Waarden",
     "none": "Geen",
@@ -239,6 +239,7 @@
     "nameEn": "Naam in het Engels",
     "smallTitle": "Plekken zonder instellingen",
     "smallIntro": "Deze plekken hebben alleen een aan/uit-schakelaar, of geen. Elke plek heeft zijn coördinaten en zijn regel om te kopiëren.",
-    "hubText": "Zeven soorten plekken. Kies er een en dan de plek met zijn naam."
+    "hubText": "Zeven soorten plekken. Kies er een en dan de plek met zijn naam.",
+    "photoCredit": "Schermafbeeldingen van het spel door DisDev. Spelinhoud © Rockstar Games / Take-Two Interactive. Deze afbeeldingen vallen niet onder de MIT-licentie."
   }
 }

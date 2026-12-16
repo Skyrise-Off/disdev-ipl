@@ -13,7 +13,9 @@ generated: true
 
 # Cayo Perico Heist yacht (3)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „The Cayo Perico Heist“ (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Součást „The Cayo Perico Heist“ (Yachts).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

@@ -13,7 +13,9 @@ generated: true
 
 # The Lost MC yacht
 
-<div class="dd-place-head"><p class="dd-place-sentence">Parte di «Los Santos Summer Special» (Los Santos Summer Special).</p></div>
+
+
+<p class="dd-place-sentence">Parte di «Los Santos Summer Special» (Los Santos Summer Special).</p>
 
 <p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
 

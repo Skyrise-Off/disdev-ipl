@@ -3,6 +3,35 @@ title: "Executive offices"
 parent: "Mekânlar"
 has_children: true
 has_toc: false
+cards_places:
+  - title: "Executive office (Arcadius Business Center)"
+    url: "/tr/places/executive-office-arcadius-business-center.html"
+    text: "Further Adventures in Finance and Felony"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z\"/></svg>"
+  - title: "Executive office (Maze Bank Tower)"
+    url: "/tr/places/executive-office-maze-bank-tower.html"
+    text: "Further Adventures in Finance and Felony"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/af/MazeBankTower-GTAV-Overview.png/revision/latest/scale-to-width-down/480"
+  - title: "Executive office (Lombank West)"
+    url: "/tr/places/executive-office-lombank-west.html"
+    text: "Further Adventures in Finance and Felony"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f9/LombankWest-GTAV.png/revision/latest/scale-to-width-down/480"
+  - title: "Executive office (Maze Bank West)"
+    url: "/tr/places/executive-office-maze-bank-west.html"
+    text: "Further Adventures in Finance and Felony"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/dc/MazeBankWest-GTAV.png/revision/latest/scale-to-width-down/480"
+  - title: "Special cargo warehouse (small)"
+    url: "/tr/places/special-cargo-warehouse-small.html"
+    text: "Further Adventures in Finance and Felony"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z\"/></svg>"
+  - title: "Special cargo warehouse (medium)"
+    url: "/tr/places/special-cargo-warehouse-medium.html"
+    text: "Further Adventures in Finance and Felony"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z\"/></svg>"
+  - title: "Special cargo warehouse (large)"
+    url: "/tr/places/special-cargo-warehouse-large.html"
+    text: "Further Adventures in Finance and Felony"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z\"/></svg>"
 nav_url: "/tr/interiors/executive.html"
 old_anchors: "{\"executive-office-arcadius\":\"/places/executive-office-arcadius-business-center.html\",\"executive-office-mazebanktower\":\"/places/executive-office-maze-bank-tower.html\",\"executive-office-lombank\":\"/places/executive-office-lombank-west.html\",\"executive-office-mazebankwest\":\"/places/executive-office-maze-bank-west.html\",\"executive-warehouse-small\":\"/places/special-cargo-warehouse-small.html\",\"executive-warehouse-medium\":\"/places/special-cargo-warehouse-medium.html\",\"executive-warehouse-large\":\"/places/special-cargo-warehouse-large.html\"}"
 permalink: "/tr/interiors/executive.html"
@@ -18,12 +47,4 @@ generated: true
 
 DLC paketi: Further Adventures in Finance and Felony
 
-<ul class="dd-pcards">
-<li><a class="dd-pcard" href="{{ '/tr/places/executive-office-arcadius-business-center.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Executive office (Arcadius Business Center)</span><span class="dd-pcard-id">Further Adventures in Finance and Felony</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/tr/places/executive-office-maze-bank-tower.html' | relative_url }}"><span class="dd-pcard-thumb"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/af/MazeBankTower-GTAV-Overview.png/revision/latest/scale-to-width-down/160" alt="" width="64" height="44" loading="lazy" decoding="async"></span><span class="dd-pcard-body"><span class="dd-pcard-name">Executive office (Maze Bank Tower)</span><span class="dd-pcard-id">Further Adventures in Finance and Felony</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/tr/places/executive-office-lombank-west.html' | relative_url }}"><span class="dd-pcard-thumb"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f9/LombankWest-GTAV.png/revision/latest/scale-to-width-down/160" alt="" width="64" height="44" loading="lazy" decoding="async"></span><span class="dd-pcard-body"><span class="dd-pcard-name">Executive office (Lombank West)</span><span class="dd-pcard-id">Further Adventures in Finance and Felony</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/tr/places/executive-office-maze-bank-west.html' | relative_url }}"><span class="dd-pcard-thumb"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/dc/MazeBankWest-GTAV.png/revision/latest/scale-to-width-down/160" alt="" width="64" height="44" loading="lazy" decoding="async"></span><span class="dd-pcard-body"><span class="dd-pcard-name">Executive office (Maze Bank West)</span><span class="dd-pcard-id">Further Adventures in Finance and Felony</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/tr/places/special-cargo-warehouse-small.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Special cargo warehouse (small)</span><span class="dd-pcard-id">Further Adventures in Finance and Felony</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/tr/places/special-cargo-warehouse-medium.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Special cargo warehouse (medium)</span><span class="dd-pcard-id">Further Adventures in Finance and Felony</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/tr/places/special-cargo-warehouse-large.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Special cargo warehouse (large)</span><span class="dd-pcard-id">Further Adventures in Finance and Felony</span></span></a></li>
-</ul>
+{% include cards.html items=page.cards_places %}

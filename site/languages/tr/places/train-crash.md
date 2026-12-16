@@ -13,7 +13,9 @@ generated: true
 
 # Train crash
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Los Santos Drug Wars&quot; güncellemesinin parçası (Los Santos Drug Wars).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Los Santos Drug Wars&quot; güncellemesinin parçası (Los Santos Drug Wars).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

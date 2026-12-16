@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (Palomino Highlands 1)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Executives and Other Criminals“ (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Executives and Other Criminals“ (Yachts).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

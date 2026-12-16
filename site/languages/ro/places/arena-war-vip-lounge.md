@@ -13,7 +13,9 @@ generated: true
 
 # Arena War VIP lounge
 
-<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „Arena War” (Arena War).</p></div>
+
+
+<p class="dd-place-sentence">Face parte din „Arena War” (Arena War).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 

@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (Vespucci Beach 3)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Teil von „Executives and Other Criminals“ (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Teil von „Executives and Other Criminals“ (Yachts).</p>
 
 <p class="dd-warn-small">Noch nicht im Spiel getestet. Die Daten stammen aus den Spieldateien und aus bob74_ipl: Probieren Sie es zuerst auf einem Testserver.</p>
 

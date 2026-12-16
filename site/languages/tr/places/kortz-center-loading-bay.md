@@ -13,7 +13,9 @@ generated: true
 
 # Kortz Center loading bay
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Kortz Center Heist&quot; güncellemesinin parçası (The Kortz Center Heist).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Kortz Center Heist&quot; güncellemesinin parçası (The Kortz Center Heist).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

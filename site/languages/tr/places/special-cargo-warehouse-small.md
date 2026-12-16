@@ -13,7 +13,9 @@ generated: true
 
 # Special cargo warehouse (small)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Further Adventures in Finance and Felony&quot; güncellemesinin parçası (Executive offices).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Further Adventures in Finance and Felony&quot; güncellemesinin parçası (Executive offices).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

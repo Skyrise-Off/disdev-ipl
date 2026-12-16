@@ -13,7 +13,9 @@ generated: true
 
 # Arena War VIP lounge
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Arena War&quot; güncellemesinin parçası (Arena War).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Arena War&quot; güncellemesinin parçası (Arena War).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

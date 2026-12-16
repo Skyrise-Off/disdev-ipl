@@ -13,7 +13,9 @@ generated: true
 
 # The Lost MC clubhouse (East Vinewood)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „Bikers” (Bikers).</p></div>
+
+
+<p class="dd-place-sentence">Część „Bikers” (Bikers).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

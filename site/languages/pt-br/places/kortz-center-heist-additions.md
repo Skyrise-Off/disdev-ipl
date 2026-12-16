@@ -13,7 +13,9 @@ generated: true
 
 # Kortz Center Heist additions
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;The Kortz Center Heist&quot; (The Kortz Center Heist).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;The Kortz Center Heist&quot; (The Kortz Center Heist).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 

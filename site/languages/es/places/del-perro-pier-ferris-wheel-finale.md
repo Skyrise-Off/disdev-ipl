@@ -13,7 +13,9 @@ generated: true
 
 # Del Perro pier Ferris wheel (finale)
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Del_Perro_Pier" target="_blank" rel="noopener" title="Del Perro Pier (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/DelPerroPier-GTAV-SatelliteView.jpg/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Forma parte de «Base game» (Base game world).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Del_Perro_Pier" target="_blank" rel="noopener" title="Del Perro Pier (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/DelPerroPier-GTAV-SatelliteView.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Imagen: GTA Wiki, artículo Del Perro Pier (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Forma parte de «Base game» (Base game world).</p>
 
 <p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
 

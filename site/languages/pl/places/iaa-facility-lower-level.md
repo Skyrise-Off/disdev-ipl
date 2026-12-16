@@ -13,7 +13,9 @@ generated: true
 
 # IAA facility (lower level)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „The Doomsday Heist” (Facilities).</p></div>
+
+
+<p class="dd-place-sentence">Część „The Doomsday Heist” (Facilities).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

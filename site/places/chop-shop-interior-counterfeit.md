@@ -12,7 +12,9 @@ generated: true
 
 # Chop Shop interior (counterfeit)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Part of &quot;The Chop Shop&quot; (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">Part of &quot;The Chop Shop&quot; (The Chop Shop).</p>
 
 <p class="dd-warn-small">Not tested in game yet. The data comes from the game files and from bob74_ipl: try it on a test server first.</p>
 

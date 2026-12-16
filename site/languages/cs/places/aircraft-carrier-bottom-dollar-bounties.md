@@ -13,7 +13,9 @@ generated: true
 
 # Aircraft carrier (Bottom Dollar Bounties)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Bottom Dollar Bounties“ (Bottom Dollar Bounties).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Bottom Dollar Bounties“ (Bottom Dollar Bounties).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

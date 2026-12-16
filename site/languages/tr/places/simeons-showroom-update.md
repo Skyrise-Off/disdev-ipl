@@ -13,7 +13,9 @@ generated: true
 
 # Simeon’s showroom update
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Criminal Enterprises&quot; güncellemesinin parçası (The Criminal Enterprises).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Criminal Enterprises&quot; güncellemesinin parçası (The Criminal Enterprises).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

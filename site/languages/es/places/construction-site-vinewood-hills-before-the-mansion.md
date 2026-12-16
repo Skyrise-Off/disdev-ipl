@@ -13,7 +13,9 @@ generated: true
 
 # Construction site (Vinewood Hills, before the mansion)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Forma parte de «Money Fronts» (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">Forma parte de «Money Fronts» (Money Fronts).</p>
 
 <p class="dd-warn-small">Aún no probado en el juego. Los datos proceden de los archivos del juego y de bob74_ipl: pruébalo primero en un servidor de pruebas.</p>
 

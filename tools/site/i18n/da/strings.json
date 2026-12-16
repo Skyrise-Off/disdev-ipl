@@ -227,7 +227,7 @@
     "always": "Dette sted er altid en del af kortet: der er ingen kontakt til at slå det fra.",
     "onOff": "Slå til eller fra",
     "onOffText": "Indlæses som standard: @@STATE@@.",
-    "oneAtATime": "Hver linje nedenfor er ét valg. Sæt den mellem tuborgklammerne i `Config.Interiors['id'] = { }` i `config.lua`; det komplette eksempel samler dem.",
+    "oneAtATime": "Hver knap kopierer en komplet linje, der virker for sig selv (serverscript, samme valg som i config.lua). Det komplette eksempel nedenfor samler det hele.",
     "copyLine": "Linje til at kopiere",
     "values": "Værdier",
     "none": "Ingen",
@@ -239,6 +239,7 @@
     "nameEn": "Navn på engelsk",
     "smallTitle": "Steder uden indstillinger",
     "smallIntro": "Disse steder har kun en til/fra-kontakt, eller ingen. Hvert sted har sine koordinater og sin linje til at kopiere.",
-    "hubText": "Syv slags steder. Vælg en, og find så stedet med dets navn."
+    "hubText": "Syv slags steder. Vælg en, og find så stedet med dets navn.",
+    "photoCredit": "Skærmbilleder fra spillet af DisDev. Spilindhold © Rockstar Games / Take-Two Interactive. Disse billeder er ikke under MIT-licensen."
   }
 }

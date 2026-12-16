@@ -3,6 +3,43 @@ title: "Story mode"
 parent: "Plekken"
 has_children: true
 has_toc: false
+cards_places:
+  - title: "Michael’s house"
+    url: "/nl/places/michaels-house.html"
+    text: "Base game"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f1/DeSantaResidence-GTAV.png/revision/latest/scale-to-width-down/480"
+  - title: "Michael’s garage"
+    url: "/nl/places/michaels-garage.html"
+    text: "Base game"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z\"/></svg>"
+  - title: "Franklin’s house (Vinewood Hills)"
+    url: "/nl/places/franklins-house-vinewood-hills.html"
+    text: "Base game"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z\"/></svg>"
+  - title: "Franklin’s aunt’s house (Strawberry)"
+    url: "/nl/places/franklins-aunts-house-strawberry.html"
+    text: "Base game"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z\"/></svg>"
+  - title: "Floyd’s apartment (Vespucci Beach)"
+    url: "/nl/places/floyds-apartment-vespucci-beach.html"
+    text: "Base game"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z\"/></svg>"
+  - title: "Trevor’s trailer (Sandy Shores)"
+    url: "/nl/places/trevors-trailer-sandy-shores.html"
+    text: "Base game"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/b/b2/TrevorTrailer-GTAV.png/revision/latest/scale-to-width-down/480"
+  - title: "Lester’s factory (La Mesa)"
+    url: "/nl/places/lesters-factory-la-mesa.html"
+    text: "Base game"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z\"/></svg>"
+  - title: "Vanilla Unicorn"
+    url: "/nl/places/vanilla-unicorn.html"
+    text: "Base game"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z\"/></svg>"
+  - title: "Premium Deluxe Motorsport (Simeon)"
+    url: "/nl/places/premium-deluxe-motorsport-simeon.html"
+    text: "Base game"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z\"/></svg>"
 nav_url: "/nl/interiors/story.html"
 old_anchors: "{\"story-house-michael\":\"/places/michaels-house.html\",\"story-garage-michael\":\"/places/michaels-garage.html\",\"story-house-franklin\":\"/places/franklins-house-vinewood-hills.html\",\"story-house-franklinaunt\":\"/places/franklins-aunts-house-strawberry.html\",\"story-apartment-floyd\":\"/places/floyds-apartment-vespucci-beach.html\",\"story-trailer-trevor\":\"/places/trevors-trailer-sandy-shores.html\",\"story-factory-lester\":\"/places/lesters-factory-la-mesa.html\",\"story-club-stripclub\":\"/places/vanilla-unicorn.html\",\"story-showroom-simeon\":\"/places/premium-deluxe-motorsport-simeon.html\"}"
 permalink: "/nl/interiors/story.html"
@@ -18,14 +55,4 @@ generated: true
 
 DLC-pakket: Base game
 
-<ul class="dd-pcards">
-<li><a class="dd-pcard" href="{{ '/nl/places/michaels-house.html' | relative_url }}"><span class="dd-pcard-thumb"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f1/DeSantaResidence-GTAV.png/revision/latest/scale-to-width-down/160" alt="" width="64" height="44" loading="lazy" decoding="async"></span><span class="dd-pcard-body"><span class="dd-pcard-name">Michael’s house</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/michaels-garage.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Michael’s garage</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/franklins-house-vinewood-hills.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Franklin’s house (Vinewood Hills)</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/franklins-aunts-house-strawberry.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Franklin’s aunt’s house (Strawberry)</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/floyds-apartment-vespucci-beach.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Floyd’s apartment (Vespucci Beach)</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/trevors-trailer-sandy-shores.html' | relative_url }}"><span class="dd-pcard-thumb"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b2/TrevorTrailer-GTAV.png/revision/latest/scale-to-width-down/160" alt="" width="64" height="44" loading="lazy" decoding="async"></span><span class="dd-pcard-body"><span class="dd-pcard-name">Trevor’s trailer (Sandy Shores)</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/lesters-factory-la-mesa.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Lester’s factory (La Mesa)</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/vanilla-unicorn.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Vanilla Unicorn</span><span class="dd-pcard-id">Base game</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/nl/places/premium-deluxe-motorsport-simeon.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Premium Deluxe Motorsport (Simeon)</span><span class="dd-pcard-id">Base game</span></span></a></li>
-</ul>
+{% include cards.html items=page.cards_places %}

@@ -13,7 +13,9 @@ generated: true
 
 # Agency warehouse
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „The Contract” (The Contract).</p></div>
+
+
+<p class="dd-place-sentence">Część „The Contract” (The Contract).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

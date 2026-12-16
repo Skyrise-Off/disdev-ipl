@@ -13,7 +13,9 @@ generated: true
 
 # Diamond Casino hotel floor (heist)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Diamond Casino Heist&quot; güncellemesinin parçası (The Diamond Casino Heist).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Diamond Casino Heist&quot; güncellemesinin parçası (The Diamond Casino Heist).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

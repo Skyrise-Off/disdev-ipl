@@ -13,7 +13,9 @@ generated: true
 
 # O’Neil ranch
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/O'Neil_Ranch" target="_blank" rel="noopener" title="O'Neil Ranch (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/5e/O%27NeilHouse-GTAV.png/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Onderdeel van &quot;Base game&quot; (Base game world).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/O'Neil_Ranch" target="_blank" rel="noopener" title="O'Neil Ranch (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5e/O%27NeilHouse-GTAV.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Afbeelding: GTA Wiki, artikel O'Neil Ranch (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Onderdeel van &quot;Base game&quot; (Base game world).</p>
 
 <p class="dd-warn-small">Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.</p>
 
@@ -29,11 +31,11 @@ Standaard geladen: Ja.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.farm.oneil', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.farm.oneil', false)" data-done="Gekopieerd" aria-label="Kopiëren exports['disdev-ipl']:SetEnabled('world.farm.oneil', false)" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Elke regel hieronder is één keuze. Zet hem tussen de accolades van `Config.Interiors['id'] = { }` in `config.lua`; het volledige voorbeeld voegt ze samen.
+Elke knop kopieert een volledige regel die op zichzelf werkt (serverscript, dezelfde keuzes als config.lua). Het volledige voorbeeld hieronder voegt alles samen.
 
 ### Stijl
 
-<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">standaard</span><button type="button" class="vcopy" data-copy="style = 'normal'" data-done="Gekopieerd" aria-label="Kopiëren style = 'normal'" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Burnt<button type="button" class="vcopy" data-copy="style = 'burnt'" data-done="Gekopieerd" aria-label="Kopiëren style = 'burnt'" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">standaard</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.farm.oneil', { style = 'normal' })" data-done="Gekopieerd" aria-label="Kopiëren exports['disdev-ipl']:SetStyle('world.farm.oneil', { style = 'normal' })" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Burnt<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.farm.oneil', { style = 'burnt' })" data-done="Gekopieerd" aria-label="Kopiëren exports['disdev-ipl']:SetStyle('world.farm.oneil', { style = 'burnt' })" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ## Volledig voorbeeld {#example}
 

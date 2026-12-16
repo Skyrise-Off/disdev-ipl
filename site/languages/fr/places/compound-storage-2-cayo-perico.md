@@ -13,7 +13,9 @@ generated: true
 
 # Réserve du domaine 2 (Cayo Perico)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Fait partie de « Braquage de Cayo Perico » (Cayo Perico).</p></div>
+
+
+<p class="dd-place-sentence">Fait partie de « Braquage de Cayo Perico » (Cayo Perico).</p>
 
 <p class="dd-warn-small">Pas encore testé en jeu. Les données viennent des fichiers du jeu et de bob74_ipl : essayez-le d'abord sur un serveur de test.</p>
 

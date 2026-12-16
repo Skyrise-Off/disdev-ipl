@@ -13,7 +13,9 @@ generated: true
 
 # Music rooftop (Rockford Hills)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;The Contract&quot; (The Contract).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;The Contract&quot; (The Contract).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 

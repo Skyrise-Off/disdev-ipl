@@ -13,7 +13,9 @@ generated: true
 
 # San Andreas Mercenaries map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „San Andreas Mercenaries” (San Andreas Mercenaries).</p></div>
+
+
+<p class="dd-place-sentence">Część „San Andreas Mercenaries” (San Andreas Mercenaries).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 

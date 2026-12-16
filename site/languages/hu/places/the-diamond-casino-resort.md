@@ -13,7 +13,9 @@ generated: true
 
 # The Diamond Casino &amp; Resort
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/GTA_Online:_The_Diamond_Casino_%26_Resort" target="_blank" rel="noopener" title="GTA Online: The Diamond Casino &amp; Resort (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">A(z) „The Diamond Casino &amp; Resort” része (Diamond Casino).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/GTA_Online:_The_Diamond_Casino_%26_Resort" target="_blank" rel="noopener" title="GTA Online: The Diamond Casino &amp; Resort (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Kép: GTA Wiki, GTA Online: The Diamond Casino &amp; Resort cikk (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">A(z) „The Diamond Casino &amp; Resort” része (Diamond Casino).</p>
 
 <p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
 
@@ -29,19 +31,19 @@ Alapból betöltve: Igen.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('casino.building.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('casino.building.main', false)" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetEnabled('casino.building.main', false)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Az alábbi sorok mindegyike egy választás. Tedd a `config.lua` fájlban a `Config.Interiors['id'] = { }` kapcsos zárójelei közé; a teljes példa összefogja őket.
+Minden gomb egy teljes, önmagában működő sort másol (szerverszkript, ugyanazok a választások, mint a config.lua-ban). Az alábbi teljes példa mindent összefog.
 
 ### Változatok
 
 **aircon**
 
-<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">alapértelmezett</span><button type="button" class="vcopy" data-copy="variants = { aircon = 'normal' }" data-done="Másolva" aria-label="Másolás variants = { aircon = 'normal' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Broken<button type="button" class="vcopy" data-copy="variants = { aircon = 'broken' }" data-done="Másolva" aria-label="Másolás variants = { aircon = 'broken' }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
+<div class="dd-values"><span class="dd-value is-default">Normal <span class="dd-tag">alapértelmezett</span><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'normal' } })" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'normal' } })" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span><span class="dd-value">Broken<button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'broken' } })" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetStyle('casino.building.main', { variants = { aircon = 'broken' } })" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span></div>
 
 ### Opciók
 
 | Opció | Alapból betöltve | Másolható sor |
 |---|---|---|
-| Cameras | Igen | <span class="dd-code"><code>options = { cameras = false }</code><button type="button" class="vcopy" data-copy="options = { cameras = false }" data-done="Másolva" aria-label="Másolás options = { cameras = false }" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Cameras | Igen | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('casino.building.main', { options = { cameras = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('casino.building.main', { options = { cameras = false } })" data-done="Másolva" aria-label="Másolás exports['disdev-ipl']:SetStyle('casino.building.main', { options = { cameras = false } })" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Teljes példa {#example}
 

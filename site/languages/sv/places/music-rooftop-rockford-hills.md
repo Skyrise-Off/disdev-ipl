@@ -13,7 +13,9 @@ generated: true
 
 # Music rooftop (Rockford Hills)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”The Contract” (The Contract).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”The Contract” (The Contract).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 

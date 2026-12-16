@@ -13,7 +13,9 @@ generated: true
 
 # Richman Villa garage
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del af »A Safehouse in the Hills« (A Safehouse in the Hills).</p></div>
+
+
+<p class="dd-place-sentence">Del af »A Safehouse in the Hills« (A Safehouse in the Hills).</p>
 
 <p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
 

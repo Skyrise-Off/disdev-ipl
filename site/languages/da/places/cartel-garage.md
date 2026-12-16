@@ -13,7 +13,9 @@ generated: true
 
 # Cartel garage
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del af »The Chop Shop« (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">Del af »The Chop Shop« (The Chop Shop).</p>
 
 <p class="dd-warn-small">Endnu ikke testet i spillet. Dataene kommer fra spilfilerne og fra bob74_ipl: prøv det først på en testserver.</p>
 
@@ -29,13 +31,13 @@ Indlæses som standard: Ja.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Hver linje nedenfor er ét valg. Sæt den mellem tuborgklammerne i `Config.Interiors['id'] = { }` i `config.lua`; det komplette eksempel samler dem.
+Hver knap kopierer en komplet linje, der virker for sig selv (serverscript, samme valg som i config.lua). Det komplette eksempel nedenfor samler det hele.
 
 ### Indstillinger
 
 | Indstilling | Indlæses som standard | Linje til at kopiere |
 |---|---|---|
-| Contents | Ja | <span class="dd-code"><code>options = { contents = false }</code><button type="button" class="vcopy" data-copy="options = { contents = false }" data-done="Kopieret" aria-label="Kopiér options = { contents = false }" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Contents | Ja | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })" data-done="Kopieret" aria-label="Kopiér exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Komplet eksempel {#example}
 

@@ -13,7 +13,9 @@ generated: true
 
 # Diamond Casino garage and car park
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;The Diamond Casino &amp; Resort&quot; (Diamond Casino).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;The Diamond Casino &amp; Resort&quot; (Diamond Casino).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 

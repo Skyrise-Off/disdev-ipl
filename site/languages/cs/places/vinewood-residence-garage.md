@@ -13,7 +13,9 @@ generated: true
 
 # Vinewood Residence garage
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „A Safehouse in the Hills“ (A Safehouse in the Hills).</p></div>
+
+
+<p class="dd-place-sentence">Součást „A Safehouse in the Hills“ (A Safehouse in the Hills).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

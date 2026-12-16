@@ -227,7 +227,7 @@
     "always": "Ez a hely mindig a térkép része: nincs kapcsoló a kikapcsolásához.",
     "onOff": "Be- vagy kikapcsolás",
     "onOffText": "Alapból betöltve: @@STATE@@.",
-    "oneAtATime": "Az alábbi sorok mindegyike egy választás. Tedd a `config.lua` fájlban a `Config.Interiors['id'] = { }` kapcsos zárójelei közé; a teljes példa összefogja őket.",
+    "oneAtATime": "Minden gomb egy teljes, önmagában működő sort másol (szerverszkript, ugyanazok a választások, mint a config.lua-ban). Az alábbi teljes példa mindent összefog.",
     "copyLine": "Másolható sor",
     "values": "Értékek",
     "none": "Nincs",
@@ -239,6 +239,7 @@
     "nameEn": "Név angolul",
     "smallTitle": "Beállítás nélküli helyek",
     "smallIntro": "Ezeknek a helyeknek csak be/ki kapcsolójuk van, vagy az sem. Mindegyiknek megvan a saját koordinátája és másolható sora.",
-    "hubText": "Hétféle hely. Válassz egyet, majd a helyet a nevével."
+    "hubText": "Hétféle hely. Válassz egyet, majd a helyet a nevével.",
+    "photoCredit": "A DisDev játékképei. A játék tartalma © Rockstar Games / Take-Two Interactive. Ezekre a képekre nem vonatkozik az MIT-licenc."
   }
 }

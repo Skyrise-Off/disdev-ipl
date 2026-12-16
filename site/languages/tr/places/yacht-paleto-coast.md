@@ -13,7 +13,9 @@ generated: true
 
 # Yacht (Paleto coast)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Gunrunning&quot; güncellemesinin parçası (Bunkers).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Gunrunning&quot; güncellemesinin parçası (Bunkers).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

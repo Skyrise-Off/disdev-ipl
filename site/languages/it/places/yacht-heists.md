@@ -13,7 +13,9 @@ generated: true
 
 # Yacht (Heists)
 
-<div class="dd-place-head"><a class="dd-place-pic" href="https://gta.fandom.com/wiki/Dignity" target="_blank" rel="noopener" title="Dignity (GTA Wiki)"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/480" alt="" width="200" height="113" loading="lazy" decoding="async"></a><p class="dd-place-sentence">Parte di «Heists» (Heists).</p></div>
+<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Dignity" target="_blank" rel="noopener" title="Dignity (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Immagine: GTA Wiki, articolo Dignity (CC BY-SA 3.0)</figcaption></figure>
+
+<p class="dd-place-sentence">Parte di «Heists» (Heists).</p>
 
 <p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
 

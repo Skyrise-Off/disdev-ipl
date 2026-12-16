@@ -13,7 +13,9 @@ generated: true
 
 # Richman Villa garage
 
-<div class="dd-place-head"><p class="dd-place-sentence">Teil von „A Safehouse in the Hills“ (A Safehouse in the Hills).</p></div>
+
+
+<p class="dd-place-sentence">Teil von „A Safehouse in the Hills“ (A Safehouse in the Hills).</p>
 
 <p class="dd-warn-small">Noch nicht im Spiel getestet. Die Daten stammen aus den Spieldateien und aus bob74_ipl: Probieren Sie es zuerst auf einem Testserver.</p>
 

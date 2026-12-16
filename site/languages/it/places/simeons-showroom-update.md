@@ -13,7 +13,9 @@ generated: true
 
 # Simeon’s showroom update
 
-<div class="dd-place-head"><p class="dd-place-sentence">Parte di «The Criminal Enterprises» (The Criminal Enterprises).</p></div>
+
+
+<p class="dd-place-sentence">Parte di «The Criminal Enterprises» (The Criminal Enterprises).</p>
 
 <p class="dd-warn-small">Non ancora provato nel gioco. I dati vengono dai file del gioco e da bob74_ipl: provalo prima su un server di test.</p>
 

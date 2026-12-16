@@ -13,7 +13,9 @@ generated: true
 
 # Ammu-Nation (Tataviam Mountains)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Część „Base game” (Base game world).</p></div>
+
+
+<p class="dd-place-sentence">Część „Base game” (Base game world).</p>
 
 <p class="dd-warn-small">Jeszcze nie przetestowane w grze. Dane pochodzą z plików gry i z bob74_ipl: najpierw wypróbuj na serwerze testowym.</p>
 
@@ -29,13 +31,13 @@ generated: true
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('world.ammunation.tataviam', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('world.ammunation.tataviam', false)" data-done="Skopiowano" aria-label="Kopiuj exports['disdev-ipl']:SetEnabled('world.ammunation.tataviam', false)" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Każda linia poniżej to jeden wybór. Wstaw ją między nawiasy klamrowe `Config.Interiors['id'] = { }` w `config.lua`; pełny przykład je łączy.
+Każdy przycisk kopiuje kompletną linię, która działa sama (skrypt serwera, te same wybory co w config.lua). Pełny przykład poniżej łączy wszystko.
 
 ### Opcje
 
 | Opcja | Ładowane domyślnie | Linia do skopiowania |
 |---|---|---|
-| Gun hooks | Tak | <span class="dd-code"><code>options = { hooks = false }</code><button type="button" class="vcopy" data-copy="options = { hooks = false }" data-done="Skopiowano" aria-label="Kopiuj options = { hooks = false }" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Gun hooks | Tak | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('world.ammunation.tataviam', { options = { hooks = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('world.ammunation.tataviam', { options = { hooks = false } })" data-done="Skopiowano" aria-label="Kopiuj exports['disdev-ipl']:SetStyle('world.ammunation.tataviam', { options = { hooks = false } })" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Pełny przykład {#example}
 

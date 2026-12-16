@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (North Chumash 3)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Faz parte de &quot;Executives and Other Criminals&quot; (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">Faz parte de &quot;Executives and Other Criminals&quot; (Yachts).</p>
 
 <p class="dd-warn-small">Ainda não testado no jogo. Os dados vêm dos arquivos do jogo e do bob74_ipl: teste primeiro em um servidor de testes.</p>
 

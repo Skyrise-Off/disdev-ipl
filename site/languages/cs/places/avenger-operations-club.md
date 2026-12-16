@@ -13,7 +13,9 @@ generated: true
 
 # Avenger operations club
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „San Andreas Mercenaries“ (San Andreas Mercenaries).</p></div>
+
+
+<p class="dd-place-sentence">Součást „San Andreas Mercenaries“ (San Andreas Mercenaries).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 
@@ -29,14 +31,14 @@ Načteno ve výchozím stavu: Ano.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('mercenaries.club.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('mercenaries.club.main', false)" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetEnabled('mercenaries.club.main', false)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Každý řádek níže je jedna volba. Vložte ji mezi složené závorky `Config.Interiors['id'] = { }` v `config.lua`; úplný příklad je spojuje.
+Každé tlačítko zkopíruje celý řádek, který funguje samostatně (skript serveru, stejné volby jako v config.lua). Úplný příklad níže vše spojuje.
 
 ### Volby
 
 | Volba | Načteno ve výchozím stavu | Řádek ke zkopírování |
 |---|---|---|
-| Without the plus sign | Ano | <span class="dd-code"><code>options = { noplus = false }</code><button type="button" class="vcopy" data-copy="options = { noplus = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { noplus = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Stairs | Ano | <span class="dd-code"><code>options = { stairs = false }</code><button type="button" class="vcopy" data-copy="options = { stairs = false }" data-done="Zkopírováno" aria-label="Kopírovat options = { stairs = false }" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Without the plus sign | Ano | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { noplus = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { noplus = false } })" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { noplus = false } })" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Stairs | Ano | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { stairs = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { stairs = false } })" data-done="Zkopírováno" aria-label="Kopírovat exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { stairs = false } })" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Úplný příklad {#example}
 

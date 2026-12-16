@@ -13,7 +13,9 @@ generated: true
 
 # The Lost MC yacht
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Los Santos Summer Special&quot; güncellemesinin parçası (Los Santos Summer Special).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Los Santos Summer Special&quot; güncellemesinin parçası (Los Santos Summer Special).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

@@ -13,7 +13,9 @@ generated: true
 
 # Compound storage 3 (Cayo Perico)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Cayo Perico Heist&quot; güncellemesinin parçası (Cayo Perico).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Cayo Perico Heist&quot; güncellemesinin parçası (Cayo Perico).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

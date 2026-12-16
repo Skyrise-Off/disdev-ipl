@@ -13,7 +13,9 @@ generated: true
 
 # Money Fronts map fixes and additions
 
-<div class="dd-place-head"><p class="dd-place-sentence">Součást „Money Fronts“ (Money Fronts).</p></div>
+
+
+<p class="dd-place-sentence">Součást „Money Fronts“ (Money Fronts).</p>
 
 <p class="dd-warn-small">Ve hře zatím netestováno. Data pocházejí ze souborů hry a z bob74_ipl: nejprve to vyzkoušejte na testovacím serveru.</p>
 

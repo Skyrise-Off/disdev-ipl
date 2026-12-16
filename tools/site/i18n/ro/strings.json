@@ -227,7 +227,7 @@
     "always": "Acest loc face mereu parte din hartă: nu există un comutator pentru a-l opri.",
     "onOff": "Pornește-l sau oprește-l",
     "onOffText": "Încărcat implicit: @@STATE@@.",
-    "oneAtATime": "Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.",
+    "oneAtATime": "Fiecare buton copiază o linie completă care funcționează singură (script de server, aceleași alegeri ca în config.lua). Exemplul complet de mai jos le grupează pe toate.",
     "copyLine": "Linie de copiat",
     "values": "Valori",
     "none": "Niciuna",
@@ -239,6 +239,7 @@
     "nameEn": "Nume în engleză",
     "smallTitle": "Locuri fără setări",
     "smallIntro": "Aceste locuri au doar un comutator de pornire/oprire, sau niciunul. Fiecare are coordonatele și linia sa de copiat.",
-    "hubText": "Șapte feluri de locuri. Alege unul, apoi locul după nume."
+    "hubText": "Șapte feluri de locuri. Alege unul, apoi locul după nume.",
+    "photoCredit": "Capturi din joc realizate de DisDev. Conținutul jocului © Rockstar Games / Take-Two Interactive. Aceste imagini nu sunt sub licența MIT."
   }
 }

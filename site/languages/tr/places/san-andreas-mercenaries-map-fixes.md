@@ -13,7 +13,9 @@ generated: true
 
 # San Andreas Mercenaries map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;San Andreas Mercenaries&quot; güncellemesinin parçası (San Andreas Mercenaries).</p></div>
+
+
+<p class="dd-place-sentence">&quot;San Andreas Mercenaries&quot; güncellemesinin parçası (San Andreas Mercenaries).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

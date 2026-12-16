@@ -13,7 +13,9 @@ generated: true
 
 # Private yacht (North Chumash 2)
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;Executives and Other Criminals&quot; güncellemesinin parçası (Yachts).</p></div>
+
+
+<p class="dd-place-sentence">&quot;Executives and Other Criminals&quot; güncellemesinin parçası (Yachts).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 

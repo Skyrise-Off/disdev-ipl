@@ -13,7 +13,9 @@ generated: true
 
 # The Contract billboards
 
-<div class="dd-place-head"><p class="dd-place-sentence">Onderdeel van &quot;The Contract&quot; (The Contract).</p></div>
+
+
+<p class="dd-place-sentence">Onderdeel van &quot;The Contract&quot; (The Contract).</p>
 
 <p class="dd-warn-small">Nog niet getest in het spel. De gegevens komen uit de spelbestanden en uit bob74_ipl: probeer het eerst op een testserver.</p>
 

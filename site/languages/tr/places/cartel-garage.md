@@ -13,7 +13,9 @@ generated: true
 
 # Cartel garage
 
-<div class="dd-place-head"><p class="dd-place-sentence">&quot;The Chop Shop&quot; güncellemesinin parçası (The Chop Shop).</p></div>
+
+
+<p class="dd-place-sentence">&quot;The Chop Shop&quot; güncellemesinin parçası (The Chop Shop).</p>
 
 <p class="dd-warn-small">Oyunda henüz test edilmedi. Veriler oyun dosyalarından ve bob74_ipl'den gelir: önce bir test sunucusunda deneyin.</p>
 
@@ -29,13 +31,13 @@ Varsayılan olarak yüklenir: Evet.
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" data-done="Kopyalandı" aria-label="Kopyala exports['disdev-ipl']:SetEnabled('chopshop.garage.cartel', false)" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Aşağıdaki her satır bir seçimdir. Onu `config.lua` içindeki `Config.Interiors['id'] = { }` süslü parantezlerinin arasına koyun; tam örnek hepsini bir araya getirir.
+Her düğme tek başına çalışan tam bir satırı kopyalar (sunucu betiği, config.lua ile aynı seçimler). Aşağıdaki tam örnek hepsini bir araya getirir.
 
 ### Seçenekler
 
 | Seçenek | Varsayılan olarak yüklenir | Kopyalanacak satır |
 |---|---|---|
-| Contents | Evet | <span class="dd-code"><code>options = { contents = false }</code><button type="button" class="vcopy" data-copy="options = { contents = false }" data-done="Kopyalandı" aria-label="Kopyala options = { contents = false }" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Contents | Evet | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })" data-done="Kopyalandı" aria-label="Kopyala exports['disdev-ipl']:SetStyle('chopshop.garage.cartel', { options = { contents = false } })" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Tam örnek {#example}
 

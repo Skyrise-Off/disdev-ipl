@@ -13,7 +13,9 @@ generated: true
 
 # Music rooftop (Rockford Hills)
 
-<div class="dd-place-head"><p class="dd-place-sentence">A(z) „The Contract” része (The Contract).</p></div>
+
+
+<p class="dd-place-sentence">A(z) „The Contract” része (The Contract).</p>
 
 <p class="dd-warn-small">A játékban még nem tesztelt. Az adatok a játékfájlokból és a bob74_ipl-ből származnak: próbáld ki először egy tesztszerveren.</p>
 

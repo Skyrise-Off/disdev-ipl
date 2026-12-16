@@ -13,7 +13,9 @@ generated: true
 
 # Corrections de la carte (San Andreas Mercenaries)
 
-<div class="dd-place-head"><p class="dd-place-sentence">Fait partie de « San Andreas Mercenaries » (San Andreas Mercenaries).</p></div>
+
+
+<p class="dd-place-sentence">Fait partie de « San Andreas Mercenaries » (San Andreas Mercenaries).</p>
 
 <p class="dd-warn-small">Pas encore testé en jeu. Les données viennent des fichiers du jeu et de bob74_ipl : essayez-le d'abord sur un serveur de test.</p>
 

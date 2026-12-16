@@ -13,7 +13,9 @@ generated: true
 
 # Avenger operations club
 
-<div class="dd-place-head"><p class="dd-place-sentence">Face parte din „San Andreas Mercenaries” (San Andreas Mercenaries).</p></div>
+
+
+<p class="dd-place-sentence">Face parte din „San Andreas Mercenaries” (San Andreas Mercenaries).</p>
 
 <p class="dd-warn-small">Încă netestat în joc. Datele provin din fișierele jocului și din bob74_ipl: încearcă-l mai întâi pe un server de test.</p>
 
@@ -29,14 +31,14 @@ generated: true
 
 <span class="dd-code"><code>exports['disdev-ipl']:SetEnabled('mercenaries.club.main', false)</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetEnabled('mercenaries.club.main', false)" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetEnabled('mercenaries.club.main', false)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span>
 
-Fiecare linie de mai jos este o alegere. Pune-o între acoladele din `Config.Interiors['id'] = { }` în `config.lua`; exemplul complet le grupează.
+Fiecare buton copiază o linie completă care funcționează singură (script de server, aceleași alegeri ca în config.lua). Exemplul complet de mai jos le grupează pe toate.
 
 ### Opțiuni
 
 | Opțiune | Încărcat implicit | Linie de copiat |
 |---|---|---|
-| Without the plus sign | Da | <span class="dd-code"><code>options = { noplus = false }</code><button type="button" class="vcopy" data-copy="options = { noplus = false }" data-done="Copiat" aria-label="Copiază options = { noplus = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
-| Stairs | Da | <span class="dd-code"><code>options = { stairs = false }</code><button type="button" class="vcopy" data-copy="options = { stairs = false }" data-done="Copiat" aria-label="Copiază options = { stairs = false }" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Without the plus sign | Da | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { noplus = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { noplus = false } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { noplus = false } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
+| Stairs | Da | <span class="dd-code"><code>exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { stairs = false } })</code><button type="button" class="vcopy" data-copy="exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { stairs = false } })" data-done="Copiat" aria-label="Copiază exports['disdev-ipl']:SetStyle('mercenaries.club.main', { options = { stairs = false } })" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> |
 
 ## Exemplu complet {#example}
 

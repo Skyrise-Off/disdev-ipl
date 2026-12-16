@@ -3,6 +3,47 @@ title: "The Diamond Casino Heist"
 parent: "Luoghi"
 has_children: true
 has_toc: false
+cards_places:
+  - title: "Arcade"
+    url: "/it/places/arcade.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Arcade basement (planning room)"
+    url: "/it/places/arcade-basement-planning-room.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Diamond Casino vault"
+    url: "/it/places/diamond-casino-vault.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Casino floor (heist version)"
+    url: "/it/places/casino-floor-heist-version.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Casino staff area"
+    url: "/it/places/casino-staff-area.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Casino tunnel"
+    url: "/it/places/casino-tunnel.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Casino loading bay"
+    url: "/it/places/casino-loading-bay.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Diamond Casino hotel floor (heist)"
+    url: "/it/places/diamond-casino-hotel-floor-heist.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Diamond Casino utility rooms (heist)"
+    url: "/it/places/diamond-casino-utility-rooms-heist.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
+  - title: "Diamond Casino lift shaft (heist)"
+    url: "/it/places/diamond-casino-lift-shaft-heist.html"
+    text: "The Diamond Casino Heist"
+    glyph: "<svg class=\"dd-glyph\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z\"/></svg>"
 nav_url: "/it/interiors/casinoheist.html"
 old_anchors: "{\"casinoheist-arcade-main\":\"/places/arcade.html\",\"casinoheist-arcade-basement\":\"/places/arcade-basement-planning-room.html\",\"casinoheist-vault-main\":\"/places/diamond-casino-vault.html\",\"casinoheist-casino-main\":\"/places/casino-floor-heist-version.html\",\"casinoheist-back-main\":\"/places/casino-staff-area.html\",\"casinoheist-tunnel-main\":\"/places/casino-tunnel.html\",\"casinoheist-loading-main\":\"/places/casino-loading-bay.html\",\"casinoheist-hotel-main\":\"/places/diamond-casino-hotel-floor-heist.html\",\"casinoheist-utility-main\":\"/places/diamond-casino-utility-rooms-heist.html\",\"casinoheist-shaft-main\":\"/places/diamond-casino-lift-shaft-heist.html\"}"
 permalink: "/it/interiors/casinoheist.html"
@@ -18,15 +59,4 @@ generated: true
 
 Pacchetto DLC: The Diamond Casino Heist
 
-<ul class="dd-pcards">
-<li><a class="dd-pcard" href="{{ '/it/places/arcade.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Arcade</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/arcade-basement-planning-room.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Arcade basement (planning room)</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/diamond-casino-vault.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Diamond Casino vault</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/casino-floor-heist-version.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Casino floor (heist version)</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/casino-staff-area.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Casino staff area</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/casino-tunnel.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Casino tunnel</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/casino-loading-bay.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Casino loading bay</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/diamond-casino-hotel-floor-heist.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Diamond Casino hotel floor (heist)</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/diamond-casino-utility-rooms-heist.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Diamond Casino utility rooms (heist)</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-<li><a class="dd-pcard" href="{{ '/it/places/diamond-casino-lift-shaft-heist.html' | relative_url }}"><span class="dd-pcard-thumb dd-pcard-thumb--none"><svg class="dd-glyph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M235.33,116.72,139.28,20.66a16,16,0,0,0-22.56,0l-96,96.06a16,16,0,0,0,0,22.56l96.05,96.06h0a16,16,0,0,0,22.56,0l96.05-96.06a16,16,0,0,0,0-22.56ZM128,224h0L32,128,128,32,224,128Z"/></svg></span><span class="dd-pcard-body"><span class="dd-pcard-name">Diamond Casino lift shaft (heist)</span><span class="dd-pcard-id">The Diamond Casino Heist</span></span></a></li>
-</ul>
+{% include cards.html items=page.cards_places %}

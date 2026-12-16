@@ -13,7 +13,9 @@ generated: true
 
 # Agents of Sabotage map fixes
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”Agents of Sabotage” (Agents of Sabotage).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”Agents of Sabotage” (Agents of Sabotage).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 

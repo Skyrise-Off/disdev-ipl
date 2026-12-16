@@ -13,7 +13,9 @@ generated: true
 
 # Arena War VIP lounge
 
-<div class="dd-place-head"><p class="dd-place-sentence">Del av ”Arena War” (Arena War).</p></div>
+
+
+<p class="dd-place-sentence">Del av ”Arena War” (Arena War).</p>
 
 <p class="dd-warn-small">Inte testad i spelet ännu. Uppgifterna kommer från spelfilerna och från bob74_ipl: prova först på en testserver.</p>
 
