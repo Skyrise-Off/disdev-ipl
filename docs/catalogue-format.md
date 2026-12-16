@@ -95,7 +95,8 @@ Otherwise it has no switch in the menu, `SetEnabled` answers `not_switchable`, a
 - `partOf: "<id>"`: the room exists only while that other place is on.
 
 To find the file of a room: an IPL of the game dumps that holds its archetype at its position, for which `IsIplActive` is
-true at start, and whose `RemoveIpl` makes `IsValidInterior` false.
+true at start, and after whose `RemoveIpl` `GetInteriorAtCoordsWithType` no longer returns the same handle there (another
+room further away may answer instead). Do not test the old handle: `IsValidInterior` stays true for it once the room is gone.
 
 The places concerned are listed in `tests/fixtures/switches.json`: the Lua tests compare it with the catalogue, the site
 and the browser preview of the menu read it. Update it when a test says so.
