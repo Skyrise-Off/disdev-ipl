@@ -10,9 +10,6 @@ generated: true
 
 # Installation
 
-{: .warning }
-Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270.
-
 ## Prérequis
 
 - Un serveur FiveM (FXServer). Aucun framework, aucune base de données et aucune autre ressource ne sont nécessaires.

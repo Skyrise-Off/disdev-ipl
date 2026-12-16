@@ -10,9 +10,6 @@ generated: true
 
 # Játékon belüli menü `/ipl`
 
-{: .warning }
-A menüt és több család helyeit ellenőriztük játékban, de nem mind a 270 helyet.
-
 Írd be a játékban, hogy `/ipl`, és megnyílik a menü. Felsorolja a katalógus minden helyét a játék képeivel, és lehetővé teszi a módosításukat. Amit kiválasztasz, az minden játékosra érvényes, és újraindítás után is megmarad (`Config.Persist`). A menü angolul és franciául van meg, és a játék nyelvét követi.
 
 <figure class="dd-shot"><img src="{{ '/assets/images/menu-en.png' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><figcaption>A menü böngészős teszt-megjelenítésben: a játék képei csak a játékban léteznek, itt helyőrzők.</figcaption></figure>

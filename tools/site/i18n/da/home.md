@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle 270.
-
 - **@@COUNT@@ interiører** i @@FAMILIES@@ familier, fra basisspillet til The Kortz Center Heist (spilbuild 3889).
 - **Selvstændig**: virker med ESX, QBCore, Qbox, ethvert andet framework eller ingen. Ingen database, ingen afhængighed.
 - **Synkroniseret af serveren**: spillere der joiner senere, ser de samme stilarter; visninger pr. spiller til boligscripts.

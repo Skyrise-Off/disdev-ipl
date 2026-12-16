@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Menu i miejsca z kilku rodzin sprawdzono w grze, ale nie wszystkie 270.
-
 - **@@COUNT@@ wnętrz** w @@FAMILIES@@ rodzinach, od podstawowej gry do The Kortz Center Heist (build gry 3889).
 - **Samodzielny**: działa z ESX, QBCore, Qbox, dowolnym innym frameworkiem lub bez żadnego. Bez bazy danych, bez zależności.
 - **Synchronizowany przez serwer**: gracze dołączający później widzą te same style; widoki dla pojedynczych graczy dla skryptów domów.

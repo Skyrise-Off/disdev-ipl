@@ -1,8 +1,5 @@
 # Menu in de game `/ipl`
 
-{: .warning }
-Het menu en plekken uit meerdere families zijn in de game gecontroleerd, niet alle 270.
-
 Typ `/ipl` in de game om het menu te openen. Het toont elke plek van de catalogus met afbeeldingen uit de game en laat je die wijzigen. Wat je kiest geldt voor alle spelers en blijft na een herstart bewaard (`Config.Persist`). Het menu is er in het Engels en Frans en volgt de taal van de game.
 
 @@MENUSHOT@@

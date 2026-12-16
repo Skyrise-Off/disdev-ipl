@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-A menüt és több család helyeit ellenőriztük játékban, de nem mind a 270 helyet.
-
 - **@@COUNT@@ belső tér** @@FAMILIES@@ családban, az alapjátéktól a The Kortz Center Heist-ig (játék build 3889).
 - **Önálló**: működik ESX-szel, QBCore-ral, Qbox-szal, bármely más frameworkkel vagy anélkül. Nincs adatbázis, nincs függőség.
 - **A szerver szinkronizálja**: a később csatlakozó játékosok ugyanazokat a stílusokat látják; játékosonkénti nézetek lakásscriptekhez.

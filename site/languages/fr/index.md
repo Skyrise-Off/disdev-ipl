@@ -86,9 +86,6 @@ generated: true
 <ul class="dd-hero-stats"><li><b>270</b>intérieurs</li><li><b>31</b>familles</li><li><b>14</b>langues</li><li><b>MIT</b>licence</li></ul>
 </div>
 
-{: .warning }
-Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270.
-
 - **270 intérieurs** dans 31 familles, du jeu de base à The Kortz Center Heist (build du jeu 3889).
 - **Autonome** : fonctionne avec ESX, QBCore, Qbox, n'importe quel autre framework ou aucun. Pas de base de données, pas de dépendance.
 - **Synchronisé par le serveur** : les joueurs qui arrivent plus tard voient les mêmes styles ; vues par joueur pour les scripts d'habitation.

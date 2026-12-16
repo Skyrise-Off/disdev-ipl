@@ -1,8 +1,5 @@
 # In-game menu `/ipl`
 
-{: .warning }
-The menu and places of several families were checked in game, not all 270.
-
 Type `/ipl` in the game to open the menu. It lists every place of the catalogue with pictures from the game, and lets you change it. Whatever you pick applies for every player and is kept after a restart (`Config.Persist`). The menu is in English and French and follows the language of the game.
 
 @@MENUSHOT@@

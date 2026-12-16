@@ -1,8 +1,5 @@
 # Installation
 
-{: .warning }
-The menu and places of several families were checked in game, not all 270.
-
 ## Requirements
 
 - A FiveM server (FXServer). No framework, no database and no other resource is needed.

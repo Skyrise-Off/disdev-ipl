@@ -1,8 +1,5 @@
 # Menu ve hře `/ipl`
 
-{: .warning }
-Menu a místa z několika rodin byly ověřeny ve hře, ne všech 270.
-
 Napiš ve hře `/ipl` a otevře se menu. Vypíše každé místo katalogu s obrázky ze hry a umožní ti ho změnit. Co zvolíš, platí pro všechny hráče a zůstane i po restartu (`Config.Persist`). Menu je v angličtině a francouzštině a řídí se jazykem hry.
 
 @@MENUSHOT@@

@@ -10,9 +10,6 @@ generated: true
 
 # Menu w grze `/ipl`
 
-{: .warning }
-Menu i miejsca z kilku rodzin sprawdzono w grze, ale nie wszystkie 270.
-
 Wpisz `/ipl` w grze, aby otworzyć menu. Wyświetla każde miejsce katalogu z obrazami z gry i pozwala je zmienić. To, co wybierzesz, obowiązuje wszystkich graczy i zostaje po restarcie (`Config.Persist`). Menu jest po angielsku i francusku i podąża za językiem gry.
 
 <figure class="dd-shot"><img src="{{ '/assets/images/menu-en.png' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Menu w testowym renderze w przeglądarce: obrazy z gry istnieją tylko w grze, tu są zastępcze.</figcaption></figure>

@@ -1,8 +1,5 @@
 # Installation
 
-{: .warning }
-Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle 270.
-
 ## Krav
 
 - En FiveM-server (FXServer). Intet framework, ingen database og ingen anden ressource er nødvendig.

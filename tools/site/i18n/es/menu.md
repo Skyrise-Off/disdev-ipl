@@ -1,8 +1,5 @@
 # Menú en el juego `/ipl`
 
-{: .warning }
-El menú y lugares de varias familias se han comprobado en el juego, no los 270.
-
 Escribe `/ipl` en el juego para abrir el menú. Lista cada lugar del catálogo con imágenes del juego y permite cambiarlo. Lo que elijas se aplica a todos los jugadores y se conserva tras un reinicio (`Config.Persist`). El menú está en inglés y francés y sigue el idioma del juego.
 
 @@MENUSHOT@@

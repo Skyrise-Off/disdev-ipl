@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270.
-
 - **@@COUNT@@ interiörer** i @@FAMILIES@@ familjer, från basspelet till The Kortz Center Heist (spelbuild 3889).
 - **Fristående**: fungerar med ESX, QBCore, Qbox, vilket annat ramverk som helst eller inget. Ingen databas, inget beroende.
 - **Synkad av servern**: spelare som ansluter senare ser samma stilar; vyer per spelare för bostadsscript.

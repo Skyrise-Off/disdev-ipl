@@ -1,8 +1,5 @@
 # Menü im Spiel `/ipl`
 
-{: .warning }
-Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle 270.
-
 Gib im Spiel `/ipl` ein, um das Menü zu öffnen. Es listet jeden Ort des Katalogs mit Bildern aus dem Spiel auf und lässt dich ihn ändern. Was du wählst, gilt für alle Spieler und bleibt nach einem Neustart erhalten (`Config.Persist`). Das Menü gibt es auf Englisch und Französisch und folgt der Sprache des Spiels.
 
 @@MENUSHOT@@

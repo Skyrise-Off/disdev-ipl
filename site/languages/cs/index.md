@@ -86,9 +86,6 @@ generated: true
 <ul class="dd-hero-stats"><li><b>270</b>interiérů</li><li><b>31</b>rodin</li><li><b>14</b>jazyků</li><li><b>MIT</b>licence</li></ul>
 </div>
 
-{: .warning }
-Menu a místa z několika rodin byly ověřeny ve hře, ne všech 270.
-
 - **270 interiérů** v 31 rodinách, od základní hry po The Kortz Center Heist (build hry 3889).
 - **Samostatný**: funguje s ESX, QBCore, Qbox, jiným frameworkem i bez něj. Bez databáze, bez závislostí.
 - **Synchronizovaný serverem**: hráči, kteří se připojí později, vidí stejné styly; pohledy pro jednotlivé hráče pro skripty bydlení.

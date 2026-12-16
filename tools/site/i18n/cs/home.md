@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Menu a místa z několika rodin byly ověřeny ve hře, ne všech 270.
-
 - **@@COUNT@@ interiérů** v @@FAMILIES@@ rodinách, od základní hry po The Kortz Center Heist (build hry 3889).
 - **Samostatný**: funguje s ESX, QBCore, Qbox, jiným frameworkem i bez něj. Bez databáze, bez závislostí.
 - **Synchronizovaný serverem**: hráči, kteří se připojí později, vidí stejné styly; pohledy pro jednotlivé hráče pro skripty bydlení.

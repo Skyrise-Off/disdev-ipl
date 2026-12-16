@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle 270.
-
 - **@@COUNT@@ Interiors** in @@FAMILIES@@ Familien, vom Basisspiel bis zu The Kortz Center Heist (Spiel-Build 3889).
 - **Standalone**: funktioniert mit ESX, QBCore, Qbox, jedem anderen Framework oder ohne. Keine Datenbank, keine Abhängigkeit.
 - **Vom Server synchronisiert**: Spieler, die später beitreten, sehen dieselben Stile; Ansichten pro Spieler für Housing-Scripts.

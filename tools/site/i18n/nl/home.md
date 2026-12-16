@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Het menu en plekken uit meerdere families zijn in de game gecontroleerd, niet alle 270.
-
 - **@@COUNT@@ interiors** in @@FAMILIES@@ families, van de basisgame tot The Kortz Center Heist (game-build 3889).
 - **Standalone**: werkt met ESX, QBCore, Qbox, elk ander framework of zonder. Geen database, geen dependency.
 - **Door de server gesynchroniseerd**: spelers die later joinen zien dezelfde stijlen; weergaven per speler voor housing-scripts.

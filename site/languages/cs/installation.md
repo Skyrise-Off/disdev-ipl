@@ -10,9 +10,6 @@ generated: true
 
 # Instalace
 
-{: .warning }
-Menu a místa z několika rodin byly ověřeny ve hře, ne všech 270.
-
 ## Požadavky
 
 - Server FiveM (FXServer). Není potřeba žádný framework, databáze ani jiný resource.

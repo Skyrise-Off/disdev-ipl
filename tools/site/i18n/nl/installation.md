@@ -1,8 +1,5 @@
 # Installatie
 
-{: .warning }
-Het menu en plekken uit meerdere families zijn in de game gecontroleerd, niet alle 270.
-
 ## Vereisten
 
 - Een FiveM-server (FXServer). Geen framework, geen database en geen andere resource nodig.

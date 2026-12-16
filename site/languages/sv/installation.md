@@ -10,9 +10,6 @@ generated: true
 
 # Installation
 
-{: .warning }
-Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270.
-
 ## Krav
 
 - En FiveM-server (FXServer). Inget ramverk, ingen databas och ingen annan resurs behövs.

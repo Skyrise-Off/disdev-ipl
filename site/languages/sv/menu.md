@@ -10,9 +10,6 @@ generated: true
 
 # Meny i spelet `/ipl`
 
-{: .warning }
-Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270.
-
 Skriv `/ipl` i spelet för att öppna menyn. Den listar varje plats i katalogen med bilder från spelet och låter dig ändra den. Det du väljer gäller för alla spelare och finns kvar efter en omstart (`Config.Persist`). Menyn finns på engelska och franska och följer spelets språk.
 
 <figure class="dd-shot"><img src="{{ '/assets/images/menu-en.png' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Menyn i en testrendering i webbläsaren: spelets bilder finns bara i spelet, här är de platshållare.</figcaption></figure>

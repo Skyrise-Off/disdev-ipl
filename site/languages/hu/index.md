@@ -86,9 +86,6 @@ generated: true
 <ul class="dd-hero-stats"><li><b>270</b>belső tér</li><li><b>31</b>család</li><li><b>14</b>nyelv</li><li><b>MIT</b>licenc</li></ul>
 </div>
 
-{: .warning }
-A menüt és több család helyeit ellenőriztük játékban, de nem mind a 270 helyet.
-
 - **270 belső tér** 31 családban, az alapjátéktól a The Kortz Center Heist-ig (játék build 3889).
 - **Önálló**: működik ESX-szel, QBCore-ral, Qbox-szal, bármely más frameworkkel vagy anélkül. Nincs adatbázis, nincs függőség.
 - **A szerver szinkronizálja**: a később csatlakozó játékosok ugyanazokat a stílusokat látják; játékosonkénti nézetek lakásscriptekhez.

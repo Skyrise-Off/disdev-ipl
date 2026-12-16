@@ -10,9 +10,6 @@ generated: true
 
 # Menu i spillet `/ipl`
 
-{: .warning }
-Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle 270.
-
 Skriv `/ipl` i spillet for at åbne menuen. Den viser hvert sted i kataloget med billeder fra spillet og lader dig ændre det. Det, du vælger, gælder for alle spillere og bevares efter en genstart (`Config.Persist`). Menuen findes på engelsk og fransk og følger spillets sprog.
 
 <figure class="dd-shot"><img src="{{ '/assets/images/menu-en.png' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Menuen i en testgengivelse i browseren: spillets billeder findes kun i spillet, her er de pladsholdere.</figcaption></figure>

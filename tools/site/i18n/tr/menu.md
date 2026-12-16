@@ -1,8 +1,5 @@
 # Oyun içi menü `/ipl`
 
-{: .warning }
-Menü ve birkaç aileden yerler oyunda kontrol edildi, 270 yerin hepsi değil.
-
 Menüyü açmak için oyunda `/ipl` yaz. Katalogdaki her mekânı oyundan görsellerle listeler ve değiştirmeni sağlar. Seçtiğin her şey tüm oyunculara uygulanır ve yeniden başlatmadan sonra korunur (`Config.Persist`). Menü İngilizce ve Fransızcadır, oyunun diline uyar.
 
 @@MENUSHOT@@

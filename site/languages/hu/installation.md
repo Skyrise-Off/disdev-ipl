@@ -10,9 +10,6 @@ generated: true
 
 # Telepítés
 
-{: .warning }
-A menüt és több család helyeit ellenőriztük játékban, de nem mind a 270 helyet.
-
 ## Követelmények
 
 - Egy FiveM szerver (FXServer). Nincs szükség frameworkre, adatbázisra vagy másik erőforrásra.

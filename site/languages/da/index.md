@@ -86,9 +86,6 @@ generated: true
 <ul class="dd-hero-stats"><li><b>270</b>interiører</li><li><b>31</b>familier</li><li><b>14</b>sprog</li><li><b>MIT</b>licens</li></ul>
 </div>
 
-{: .warning }
-Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle 270.
-
 - **270 interiører** i 31 familier, fra basisspillet til The Kortz Center Heist (spilbuild 3889).
 - **Selvstændig**: virker med ESX, QBCore, Qbox, ethvert andet framework eller ingen. Ingen database, ingen afhængighed.
 - **Synkroniseret af serveren**: spillere der joiner senere, ser de samme stilarter; visninger pr. spiller til boligscripts.

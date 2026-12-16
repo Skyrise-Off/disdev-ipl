@@ -86,9 +86,6 @@ generated: true
 <ul class="dd-hero-stats"><li><b>270</b>wnętrz</li><li><b>31</b>rodzin</li><li><b>14</b>języków</li><li><b>MIT</b>licencja</li></ul>
 </div>
 
-{: .warning }
-Menu i miejsca z kilku rodzin sprawdzono w grze, ale nie wszystkie 270.
-
 - **270 wnętrz** w 31 rodzinach, od podstawowej gry do The Kortz Center Heist (build gry 3889).
 - **Samodzielny**: działa z ESX, QBCore, Qbox, dowolnym innym frameworkiem lub bez żadnego. Bez bazy danych, bez zależności.
 - **Synchronizowany przez serwer**: gracze dołączający później widzą te same style; widoki dla pojedynczych graczy dla skryptów domów.

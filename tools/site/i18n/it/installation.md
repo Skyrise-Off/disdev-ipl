@@ -1,8 +1,5 @@
 # Installazione
 
-{: .warning }
-Il menu e luoghi di diverse famiglie sono stati verificati in gioco, non tutti i 270.
-
 ## Requisiti
 
 - Un server FiveM (FXServer). Non servono framework, database o altre risorse.

@@ -86,9 +86,6 @@ generated: true
 <ul class="dd-hero-stats"><li><b>270</b>interiors</li><li><b>31</b>families</li><li><b>14</b>languages</li><li><b>MIT</b>license</li></ul>
 </div>
 
-{: .warning }
-The menu and places of several families were checked in game, not all 270.
-
 - **270 interiors** in 31 families, from the base game to The Kortz Center Heist (game build 3889).
 - **Standalone**: works with ESX, QBCore, Qbox, any other framework or none. No database, no dependency.
 - **Synced by the server**: players who join later see the same styles; per-player views for housing scripts.

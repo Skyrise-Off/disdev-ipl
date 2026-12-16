@@ -20,10 +20,6 @@
 
 </div>
 
-<!-- release-status:start -->
-> **Vérifié en jeu en partie.** Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270. La version 1.0.0 n'est pas encore sortie ; le catalogue et le code passent les tests hors jeu.
-<!-- release-status:end -->
-
 > **Sans lien avec Rockstar Games ni Take-Two Interactive, qui ne la soutiennent pas.** Cette ressource ne livre aucun fichier du jeu : chaque IPL, intérieur et entity set est chargé par son nom depuis le jeu du joueur.
 
 <div align="center">

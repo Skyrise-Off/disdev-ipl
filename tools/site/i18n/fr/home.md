@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270.
-
 - **@@COUNT@@ intérieurs** dans @@FAMILIES@@ familles, du jeu de base à The Kortz Center Heist (build du jeu 3889).
 - **Autonome** : fonctionne avec ESX, QBCore, Qbox, n'importe quel autre framework ou aucun. Pas de base de données, pas de dépendance.
 - **Synchronisé par le serveur** : les joueurs qui arrivent plus tard voient les mêmes styles ; vues par joueur pour les scripts d'habitation.

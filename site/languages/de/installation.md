@@ -10,9 +10,6 @@ generated: true
 
 # Installation
 
-{: .warning }
-Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle 270.
-
 ## Voraussetzungen
 
 - Ein FiveM-Server (FXServer). Kein Framework, keine Datenbank und keine andere Resource nötig.

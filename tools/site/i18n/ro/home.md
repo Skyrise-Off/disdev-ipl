@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele 270.
-
 - **@@COUNT@@ interioare** în @@FAMILIES@@ familii, de la jocul de bază până la The Kortz Center Heist (build 3889 al jocului).
 - **Independent**: funcționează cu ESX, QBCore, Qbox, orice alt framework sau fără niciunul. Fără bază de date, fără dependențe.
 - **Sincronizat de server**: jucătorii care intră mai târziu văd aceleași stiluri; vederi per jucător pentru script-urile de locuințe.

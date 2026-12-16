@@ -1,8 +1,5 @@
 # Meniu în joc `/ipl`
 
-{: .warning }
-Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele 270.
-
 Scrie `/ipl` în joc pentru a deschide meniul. Listează fiecare loc din catalog cu imagini din joc și te lasă să-l schimbi. Ce alegi se aplică tuturor jucătorilor și rămâne după o repornire (`Config.Persist`). Meniul este în engleză și franceză și urmează limba jocului.
 
 @@MENUSHOT@@

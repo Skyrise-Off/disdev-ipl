@@ -1,8 +1,5 @@
 # Instalare
 
-{: .warning }
-Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele 270.
-
 ## Cerințe
 
 - Un server FiveM (FXServer). Nu este nevoie de framework, bază de date sau altă resursă.

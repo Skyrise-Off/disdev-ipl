@@ -1,8 +1,5 @@
 # Kurulum
 
-{: .warning }
-Menü ve birkaç aileden yerler oyunda kontrol edildi, 270 yerin hepsi değil.
-
 ## Gereksinimler
 
 - Bir FiveM sunucusu (FXServer). Framework, veritabanı veya başka bir kaynak gerekmez.

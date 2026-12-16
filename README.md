@@ -20,10 +20,6 @@
 
 </div>
 
-<!-- release-status:start -->
-> **Checked in game in part.** The menu and places of several families were checked in game, not all 270. Version 1.0.0 is not released yet; the catalogue and the code pass the offline tests.
-<!-- release-status:end -->
-
 > **Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.** This resource ships no file of the game: every IPL, interior and entity set is loaded by name from the player's own game.
 
 <div align="center">

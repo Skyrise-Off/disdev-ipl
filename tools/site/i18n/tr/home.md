@@ -1,8 +1,5 @@
 @@HERO@@
 
-{: .warning }
-Menü ve birkaç aileden yerler oyunda kontrol edildi, 270 yerin hepsi değil.
-
 - **@@COUNT@@ interior**, @@FAMILIES@@ ailede; temel oyundan The Kortz Center Heist'e kadar (oyun build'i 3889).
 - **Bağımsız**: ESX, QBCore, Qbox, başka herhangi bir framework ile ya da framework olmadan çalışır. Veritabanı yok, bağımlılık yok.
 - **Sunucu tarafından senkronize edilir**: sonradan katılan oyuncular aynı stilleri görür; ev script'leri için oyuncuya özel görünümler.
