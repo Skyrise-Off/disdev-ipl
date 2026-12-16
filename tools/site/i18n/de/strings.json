@@ -54,7 +54,7 @@
   "cat": {
     "intro": "@@COUNT@@ Interiors in @@FAMILIES@@ Familien, gelesen aus dem Katalog der Resource (<code>disdev-ipl/data/*.json</code>). Die Namen bleiben die englischen Namen des Spiels. Wähle eine Familie:",
     "familyIntro": "DLC-Paket: @@PACKS@@. Minimaler Spiel-Build: @@BUILD@@.",
-    "notTested": "Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle {COUNT}. Die Entity Sets stammen aus bob74_ipl und den Spiel-Scripts.",
+    "notTested": "Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle @@COUNT@@. Die Entity Sets stammen aus bob74_ipl und den Spiel-Scripts.",
     "switchOff": "Abschaltbar",
     "alwaysOnMap": "gehört immer zur Karte",
     "partOfPlace": "gehört zu {ID}",

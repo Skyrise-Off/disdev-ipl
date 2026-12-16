@@ -177,7 +177,7 @@ generated: true
 270 interiörer i 31 familjer, lästa från resursens katalog (<code>disdev-ipl/data/*.json</code>). Namnen förblir spelets engelska namn. Välj en familj:
 
 {: .note }
-Menyn och platser från flera familjer har kontrollerats i spelet, inte alla {COUNT}. Entity sets kommer från bob74_ipl och spelets script.
+Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270. Entity sets kommer från bob74_ipl och spelets script.
 
 <h2 id="base">Grundspel och story <span class="dd-count">62</span></h2>
 

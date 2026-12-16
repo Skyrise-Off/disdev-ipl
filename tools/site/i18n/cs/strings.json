@@ -54,7 +54,7 @@
   "cat": {
     "intro": "@@COUNT@@ interiérů v @@FAMILIES@@ rodinách, načtených z katalogu resourcu (<code>disdev-ipl/data/*.json</code>). Názvy zůstávají anglické, jak jsou ve hře. Vyber rodinu:",
     "familyIntro": "Balíček DLC: @@PACKS@@. Minimální build hry: @@BUILD@@.",
-    "notTested": "Menu a místa z několika rodin byly ověřeny ve hře, ne všech {COUNT}. Entity sety pocházejí z bob74_ipl a skriptů hry.",
+    "notTested": "Menu a místa z několika rodin byly ověřeny ve hře, ne všech @@COUNT@@. Entity sety pocházejí z bob74_ipl a skriptů hry.",
     "switchOff": "Lze vypnout",
     "alwaysOnMap": "vždy součástí mapy",
     "partOfPlace": "patří k {ID}",

@@ -54,7 +54,7 @@
   "cat": {
     "intro": "@@COUNT@@ interiörer i @@FAMILIES@@ familjer, lästa från resursens katalog (<code>disdev-ipl/data/*.json</code>). Namnen förblir spelets engelska namn. Välj en familj:",
     "familyIntro": "DLC-paket: @@PACKS@@. Lägsta spelbuild: @@BUILD@@.",
-    "notTested": "Menyn och platser från flera familjer har kontrollerats i spelet, inte alla {COUNT}. Entity sets kommer från bob74_ipl och spelets script.",
+    "notTested": "Menyn och platser från flera familjer har kontrollerats i spelet, inte alla @@COUNT@@. Entity sets kommer från bob74_ipl och spelets script.",
     "switchOff": "Kan stängas av",
     "alwaysOnMap": "alltid en del av kartan",
     "partOfPlace": "hör till {ID}",

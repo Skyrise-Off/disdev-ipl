@@ -54,7 +54,7 @@
   "cat": {
     "intro": "@@COUNT@@ belső tér @@FAMILIES@@ családban, az erőforrás katalógusából olvasva (<code>disdev-ipl/data/*.json</code>). A nevek a játék angol nevei maradnak. Válassz egy családot:",
     "familyIntro": "DLC-csomag: @@PACKS@@. Minimális játék build: @@BUILD@@.",
-    "notTested": "A menüt és több család helyeit ellenőriztük játékban, de nem mind a {COUNT} helyet. Az entity setek a bob74_ipl-ből és a játék scriptjeiből származnak.",
+    "notTested": "A menüt és több család helyeit ellenőriztük játékban, de nem mind a @@COUNT@@ helyet. Az entity setek a bob74_ipl-ből és a játék scriptjeiből származnak.",
     "switchOff": "Kikapcsolható",
     "alwaysOnMap": "mindig a térkép része",
     "partOfPlace": "ehhez tartozik: {ID}",

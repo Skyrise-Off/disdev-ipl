@@ -177,7 +177,7 @@ generated: true
 31 ailede 270 interior, kaynağın kataloğundan okunur (<code>disdev-ipl/data/*.json</code>). Adlar oyunun İngilizce adları olarak kalır. Bir aile seç:
 
 {: .note }
-Menü ve birkaç aileden yerler oyunda kontrol edildi, {COUNT} yerin hepsi değil. Entity set'ler bob74_ipl'den ve oyun script'lerinden gelir.
+Menü ve birkaç aileden yerler oyunda kontrol edildi, 270 yerin hepsi değil. Entity set'ler bob74_ipl'den ve oyun script'lerinden gelir.
 
 <h2 id="base">Temel oyun ve hikâye <span class="dd-count">62</span></h2>
 

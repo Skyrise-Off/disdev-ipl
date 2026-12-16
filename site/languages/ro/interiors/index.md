@@ -177,7 +177,7 @@ generated: true
 270 interioare în 31 familii, citite din catalogul resursei (<code>disdev-ipl/data/*.json</code>). Numele rămân numele englezești din joc. Alege o familie:
 
 {: .note }
-Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele {COUNT}. Entity set-urile vin din bob74_ipl și din script-urile jocului.
+Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele 270. Entity set-urile vin din bob74_ipl și din script-urile jocului.
 
 <h2 id="base">Jocul de bază și povestea <span class="dd-count">62</span></h2>
 

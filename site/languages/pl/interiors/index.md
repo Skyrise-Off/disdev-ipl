@@ -177,7 +177,7 @@ generated: true
 270 wnętrz w 31 rodzinach, odczytanych z katalogu zasobu (<code>disdev-ipl/data/*.json</code>). Nazwy pozostają angielskimi nazwami z gry. Wybierz rodzinę:
 
 {: .note }
-Menu i miejsca z kilku rodzin sprawdzono w grze, ale nie wszystkie {COUNT}. Entity sety pochodzą z bob74_ipl i skryptów gry.
+Menu i miejsca z kilku rodzin sprawdzono w grze, ale nie wszystkie 270. Entity sety pochodzą z bob74_ipl i skryptów gry.
 
 <h2 id="base">Gra podstawowa i fabuła <span class="dd-count">62</span></h2>
 

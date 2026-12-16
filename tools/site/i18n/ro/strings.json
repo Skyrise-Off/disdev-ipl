@@ -54,7 +54,7 @@
   "cat": {
     "intro": "@@COUNT@@ interioare în @@FAMILIES@@ familii, citite din catalogul resursei (<code>disdev-ipl/data/*.json</code>). Numele rămân numele englezești din joc. Alege o familie:",
     "familyIntro": "Pachet DLC: @@PACKS@@. Build minim al jocului: @@BUILD@@.",
-    "notTested": "Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele {COUNT}. Entity set-urile vin din bob74_ipl și din script-urile jocului.",
+    "notTested": "Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele @@COUNT@@. Entity set-urile vin din bob74_ipl și din script-urile jocului.",
     "switchOff": "Poate fi dezactivat",
     "alwaysOnMap": "face mereu parte din hartă",
     "partOfPlace": "ține de {ID}",

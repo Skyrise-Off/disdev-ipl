@@ -54,7 +54,7 @@
   "cat": {
     "intro": "@@COUNT@@ interiører i @@FAMILIES@@ familier, læst fra ressourcens katalog (<code>disdev-ipl/data/*.json</code>). Navnene forbliver spillets engelske navne. Vælg en familie:",
     "familyIntro": "DLC-pakke: @@PACKS@@. Laveste spilbuild: @@BUILD@@.",
-    "notTested": "Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle {COUNT}. Entity sets stammer fra bob74_ipl og spillets scripts.",
+    "notTested": "Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle @@COUNT@@. Entity sets stammer fra bob74_ipl og spillets scripts.",
     "switchOff": "Kan slås fra",
     "alwaysOnMap": "altid en del af kortet",
     "partOfPlace": "hører til {ID}",

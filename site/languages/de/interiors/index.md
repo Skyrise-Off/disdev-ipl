@@ -177,7 +177,7 @@ generated: true
 270 Interiors in 31 Familien, gelesen aus dem Katalog der Resource (<code>disdev-ipl/data/*.json</code>). Die Namen bleiben die englischen Namen des Spiels. Wähle eine Familie:
 
 {: .note }
-Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle {COUNT}. Die Entity Sets stammen aus bob74_ipl und den Spiel-Scripts.
+Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle 270. Die Entity Sets stammen aus bob74_ipl und den Spiel-Scripts.
 
 <h2 id="base">Basisspiel und Story <span class="dd-count">62</span></h2>
 

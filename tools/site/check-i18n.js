@@ -71,5 +71,10 @@ for (const lang of LANGS.filter(l => l !== 'en')) {
   }
   for (const p of pages) if (!enPages.includes(p)) errors.push(`${lang}: page not in English ${p}`);
 }
+// A token written {LIKE_THIS} is never replaced (the generator only knows @@LIKE_THIS@@) and would show on the page.
+for (const lang of ['en', ...LANGS.filter(l => l !== 'en')]) {
+  const f = path.join(I18N, lang, 'strings.json');
+  if (fs.existsSync(f) && /\{[A-Z_]{3,}\}/.test(fs.readFileSync(f, 'utf8'))) errors.push(`${lang}/strings.json: token in single braces, write @@NAME@@`);
+}
 if (errors.length) { console.log(errors.join('\n')); console.log(`${errors.length} translation problem(s)`); process.exit(1); }
 console.log(`translations: ${LANGS.length} languages, ${Object.keys(en).length} texts and ${enPages.length} pages each, 0 problem(s)`);
