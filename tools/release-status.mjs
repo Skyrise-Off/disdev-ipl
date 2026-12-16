@@ -5,9 +5,10 @@
  */
 
 // One place to change when the in-game check is done and 1.0.0 is released: removes every "Not tested in game yet"
-// release notice (the two README banners and the notice at the top of the home, installation and menu pages of the
-// site, in every language) and writes the release date in the CHANGELOG. The per-place line "Not tested in game yet"
-// of the interior pages comes from `verified: null` in the catalogue and is left alone: it is set place by place.
+// release notice (the two README banners, the text of the release in dist/, and the notice at the top of the home,
+// installation and menu pages of the site, in every language) and writes the release date in the CHANGELOG. The
+// per-place line "Not tested in game yet" of the interior pages comes from `verified: null` in the catalogue and is
+// left alone: it is set place by place.
 //
 // Usage:
 //   node tools/release-status.mjs <YYYY-MM-DD> [--dry-run]
@@ -34,9 +35,11 @@ function edit(file, transform) {
   if (!dry) writeFileSync(file, after);
 }
 
-// README banners, between <!-- release-status:start --> and <!-- release-status:end -->
-for (const name of ['README.md', 'README.fr.md']) {
-  edit(join(root, name), (s) => s.replace(/<!-- release-status:start -->[\s\S]*?<!-- release-status:end -->\n\n?/g, ''));
+// README banners and the text of the release (dist/release-notes-<version>.md, not tracked), between
+// <!-- release-status:start --> and <!-- release-status:end -->
+const notes = join(root, 'dist', 'release-notes-1.0.0.md');
+for (const file of [join(root, 'README.md'), join(root, 'README.fr.md'), ...(existsSync(notes) ? [notes] : [])]) {
+  edit(file, (s) => s.replace(/<!-- release-status:start -->[\s\S]*?<!-- release-status:end -->\n\n?/g, ''));
 }
 
 // Site notices: a "{: .warning }" block as the first block of the page (after an optional @@HERO@@ or title line)

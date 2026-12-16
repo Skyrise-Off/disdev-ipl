@@ -31,7 +31,8 @@ node tools/site/build.js
 node tools/check.mjs
 ```
 
-It removes the notice from `README.md` and `README.fr.md` (between `release-status:start` and `release-status:end`),
+It removes the notice from `README.md`, `README.fr.md` and the text of the release `dist/release-notes-1.0.0.md`
+(between `release-status:start` and `release-status:end`),
 removes the notice at the top of the home, installation and menu pages of the site in the 14 languages
 (`tools/site/i18n/<lang>/`), and writes the date in the CHANGELOG. The line "Not tested in game yet" of each interior
 page comes from `verified` in the catalogue and is changed place by place, only for what was really checked.
