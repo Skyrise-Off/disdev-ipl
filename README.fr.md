@@ -150,6 +150,15 @@ Le [site de documentation](https://skyrise-off.github.io/disdev-ipl/fr/) existe 
 
 Si DisDev IPL vous est utile, une étoile aide les autres à le trouver. Vous pouvez aussi soutenir notre travail gratuit sur [Patreon](https://www.patreon.com/disdevoff) : c’est facultatif, et la ressource reste gratuite pour tous.
 
+## Plus de DisDev
+
+Des projets gratuits et open source, de la même équipe :
+
+- [DisDev GTA Docs](https://github.com/Skyrise-Off/disdev-gta-docs) : documentation pour les développeurs FiveM : données de GTA V et bases de FiveM, en 14 langues (CC0).
+- [DisDev Item Images](https://github.com/Skyrise-Off/disdev-item-images) : icônes d’objets gratuites pour les inventaires FiveM (CC0).
+- [DisDev GTA5 Minigames](https://github.com/Skyrise-Off/disdev-gta5-minigames) : les minijeux de GTA V (piratage, perçage, coffre-fort) pour les développeurs FiveM (MIT).
+- [DisDev ox_target](https://github.com/Skyrise-Off/disdev-ox-target) : invites de proximité pour ox_target : approchez-vous et appuyez sur E (MIT).
+
 ## Licence
 
 [MIT](LICENSE), par DisDev. Utilisable dans des scripts gratuits et payants ; gardez la mention de licence. Crédits et sources : [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
