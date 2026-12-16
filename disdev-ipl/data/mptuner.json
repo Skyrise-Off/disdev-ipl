@@ -1,0 +1,78 @@
+[
+  {
+    "id": "tuner.autoshop.main", "name": "Auto shop", "family": "tuner", "group": "online",
+    "dlc": "mptuner", "minBuild": 2372, "enhancedOnly": false,
+    "coords": [-1350.0, 160.0, -100.0], "entry": [-1357.85, 165.96, -99.03, 184.9], "entryVerified": false, "archetype": "tr_tuner_mod_garage", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": { "default": "style9", "values": ["style1", "style2", "style3", "style4", "style5", "style6", "style7", "style8", "style9"] },
+    "styleSets": {
+      "style1": ["entity_set_style_1"], "style2": ["entity_set_style_2"], "style3": ["entity_set_style_3"],
+      "style4": ["entity_set_style_4"], "style5": ["entity_set_style_5"], "style6": ["entity_set_style_6"],
+      "style7": ["entity_set_style_7"], "style8": ["entity_set_style_8"], "style9": ["entity_set_style_9"]
+    },
+    "variants": {
+      "carlift": { "default": "default", "values": { "default": { "sets": ["entity_set_car_lift_default"] }, "cutscene": { "sets": ["entity_set_car_lift_cutscene"] }, "purchase": { "sets": ["entity_set_car_lift_purchase"] } } },
+      "bedroom": { "default": "furnished", "values": { "furnished": { "sets": ["entity_set_bedroom"] }, "empty": { "sets": ["entity_set_bedroom_empty"] } } }
+    },
+    "tint": null,
+    "options": {
+      "bombs": { "sets": ["entity_set_bombs"], "default": true },
+      "boxclutter": { "sets": ["entity_set_box_clutter"], "default": false },
+      "cabinets": { "sets": ["entity_set_cabinets"], "default": false },
+      "chalkboard": { "sets": ["entity_set_chalkboard"], "default": false },
+      "container": { "sets": ["entity_set_container"], "default": false },
+      "cutseats": { "sets": ["entity_set_cut_seats"], "default": false },
+      "deftable": { "sets": ["entity_set_def_table"], "default": false },
+      "drive": { "sets": ["entity_set_drive"], "default": true },
+      "ecu": { "sets": ["entity_set_ecu"], "default": true },
+      "iaa": { "sets": ["entity_set_IAA"], "default": true },
+      "jammers": { "sets": ["entity_set_jammers"], "default": true },
+      "laptop": { "sets": ["entity_set_laptop"], "default": true },
+      "lightbox": { "sets": ["entity_set_lightbox"], "default": true },
+      "methlab": { "sets": ["entity_set_methLab"], "default": false },
+      "plate": { "sets": ["entity_set_plate"], "default": true },
+      "scope": { "sets": ["entity_set_scope"], "default": true },
+      "table": { "sets": ["entity_set_table"], "default": false },
+      "thermal": { "sets": ["entity_set_thermal"], "default": true },
+      "tints": { "sets": ["entity_set_tints"], "default": true },
+      "train": { "sets": ["entity_set_train"], "default": true },
+      "virus": { "sets": ["entity_set_virus"], "default": true },
+      "exteriors": { "sets": [], "ipls": ["tr_tuner_shop_burton", "tr_tuner_shop_mesa", "tr_tuner_shop_mission", "tr_tuner_shop_rancho", "tr_tuner_shop_strawberry"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S1", "S6:bob74_ipl/dlc_tuner/garage"], "verified": null,
+    "notes": "bob74 enables the three car lift sets together (bug); here one at a time."
+  },
+  {
+    "id": "tuner.carmeet.main", "name": "LS Car Meet", "family": "tuner", "group": "online",
+    "dlc": "mptuner", "minBuild": 2372, "enhancedOnly": false,
+    "coords": [-2000.0, 1113.211, -25.36243], "entry": null, "archetype": "tr_tuner_car_meet", "radius": 150, "default": true,
+    "ipls": { "base": ["tr_tuner_meetup", "tr_tuner_race_line"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "meetlights": { "default": "normal", "values": { "normal": { "sets": ["entity_set_meet_lights"] }, "cheap": { "sets": ["entity_set_meet_lights_cheap"] } } },
+      "testlights": { "default": "normal", "values": { "normal": { "sets": ["entity_set_test_lights"] }, "cheap": { "sets": ["entity_set_test_lights_cheap"] } } }
+    },
+    "tint": null,
+    "options": {
+      "meetcrew": { "sets": ["entity_set_meet_crew"], "default": true },
+      "player": { "sets": ["entity_set_player"], "default": true },
+      "testcrew": { "sets": ["entity_set_test_crew"], "default": false },
+      "timetrial": { "sets": ["entity_set_time_trial"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S6:bob74_ipl/dlc_tuner/meetup"], "verified": null
+  },
+  {
+    "id": "tuner.methlab.main", "name": "Tuners meth lab", "family": "tuner", "group": "online",
+    "dlc": "mptuner", "minBuild": 2372, "enhancedOnly": false,
+    "coords": [981.9999, -143.0, -50.0], "entry": null, "archetype": "tr_tuner_methlab_1", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null,
+    "tint": { "sets": ["tintable_walls"], "default": 3, "max": 3 },
+    "options": { "walls": { "sets": ["tintable_walls"], "default": true } },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:fm_mission_controller_2020", "S6:bob74_ipl/dlc_tuner/methlab"], "verified": null,
+    "notes": "S5: the game names the set tintable_walls (not entity_set_tintable_walls as in bob74), activates it and sets its tint from mission data, or deactivates it when there is no tint. The tint index comes from mission data (no range in the script); in game on 13/12/2026, every value above 3 looked like 3, so the range is 0 to 3. No purchase website offers this lab (it is a mission location of the Los Santos Tuners contracts), so there is no S8 list to mirror: the 4 tints are what the game shows."
+  }
+]

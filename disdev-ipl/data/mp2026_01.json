@@ -1,0 +1,131 @@
+[
+  {
+    "id": "kortz.fix.base", "name": "Kortz Center Heist critical additions", "family": "kortz", "group": "world",
+    "dlc": "mp2026_01", "minBuild": 3889, "enhancedOnly": false,
+    "coords": [-2242.157, 270.78, 173.5], "entry": [-2243.81, 264.05, 174.62, 0.0], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["m26_1_mp2026_01_additions_critical_0"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_kortz/base"], "verified": null,
+    "notes": "Pack absent from the v3717 dumps (S1/S2): IPL position unknown; coords = museum (site only)."
+  },
+  {
+    "id": "kortz.museum.exterior", "name": "Kortz Center (exterior)", "family": "kortz", "group": "online",
+    "dlc": "mp2026_01", "minBuild": 3889, "enhancedOnly": false,
+    "coords": [-2242.157, 270.78, 173.5], "entry": [-2243.81, 264.05, 174.62, 0.0], "entryVerified": false, "archetype": null, "radius": 150, "default": true,
+    "ipls": { "base": ["m26_1_mp2026_01_additions_exterior", "m26_1_mp2026_01_additions_exterior_cctv"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "lowerbarriers": { "default": "up", "values": { "up": { "ipls": ["m26_1_mp2026_01_additions_kortz_lowerbarriers_up"] }, "down": { "ipls": ["m26_1_mp2026_01_additions_kortz_lowerbarriers"] } } }
+    },
+    "tint": null,
+    "options": { "maintenance": { "sets": [], "ipls": ["m26_1_mp2026_01_additions_exterior_maintenance"], "default": false } },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_kortz/museum"], "verified": null,
+    "notes": "The museum building of the base map is changed by these IPLs; check in game that turning the entry off restores the base museum."
+  },
+  {
+    "id": "kortz.interior.exhibition", "name": "Kortz Center exhibition hall", "family": "kortz", "group": "online",
+    "dlc": "mp2026_01", "minBuild": 3889, "enhancedOnly": false,
+    "coords": [2618.028, 5906.564, -49.9997], "entry": [2603.2, 5903.8, -49.0, 0.0], "archetype": "m26_1_int_exhibition_room", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "art": { "sets": ["set_background_art", "set_exhibit_walls"], "default": true },
+      "cabinets": { "sets": ["set_exhibit_robbable"], "default": true },
+      "banners": { "sets": ["set_exhibit_dressing"], "default": true },
+      "alarm": { "sets": ["set_alarm_panel"], "default": true },
+      "camerabutton": { "sets": ["set_camera_button"], "default": true },
+      "cameras": { "sets": ["set_cameras_02"], "default": true },
+      "keypads": { "sets": ["set_keypads_exhibit"], "default": true },
+      "glass": { "sets": ["set_glass_pane"], "default": true },
+      "tvs": { "sets": ["set_tvs"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S5:fm_content_kortz_task", "S5:freemode", "S6:bob74_ipl/dlc_kortz/exhibition"], "verified": null,
+    "notes": "coords and archetype: the point where the heist scripts set these entity sets (S5 fm_content_kortz_task: GET_INTERIOR_AT_COORDS_WITH_TYPE(2618.028, 5906.564, -49.9997, m26_1_int_exhibition_room), interior 121). The freemode warp point (2603.2, 5903.8, -49) is kept as entry. Options not seen changing in game with the freemode point (14/12)."
+  },
+  {
+    "id": "kortz.interior.basement", "name": "Kortz Center basement (vault)", "family": "kortz", "group": "online",
+    "dlc": "mp2026_01", "minBuild": 3889, "enhancedOnly": false,
+    "coords": [2622.156, 5883.339, -62.0], "entry": [2631.4, 5893.9, -61.0, 0.0], "archetype": ["m26_1_int_exhibition_basement", "m26_1_int_exhibition_base"], "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "cabinets": { "sets": ["set_lock_box"], "default": true },
+      "computer": { "sets": ["set_code_computer"], "default": true },
+      "station_1": { "sets": ["set_station_1"], "default": true },
+      "station_2": { "sets": ["set_station_2"], "default": true },
+      "keypads": { "sets": ["set_keypads_basement"], "default": true },
+      "switches": { "sets": ["set_lazer_switches"], "default": true },
+      "lockerlights": { "sets": ["Set_Locker_lights"], "default": true },
+      "securitylights": { "sets": ["set_red_sec_lights"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S5:fm_content_kortz_task", "S5:freemode", "S5:fm_content_kortz_entry", "S6:bob74_ipl/dlc_kortz/basement"], "verified": null,
+    "notes": "coords and archetype: the point where the heist scripts set these entity sets (S5 fm_content_kortz_task: GET_INTERIOR_AT_COORDS_WITH_TYPE(2622.156, 5883.339, -62.0, m26_1_int_exhibition_basement), interior 122); freemode names m26_1_int_exhibition_base at its warp point (kept as entry), which matched nothing in game (14/12: 'another interior is streamed here'). S5: the game dresses the basement with set_code_computer, set_lock_box, set_station_1, set_station_2 (both on together), set_keypads_basement, set_lazer_switches, Set_Locker_lights and set_red_sec_lights. set_cameras_03 and collision_8p4piob (bob74) are never used by the game and were removed."
+  },
+  {
+    "id": "kortz.interior.loadingbay", "name": "Kortz Center loading bay", "family": "kortz", "group": "online",
+    "dlc": "mp2026_01", "minBuild": 3889, "enhancedOnly": false,
+    "coords": [2693.7, 5877.5, -61.0], "entry": [2665.93, 5882.87, -57.14, 0.0], "entryVerified": false, "archetype": "m26_1_int_loading_bay_tun", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {},
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S5:freemode", "S5:fm_content_kortz_entry", "S6:bob74_ipl/dlc_kortz/loadingbay"], "verified": null,
+    "notes": "coords and archetype from freemode (S5: GET_INTERIOR_AT_COORDS_WITH_TYPE). S5: the game scripts activate no entity set in the loading bay (interior m26_1_int_loading_bay_tun). set_mule_cargo, set_keypads_loading_bay and set_cameras_04 (bob74) are never used by the game and were removed; listing and debug teleport only."
+  },
+  {
+    "id": "kortz.interior.sewers", "name": "Kortz Center sewers", "family": "kortz", "group": "online",
+    "dlc": "mp2026_01", "minBuild": 3889, "enhancedOnly": false,
+    "coords": [2675.3, 5927.8, -65.6], "entry": null, "archetype": "m26_1_int_sewers_access", "radius": 120, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "gate_01a": { "sets": ["set_gate_01a"], "default": false }, "gate_01b": { "sets": ["set_gate_01b"], "default": false }, "gate_01c": { "sets": ["set_gate_01c"], "default": false },
+      "gate_02a": { "sets": ["set_gate_02a"], "default": false }, "gate_02b": { "sets": ["set_gate_02b"], "default": false }, "gate_02c": { "sets": ["set_gate_02c"], "default": false },
+      "gate_03a": { "sets": ["set_gate_03a"], "default": false }, "gate_03b": { "sets": ["set_gate_03b"], "default": false }, "gate_03c": { "sets": ["set_gate_03c"], "default": false },
+      "gate_03d": { "sets": ["set_gate_03d"], "default": false }, "gate_03e": { "sets": ["set_gate_03e"], "default": false },
+      "gate_04b": { "sets": ["set_gate_04b"], "default": false }, "gate_04c": { "sets": ["set_gate_04c"], "default": false }, "gate_04e": { "sets": ["set_gate_04e"], "default": false },
+      "gate_05a": { "sets": ["set_gate_05a"], "default": false }, "gate_05c": { "sets": ["set_gate_05c"], "default": false }, "gate_05e": { "sets": ["set_gate_05e"], "default": false },
+      "gate_06c": { "sets": ["set_gate_06c"], "default": false }, "gate_06d": { "sets": ["set_gate_06d"], "default": false }, "gate_06e": { "sets": ["set_gate_06e"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S5:freemode", "S6:bob74_ipl/dlc_kortz/sewers"], "verified": null,
+    "notes": "coords and archetype from freemode (S5: GET_INTERIOR_AT_COORDS_WITH_TYPE). bob74 has no LoadDefault here (no gate applied). Which gates make a sensible default route: to check in game or in S5 (fm_content_kortz_*)."
+  },
+  {
+    "id": "kortz.interior.workshop", "name": "Art studio workshop (Kortz Center Heist planning)", "family": "kortz", "group": "online",
+    "dlc": "mp2026_01", "minBuild": 3889, "enhancedOnly": false,
+    "coords": [2583.9, 5961.4, -49.0], "entry": [2588.18, 5959.92, -46.94, 0.0], "entryVerified": false, "archetype": "m26_1_int_art_worshop", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "hacking": { "default": "angel", "values": {
+        "og": { "sets": ["set_vault_door", "set_hacking_usb", "set_vault_hacking_og"] },
+        "haviland": { "sets": ["set_vault_door", "set_hacking_usb", "set_vault_hacking_haviland"] },
+        "angel": { "sets": ["set_vault_door", "set_hacking_usb", "set_vault_hacking_angel"] }
+      } }
+    },
+    "tint": null,
+    "options": {
+      "chair_easel": { "sets": ["set_chair_easel"], "default": true },
+      "chair_desk": { "sets": ["set_chair_desk"], "default": false },
+      "card": { "sets": ["set_card"], "default": false },
+      "drills": { "sets": ["set_drills"], "default": true },
+      "glasscutter": { "sets": ["set_glass_cutter"], "default": false },
+      "hacking": { "sets": ["set_hacking"], "default": false },
+      "hazmat": { "sets": ["set_hazmat"], "default": true },
+      "mailsuits": { "sets": ["set_mail_suits"], "default": false },
+      "militaryweapons": { "sets": ["set_military_weapons"], "default": false },
+      "stealthweapons": { "sets": ["set_stealth_weapons"], "default": false },
+      "streetweapons": { "sets": ["set_street_weapons"], "default": false },
+      "tactical": { "sets": ["set_tactical"], "default": false },
+      "thermite": { "sets": ["set_thermite"], "default": false },
+      "tracker": { "sets": ["set_tracker"], "default": false },
+      "manholekey": { "sets": ["set_manhole"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S5:freemode", "S6:bob74_ipl/dlc_kortz/mansion_workshop"], "verified": null,
+    "notes": "coords and archetype from freemode (S5: GET_INTERIOR_AT_COORDS_WITH_TYPE)."
+  }
+]

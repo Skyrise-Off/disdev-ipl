@@ -1,0 +1,10 @@
+[
+  {
+    "id": "world.fix.grave", "name": "Closed grave (Harmony)", "family": "world", "group": "world",
+    "dlc": "mplowrider", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-282.87006, 2834.8945, 54.019657], "entry": null, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["lr_cs6_08_grave_closed"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/gtav/base"], "verified": null
+  }
+]

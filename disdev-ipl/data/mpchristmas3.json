@@ -1,0 +1,93 @@
+[
+  {
+    "id": "drugwars.fix.base", "name": "Drug Wars map fixes", "family": "drugwars", "group": "world",
+    "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
+    "coords": [607.3692, -419.27673, 28.565498], "entry": [599.0, -426.12, 24.74, 266.1], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["xm3_collision_fixes", "xm3_sum2_fix", "xm3_security_fix"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_drugwars/base"], "verified": null,
+    "notes": "IPLs spread over the map; coords for the site and debug only."
+  },
+  {
+    "id": "drugwars.freakshop.main", "name": "Freakshop", "family": "drugwars", "group": "online",
+    "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
+    "coords": [570.9713, -420.0727, -70.0], "entry": [574.46, -422.73, -69.65, 91.3], "entryVerified": false, "archetype": "xm3_dlc_int_03_xm3", "radius": 80, "default": true,
+    "ipls": { "base": ["xm3_warehouse", "xm3_warehouse_grnd"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "rollerdoor": {
+        "default": "closed",
+        "values": {
+          "open": { "sets": ["entity_set_roller_door_open"] },
+          "closed": { "sets": ["entity_set_roller_door_closed"] }
+        }
+      }
+    },
+    "tint": null,
+    "options": {
+      "progress01": { "sets": ["entity_set_freemode_1"], "default": true },
+      "progress02": { "sets": ["entity_set_freemode_2"], "default": true },
+      "progress03": { "sets": ["entity_set_freemode_3"], "default": true },
+      "progress04": { "sets": ["entity_set_freemode_4"], "default": true },
+      "progress05": { "sets": ["entity_set_freemode_5"], "default": true },
+      "progress06": { "sets": ["entity_set_freemode_6"], "default": true },
+      "progress07": { "sets": ["entity_set_freemode_7"], "default": true },
+      "progress08": { "sets": ["entity_set_freemode_8"], "default": true },
+      "progress09": { "sets": ["entity_set_freemode_9"], "default": true },
+      "progress10": { "sets": ["entity_set_freemode_10"], "default": true },
+      "progress11": { "sets": ["entity_set_freemode_11"], "default": true },
+      "mission02": { "sets": ["entity_set_mission_2"], "default": true },
+      "mission03": { "sets": ["entity_set_mission_3"], "default": true },
+      "mission06": { "sets": ["entity_set_mission_6"], "default": true },
+      "mission08": { "sets": ["entity_set_mission_8"], "default": true },
+      "mission09": { "sets": ["entity_set_mission_9"], "default": true },
+      "mission11": { "sets": ["entity_set_mission_11"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_drugwars/freakshop", "S5:am_mp_juggalo_hideout"],
+    "verified": null,
+    "notes": "S5 (am_mp_juggalo_hideout): the freemode and mission sets are turned on one by one as the Drug Wars story moves on (a progress bit per set); all on by default (story finished)."
+  },
+  {
+    "id": "drugwars.garage.main", "name": "Eclipse Blvd garage", "family": "drugwars", "group": "online",
+    "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
+    "coords": [519.2477, -2618.788, -50.0], "entry": [519.88, -2637.43, -49.0, 356.6], "entryVerified": false, "archetype": "xm3_dlc_int_02_xm3", "radius": 80, "default": true,
+    "ipls": { "base": ["xm3_garage_fix"], "byStyle": {} },
+    "styles": { "default": "shell1", "values": ["shell1", "shell2", "shell3"] },
+    "styleSets": { "shell1": ["entity_set_shell_01"], "shell2": ["entity_set_shell_02"], "shell3": ["entity_set_shell_03"] },
+    "variants": {
+      "numbers": { "default": "numbers01", "values": { "numbers01": { "sets": ["entity_set_numbers_01"] }, "numbers02": { "sets": ["entity_set_numbers_02"] }, "numbers03": { "sets": ["entity_set_numbers_03"] }, "numbers04": { "sets": ["entity_set_numbers_04"] }, "numbers05": { "sets": ["entity_set_numbers_05"] } } }
+    },
+    "tint": { "sets": ["entity_set_tint_01"], "default": 1, "max": 12 },
+    "options": { "tint": { "sets": ["entity_set_tint_01"], "default": true } },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["hideModel:ss1_13_clth_ss1_13@-277.1116,281.5493,98.6691"],
+    "sources": ["S2", "S6:bob74_ipl/dlc_drugwars/garage"], "verified": null,
+    "notes": "Garage name from the exterior fix location (Eclipse Boulevard); to check. bob74 hides the banner model ss1_13_clth_ss1_13 outside."
+  },
+  {
+    "id": "drugwars.acidlab.main", "name": "Acid lab", "family": "drugwars", "group": "online",
+    "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
+    "coords": [483.4252, -2625.071, -50.0], "entry": [482.35, -2623.84, -49.06, 180.1], "entryVerified": false, "archetype": "xm3_dlc_int_01_xm3", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "product_01": { "sets": ["set_product_01"], "default": true }, "product_02": { "sets": ["set_product_02"], "default": true }, "product_03": { "sets": ["set_product_03"], "default": true },
+      "product_04": { "sets": ["set_product_04"], "default": true }, "product_05": { "sets": ["set_product_05"], "default": true },
+      "supplies_01": { "sets": ["set_supplies_01"], "default": true }, "supplies_02": { "sets": ["set_supplies_02"], "default": true }, "supplies_03": { "sets": ["set_supplies_03"], "default": true },
+      "supplies_04": { "sets": ["set_supplies_04"], "default": true }, "supplies_05": { "sets": ["set_supplies_05"], "default": true },
+      "equipment": { "sets": ["set_equipment_upgrade"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_drugwars/lab"], "verified": null
+  },
+  {
+    "id": "drugwars.event.traincrash", "name": "Train crash (Drug Wars)", "family": "drugwars", "group": "world",
+    "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
+    "coords": [2630.595, 1458.144, 25.3669], "entry": null, "archetype": null, "radius": 120, "default": false,
+    "ipls": { "base": ["xm3_train_crash"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_drugwars/traincrash"], "verified": null,
+    "notes": "Mission state; never loaded by bob74's client.lua."
+  }
+]

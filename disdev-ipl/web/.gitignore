@@ -1,0 +1,6 @@
+node_modules/
+build/
+tests/out/
+# studio capture tools (copied locally, never published)
+.studio/
+*.tsbuildinfo

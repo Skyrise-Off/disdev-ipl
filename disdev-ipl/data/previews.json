@@ -1,0 +1,1775 @@
+{
+  "afterhours.nightclub.main": {
+    "main": "FORECLOSURES_CLUB/style2_1",
+    "styles": {
+      "trad": "FORECLOSURES_CLUB/style1_1",
+      "edgy": "FORECLOSURES_CLUB/style2_1",
+      "glam": "FORECLOSURES_CLUB/style3_1"
+    },
+    "options": {
+      "dryice": "FORECLOSURES_CLUB/dry_ice"
+    },
+    "variants": {
+      "clubname": {
+        "galaxy": "FORECLOSURES_CLUB/name1",
+        "studio": "FORECLOSURES_CLUB/name2",
+        "omega": "FORECLOSURES_CLUB/name3",
+        "technologie": "FORECLOSURES_CLUB/name4",
+        "gefangnis": "FORECLOSURES_CLUB/name5",
+        "maisonette": "FORECLOSURES_CLUB/name6",
+        "tony": "FORECLOSURES_CLUB/name7",
+        "palace": "FORECLOSURES_CLUB/name8",
+        "paradise": "FORECLOSURES_CLUB/name9"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): NightclubSummaryPage style<n>_1, NightclubNamePage name<n>, NightclubDryIcePage dry_ice; order = Int01_ba_Style0n / clubname_0n (deduced); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8936 MP_CLUB0-9",
+    "gallery": [
+      "MP_CLUB0/MP_CLUB0_INT",
+      "MP_CLUB0/MP_CLUB0_EXT",
+      "MP_CLUB1/MP_CLUB1_EXT",
+      "MP_CLUB2/MP_CLUB2_EXT",
+      "MP_CLUB3/MP_CLUB3_EXT",
+      "MP_CLUB4/MP_CLUB4_EXT",
+      "MP_CLUB5/MP_CLUB5_EXT",
+      "MP_CLUB6/MP_CLUB6_EXT",
+      "MP_CLUB7/MP_CLUB7_EXT",
+      "MP_CLUB8/MP_CLUB8_EXT",
+      "MP_CLUB9/MP_CLUB9_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "apartment.penthouse.eclipse1": {
+    "main": "DYN_DLC_APARTMENTS/DYN_MP_INT_0",
+    "styles": {
+      "modern": "DYN_DLC_APARTMENTS/DYN_MP_INT_0",
+      "moody": "DYN_DLC_APARTMENTS/DYN_MP_INT_1",
+      "vibrant": "DYN_DLC_APARTMENTS/DYN_MP_INT_2",
+      "sharp": "DYN_DLC_APARTMENTS/DYN_MP_INT_3",
+      "monochrome": "DYN_DLC_APARTMENTS/DYN_MP_INT_4",
+      "seductive": "DYN_DLC_APARTMENTS/DYN_MP_INT_5",
+      "regal": "DYN_DLC_APARTMENTS/DYN_MP_INT_6",
+      "aqua": "DYN_DLC_APARTMENTS/DYN_MP_INT_7"
+    },
+    "source": "D8 Real Estate site movie (decompiled scaleform): interior option picture DYN_DLC_APARTMENTS/DYN_MP_INT_<n> (n from 0, 8 options); order = Apa_V_mp_h_0n (deduced); gallery: D8 Real Estate listing <TXD>/<TXD>; appinternet.c func_8962 properties 83-85 = DYN_MP_91-93; startup.c func_49 interior origin of property 84 = our coordinates",
+    "gallery": [
+      "DYN_MP_92/DYN_MP_92"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "apartment.penthouse.eclipse2": {
+    "main": "DYN_DLC_APARTMENTS/DYN_MP_INT_0",
+    "styles": {
+      "modern": "DYN_DLC_APARTMENTS/DYN_MP_INT_0",
+      "moody": "DYN_DLC_APARTMENTS/DYN_MP_INT_1",
+      "vibrant": "DYN_DLC_APARTMENTS/DYN_MP_INT_2",
+      "sharp": "DYN_DLC_APARTMENTS/DYN_MP_INT_3",
+      "monochrome": "DYN_DLC_APARTMENTS/DYN_MP_INT_4",
+      "seductive": "DYN_DLC_APARTMENTS/DYN_MP_INT_5",
+      "regal": "DYN_DLC_APARTMENTS/DYN_MP_INT_6",
+      "aqua": "DYN_DLC_APARTMENTS/DYN_MP_INT_7"
+    },
+    "source": "D8 Real Estate site movie (decompiled scaleform): interior option picture DYN_DLC_APARTMENTS/DYN_MP_INT_<n> (n from 0, 8 options); order = Apa_V_mp_h_0n (deduced); gallery: D8 Real Estate listing <TXD>/<TXD>; appinternet.c func_8962 properties 83-85 = DYN_MP_91-93; startup.c func_49 interior origin of property 85 = our coordinates",
+    "gallery": [
+      "DYN_MP_93/DYN_MP_93"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "apartment.penthouse.eclipse3": {
+    "main": "DYN_DLC_APARTMENTS/DYN_MP_INT_0",
+    "styles": {
+      "modern": "DYN_DLC_APARTMENTS/DYN_MP_INT_0",
+      "moody": "DYN_DLC_APARTMENTS/DYN_MP_INT_1",
+      "vibrant": "DYN_DLC_APARTMENTS/DYN_MP_INT_2",
+      "sharp": "DYN_DLC_APARTMENTS/DYN_MP_INT_3",
+      "monochrome": "DYN_DLC_APARTMENTS/DYN_MP_INT_4",
+      "seductive": "DYN_DLC_APARTMENTS/DYN_MP_INT_5",
+      "regal": "DYN_DLC_APARTMENTS/DYN_MP_INT_6",
+      "aqua": "DYN_DLC_APARTMENTS/DYN_MP_INT_7"
+    },
+    "source": "D8 Real Estate site movie (decompiled scaleform): interior option picture DYN_DLC_APARTMENTS/DYN_MP_INT_<n> (n from 0, 8 options); order = Apa_V_mp_h_0n (deduced); gallery: D8 Real Estate listing <TXD>/<TXD>; appinternet.c func_8962 properties 83-85 = DYN_MP_91-93; startup.c func_49 interior origin of property 83 = our coordinates",
+    "gallery": [
+      "DYN_MP_91/DYN_MP_91"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "apartment.stilts.hillcrest2862": {
+    "main": "DYN_MP_83/DYN_MP_83",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 76 = DYN_MP_83; startup.c func_49 interior origin of property 76 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "apartment.stilts.hillcrest2868": {
+    "main": "DYN_MP_82/DYN_MP_82",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 75 = DYN_MP_82; startup.c func_49 interior origin of property 75 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "apartment.stilts.hillcrest2874": {
+    "main": "DYN_MP_87/DYN_MP_87",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 80 = DYN_MP_87; startup.c func_49 interior origin of property 80 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "apartment.stilts.madwayne": {
+    "main": "DYN_MP_89/DYN_MP_89",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 81 = DYN_MP_89; startup.c func_49 interior origin of property 81 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "apartment.stilts.milton": {
+    "main": "DYN_MP_84/DYN_MP_84",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 77 = DYN_MP_84; startup.c func_49 interior origin of property 77 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "apartment.stilts.northconker2044": {
+    "main": "DYN_MP_81/DYN_MP_81",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 74 = DYN_MP_81; startup.c func_49 interior origin of property 74 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "apartment.stilts.northconker2045": {
+    "main": "DYN_MP_90/DYN_MP_90",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 82 = DYN_MP_90; startup.c func_49 interior origin of property 82 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "apartment.stilts.wildoats": {
+    "main": "DYN_MP_80/DYN_MP_80",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 73 = DYN_MP_80; startup.c func_49 interior origin of property 73 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "arena.workshop.main": {
+    "main": "MBA_GARAGE/GRAPHICS1",
+    "styles": {
+      "style01": "MBA_GARAGE/GRAPHICS1",
+      "style02": "MBA_GARAGE/GRAPHICS2",
+      "style03": "MBA_GARAGE/GRAPHICS3",
+      "style04": "MBA_GARAGE/GRAPHICS4",
+      "style05": "MBA_GARAGE/GRAPHICS5",
+      "style06": "MBA_GARAGE/GRAPHICS6",
+      "style07": "MBA_GARAGE/GRAPHICS7",
+      "style08": "MBA_GARAGE/GRAPHICS8",
+      "style09": "MBA_GARAGE/GRAPHICS9"
+    },
+    "tints": {
+      "1": "MBA_GARAGE/COLOUR1",
+      "2": "MBA_GARAGE/COLOUR2",
+      "3": "MBA_GARAGE/COLOUR3",
+      "4": "MBA_GARAGE/COLOUR4",
+      "5": "MBA_GARAGE/COLOUR5",
+      "6": "MBA_GARAGE/COLOUR6",
+      "7": "MBA_GARAGE/COLOUR7",
+      "8": "MBA_GARAGE/COLOUR8",
+      "9": "MBA_GARAGE/COLOUR9"
+    },
+    "variants": {
+      "office": {
+        "standard": "MBA_GARAGE/STYLE1",
+        "industrial": "MBA_GARAGE/STYLE2",
+        "hitech": "MBA_GARAGE/STYLE3"
+      }
+    },
+    "source": "Arena War site movie (decompiled scaleform): STYLE<n>, GRAPHICS<n>, COLOUR<n> in MBA_GARAGE (n from 1); order = Set_Mod1_Style_0n / tint / office sets (deduced)"
+  },
+  "arena.workshop.upper": {
+    "main": "MBA_GARAGE/GARAGE1",
+    "styles": {
+      "style01": "MBA_GARAGE/GARAGE1",
+      "style02": "MBA_GARAGE/GARAGE2",
+      "style03": "MBA_GARAGE/GARAGE3",
+      "style04": "MBA_GARAGE/GARAGE4",
+      "style05": "MBA_GARAGE/GARAGE5",
+      "style06": "MBA_GARAGE/GARAGE6",
+      "style07": "MBA_GARAGE/GARAGE7",
+      "style08": "MBA_GARAGE/GARAGE8",
+      "style09": "MBA_GARAGE/GARAGE9"
+    },
+    "source": "Arena War site movie (decompiled scaleform): ExpansionFloorB1Page and ExpansionFloorB2Page show MBA_GARAGE GARAGE<option> (NUM_EXPANSION_OPTIONS = 9); option n = Set_Mod2_Style_0n (deduced from the order)"
+  },
+  "biker.clubhouse.1": {
+    "main": "FORECLOSURES_STYLE/STYLE_0_0_0_0_0",
+    "styles": {
+      "brick": "FORECLOSURES_STYLE/STYLE_0_0_0_0_0",
+      "plain": "FORECLOSURES_STYLE/STYLE_0_0_1_0_0"
+    },
+    "variants": {
+      "furnishings": {
+        "set1": "FORECLOSURES_STYLE/STYLE_0_0_0_0_0",
+        "set2": "FORECLOSURES_STYLE/STYLE_0_0_0_0_1"
+      },
+      "decoration": {
+        "set1": "FORECLOSURES_STYLE/STYLE_0_0_0_0_0",
+        "set2": "FORECLOSURES_STYLE/STYLE_0_0_0_1_0"
+      },
+      "mural": {
+        "mural01": "FORECLOSURES_MURAL/MURAL_0_0",
+        "mural02": "FORECLOSURES_MURAL/MURAL_0_1",
+        "mural03": "FORECLOSURES_MURAL/MURAL_0_2",
+        "mural04": "FORECLOSURES_MURAL/MURAL_0_3",
+        "mural05": "FORECLOSURES_MURAL/MURAL_0_4",
+        "mural06": "FORECLOSURES_MURAL/MURAL_0_5",
+        "mural07": "FORECLOSURES_MURAL/MURAL_0_6",
+        "mural08": "FORECLOSURES_MURAL/MURAL_0_7",
+        "mural09": "FORECLOSURES_MURAL/MURAL_0_8"
+      },
+      "gunlocker": {
+        "on": "FORECLOSURES_GUN_LOCKER/GUN_LOCKER_0_0"
+      },
+      "modbooth": {
+        "on": "FORECLOSURES_BIKE_SHOP/BIKE_SHOP_0_0"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): StylePage STYLE_<type>_<mural>_<wall>_<hanging>_<furniture>, MuralPage MURAL_<type>_<mural>, GunLockerPage, BikeShopPage; type from appinternet.c (91 -> 0, 97 -> 1) and am_mp_property_int.c coordinates; wall/hanging/furniture order deduced; gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8962 properties 91-96 = MP_CLUBH2,1,3-6; startup.c func_49: 91-96 = this interior",
+    "gallery": [
+      "MP_CLUBH1/MP_CLUBH1_INT",
+      "MP_CLUBH1/MP_CLUBH1_EXT",
+      "MP_CLUBH2/MP_CLUBH2_EXT",
+      "MP_CLUBH3/MP_CLUBH3_EXT",
+      "MP_CLUBH4/MP_CLUBH4_EXT",
+      "MP_CLUBH5/MP_CLUBH5_EXT",
+      "MP_CLUBH6/MP_CLUBH6_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "biker.clubhouse.2": {
+    "main": "FORECLOSURES_STYLE/STYLE_1_0_0_0_0",
+    "styles": {
+      "brick": "FORECLOSURES_STYLE/STYLE_1_0_0_0_0",
+      "plain": "FORECLOSURES_STYLE/STYLE_1_0_1_0_0"
+    },
+    "variants": {
+      "furnishings": {
+        "set1": "FORECLOSURES_STYLE/STYLE_1_0_0_0_0",
+        "set2": "FORECLOSURES_STYLE/STYLE_1_0_0_0_1"
+      },
+      "decoration": {
+        "set1": "FORECLOSURES_STYLE/STYLE_1_0_0_0_0",
+        "set2": "FORECLOSURES_STYLE/STYLE_1_0_0_1_0"
+      },
+      "mural": {
+        "mural01": "FORECLOSURES_MURAL/MURAL_1_0",
+        "mural02": "FORECLOSURES_MURAL/MURAL_1_1",
+        "mural03": "FORECLOSURES_MURAL/MURAL_1_2",
+        "mural04": "FORECLOSURES_MURAL/MURAL_1_3",
+        "mural05": "FORECLOSURES_MURAL/MURAL_1_4",
+        "mural06": "FORECLOSURES_MURAL/MURAL_1_5",
+        "mural07": "FORECLOSURES_MURAL/MURAL_1_6",
+        "mural08": "FORECLOSURES_MURAL/MURAL_1_7",
+        "mural09": "FORECLOSURES_MURAL/MURAL_1_8"
+      },
+      "gunlocker": {
+        "on": "FORECLOSURES_GUN_LOCKER/GUN_LOCKER_1_0"
+      },
+      "modbooth": {
+        "on": "FORECLOSURES_BIKE_SHOP/BIKE_SHOP_1_0"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): StylePage STYLE_<type>_<mural>_<wall>_<hanging>_<furniture>, MuralPage MURAL_<type>_<mural>, GunLockerPage, BikeShopPage; type from appinternet.c (91 -> 0, 97 -> 1) and am_mp_property_int.c coordinates; wall/hanging/furniture order deduced; gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8962 properties 97-102 = MP_CLUBH7-9,11,12,10; startup.c func_49: 97-102 = this interior",
+    "gallery": [
+      "MP_CLUBH7/MP_CLUBH7_INT",
+      "MP_CLUBH7/MP_CLUBH7_EXT",
+      "MP_CLUBH8/MP_CLUBH8_EXT",
+      "MP_CLUBH9/MP_CLUBH9_EXT",
+      "MP_CLUBH10/MP_CLUBH10_EXT",
+      "MP_CLUBH11/MP_CLUBH11_EXT",
+      "MP_CLUBH12/MP_CLUBH12_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "biker.lab.cocaine": {
+    "main": "MP_BWH_GENERIC/TYPE_4",
+    "styles": {
+      "upgrade": "MP_BWH_GENERIC/coke_upg_0"
+    },
+    "variants": {
+      "press": {
+        "upgrade": "MP_BWH_GENERIC/coke_upg_0"
+      },
+      "security": {
+        "high": "MP_BWH_GENERIC/coke_upg_2"
+      }
+    },
+    "source": "Biker businesses laptop movie (decompiled scaleform): Business.TYPE_* (0 documents, 1 weed, 2 cash, 3 meth, 4 cocaine) shows MP_BWH_GENERIC/TYPE_<type>; appbikerbusiness.c func_499 upgrade picture <prefix><bit>; am_mp_biker_warehouse.c: bit 0 = equipment sets, bit 2 = security sets (same upgrade bits, Global_1845298 f_260.f_205 f_5)",
+    "verified": [
+      "main",
+      "styles",
+      "variants.press",
+      "variants.security"
+    ]
+  },
+  "biker.lab.counterfeit": {
+    "main": "MP_BWH_GENERIC/TYPE_2",
+    "variants": {
+      "security": {
+        "high": "MP_BWH_GENERIC/fakecash_upg_2"
+      }
+    },
+    "source": "Biker businesses laptop movie (decompiled scaleform): Business.TYPE_* (0 documents, 1 weed, 2 cash, 3 meth, 4 cocaine) shows MP_BWH_GENERIC/TYPE_<type>; appbikerbusiness.c func_499 upgrade picture <prefix><bit>; am_mp_biker_warehouse.c: bit 0 = equipment sets, bit 2 = security sets (same upgrade bits, Global_1845298 f_260.f_205 f_5); the four styles mix equipment and production, so they keep no picture",
+    "verified": [
+      "main",
+      "variants.security"
+    ]
+  },
+  "biker.lab.documents": {
+    "main": "MP_BWH_GENERIC/TYPE_0",
+    "styles": {
+      "upgrade": "MP_BWH_GENERIC/fake_id_upg_0"
+    },
+    "variants": {
+      "equipment": {
+        "upgrade": "MP_BWH_GENERIC/fake_id_upg_0"
+      },
+      "security": {
+        "high": "MP_BWH_GENERIC/fake_id_upg_2"
+      }
+    },
+    "source": "Biker businesses laptop movie (decompiled scaleform): Business.TYPE_* (0 documents, 1 weed, 2 cash, 3 meth, 4 cocaine) shows MP_BWH_GENERIC/TYPE_<type>; appbikerbusiness.c func_499 upgrade picture <prefix><bit>; am_mp_biker_warehouse.c: bit 0 = equipment sets, bit 2 = security sets (same upgrade bits, Global_1845298 f_260.f_205 f_5)",
+    "verified": [
+      "main",
+      "styles",
+      "variants.equipment",
+      "variants.security"
+    ]
+  },
+  "biker.lab.meth": {
+    "main": "MP_BWH_GENERIC/TYPE_3",
+    "styles": {
+      "upgrade": "MP_BWH_GENERIC/meth_upg_0"
+    },
+    "options": {
+      "security": "MP_BWH_GENERIC/meth_upg_2"
+    },
+    "source": "Biker businesses laptop movie (decompiled scaleform): Business.TYPE_* (0 documents, 1 weed, 2 cash, 3 meth, 4 cocaine) shows MP_BWH_GENERIC/TYPE_<type>; appbikerbusiness.c func_499 upgrade picture <prefix><bit>; am_mp_biker_warehouse.c: bit 0 = equipment sets, bit 2 = security sets (same upgrade bits, Global_1845298 f_260.f_205 f_5)",
+    "verified": [
+      "main",
+      "styles",
+      "options"
+    ]
+  },
+  "biker.lab.weed": {
+    "main": "MP_BWH_GENERIC/TYPE_1",
+    "styles": {
+      "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+    },
+    "variants": {
+      "security": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_2"
+      },
+      "light_a": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_b": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_c": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_d": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_e": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_f": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_g": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_h": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      },
+      "light_i": {
+        "upgrade": "MP_BWH_GENERIC/weed_upg_0"
+      }
+    },
+    "source": "Biker businesses laptop movie (decompiled scaleform): Business.TYPE_* (0 documents, 1 weed, 2 cash, 3 meth, 4 cocaine) shows MP_BWH_GENERIC/TYPE_<type>; appbikerbusiness.c func_499 upgrade picture <prefix><bit>; am_mp_biker_warehouse.c: bit 0 = equipment sets, bit 2 = security sets (same upgrade bits, Global_1845298 f_260.f_205 f_5)",
+    "verified": [
+      "main",
+      "styles",
+      "variants.security",
+      "variants.light_a",
+      "variants.light_b",
+      "variants.light_c",
+      "variants.light_d",
+      "variants.light_e",
+      "variants.light_f",
+      "variants.light_g",
+      "variants.light_h",
+      "variants.light_i"
+    ]
+  },
+  "bounties.office.bail": {
+    "main": "FORECLOSURES_BAIL/style_3",
+    "styles": {
+      "vintage": "FORECLOSURES_BAIL/style_1",
+      "patterns": "FORECLOSURES_BAIL/style_2",
+      "teak": "FORECLOSURES_BAIL/style_3"
+    },
+    "variants": {
+      "gunsafe": {
+        "on": "FORECLOSURES_BAIL/gun_locker"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): BailOfficeStylePage style_<n>, BailOfficeGunLockerPage gun_locker; style order = set_style_0n (deduced); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8905 MP_BAILOFFICE0-4",
+    "gallery": [
+      "MP_BAILOFFICE0/MP_BAILOFFICE0_EXT",
+      "MP_BAILOFFICE1/MP_BAILOFFICE1_EXT",
+      "MP_BAILOFFICE2/MP_BAILOFFICE2_EXT",
+      "MP_BAILOFFICE3/MP_BAILOFFICE3_EXT",
+      "MP_BAILOFFICE4/MP_BAILOFFICE4_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "casino.penthouse.main": {
+    "main": "CASINO_SUITES/master_suite",
+    "variants": {
+      "pattern": {
+        "pattern01": "CASINO_SUITES/pattern_1",
+        "pattern02": "CASINO_SUITES/pattern_2",
+        "pattern03": "CASINO_SUITES/pattern_3",
+        "pattern04": "CASINO_SUITES/pattern_4",
+        "pattern05": "CASINO_SUITES/pattern_5",
+        "pattern06": "CASINO_SUITES/pattern_6",
+        "pattern07": "CASINO_SUITES/pattern_7",
+        "pattern08": "CASINO_SUITES/pattern_8",
+        "pattern09": "CASINO_SUITES/pattern_9"
+      }
+    },
+    "source": "Casino site movie (decompiled scaleform): SuiteOptionsPage master_suite, SuiteStylePage pattern_<style+1> in CASINO_SUITES; style n = Set_Pent_Pattern_0n (am_mp_casino_apartment.c func_8430 order, deduced); gallery: Casino site SuiteOptionsPage.SLIDESHOW_IMAGES (bar_<1|2>)",
+    "gallery": [
+      "CASINO_SUITES/garage",
+      "CASINO_SUITES/bedroom",
+      "CASINO_SUITES/lounge",
+      "CASINO_SUITES/media_room",
+      "CASINO_SUITES/bar_1",
+      "CASINO_SUITES/bar_2",
+      "CASINO_SUITES/spa",
+      "CASINO_SUITES/dealer",
+      "CASINO_SUITES/office"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "casinoheist.arcade.main": {
+    "main": "FORECLOSURES_ARC/style_1",
+    "variants": {
+      "ceiling": {
+        "flat": "FORECLOSURES_ARC/style_1",
+        "mirror": "FORECLOSURES_ARC/style_2",
+        "beams": "FORECLOSURES_ARC/style_3"
+      },
+      "mural": {
+        "mural01": "FORECLOSURES_ARC/mural_9",
+        "mural02": "FORECLOSURES_ARC/mural_3",
+        "mural03": "FORECLOSURES_ARC/mural_5",
+        "mural04": "FORECLOSURES_ARC/mural_2",
+        "mural05": "FORECLOSURES_ARC/mural_4",
+        "mural06": "FORECLOSURES_ARC/mural_7",
+        "mural07": "FORECLOSURES_ARC/mural_8",
+        "mural08": "FORECLOSURES_ARC/mural_6"
+      },
+      "floor": {
+        "floor01": "FORECLOSURES_ARC/floor_9",
+        "floor02": "FORECLOSURES_ARC/floor_3",
+        "floor03": "FORECLOSURES_ARC/floor_5",
+        "floor04": "FORECLOSURES_ARC/floor_2",
+        "floor05": "FORECLOSURES_ARC/floor_4",
+        "floor06": "FORECLOSURES_ARC/floor_7",
+        "floor07": "FORECLOSURES_ARC/floor_8",
+        "floor08": "FORECLOSURES_ARC/floor_6"
+      },
+      "neon": {
+        "neon01": "FORECLOSURES_ARC/neon_9",
+        "neon02": "FORECLOSURES_ARC/neon_3",
+        "neon03": "FORECLOSURES_ARC/neon_5",
+        "neon04": "FORECLOSURES_ARC/neon_2",
+        "neon05": "FORECLOSURES_ARC/neon_4",
+        "neon06": "FORECLOSURES_ARC/neon_7",
+        "neon07": "FORECLOSURES_ARC/neon_8",
+        "neon08": "FORECLOSURES_ARC/neon_6"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): ArcadeStylePage style_<s+1>, ArcadeMuralPage mural_<n+1>, ArcadeFloorPage floor_<n+1>, ArcadeNeonsPage neon_<n+1> (value 0 = none: mural_1_1, floor_1_1, neon_1_1). S5 am_mp_arcade: value n of the mural, floor and neon = sets 04, 02, 05, 03, 08, 06, 07, 01 for n = 1..8 (func_7363/7364/7365); style s+1 = ceiling flat, mirror (+flat), beams (func_7335), the site keeps other lights for the third style as the script does (hip_light_no_neon); ceiling = site style s -> value s+1 (deduced from those lights); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8928 MP_ARC0-5; ArcadeGaragePage garage, ArcadeExtrasPage extras_1-3",
+    "verified": [
+      "variants.mural",
+      "variants.floor",
+      "variants.neon",
+      "gallery"
+    ],
+    "gallery": [
+      "MP_ARC0/MP_ARC0_EXT",
+      "MP_ARC1/MP_ARC1_EXT",
+      "MP_ARC2/MP_ARC2_EXT",
+      "MP_ARC3/MP_ARC3_EXT",
+      "MP_ARC4/MP_ARC4_EXT",
+      "MP_ARC5/MP_ARC5_EXT",
+      "FORECLOSURES_ARC/garage",
+      "FORECLOSURES_ARC/extras_1",
+      "FORECLOSURES_ARC/extras_2",
+      "FORECLOSURES_ARC/extras_3"
+    ]
+  },
+  "chopshop.salvage.main": {
+    "main": "FORECLOSURES_SALVAGE/tint_1",
+    "tints": {
+      "1": "FORECLOSURES_SALVAGE/tint_1",
+      "2": "FORECLOSURES_SALVAGE/tint_2",
+      "3": "FORECLOSURES_SALVAGE/tint_3",
+      "4": "FORECLOSURES_SALVAGE/tint_4",
+      "5": "FORECLOSURES_SALVAGE/tint_5",
+      "6": "FORECLOSURES_SALVAGE/tint_6",
+      "7": "FORECLOSURES_SALVAGE/tint_7",
+      "8": "FORECLOSURES_SALVAGE/tint_8",
+      "9": "FORECLOSURES_SALVAGE/tint_9"
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): SalvageYardTintPage tint_<n> (n from 1); tint order = catalogue tint (deduced); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8912 MP_SALVAGEYARD0-4",
+    "gallery": [
+      "MP_SALVAGEYARD0/MP_SALVAGEYARD0_EXT",
+      "MP_SALVAGEYARD1/MP_SALVAGEYARD1_EXT",
+      "MP_SALVAGEYARD2/MP_SALVAGEYARD2_EXT",
+      "MP_SALVAGEYARD3/MP_SALVAGEYARD3_EXT",
+      "MP_SALVAGEYARD4/MP_SALVAGEYARD4_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "contract.agency.hawick": {
+    "main": "MP_AGENCY0/MP_AGENCY0",
+    "styles": {
+      "armoury": "DYN8_EXEC_AGENCY/ARMORY"
+    },
+    "variants": {
+      "wallpaper": {
+        "wpaper1": "DYN8_EXEC_AGENCY/WALLPAPER0",
+        "wpaper2": "DYN8_EXEC_AGENCY/WALLPAPER1",
+        "wpaper3": "DYN8_EXEC_AGENCY/WALLPAPER2",
+        "wpaper4": "DYN8_EXEC_AGENCY/WALLPAPER3",
+        "wpaper5": "DYN8_EXEC_AGENCY/WALLPAPER4",
+        "wpaper6": "DYN8_EXEC_AGENCY/WALLPAPER5",
+        "wpaper7": "DYN8_EXEC_AGENCY/WALLPAPER6",
+        "wpaper8": "DYN8_EXEC_AGENCY/WALLPAPER7",
+        "wpaper9": "DYN8_EXEC_AGENCY/WALLPAPER8"
+      },
+      "art": {
+        "art1": "DYN8_EXEC_AGENCY/ART0_0",
+        "art2": "DYN8_EXEC_AGENCY/ART1_0",
+        "art3": "DYN8_EXEC_AGENCY/ART2_0"
+      }
+    },
+    "source": "D8 Executive site movie (Agency*Page IMAGES in DYN8_EXEC_AGENCY); appinternet.c agency txd MP_AGENCY0-3 = interiors 155-158, matched by map coordinates",
+    "verified": [
+      "main"
+    ]
+  },
+  "contract.agency.littleseoul": {
+    "main": "MP_AGENCY2/MP_AGENCY2",
+    "styles": {
+      "armoury": "DYN8_EXEC_AGENCY/ARMORY"
+    },
+    "variants": {
+      "wallpaper": {
+        "wpaper1": "DYN8_EXEC_AGENCY/WALLPAPER0",
+        "wpaper2": "DYN8_EXEC_AGENCY/WALLPAPER1",
+        "wpaper3": "DYN8_EXEC_AGENCY/WALLPAPER2",
+        "wpaper4": "DYN8_EXEC_AGENCY/WALLPAPER3",
+        "wpaper5": "DYN8_EXEC_AGENCY/WALLPAPER4",
+        "wpaper6": "DYN8_EXEC_AGENCY/WALLPAPER5",
+        "wpaper7": "DYN8_EXEC_AGENCY/WALLPAPER6",
+        "wpaper8": "DYN8_EXEC_AGENCY/WALLPAPER7",
+        "wpaper9": "DYN8_EXEC_AGENCY/WALLPAPER8"
+      },
+      "art": {
+        "art1": "DYN8_EXEC_AGENCY/ART0_0",
+        "art2": "DYN8_EXEC_AGENCY/ART1_0",
+        "art3": "DYN8_EXEC_AGENCY/ART2_0"
+      }
+    },
+    "source": "D8 Executive site movie (Agency*Page IMAGES in DYN8_EXEC_AGENCY); appinternet.c agency txd MP_AGENCY0-3 = interiors 155-158, matched by map coordinates",
+    "verified": [
+      "main"
+    ]
+  },
+  "contract.agency.rockford": {
+    "main": "MP_AGENCY1/MP_AGENCY1",
+    "styles": {
+      "armoury": "DYN8_EXEC_AGENCY/ARMORY"
+    },
+    "variants": {
+      "wallpaper": {
+        "wpaper1": "DYN8_EXEC_AGENCY/WALLPAPER0",
+        "wpaper2": "DYN8_EXEC_AGENCY/WALLPAPER1",
+        "wpaper3": "DYN8_EXEC_AGENCY/WALLPAPER2",
+        "wpaper4": "DYN8_EXEC_AGENCY/WALLPAPER3",
+        "wpaper5": "DYN8_EXEC_AGENCY/WALLPAPER4",
+        "wpaper6": "DYN8_EXEC_AGENCY/WALLPAPER5",
+        "wpaper7": "DYN8_EXEC_AGENCY/WALLPAPER6",
+        "wpaper8": "DYN8_EXEC_AGENCY/WALLPAPER7",
+        "wpaper9": "DYN8_EXEC_AGENCY/WALLPAPER8"
+      },
+      "art": {
+        "art1": "DYN8_EXEC_AGENCY/ART0_0",
+        "art2": "DYN8_EXEC_AGENCY/ART1_0",
+        "art3": "DYN8_EXEC_AGENCY/ART2_0"
+      }
+    },
+    "source": "D8 Executive site movie (Agency*Page IMAGES in DYN8_EXEC_AGENCY); appinternet.c agency txd MP_AGENCY0-3 = interiors 155-158, matched by map coordinates",
+    "verified": [
+      "main"
+    ]
+  },
+  "contract.agency.vespucci": {
+    "main": "MP_AGENCY3/MP_AGENCY3",
+    "styles": {
+      "armoury": "DYN8_EXEC_AGENCY/ARMORY"
+    },
+    "variants": {
+      "wallpaper": {
+        "wpaper1": "DYN8_EXEC_AGENCY/WALLPAPER0",
+        "wpaper2": "DYN8_EXEC_AGENCY/WALLPAPER1",
+        "wpaper3": "DYN8_EXEC_AGENCY/WALLPAPER2",
+        "wpaper4": "DYN8_EXEC_AGENCY/WALLPAPER3",
+        "wpaper5": "DYN8_EXEC_AGENCY/WALLPAPER4",
+        "wpaper6": "DYN8_EXEC_AGENCY/WALLPAPER5",
+        "wpaper7": "DYN8_EXEC_AGENCY/WALLPAPER6",
+        "wpaper8": "DYN8_EXEC_AGENCY/WALLPAPER7",
+        "wpaper9": "DYN8_EXEC_AGENCY/WALLPAPER8"
+      },
+      "art": {
+        "art1": "DYN8_EXEC_AGENCY/ART0_0",
+        "art2": "DYN8_EXEC_AGENCY/ART1_0",
+        "art3": "DYN8_EXEC_AGENCY/ART2_0"
+      }
+    },
+    "source": "D8 Executive site movie (Agency*Page IMAGES in DYN8_EXEC_AGENCY); appinternet.c agency txd MP_AGENCY0-3 = interiors 155-158, matched by map coordinates",
+    "verified": [
+      "main"
+    ]
+  },
+  "contract.garage.main": {
+    "main": "DYN8_EXEC_AGENCY/WORKSHOP",
+    "source": "D8 Executive site movie (decompiled scaleform): AgencyVehiclePage IMAGES WORKSHOP in DYN8_EXEC_AGENCY (agency vehicle workshop)",
+    "verified": [
+      "main"
+    ]
+  },
+  "doomsday.facility.main": {
+    "main": "FORECLOSURES_BASE/style1",
+    "variants": {
+      "lounge": {
+        "utility": "FORECLOSURES_BASE/lounge1",
+        "stealth": "FORECLOSURES_BASE/lounge2",
+        "premier": "FORECLOSURES_BASE/lounge3"
+      },
+      "sleeping": {
+        "utility": "FORECLOSURES_BASE/quarters1",
+        "stealth": "FORECLOSURES_BASE/quarters2",
+        "premier": "FORECLOSURES_BASE/quarters3"
+      },
+      "security": {
+        "on": "FORECLOSURES_BASE/security"
+      },
+      "cannon": {
+        "on": "FORECLOSURES_BASE/weapon"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): BaseStylePage style<n>, BaseLoungePage lounge<n>, BaseQuartersPage quarters<n>, BaseSecurityPage, BaseWeaponPage; option order = catalogue order (deduced); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8944 MP_BASE1-10 (no 5)",
+    "gallery": [
+      "MP_BASE1/MP_BASE1_INT",
+      "MP_BASE1/MP_BASE1_EXT",
+      "MP_BASE2/MP_BASE2_EXT",
+      "MP_BASE3/MP_BASE3_EXT",
+      "MP_BASE4/MP_BASE4_EXT",
+      "MP_BASE6/MP_BASE6_EXT",
+      "MP_BASE7/MP_BASE7_EXT",
+      "MP_BASE8/MP_BASE8_EXT",
+      "MP_BASE9/MP_BASE9_EXT",
+      "MP_BASE10/MP_BASE10_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "executive.office.arcadius": {
+    "main": "DYN_OFFICE_3/DYN_OFFICE_3",
+    "styles": {
+      "rich": "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_1",
+      "cool": "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_1",
+      "contrast": "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_1",
+      "warm": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_1",
+      "classical": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_1",
+      "vintage": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_1",
+      "ice": "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_1",
+      "conservative": "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_1",
+      "polished": "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_1"
+    },
+    "source": "D8 Executive site movie (decompiled scaleform): StylePage.IMAGES in DYN8_EXEC_DEFAULT, office picture = <txd>/<txd>; appinternet.c office txd: property 87-90 = DYN_OFFICE_1-4; am_mp_property_int.c: 87 ex_sm_13, 88 ex_sm_15, 89 ex_dt1_02, 90 ex_dt1_11; styleGallery: StylePage DECOR_<style>_2, BedPage BED_<style>_1/2, VaultPage VAULT_<style>, GunLockerPage GUNLOCKER_<style>, SignagePage SIGNAGE_<style> (IMAGES[style index])",
+    "verified": [
+      "main",
+      "styles",
+      "styleGallery"
+    ],
+    "styleGallery": {
+      "rich": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_RICH"
+      ],
+      "cool": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_COOL"
+      ],
+      "contrast": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_CONTRAST"
+      ],
+      "warm": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_WARM"
+      ],
+      "classical": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_CLASSICAL"
+      ],
+      "vintage": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_VINTAGE"
+      ],
+      "ice": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_ICE"
+      ],
+      "conservative": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_CONSERVATIVE"
+      ],
+      "polished": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_POLISHED"
+      ]
+    }
+  },
+  "executive.office.lombank": {
+    "main": "DYN_OFFICE_1/DYN_OFFICE_1",
+    "styles": {
+      "rich": "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_1",
+      "cool": "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_1",
+      "contrast": "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_1",
+      "warm": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_1",
+      "classical": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_1",
+      "vintage": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_1",
+      "ice": "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_1",
+      "conservative": "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_1",
+      "polished": "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_1"
+    },
+    "source": "D8 Executive site movie (decompiled scaleform): StylePage.IMAGES in DYN8_EXEC_DEFAULT, office picture = <txd>/<txd>; appinternet.c office txd: property 87-90 = DYN_OFFICE_1-4; am_mp_property_int.c: 87 ex_sm_13, 88 ex_sm_15, 89 ex_dt1_02, 90 ex_dt1_11; styleGallery: StylePage DECOR_<style>_2, BedPage BED_<style>_1/2, VaultPage VAULT_<style>, GunLockerPage GUNLOCKER_<style>, SignagePage SIGNAGE_<style> (IMAGES[style index])",
+    "verified": [
+      "main",
+      "styles",
+      "styleGallery"
+    ],
+    "styleGallery": {
+      "rich": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_RICH"
+      ],
+      "cool": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_COOL"
+      ],
+      "contrast": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_CONTRAST"
+      ],
+      "warm": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_WARM"
+      ],
+      "classical": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_CLASSICAL"
+      ],
+      "vintage": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_VINTAGE"
+      ],
+      "ice": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_ICE"
+      ],
+      "conservative": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_CONSERVATIVE"
+      ],
+      "polished": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_POLISHED"
+      ]
+    }
+  },
+  "executive.office.mazebanktower": {
+    "main": "DYN_OFFICE_4/DYN_OFFICE_4",
+    "styles": {
+      "rich": "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_1",
+      "cool": "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_1",
+      "contrast": "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_1",
+      "warm": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_1",
+      "classical": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_1",
+      "vintage": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_1",
+      "ice": "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_1",
+      "conservative": "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_1",
+      "polished": "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_1"
+    },
+    "source": "D8 Executive site movie (decompiled scaleform): StylePage.IMAGES in DYN8_EXEC_DEFAULT, office picture = <txd>/<txd>; appinternet.c office txd: property 87-90 = DYN_OFFICE_1-4; am_mp_property_int.c: 87 ex_sm_13, 88 ex_sm_15, 89 ex_dt1_02, 90 ex_dt1_11; styleGallery: StylePage DECOR_<style>_2, BedPage BED_<style>_1/2, VaultPage VAULT_<style>, GunLockerPage GUNLOCKER_<style>, SignagePage SIGNAGE_<style> (IMAGES[style index])",
+    "verified": [
+      "main",
+      "styles",
+      "styleGallery"
+    ],
+    "styleGallery": {
+      "rich": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_RICH"
+      ],
+      "cool": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_COOL"
+      ],
+      "contrast": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_CONTRAST"
+      ],
+      "warm": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_WARM"
+      ],
+      "classical": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_CLASSICAL"
+      ],
+      "vintage": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_VINTAGE"
+      ],
+      "ice": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_ICE"
+      ],
+      "conservative": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_CONSERVATIVE"
+      ],
+      "polished": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_POLISHED"
+      ]
+    }
+  },
+  "executive.office.mazebankwest": {
+    "main": "DYN_OFFICE_2/DYN_OFFICE_2",
+    "styles": {
+      "rich": "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_1",
+      "cool": "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_1",
+      "contrast": "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_1",
+      "warm": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_1",
+      "classical": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_1",
+      "vintage": "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_1",
+      "ice": "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_1",
+      "conservative": "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_1",
+      "polished": "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_1"
+    },
+    "source": "D8 Executive site movie (decompiled scaleform): StylePage.IMAGES in DYN8_EXEC_DEFAULT, office picture = <txd>/<txd>; appinternet.c office txd: property 87-90 = DYN_OFFICE_1-4; am_mp_property_int.c: 87 ex_sm_13, 88 ex_sm_15, 89 ex_dt1_02, 90 ex_dt1_11; styleGallery: StylePage DECOR_<style>_2, BedPage BED_<style>_1/2, VaultPage VAULT_<style>, GunLockerPage GUNLOCKER_<style>, SignagePage SIGNAGE_<style> (IMAGES[style index])",
+    "verified": [
+      "main",
+      "styles",
+      "styleGallery"
+    ],
+    "styleGallery": {
+      "rich": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_RICH_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_RICH",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_RICH"
+      ],
+      "cool": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_COOL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_COOL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_COOL"
+      ],
+      "contrast": [
+        "DYN8_EXEC_DEFAULT/DECOR_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_1",
+        "DYN8_EXEC_DEFAULT/BED_EXEC_CONTRAST_2",
+        "DYN8_EXEC_DEFAULT/VAULT_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_EXEC_CONTRAST",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_EXEC_CONTRAST"
+      ],
+      "warm": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_WARM_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_WARM",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_WARM"
+      ],
+      "classical": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_CLASSICAL_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_CLASSICAL",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_CLASSICAL"
+      ],
+      "vintage": [
+        "DYN8_EXEC_DEFAULT/DECOR_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_1",
+        "DYN8_EXEC_DEFAULT/BED_OLDSPICE_VINTAGE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_OLDSPICE_VINTAGE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_OLDSPICE_VINTAGE"
+      ],
+      "ice": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_ICE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_ICE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_ICE"
+      ],
+      "conservative": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_CONSERVATIVE_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_CONSERVATIVE",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_CONSERVATIVE"
+      ],
+      "polished": [
+        "DYN8_EXEC_DEFAULT/DECOR_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_1",
+        "DYN8_EXEC_DEFAULT/BED_POWER_POLISHED_2",
+        "DYN8_EXEC_DEFAULT/VAULT_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/GUNLOCKER_POWER_POLISHED",
+        "DYN8_EXEC_DEFAULT/SIGNAGE_POWER_POLISHED"
+      ]
+    }
+  },
+  "gtao.apartment.delperro": {
+    "main": "DYN_MP_7/DYN_MP_7",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 7 = DYN_MP_7; startup.c: properties 7 and 34 are in building 3 (Del Perro Heights), our interior lies between their floors: property 7 (Apt 7) deduced"
+  },
+  "gtao.apartment.integrityway": {
+    "main": "DYN_MP_38/DYN_MP_38",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 38 = DYN_MP_38; startup.c: property 38 is in building 5 (4 Integrity Way), interior origin 4 m from ours (other floor): apartment number deduced"
+  },
+  "gunrunning.bunker.main": {
+    "main": "FORECLOSURES_BUNKER/STYLE_1B",
+    "styles": {
+      "grey": "FORECLOSURES_BUNKER/STYLE_1B",
+      "blue": "FORECLOSURES_BUNKER/STYLE_2B",
+      "yellow": "FORECLOSURES_BUNKER/STYLE_3B"
+    },
+    "options": {
+      "locker": "FORECLOSURES_BUNKER/GUN_LOCKER"
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): BunkerStylePage STYLE_<n>B, BunkerGunLockerPage GUN_LOCKER; style order A/B/C = 1/2/3 (deduced); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8955 MP_BNKR1-11 (one interior for every location: one _INT, every _EXT)",
+    "gallery": [
+      "MP_BNKR1/MP_BNKR1_INT",
+      "MP_BNKR1/MP_BNKR1_EXT",
+      "MP_BNKR2/MP_BNKR2_EXT",
+      "MP_BNKR3/MP_BNKR3_EXT",
+      "MP_BNKR4/MP_BNKR4_EXT",
+      "MP_BNKR5/MP_BNKR5_EXT",
+      "MP_BNKR6/MP_BNKR6_EXT",
+      "MP_BNKR7/MP_BNKR7_EXT",
+      "MP_BNKR8/MP_BNKR8_EXT",
+      "MP_BNKR9/MP_BNKR9_EXT",
+      "MP_BNKR10/MP_BNKR10_EXT",
+      "MP_BNKR11/MP_BNKR11_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "highlife.apartment.1": {
+    "main": "DYN_MP_7/DYN_MP_7",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 62 = DYN_MP_7; startup.c func_49 interior origin of property 62 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "highlife.apartment.2": {
+    "main": "DYN_MP_40/DYN_MP_40",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 63 = DYN_MP_40; startup.c func_49 interior origin of property 63 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "highlife.apartment.3": {
+    "main": "DYN_MP_42/DYN_MP_42",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 64 = DYN_MP_42; startup.c func_49 interior origin of property 64 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "highlife.apartment.4": {
+    "main": "DYN_MP_1/DYN_MP_1",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 61 = DYN_MP_1; startup.c func_49 interior origin of property 61 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "highlife.apartment.5": {
+    "main": "DYN_MP_38/DYN_MP_38",
+    "source": "D8 Real Estate site movie (decompiled scaleform): listing picture <TXD>/<TXD>; appinternet.c func_8962 property 65 = DYN_MP_38; startup.c func_49 interior origin of property 65 = our coordinates (within 4 m)",
+    "verified": [
+      "main"
+    ]
+  },
+  "importexport.garage.arcadius.a": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_1_0",
+        "style02": "DYN_GARAGE/SIGNAGE_1_1",
+        "style03": "DYN_GARAGE/SIGNAGE_1_2",
+        "style04": "DYN_GARAGE/SIGNAGE_1_3",
+        "style05": "DYN_GARAGE/SIGNAGE_1_4",
+        "style06": "DYN_GARAGE/SIGNAGE_1_5",
+        "style07": "DYN_GARAGE/SIGNAGE_1_6",
+        "style08": "DYN_GARAGE/SIGNAGE_1_7",
+        "style09": "DYN_GARAGE/SIGNAGE_1_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.arcadius.b": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_2_0",
+        "style02": "DYN_GARAGE/SIGNAGE_2_1",
+        "style03": "DYN_GARAGE/SIGNAGE_2_2",
+        "style04": "DYN_GARAGE/SIGNAGE_2_3",
+        "style05": "DYN_GARAGE/SIGNAGE_2_4",
+        "style06": "DYN_GARAGE/SIGNAGE_2_5",
+        "style07": "DYN_GARAGE/SIGNAGE_2_6",
+        "style08": "DYN_GARAGE/SIGNAGE_2_7",
+        "style09": "DYN_GARAGE/SIGNAGE_2_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.arcadius.c": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_3_0",
+        "style02": "DYN_GARAGE/SIGNAGE_3_1",
+        "style03": "DYN_GARAGE/SIGNAGE_3_2",
+        "style04": "DYN_GARAGE/SIGNAGE_3_3",
+        "style05": "DYN_GARAGE/SIGNAGE_3_4",
+        "style06": "DYN_GARAGE/SIGNAGE_3_5",
+        "style07": "DYN_GARAGE/SIGNAGE_3_6",
+        "style08": "DYN_GARAGE/SIGNAGE_3_7",
+        "style09": "DYN_GARAGE/SIGNAGE_3_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.arcadius.modshop": {
+    "main": "DYN_GARAGE/MODSHOP_0",
+    "source": "D8 Executive site movie: ModShopPage shows DYN_GARAGE MODSHOP_<n> (n from 0)"
+  },
+  "importexport.garage.lombank.a": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_1_0",
+        "style02": "DYN_GARAGE/SIGNAGE_1_1",
+        "style03": "DYN_GARAGE/SIGNAGE_1_2",
+        "style04": "DYN_GARAGE/SIGNAGE_1_3",
+        "style05": "DYN_GARAGE/SIGNAGE_1_4",
+        "style06": "DYN_GARAGE/SIGNAGE_1_5",
+        "style07": "DYN_GARAGE/SIGNAGE_1_6",
+        "style08": "DYN_GARAGE/SIGNAGE_1_7",
+        "style09": "DYN_GARAGE/SIGNAGE_1_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.lombank.b": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_2_0",
+        "style02": "DYN_GARAGE/SIGNAGE_2_1",
+        "style03": "DYN_GARAGE/SIGNAGE_2_2",
+        "style04": "DYN_GARAGE/SIGNAGE_2_3",
+        "style05": "DYN_GARAGE/SIGNAGE_2_4",
+        "style06": "DYN_GARAGE/SIGNAGE_2_5",
+        "style07": "DYN_GARAGE/SIGNAGE_2_6",
+        "style08": "DYN_GARAGE/SIGNAGE_2_7",
+        "style09": "DYN_GARAGE/SIGNAGE_2_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.lombank.c": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_3_0",
+        "style02": "DYN_GARAGE/SIGNAGE_3_1",
+        "style03": "DYN_GARAGE/SIGNAGE_3_2",
+        "style04": "DYN_GARAGE/SIGNAGE_3_3",
+        "style05": "DYN_GARAGE/SIGNAGE_3_4",
+        "style06": "DYN_GARAGE/SIGNAGE_3_5",
+        "style07": "DYN_GARAGE/SIGNAGE_3_6",
+        "style08": "DYN_GARAGE/SIGNAGE_3_7",
+        "style09": "DYN_GARAGE/SIGNAGE_3_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.lombank.modshop": {
+    "main": "DYN_GARAGE/MODSHOP_0",
+    "source": "D8 Executive site movie: ModShopPage shows DYN_GARAGE MODSHOP_<n> (n from 0)"
+  },
+  "importexport.garage.mazebanktower.a": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_1_0",
+        "style02": "DYN_GARAGE/SIGNAGE_1_1",
+        "style03": "DYN_GARAGE/SIGNAGE_1_2",
+        "style04": "DYN_GARAGE/SIGNAGE_1_3",
+        "style05": "DYN_GARAGE/SIGNAGE_1_4",
+        "style06": "DYN_GARAGE/SIGNAGE_1_5",
+        "style07": "DYN_GARAGE/SIGNAGE_1_6",
+        "style08": "DYN_GARAGE/SIGNAGE_1_7",
+        "style09": "DYN_GARAGE/SIGNAGE_1_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.mazebanktower.b": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_2_0",
+        "style02": "DYN_GARAGE/SIGNAGE_2_1",
+        "style03": "DYN_GARAGE/SIGNAGE_2_2",
+        "style04": "DYN_GARAGE/SIGNAGE_2_3",
+        "style05": "DYN_GARAGE/SIGNAGE_2_4",
+        "style06": "DYN_GARAGE/SIGNAGE_2_5",
+        "style07": "DYN_GARAGE/SIGNAGE_2_6",
+        "style08": "DYN_GARAGE/SIGNAGE_2_7",
+        "style09": "DYN_GARAGE/SIGNAGE_2_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.mazebanktower.c": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_3_0",
+        "style02": "DYN_GARAGE/SIGNAGE_3_1",
+        "style03": "DYN_GARAGE/SIGNAGE_3_2",
+        "style04": "DYN_GARAGE/SIGNAGE_3_3",
+        "style05": "DYN_GARAGE/SIGNAGE_3_4",
+        "style06": "DYN_GARAGE/SIGNAGE_3_5",
+        "style07": "DYN_GARAGE/SIGNAGE_3_6",
+        "style08": "DYN_GARAGE/SIGNAGE_3_7",
+        "style09": "DYN_GARAGE/SIGNAGE_3_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.mazebanktower.modshop": {
+    "main": "DYN_GARAGE/MODSHOP_0",
+    "source": "D8 Executive site movie: ModShopPage shows DYN_GARAGE MODSHOP_<n> (n from 0)"
+  },
+  "importexport.garage.mazebankwest.a": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_1_0",
+        "style02": "DYN_GARAGE/SIGNAGE_1_1",
+        "style03": "DYN_GARAGE/SIGNAGE_1_2",
+        "style04": "DYN_GARAGE/SIGNAGE_1_3",
+        "style05": "DYN_GARAGE/SIGNAGE_1_4",
+        "style06": "DYN_GARAGE/SIGNAGE_1_5",
+        "style07": "DYN_GARAGE/SIGNAGE_1_6",
+        "style08": "DYN_GARAGE/SIGNAGE_1_7",
+        "style09": "DYN_GARAGE/SIGNAGE_1_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.mazebankwest.b": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_2_0",
+        "style02": "DYN_GARAGE/SIGNAGE_2_1",
+        "style03": "DYN_GARAGE/SIGNAGE_2_2",
+        "style04": "DYN_GARAGE/SIGNAGE_2_3",
+        "style05": "DYN_GARAGE/SIGNAGE_2_4",
+        "style06": "DYN_GARAGE/SIGNAGE_2_5",
+        "style07": "DYN_GARAGE/SIGNAGE_2_6",
+        "style08": "DYN_GARAGE/SIGNAGE_2_7",
+        "style09": "DYN_GARAGE/SIGNAGE_2_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.mazebankwest.c": {
+    "main": "DYN_GARAGE/INTERIOR_0",
+    "styles": {
+      "concrete": "DYN_GARAGE/INTERIOR_0",
+      "plain": "DYN_GARAGE/INTERIOR_1",
+      "marble": "DYN_GARAGE/INTERIOR_2",
+      "wooden": "DYN_GARAGE/INTERIOR_3"
+    },
+    "variants": {
+      "lighting": {
+        "option01": "DYN_GARAGE/LIGHTING_0",
+        "option02": "DYN_GARAGE/LIGHTING_1",
+        "option03": "DYN_GARAGE/LIGHTING_2",
+        "option04": "DYN_GARAGE/LIGHTING_3",
+        "option05": "DYN_GARAGE/LIGHTING_4",
+        "option06": "DYN_GARAGE/LIGHTING_5",
+        "option07": "DYN_GARAGE/LIGHTING_6",
+        "option08": "DYN_GARAGE/LIGHTING_7",
+        "option09": "DYN_GARAGE/LIGHTING_8"
+      },
+      "numbering": {
+        "style01": "DYN_GARAGE/SIGNAGE_3_0",
+        "style02": "DYN_GARAGE/SIGNAGE_3_1",
+        "style03": "DYN_GARAGE/SIGNAGE_3_2",
+        "style04": "DYN_GARAGE/SIGNAGE_3_3",
+        "style05": "DYN_GARAGE/SIGNAGE_3_4",
+        "style06": "DYN_GARAGE/SIGNAGE_3_5",
+        "style07": "DYN_GARAGE/SIGNAGE_3_6",
+        "style08": "DYN_GARAGE/SIGNAGE_3_7",
+        "style09": "DYN_GARAGE/SIGNAGE_3_8"
+      }
+    },
+    "source": "D8 Executive site movie: Garage1-3Page show DYN_GARAGE INTERIOR_<style>, LIGHTING_<n>, SIGNAGE_<floor>_<n> (indexes from 0); order of decor/lighting/numbering = catalogue sets 01..n (deduced)"
+  },
+  "importexport.garage.mazebankwest.modshop": {
+    "main": "DYN_GARAGE/MODSHOP_0",
+    "source": "D8 Executive site movie: ModShopPage shows DYN_GARAGE MODSHOP_<n> (n from 0)"
+  },
+  "importexport.warehouse.upper": {
+    "main": "DYN_MPWH_GENERIC/GARAGE_INTERIOR_2",
+    "styles": {
+      "basic": "DYN_MPWH_GENERIC/GARAGE_INTERIOR_0",
+      "urban": "DYN_MPWH_GENERIC/GARAGE_INTERIOR_1",
+      "branded": "DYN_MPWH_GENERIC/GARAGE_INTERIOR_2"
+    },
+    "source": "SecuroServ movie (decompiled scaleform): InteriorsOverlay GARAGE_INTERIOR_<index> in DYN_MPWH_GENERIC; appsecuroserv.c sets Global_1845298 f_260.f_156.f_44, am_mp_ie_warehouse.c func_676: 0 Basic_style_set, 1 Urban_style_set, 2 Branded_style_set",
+    "verified": [
+      "main",
+      "styles"
+    ]
+  },
+  "mansions.villa.richman": {
+    "main": "PRIX_LUXURY_MANSION/MANSION1",
+    "styles": {
+      "cali": "PRIX_LUXURY_MANSION_INTERNAL/decor0",
+      "loft": "PRIX_LUXURY_MANSION_INTERNAL/decor1",
+      "holly": "PRIX_LUXURY_MANSION_INTERNAL/decor2"
+    },
+    "source": "Prix site movie (decompiled scaleform): Mansion txd PRIX_LUXURY_MANSION, txn from appinternet.c (MANSION0-2); decor<n> in PRIX_LUXURY_MANSION_INTERNAL; mansion 2/3 and decor order deduced; gallery: Prix site MansionAssistantPage ai, MansionSecurityPage security, MansionOptionsPage armory/arcade/podium/workshop/artstudio",
+    "gallery": [
+      "PRIX_LUXURY_MANSION_INTERNAL/ai",
+      "PRIX_LUXURY_MANSION_INTERNAL/security",
+      "PRIX_LUXURY_MANSION_INTERNAL/armory",
+      "PRIX_LUXURY_MANSION_INTERNAL/arcade",
+      "PRIX_LUXURY_MANSION_INTERNAL/podium",
+      "PRIX_LUXURY_MANSION_INTERNAL/workshop",
+      "PRIX_LUXURY_MANSION_INTERNAL/artstudio"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "mansions.villa.tongva": {
+    "main": "PRIX_LUXURY_MANSION/MANSION0",
+    "styles": {
+      "cali": "PRIX_LUXURY_MANSION_INTERNAL/decor0",
+      "loft": "PRIX_LUXURY_MANSION_INTERNAL/decor1",
+      "holly": "PRIX_LUXURY_MANSION_INTERNAL/decor2"
+    },
+    "source": "Prix site movie (decompiled scaleform): Mansion txd PRIX_LUXURY_MANSION, txn from appinternet.c (MANSION0-2); decor<n> in PRIX_LUXURY_MANSION_INTERNAL; mansion 2/3 and decor order deduced; gallery: Prix site MansionAssistantPage ai, MansionSecurityPage security, MansionOptionsPage armory/arcade/podium/workshop/artstudio",
+    "gallery": [
+      "PRIX_LUXURY_MANSION_INTERNAL/ai",
+      "PRIX_LUXURY_MANSION_INTERNAL/security",
+      "PRIX_LUXURY_MANSION_INTERNAL/armory",
+      "PRIX_LUXURY_MANSION_INTERNAL/arcade",
+      "PRIX_LUXURY_MANSION_INTERNAL/podium",
+      "PRIX_LUXURY_MANSION_INTERNAL/workshop",
+      "PRIX_LUXURY_MANSION_INTERNAL/artstudio"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "mansions.villa.vinewood": {
+    "main": "PRIX_LUXURY_MANSION/MANSION2",
+    "styles": {
+      "cali": "PRIX_LUXURY_MANSION_INTERNAL/decor0",
+      "loft": "PRIX_LUXURY_MANSION_INTERNAL/decor1",
+      "holly": "PRIX_LUXURY_MANSION_INTERNAL/decor2"
+    },
+    "source": "Prix site movie (decompiled scaleform): Mansion txd PRIX_LUXURY_MANSION, txn from appinternet.c (MANSION0-2); decor<n> in PRIX_LUXURY_MANSION_INTERNAL; mansion 2/3 and decor order deduced; gallery: Prix site MansionAssistantPage ai, MansionSecurityPage security, MansionOptionsPage armory/arcade/podium/workshop/artstudio",
+    "gallery": [
+      "PRIX_LUXURY_MANSION_INTERNAL/ai",
+      "PRIX_LUXURY_MANSION_INTERNAL/security",
+      "PRIX_LUXURY_MANSION_INTERNAL/armory",
+      "PRIX_LUXURY_MANSION_INTERNAL/arcade",
+      "PRIX_LUXURY_MANSION_INTERNAL/podium",
+      "PRIX_LUXURY_MANSION_INTERNAL/workshop",
+      "PRIX_LUXURY_MANSION_INTERNAL/artstudio"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "moneyfronts.carwash.main": {
+    "main": "FORECLOSURES_CARWASH/tint_1",
+    "source": "Foreclosures site movie (decompiled scaleform): CarWashTintPage tint_<n>; gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8884 MP_CARWASH",
+    "gallery": [
+      "MP_CARWASH/MP_CARWASH_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "moneyfronts.office.main": {
+    "main": "FORECLOSURES_HELITOURS/tint_1",
+    "styles": {
+      "heli": "FORECLOSURES_HELITOURS/tint_1",
+      "smoke": "FORECLOSURES_WEEDSHOP/tint_1"
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): HelitoursTintPage tint_<n> in FORECLOSURES_HELITOURS, WeedShopTintPage tint_<n> in FORECLOSURES_WEEDSHOP (Smoke on the Water); first tint for each business office (deduced, as for the car wash); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8884 MP_HELITOURS",
+    "gallery": [
+      "MP_HELITOURS/MP_HELITOURS_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "sabotage.factory.main": {
+    "main": "MP_GARMENTFAC/MP_GARMENTFAC_INT",
+    "source": "Foreclosures site movie (decompiled scaleform): BasicPropertyPage and PurchasePage.initBasicProperty show <txd>/<txd>_INT for the garment factory; appinternet.c func_8898 txd MP_GARMENTFAC",
+    "verified": [
+      "main"
+    ]
+  },
+  "smuggler.hangar.main": {
+    "main": "FORECLOSURES_HANGAR/style1",
+    "options": {
+      "modarea": "FORECLOSURES_HANGAR/workshop"
+    },
+    "variants": {
+      "decal": {
+        "decal1": "FORECLOSURES_HANGAR/decal1",
+        "decal2": "FORECLOSURES_HANGAR/decal2",
+        "decal3": "FORECLOSURES_HANGAR/decal3",
+        "decal4": "FORECLOSURES_HANGAR/decal4",
+        "decal5": "FORECLOSURES_HANGAR/decal5",
+        "decal6": "FORECLOSURES_HANGAR/decal6",
+        "decal7": "FORECLOSURES_HANGAR/decal7",
+        "decal8": "FORECLOSURES_HANGAR/decal8",
+        "decal9": "FORECLOSURES_HANGAR/decal9"
+      },
+      "office": {
+        "basic": "FORECLOSURES_HANGAR/furniture1",
+        "traditional": "FORECLOSURES_HANGAR/furniture2",
+        "modern": "FORECLOSURES_HANGAR/furniture3"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): HangarStylePage style<n>, HangarWorkshopPage workshop, HangarFlooringPage decal<n+1> (9 values), HangarFurniturePage furniture<n+1> (3 values); order = am_mp_hangar order of the sets (decal 1-9; office basic, traditional, modern) (deduced: the website value reaches the script through freemode bits); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8950 MP_HNGR1-5",
+    "gallery": [
+      "MP_HNGR1/MP_HNGR1_INT",
+      "MP_HNGR1/MP_HNGR1_EXT",
+      "MP_HNGR2/MP_HNGR2_EXT",
+      "MP_HNGR3/MP_HNGR3_EXT",
+      "MP_HNGR4/MP_HNGR4_EXT",
+      "MP_HNGR5/MP_HNGR5_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "tuner.autoshop.main": {
+    "main": "FORECLOSURES_AUTO/style_9",
+    "styles": {
+      "style1": "FORECLOSURES_AUTO/style_1",
+      "style2": "FORECLOSURES_AUTO/style_2",
+      "style3": "FORECLOSURES_AUTO/style_3",
+      "style4": "FORECLOSURES_AUTO/style_4",
+      "style5": "FORECLOSURES_AUTO/style_5",
+      "style6": "FORECLOSURES_AUTO/style_6",
+      "style7": "FORECLOSURES_AUTO/style_7",
+      "style8": "FORECLOSURES_AUTO/style_8",
+      "style9": "FORECLOSURES_AUTO/style_9"
+    },
+    "variants": {
+      "bedroom": {
+        "furnished": "FORECLOSURES_AUTO/quarters"
+      }
+    },
+    "source": "Foreclosures site movie (decompiled scaleform): AutoShopStylePage style_<n>, AutoShopExtrasPage quarters; style order = entity_set_style_n (deduced); gallery: Foreclosures ProgressPanel.as slideshow <txd>_EXT/<txd>_INT; appinternet.c SET_DATA_SLOT TXD func_8919 MP_AUTOSHOP0-4",
+    "gallery": [
+      "MP_AUTOSHOP0/MP_AUTOSHOP0_EXT",
+      "MP_AUTOSHOP1/MP_AUTOSHOP1_EXT",
+      "MP_AUTOSHOP2/MP_AUTOSHOP2_EXT",
+      "MP_AUTOSHOP3/MP_AUTOSHOP3_EXT",
+      "MP_AUTOSHOP4/MP_AUTOSHOP4_EXT"
+    ],
+    "verified": [
+      "gallery"
+    ]
+  },
+  "cayoperico.submarine.kosatka": {
+    "main": "CANDC_SUB/THUMBNAIL",
+    "source": "Warstock site movie (decompiled scaleform): SubProgressPanel CANDC_SUB/THUMBNAIL; gallery: SubWorkshopPage CANDC_SUB/WORKSHOP",
+    "verified": [
+      "main",
+      "gallery"
+    ],
+    "gallery": [
+      "CANDC_SUB/WORKSHOP"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "mercenaries.fix.legacy", "name": "San Andreas Mercenaries map fixes", "family": "mercenaries", "group": "world",
+    "dlc": "mp2023_01", "minBuild": 2944, "enhancedOnly": false,
+    "coords": [1745.5986, 278.18433, 23.509806], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["m23_1_legacy_fixes"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_mercenaries/fixes"], "verified": null,
+    "notes": "coords = S1 IPL centre (site and debug only)."
+  },
+  {
+    "id": "mercenaries.club.main", "name": "Avenger operations club (Mercenaries)", "family": "mercenaries", "group": "online",
+    "dlc": "mp2023_01", "minBuild": 2944, "enhancedOnly": false,
+    "coords": [1202.407, -3251.251, -50.0], "entry": [1185.84, -3252.18, -49.0, 0.0], "entryVerified": false, "archetype": "m23_1_dlc_int_02_m23_1", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "noplus": { "sets": ["entity_set_no_plus"], "default": true },
+      "stairs": { "sets": ["entity_set_stairs"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:fm_content_kortz_entry", "S6:bob74_ipl/dlc_mercenaries/club"], "verified": null,
+    "notes": "Place name to check (S7). S5: the game dresses this interior with entity_set_no_plus and entity_set_stairs only; entity_set_plus, entity_set_backdrop_frames and entity_set_signs (bob74 'club' style) are never used by the game and were removed."
+  },
+  {
+    "id": "mercenaries.lab.main", "name": "Mercenaries lab", "family": "mercenaries", "group": "online",
+    "dlc": "mp2023_01", "minBuild": 2944, "enhancedOnly": false,
+    "coords": [-1916.119, 3749.719, -100.0], "entry": [-1900.09, 3745.66, -99.65, 0.0], "entryVerified": false, "archetype": "m23_1_dlc_int_03_m23_1", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "weapons": { "sets": ["entity_set_weapons"], "default": true },
+      "liftlights": { "sets": ["entity_set_lift_lights"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_mercenaries/lab"], "verified": null,
+    "notes": "S5: entity_set_levers and entity_set_crates (bob74) are never used by the game scripts and were removed."
+  },
+  {
+    "id": "mercenaries.avenger.main", "name": "Avenger (San Andreas Mercenaries interior)", "family": "mercenaries", "group": "online",
+    "dlc": "mp2023_01", "minBuild": 2944, "enhancedOnly": false,
+    "coords": [-880.0, -2770.0, -50.0], "entry": [-865.29, -2765.56, -49.74, 0.0], "entryVerified": false, "archetype": "m23_1_dlc_int_01_m23_1", "radius": 80, "default": true,
+    "ipls": { "base": ["m23_1_int_placement_m23_1_interior_0_dlc_int_01_m23_1_milo_"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "control": {
+        "default": "autopilot",
+        "values": { "standard": { "sets": ["CONTROL_2"] }, "autopilot": { "sets": ["CONTROL_1", "CONTROL_2", "CONTROL_3"] } }
+      },
+      "touchscreen": {
+        "default": "seats",
+        "values": { "installed": { "sets": ["touch_screen"] }, "seats": { "sets": ["seat_no_screen"] } }
+      },
+      "thrusterdock": {
+        "default": "seats",
+        "values": { "installed": { "sets": ["thruster_dock"] }, "seats": { "sets": ["seat_no_thruster"] } }
+      }
+    },
+    "tint": null,
+    "options": {
+      "shell": { "sets": ["SHELL_TINT"], "default": true },
+      "weapons": { "sets": ["WEAPONS_MOD"], "default": true },
+      "vehicle": { "sets": ["VEHICLE_MOD"], "default": true },
+      "gold": { "sets": ["GOLD_BLING"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S9", "S5:am_mp_armory_aircraft"],
+    "verified": null,
+    "notes": "Not in bob74. S5 (am_mp_armory_aircraft): the Avenger interior used by the game since San Andreas Mercenaries (the 2017 one, doomsday.avenger.main, is used when the update is off). Same sets as 2017 plus the touch screen or seats, and the Thruster dock or seats (hash names of S9 matched to these names). The interior colour (SET_TINT_INDEX_CLOSEST_BUILDING_OF_TYPE and a timecycle) is not handled."
+  }
+]

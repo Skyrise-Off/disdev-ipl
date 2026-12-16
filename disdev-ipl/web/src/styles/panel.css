@@ -1,0 +1,611 @@
+/*
+ * DisDev IPL - every GTA V interior and map state for FiveM (standalone)
+ * By DisDev - Discord: https://discord.gg/DrSNm7w7tP - https://github.com/Skyrise-Off/disdev-ipl
+ * MIT License - see LICENSE. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+ */
+
+/* (docs/NUI.md 7): panel on the spot, movable menus, « Tu es ici » chip, code section, pictures that follow the
+   choices (summary dots, thumbnails, larger thumbnail beside the panel). Tokens only; CEF 103 safe. */
+@layer dd-tokens, dd-base, dd-ui, dd-screen;
+
+@layer dd-screen {
+  /* ---------------------------------------------------------------- Modes, movable menus */
+  .ipl-overlay[hidden],
+  .ipl-dock[hidden] {
+    display: none;
+  }
+  /* a moved menu leaves its factory place: left / top are written by useDraggable */
+  .ipl-panel[data-placed] {
+    position: absolute;
+  }
+  .ipl-head,
+  .ipl-dock__bar {
+    cursor: grab;
+    touch-action: none;
+  }
+  .ipl-head .dd-field,
+  .ipl-head input {
+    cursor: text;
+  }
+
+  /* « Tu es ici : … » in the header of the big menu: its slot takes the free room, the chip sits on the right */
+  .ipl-here-slot {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .ipl-here {
+    flex: 0 1 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--dd-space-2);
+    min-width: 0;
+    max-width: 100%;
+    min-height: var(--dd-size-control-sm);
+    padding: 0 var(--dd-space-3);
+    border: var(--dd-stroke-hair) solid var(--dd-color-accent-border);
+    border-radius: var(--dd-radius-pill);
+    background: var(--dd-color-accent-bg);
+    font-size: var(--dd-fs-small);
+    font-weight: var(--dd-fw-label);
+    line-height: var(--dd-lh-small);
+    cursor: pointer;
+    transition: background var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .ipl-here:hover {
+    background: var(--dd-color-select);
+  }
+  .ipl-here .dd-icon {
+    flex: none;
+    width: var(--dd-size-icon-sm);
+    height: var(--dd-size-icon-sm);
+    color: var(--dd-color-accent-text);
+  }
+  .ipl-here__text {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* ---------------------------------------------------------------- Panel on the spot */
+  .ipl-dock {
+    position: fixed;
+    top: 50%;
+    right: var(--ipl-dock-inset);
+    z-index: var(--dd-z-sticky);
+    width: var(--ipl-dock-w);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateY(-50%);
+    animation: dd-fade var(--dd-duration-open) var(--dd-ease-out);
+  }
+  .ipl-dock[data-placed] {
+    right: auto;
+    transform: none;
+  }
+  /* « Catalogue » tab glued on top of the panel (it moves with it) */
+  .ipl-dock__tab {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--dd-space-2);
+    max-width: 100%;
+    min-height: var(--dd-size-control-sm);
+    margin-bottom: calc(-1 * var(--dd-stroke-hair));
+    padding: 0 var(--dd-space-4);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-bottom-color: transparent;
+    border-radius: var(--dd-radius-control) var(--dd-radius-control) 0 0;
+    background: var(--dd-color-canvas);
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-small);
+    font-weight: var(--dd-fw-label);
+    line-height: var(--dd-lh-small);
+    cursor: pointer;
+    transition: color var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .ipl-dock__tab:hover:not(:disabled) {
+    color: var(--dd-color-text);
+  }
+  .ipl-dock__tab:disabled {
+    cursor: default;
+  }
+  .ipl-dock__tab .dd-icon {
+    flex: none;
+    width: var(--dd-size-icon-sm);
+    height: var(--dd-size-icon-sm);
+    color: var(--dd-color-accent-text);
+  }
+  .ipl-dock__tab > span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .ipl-card {
+    position: relative;
+    width: 100%;
+    max-height: var(--ipl-dock-max-h);
+    display: flex;
+    flex-direction: column;
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-radius: var(--dd-radius-panel);
+    background: var(--dd-color-canvas);
+    box-shadow: var(--dd-shadow-panel);
+    overflow: clip;
+  }
+  .ipl-dock__bar {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: var(--dd-space-1);
+    padding: var(--dd-space-3) var(--dd-space-2) var(--dd-space-3) var(--dd-inset-card);
+    border-bottom: var(--dd-stroke-hair) solid var(--dd-color-sep);
+  }
+  .ipl-dock__titles {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-right: var(--dd-space-2);
+  }
+  /* the « modified » dot sits in the left margin, out of the text: it never pushes the name onto 2 lines */
+  .ipl-dock__name {
+    position: relative;
+  }
+  .ipl-dock__name > .ipl-dot {
+    position: absolute;
+    top: calc((var(--dd-fs-heading) * var(--dd-lh-heading) - var(--dd-size-dot)) / 2);
+    left: calc(-1 * (var(--dd-size-dot) + var(--dd-space-2)));
+    margin: 0;
+  }
+  /* two lines at most, full name as tooltip */
+  .ipl-dock__title {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    font-size: var(--dd-fs-heading);
+    font-weight: var(--dd-fw-heading);
+    line-height: var(--dd-lh-heading);
+    overflow-wrap: break-word;
+  }
+  .ipl-dock__meta {
+    overflow: hidden;
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-small);
+    line-height: var(--dd-lh-small);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .ipl-dock__bar > .dd-spinner {
+    flex: none;
+    margin: 0 var(--dd-space-1);
+  }
+  /* « Regarder autour » while the game has the mouse: lit, never greyed */
+  .ipl-dock__bar .dd-icon-btn.is-on:disabled {
+    background: var(--dd-color-accent-bg);
+    color: var(--dd-color-accent-text);
+    opacity: 1;
+  }
+  .ipl-dock__look {
+    flex: none;
+    padding: var(--dd-space-3) var(--dd-inset-card);
+    border-bottom: var(--dd-stroke-hair) solid var(--dd-color-sep);
+  }
+  .ipl-dock__body {
+    flex: 0 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--dd-space-4);
+    padding: var(--dd-space-4) var(--dd-inset-card) var(--dd-space-6);
+    overflow-y: auto;
+  }
+  /* look mode: the controls are read only (the mouse belongs to the game) */
+  .ipl-dock.is-looking .ipl-dock__tab > *,
+  .ipl-dock.is-looking .ipl-dock__body,
+  .ipl-dock.is-looking .ipl-dock__foot {
+    opacity: var(--dd-opacity-dim);
+  }
+  .ipl-dock__switch {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--dd-space-3);
+    min-height: var(--dd-size-control-md);
+    font-weight: var(--dd-fw-label);
+  }
+  .ipl-dock__switch > span {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+  .ipl-dock__switch > .dd-switch {
+    flex: none;
+  }
+  .ipl-dock__state {
+    display: flex;
+  }
+  /* close to the height of a loaded place, so the panel does not jump when it arrives */
+  .ipl-dock__loading {
+    display: grid;
+    place-items: center;
+    min-height: var(--ipl-dock-loading-h);
+  }
+  .ipl-dock__loading .dd-spinner {
+    width: var(--dd-size-icon-lg);
+    height: var(--dd-size-icon-lg);
+  }
+  .ipl-dock__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--dd-space-3);
+    padding: var(--dd-space-6) var(--dd-space-2);
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+  .ipl-dock__empty > .dd-icon {
+    width: var(--dd-size-icon-xl);
+    height: var(--dd-size-icon-xl);
+    color: var(--dd-color-accent-text);
+    opacity: var(--dd-opacity-dim);
+  }
+  .ipl-dock__empty-title {
+    font-weight: var(--dd-fw-subheading);
+    line-height: var(--dd-lh-heading);
+  }
+  .ipl-dock__foot {
+    flex: none;
+    display: flex;
+    justify-content: flex-end;
+    padding: var(--dd-space-3) var(--dd-inset-card);
+    border-top: var(--dd-stroke-hair) solid var(--dd-color-sep);
+    background: var(--dd-material-modal);
+  }
+  /* compact layout: one row per style (thumbnail + name), the list stays short */
+  .ipl-styles.is-rows {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--dd-space-1);
+  }
+  .ipl-styles.is-rows .ipl-style {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--dd-space-3);
+    min-height: var(--ipl-style-row-h);
+    padding: var(--dd-space-2) var(--dd-space-10) var(--dd-space-2) var(--dd-space-2);
+    border-radius: var(--dd-radius-control);
+  }
+  .ipl-styles.is-rows .ipl-style__label {
+    flex: 1 1 auto;
+    padding: 0;
+  }
+  .ipl-styles.is-rows .ipl-style__check {
+    top: 50%;
+    right: var(--dd-space-3);
+    transform: translateY(-50%);
+    box-shadow: none;
+  }
+  .ipl-pic--row {
+    width: var(--ipl-style-row-thumb);
+    border-radius: var(--dd-radius-chip);
+  }
+  .ipl-pic--row .ipl-pic__none {
+    padding: 0;
+  }
+  .ipl-pic--row .ipl-pic__icon.dd-icon {
+    width: var(--dd-size-icon-sm);
+    height: var(--dd-size-icon-sm);
+  }
+  /* numbered tints of the panel: rows of 5 (0-9 = two even rows), never 7 + 3 */
+  .ipl-dock .ipl-swatches:not(.has-thumbs) {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .ipl-dock .ipl-swatches:not(.has-thumbs) .ipl-swatch {
+    min-width: 0;
+  }
+  /* every selector of the panel takes the whole width (places, variants, code format) */
+  .ipl-dock .dd-seg {
+    display: flex;
+    width: 100%;
+  }
+  .ipl-dock .dd-seg__opt {
+    flex: 1 1 0;
+  }
+
+  /* « 2 lieux ici »: one compact row under the title bar, never scrolled away */
+  .ipl-places {
+    flex: none;
+    padding: var(--dd-space-2) var(--dd-inset-card);
+    border-bottom: var(--dd-stroke-hair) solid var(--dd-color-sep);
+  }
+  .ipl-dock.is-looking .ipl-places {
+    opacity: var(--dd-opacity-dim);
+  }
+  .ipl-places__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--ipl-place-min)), 1fr));
+    gap: var(--dd-space-1);
+  }
+  .ipl-places__opt {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    min-height: var(--dd-size-control-md);
+    padding: var(--dd-space-1) var(--dd-space-2);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-radius: var(--dd-radius-control);
+    background: var(--dd-color-fill);
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-small);
+    font-weight: var(--dd-fw-label);
+    line-height: var(--dd-lh-small);
+    text-align: left;
+    cursor: pointer;
+    transition:
+      background var(--dd-duration-fast) var(--dd-ease-out),
+      border-color var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .ipl-places__opt:hover {
+    border-color: var(--dd-color-border-strong);
+    color: var(--dd-color-text);
+  }
+  .ipl-places__opt.is-active {
+    border-color: var(--dd-color-accent);
+    background: var(--dd-color-select);
+    color: var(--dd-color-text);
+    cursor: default;
+  }
+  /* two lines at most, full name as tooltip */
+  .ipl-places__name {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    min-width: 0;
+    overflow: hidden;
+    overflow-wrap: break-word;
+  }
+
+  /* hovered thumbnail shown larger beside the panel (placed by Peek, never off screen) */
+  .ipl-peek {
+    position: fixed;
+    z-index: var(--dd-z-toast);
+    width: var(--ipl-peek-w);
+    display: flex;
+    flex-direction: column;
+    gap: var(--dd-space-2);
+    padding: var(--dd-space-2);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border-strong);
+    border-radius: var(--dd-radius-card);
+    background: var(--dd-material-dialog);
+    box-shadow: var(--dd-shadow-pop);
+    pointer-events: none;
+    animation: dd-fade var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .ipl-peek.is-hidden {
+    visibility: hidden;
+  }
+  .ipl-pic--peek {
+    width: 100%;
+  }
+  .ipl-peek__label {
+    padding: 0 var(--dd-space-1);
+    overflow: hidden;
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-small);
+    line-height: var(--dd-lh-small);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* ---------------------------------------------------------------- Pictures that follow the choices */
+  /* summary dots under the big picture (one per current choice that has a picture) */
+  .ipl-dots {
+    display: flex;
+    justify-content: center;
+    min-height: calc(var(--ipl-dot-hit) + var(--dd-space-1));
+    gap: var(--dd-space-1);
+    padding-top: var(--dd-space-1);
+  }
+  .ipl-dots__dot {
+    display: grid;
+    place-items: center;
+    width: var(--ipl-dot-hit);
+    height: var(--ipl-dot-hit);
+    padding: 0;
+    border: 0;
+    border-radius: var(--dd-radius-pill);
+    background: transparent;
+    cursor: pointer;
+  }
+  .ipl-dots__dot > span {
+    width: var(--dd-size-dot);
+    height: var(--dd-size-dot);
+    border-radius: 50%;
+    background: var(--dd-color-text-faint);
+    transition: background var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .ipl-dots__dot:hover > span {
+    background: var(--dd-color-text-muted);
+  }
+  .ipl-dots__dot.is-active > span {
+    background: var(--dd-color-accent);
+  }
+  /* 16:9 thumbnail of an option, a variant value or a tint (an empty box keeps the rows aligned) */
+  .ipl-pic--opt {
+    width: var(--ipl-opt-thumb-w);
+    border-radius: var(--dd-radius-chip);
+  }
+  .ipl-pic--opt .ipl-pic__none {
+    padding: 0;
+  }
+  /* no picture for this row: a quiet box, the icon of the family barely visible */
+  .ipl-pic--opt:not(.has-img),
+  .ipl-pic--row:not(.has-img) {
+    background: var(--dd-color-surface);
+  }
+  .ipl-pic--opt:not(.has-img) .ipl-pic__icon.dd-icon,
+  .ipl-pic--row:not(.has-img) .ipl-pic__icon.dd-icon {
+    color: var(--dd-color-text-faint);
+    opacity: var(--dd-opacity-dim);
+  }
+  .ipl-pic--opt .ipl-pic__icon.dd-icon {
+    width: var(--dd-size-icon-sm);
+    height: var(--dd-size-icon-sm);
+  }
+  .ipl-swatches.has-thumbs .ipl-swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--dd-space-1);
+    height: auto;
+    padding: var(--dd-space-1);
+  }
+  .ipl-swatch__n {
+    line-height: var(--dd-lh-label);
+  }
+  .ipl-choices.has-thumbs {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--ipl-choice-thumb-min)), 1fr));
+  }
+  .ipl-choices.has-thumbs .ipl-choice {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--dd-space-1);
+    padding: var(--dd-space-1);
+  }
+  .ipl-choices.has-thumbs .ipl-pic--opt {
+    width: 100%;
+  }
+
+  /* ---------------------------------------------------------------- Code */
+  .ipl-code__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--dd-space-3);
+  }
+  /* segmented control that shares the width (its options may wrap inside, never the control) */
+  .ipl-seg-fill {
+    display: flex;
+    gap: var(--dd-space-1);
+    padding: var(--dd-space-1);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-radius: var(--dd-radius-control);
+    background: var(--dd-color-fill);
+  }
+  .ipl-seg-fill__opt {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: calc(var(--dd-size-control-md) - 2 * var(--dd-space-1) - 2 * var(--dd-stroke-hair));
+    padding: var(--dd-space-1) var(--dd-space-2);
+    border: 0;
+    border-radius: calc(var(--dd-radius-control) - var(--dd-space-1));
+    background: transparent;
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-small);
+    font-weight: var(--dd-fw-label);
+    line-height: var(--dd-lh-small);
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    transition:
+      background var(--dd-duration-fast) var(--dd-ease-out),
+      color var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .ipl-seg-fill__opt:hover {
+    background: var(--dd-color-hover);
+    color: var(--dd-color-text);
+  }
+  .ipl-seg-fill__opt.is-active {
+    background: var(--dd-color-select);
+    color: var(--dd-color-text);
+    cursor: default;
+  }
+  .ipl-code__box {
+    position: relative;
+  }
+  /* 10 lines at most, vertical scroll only, long lines wrap (never a horizontal bar) */
+  .ipl-code__frame {
+    max-height: calc(var(--ipl-code-lines) * var(--ipl-code-lh) * var(--dd-fs-small) + 2 * var(--dd-space-3));
+    margin: 0;
+    padding: var(--dd-space-3);
+    overflow-y: auto;
+    border: var(--dd-stroke-hair) solid var(--dd-color-sep);
+    border-radius: var(--dd-radius-inner);
+    background: var(--dd-material-modal);
+    color: var(--dd-color-text);
+    font-family: var(--dd-font-mono);
+    font-weight: var(--dd-fw-body);
+    font-size: var(--dd-fs-small);
+    line-height: var(--ipl-code-lh);
+    white-space: pre-wrap;
+    overflow-wrap: normal;
+    tab-size: 4;
+    user-select: text;
+  }
+  /* one block per line; the wrapped part of a long line hangs 2 characters under its own indent */
+  .ipl-code__line {
+    display: block;
+    padding-left: calc((var(--ipl-code-indent, 0) + 2) * 1ch);
+    text-indent: calc(-1 * (var(--ipl-code-indent, 0) + 2) * 1ch);
+  }
+  /* a word of code is never cut: the line wraps at spaces and at the <wbr> between two words */
+  .ipl-code__w {
+    white-space: nowrap;
+  }
+  .ipl-code__line:empty::before {
+    content: ' ';
+  }
+  .ipl-code__frame::selection,
+  .ipl-code__frame *::selection {
+    background: var(--dd-selection);
+  }
+  .ipl-code__box.is-waiting .ipl-code__frame {
+    opacity: var(--dd-opacity-dim);
+  }
+  .ipl-code__box.is-empty .ipl-code__frame {
+    color: var(--dd-color-text-muted);
+  }
+  .ipl-code__comment {
+    color: var(--dd-color-text-muted);
+  }
+  .ipl-code__string {
+    color: var(--dd-color-accent-text);
+  }
+  .ipl-code__spin {
+    position: absolute;
+    top: var(--dd-space-2);
+    right: var(--dd-space-3);
+  }
+  /* « Code » and its copy button on one line (never under the footer of the panel) */
+  .ipl-code__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--dd-space-3);
+  }
+  .ipl-code__copy {
+    flex: none;
+    min-width: var(--ipl-copy-min);
+  }
+
+  /* the row of the place, lit a moment after a click on « Tu es ici » (once, never a loop) */
+  .ipl-row.is-flash {
+    animation: ipl-flash var(--ipl-flash-ms) var(--dd-ease-out) 1;
+  }
+  @keyframes ipl-flash {
+    0%,
+    40% {
+      box-shadow: 0 0 0 var(--dd-stroke-strong) var(--dd-color-accent);
+    }
+    100% {
+      box-shadow: 0 0 0 var(--dd-stroke-strong) transparent;
+    }
+  }
+}

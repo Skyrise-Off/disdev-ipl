@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bounties.fix.base", "name": "Bottom Dollar Bounties map fixes", "family": "bounties", "group": "world",
+    "dlc": "mp2024_01", "minBuild": 3258, "enhancedOnly": false,
+    "coords": [84.40527, 943.19653, 32.66646], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["m24_1_legacyfixes", "m24_1_pizzasigns"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_bounties/base"], "verified": null,
+    "notes": "IPLs spread over the map; coords = m24_1_legacyfixes centre (site only)."
+  },
+  {
+    "id": "bounties.carrier.main", "name": "Aircraft carrier (Bottom Dollar Bounties)", "family": "bounties", "group": "online",
+    "dlc": "mp2024_01", "minBuild": 3258, "enhancedOnly": false,
+    "coords": [-3208.03, 3954.54, 14.0], "entry": [-3233.3, 3959.8, 7.1, 0.0], "entryVerified": false, "archetype": null, "radius": 300, "default": true,
+    "ipls": { "base": ["m24_1_carrier", "m24_1_carrier_int1", "m24_1_carrier_int2", "m24_1_carrier_int3", "m24_1_carrier_int4", "m24_1_carrier_int5", "m24_1_carrier_int6", "m24_1_carrier_ladders"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_bounties/carrier"], "verified": null,
+    "notes": "Six interiors (m24_1_int_mph_carrierhang1-3, carrierupper, carriercontrol1-2, S1 MloName); no entity set managed."
+  },
+  {
+    "id": "bounties.office.bail", "name": "Bail office", "family": "bounties", "group": "online",
+    "dlc": "mp2024_01", "minBuild": 3258, "enhancedOnly": false,
+    "coords": [565.886, -2688.761, -50.0], "entry": [568.63, -2703.12, -47.98, 0.0], "entryVerified": false, "archetype": "m24_1_dlc_int_bounty", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": { "default": "teak", "values": ["vintage", "patterns", "teak"] },
+    "styleSets": { "vintage": ["set_style_01"], "patterns": ["set_style_02"], "teak": ["set_style_03"] },
+    "variants": {
+      "staff": { "default": "none", "values": { "none": { "sets": ["set_no_staff"] }, "upgrade": { "sets": ["set_staff_upgrade"] } } },
+      "gunsafe": { "default": "off", "values": { "off": { "sets": ["set_gunsafe_off"] }, "on": { "sets": ["set_gunsafe_on"] } } }
+    },
+    "tint": null,
+    "options": {
+      "trophy_10x": { "sets": ["set_trophy_10x"], "default": true },
+      "trophy_24x": { "sets": ["set_trophy_24x"], "default": true },
+      "trophy_100x": { "sets": ["set_trophy_100x"], "default": true },
+      "plant": { "sets": ["set_new_plant"], "default": true },
+      "exteriors": { "sets": [], "ipls": ["m24_1_bailoffice_davis", "m24_1_bailoffice_delperro", "m24_1_bailoffice_missionrow", "m24_1_bailoffice_paletobay", "m24_1_bailoffice_vinewood"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S1", "S6:bob74_ipl/dlc_bounties/office"], "verified": null
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Language",
+    "search": "Search DisDev IPL",
+    "footer": "DisDev IPL is a free resource, not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. It ships no file of the game. Grand Theft Auto, GTA V and related names and images are trademarks and/or © Take-Two Interactive / Rockstar Games.",
+    "nav_footer": "Not affiliated with Rockstar Games.",
+    "license": "Code and documentation under the <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">MIT License</a>. Game names (IPLs, interiors, entity sets) are facts of the game and belong to Rockstar Games; linked pictures stay on their source site.",
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme",
+    "top": "Back to top",
+    "lbClose": "Close",
+    "lbPrev": "Previous",
+    "lbNext": "Next",
+    "lbOpen": "Enlarge picture",
+    "lbImage": "Picture"
+  },
+  "titles": {
+    "home": "Home",
+    "install": "Installation",
+    "config": "Configuration",
+    "command": "Console command",
+    "api": "Developer API",
+    "debug": "Debug tool",
+    "catalogue": "Interiors",
+    "migrate": "Migrate from bob74_ipl",
+    "faq": "FAQ",
+    "menu": "In-game menu"
+  },
+  "cards": {
+    "install": "Two minutes: one folder, one line in server.cfg.",
+    "catalogue": "Every interior with its id, coordinates, styles and entity sets.",
+    "api": "Server and client exports, with a Lua example for each.",
+    "migrate": "Which disdev-ipl id replaces each bob74_ipl object.",
+    "menu": "The /ipl menu: change any place in game, with pictures.",
+    "debug": "Check places in game: dump, entry point, teleport.",
+    "config": "Optional: groups of places, styles and places to leave alone.",
+    "command": "Change any place from the server console."
+  },
+  "words": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "yes": "Yes",
+    "no": "No",
+    "none": "none",
+    "interiors": "interiors",
+    "interior": "interior",
+    "families": "families",
+    "languages": "languages",
+    "license": "license",
+    "picturesNote": "Pictures are linked from the GTA Wiki (its texts are under CC BY-SA 3.0), never stored on this site. They belong to Rockstar Games.",
+    "aiNote": "The illustrations of the banner and of the cards were generated with AI (ChatGPT): they are not Rockstar artwork.",
+    "menuCaption": "The menu in a browser test render: the pictures of the game only exist in game, here they are placeholders."
+  },
+  "cat": {
+    "intro": "@@COUNT@@ interiors in @@FAMILIES@@ families, read from the catalogue of the resource (<code>disdev-ipl/data/*.json</code>). Names stay the English names of the game. Pick a family:",
+    "familyIntro": "DLC pack: @@PACKS@@. Minimum game build: @@BUILD@@.",
+    "notTested": "Not tested in game yet: entity sets come from bob74_ipl and the game scripts, and are checked in game before the first release.",
+    "id": "ID",
+    "group": "Group",
+    "pack": "DLC pack",
+    "minBuild": "Minimum build",
+    "default": "Loaded by default",
+    "enhancedOnly": "Enhanced only",
+    "archetype": "Archetype",
+    "archetypeNull": "not recorded (no MLO check for this interior)",
+    "radius": "Radius",
+    "verified": "Checked in game",
+    "notVerified": "Not tested in game yet",
+    "coords": "Coordinates",
+    "entry": "Entry point",
+    "entryNull": "not recorded yet: this vector4 uses heading 0.0",
+    "ipls": "IPLs",
+    "iplsBase": "Always loaded",
+    "iplsRemove": "Removed while active",
+    "styles": "Styles",
+    "style": "Style",
+    "defaultMark": "default",
+    "sets": "Entity sets",
+    "tint": "Tint",
+    "tints": "Tint groups",
+    "tintRange": "value @@MIN@@ to @@MAX@@, default @@DEFAULT@@",
+    "variants": "Variants",
+    "variantGroup": "Group",
+    "variantValues": "Values",
+    "variantNone": "Default: none",
+    "options": "Options",
+    "option": "Option",
+    "exclusive": "Same place as",
+    "signage": "Sign",
+    "special": "Special behaviour",
+    "notes": "Notes",
+    "sources": "Sources",
+    "pictures": "Pictures on the GTA Wiki",
+    "example": "Example",
+    "exampleServer": "server: same choices for every player, kept after a restart",
+    "exampleClient": "client: place your own objects once the interior is ready",
+    "bob74": "bob74_ipl",
+    "bob74Default": "loaded by bob74_ipl without export (@@FILE@@)",
+    "bob74None": "not in bob74_ipl",
+    "entryCandidate": "candidate point from the game files, not measured in game yet",
+    "objects": "Objects",
+    "onlyStyles": "only in",
+    "yacht": "Yacht position",
+    "pictureCredit": "Picture: GTA Wiki, article @@PAGE@@ (CC BY-SA 3.0)",
+    "allFamilies": "All families"
+  },
+  "migrate": {
+    "cols": [
+      "bob74_ipl export",
+      "disdev-ipl id",
+      "Name"
+    ],
+    "defaultTitle": "Loaded by bob74_ipl at start, without an export object",
+    "newTitle": "Not in bob74_ipl"
+  },
+  "why": {
+    "title": "Why DisDev IPL instead of bob74_ipl",
+    "intro": "[bob74_ipl](https://github.com/Bob74/bob74_ipl), by Bob74, is the historical IPL loader of FiveM and the reference we studied place by place. DisDev IPL keeps what it does and adds what follows. Figures counted in our catalogue and in bob74_ipl @@VERSION@@ (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "How we counted"
+    ],
+    "rows": {
+      "places": [
+        "Places",
+        "Entries of our catalogue; for bob74_ipl, those whose sources name a bob74_ipl file (open pull requests not counted)."
+      ],
+      "sets": [
+        "Entity sets",
+        "Distinct entity set names of our catalogue; for bob74_ipl, those also written in its Lua files."
+      ],
+      "ipls": [
+        "IPL names",
+        "Distinct IPL names of our catalogue; for bob74_ipl, those also written in its Lua files."
+      ],
+      "yachts": [
+        "Yachts",
+        "Places with \"yacht\" in their id; for bob74_ipl, those it loads."
+      ],
+      "states": [
+        "Story world states",
+        "Places <code>world.state.*</code> (map states set by the story missions); for bob74_ipl, those it loads."
+      ]
+    },
+    "addsTitle": "What DisDev IPL adds",
+    "adds": [
+      "**In-game menu `/ipl`**: every place with pictures from the game (gallery), a panel on the spot to change it, and the code to copy into your own script.",
+      "**Settings saved by the server**: what you choose in the menu, the console or the API is kept after a restart, without editing a file.",
+      "**More places**: private yachts, Terrorbyte, Avenger, Doomsday submarine, silo and IAA, the Cayo Perico compound, Arena War arena and workshop, the back areas of the Diamond Casino Heist, arcade cabinets, story world states.",
+      "**Game sources for every place**: each entry names where its data comes from (game files and scripts), and automatic checks (catalogue format, places, offline tests) run on every change.",
+      "**Options in the right style only**: an option the game has in some styles only is offered in those styles only.",
+      "**Teleport onto a floor**: the measured entry point, else a floor found under the place.",
+      "**Documented exports**: @@S@@ server and @@C@@ client exports, one shape for every place, each with its signature and an example on the [Developer API](api.md) page.",
+      "**Debug tools**: `/ipldebug` with `dump` (state of every place around you), `entry` (measure an entry point), `find` (closest map object of a model) and `pictures`.",
+      "**Documentation site in 14 languages**; in-game menu in English and French."
+    ],
+    "migrateTitle": "Migrate from bob74_ipl in 2 minutes",
+    "migrate": "In `server.cfg`, remove `ensure bob74_ipl` and add `ensure disdev-ipl`: every place of the normal world is loaded with its default style, nothing else to do. The bob74_ipl objects (`exports.bob74_ipl:GetXxxObject()`) have no copy with the same name: each one matches a catalogue id, and `SetStyle(id, choices)` replaces its style calls. The [migration page](migrate-from-bob74.md) gives the id of every object."
+  },
+  "home": {
+    "installTitle": "Install in 2 minutes",
+    "kindsTitle": "Browse by kind of place",
+    "kindsText": "Seven kinds of places, from the base game to the latest GTA Online update. Open one to see its families, then each place with its id, styles and code to copy.",
+    "docsTitle": "Documentation",
+    "lead": "Every GTA V and GTA Online interior and map state in one free FiveM resource. Add it and every interior of the normal world is loaded with a clean default style. One server API changes the style of any interior, and every player sees the same thing."
+  },
+  "categories": {
+    "base": {
+      "name": "Base game and story",
+      "text": "Map fixes, shops, hospitals, the story houses and North Yankton."
+    },
+    "homes": {
+      "name": "Homes and apartments",
+      "text": "Apartments, High Life flats, penthouses, stilt houses and safehouses."
+    },
+    "yachts": {
+      "name": "Yachts",
+      "text": "Every private yacht of GTA Online, with its styles and fittings."
+    },
+    "offices": {
+      "name": "Offices and agencies",
+      "text": "CEO offices, agencies, warehouses and the places of the Money Fronts update."
+    },
+    "business": {
+      "name": "Criminal businesses",
+      "text": "Clubhouses, garages, bunkers, hangars, workshops and labs."
+    },
+    "heists": {
+      "name": "Heists and bases",
+      "text": "Heist planning rooms, the Doomsday facility, the Casino vault, Cayo Perico and the Kortz Center."
+    },
+    "venues": {
+      "name": "Clubs, arena and casino",
+      "text": "Nightclubs, the Arena War arena and the Diamond Casino."
+    }
+  }
+}

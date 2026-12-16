@@ -1,0 +1,35 @@
+name: Problem
+description: Something does not work as the documentation says.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: interior
+    attributes:
+      label: Interior id
+      description: For example executive.office.arcadius (leave empty if it is not about one interior).
+  - type: input
+    id: build
+    attributes:
+      label: Game build and platform
+      description: Value of sv_enforceGameBuild, Legacy or Enhanced.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: disdev-ipl version
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Console output
+      description: The summary line at start and the output of `ipl info` (server console), plus any error (F8 console).
+      render: text

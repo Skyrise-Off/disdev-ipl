@@ -1,0 +1,48 @@
+[
+  {
+    "id": "gunrunning.bunker.main", "name": "Bunker", "family": "gunrunning", "group": "online",
+    "dlc": "mpgunrunning", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [892.6384, -3245.8664, -98.2645], "entry": [890.55, -3245.86, -98.27, 91.6], "entryVerified": false, "archetype": "gr_grdlc_int_02", "radius": 120, "default": true,
+    "ipls": { "base": ["gr_grdlc_interior_placement_interior_1_grdlc_int_02_milo_"], "byStyle": {} },
+    "styles": { "default": "grey", "values": ["grey", "blue", "yellow"] },
+    "styleSets": { "grey": ["Bunker_Style_A"], "blue": ["Bunker_Style_B"], "yellow": ["Bunker_Style_C"] },
+    "variants": {
+      "tier": { "default": "standard", "values": { "standard": { "sets": ["standard_bunker_set"] }, "upgrade": { "sets": ["upgrade_bunker_set"] } } },
+      "security": { "default": "standard", "values": { "standard": { "sets": ["standard_security_set"] }, "upgrade": { "sets": ["security_upgrade"] } } }
+    },
+    "tint": null,
+    "options": {
+      "office": { "sets": ["Office_Upgrade_set"], "default": true },
+      "officelocked": { "sets": ["Office_blocker_set"], "default": false },
+      "locker": { "sets": ["gun_locker_upgrade"], "default": true },
+      "rangelights": { "sets": ["gun_range_lights"], "default": true },
+      "rangewall": { "sets": ["gun_wall_blocker"], "default": false },
+      "rangelocked": { "sets": ["gun_range_blocker_set"], "default": false },
+      "schematics": { "sets": ["Gun_schematic_set"], "default": false },
+      "exteriors": { "sets": [], "ipls": ["gr_case0_bunkerclosed", "gr_case1_bunkerclosed", "gr_case2_bunkerclosed", "gr_case3_bunkerclosed", "gr_case4_bunkerclosed", "gr_case5_bunkerclosed", "gr_case6_bunkerclosed", "gr_case7_bunkerclosed", "gr_case9_bunkerclosed", "gr_case10_bunkerclosed", "gr_case11_bunkerclosed"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_gunrunning/bunkers"], "verified": null,
+    "notes": "Exterior entrances (bob74 comments): Desert 848.6,2996.6; Smoke Tree 2126.8,3335.0; Scrapyard 2493.7,3140.4; Oilfields 481.0,2995.1; Raton Canyon -391.3,4363.7; Grapeseed 1824.0,4708.1; Farmhouse 1570.4,2254.5; Paleto -783.1,5934.7; Route 68 24.4,2959.7; Zancudo -3058.7,3329.2; Great Ocean -3180.5,1374.2."
+  },
+  {
+    "id": "gunrunning.yacht.main", "name": "Gunrunning yacht (Paleto coast)", "family": "gunrunning", "group": "online",
+    "dlc": "mpgunrunning", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1363.724, 6734.108, 2.44598], "entry": [-1368.73, 6736.33, 7.0, 0.0], "entryVerified": false, "archetype": null, "radius": 200, "default": true,
+    "ipls": { "base": ["gr_heist_yacht2", "gr_heist_yacht2_bar", "gr_heist_yacht2_bar_lod", "gr_heist_yacht2_bedrm", "gr_heist_yacht2_bedrm_lod", "gr_heist_yacht2_bridge", "gr_heist_yacht2_bridge_lod", "gr_heist_yacht2_enginrm", "gr_heist_yacht2_enginrm_lod", "gr_heist_yacht2_lod", "gr_heist_yacht2_lounge", "gr_heist_yacht2_lounge_lod", "gr_heist_yacht2_slod"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["object:apa_mp_apa_yacht_jacuzzi_ripple1@-1369.0,6736.0,5.40,0"],
+    "sources": ["S1", "S6:bob74_ipl/dlc_gunrunning/yacht"], "verified": null,
+    "notes": "IPL suffixes copied from the heist yacht pattern used by bob74; to check each name in S1. Jacuzzi water: object apa_mp_apa_yacht_jacuzzi_ripple1 at (-1369.0, 6736.0, 5.40), as bob74 creates it (special object)."
+  },
+  {
+    "id": "gunrunning.moc.main", "name": "Mobile Operations Center", "family": "gunrunning", "group": "online",
+    "dlc": "mpgunrunning", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1103.562, -3000.0, -40.0], "entry": null, "archetype": "gr_grdlc_int_01", "radius": 80, "default": true,
+    "ipls": { "base": ["gr_grdlc_interior_placement_interior_0_grdlc_int_01_milo_"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Trailer interior (gr_grdlc_int_01). The game script adds the modules as entity sets of another archetype; this one declares none (S9). Listing only."
+  }
+]

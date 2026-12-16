@@ -1,0 +1,231 @@
+[
+  {
+    "id": "afterhours.nightclub.main", "name": "Nightclub", "family": "afterhours", "group": "online",
+    "dlc": "mpbattle", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1604.664, -3012.583, -78.0], "entry": [-1618.43, -3007.99, -75.2, 174.5], "entryVerified": false, "archetype": "ba_dlc_int_01_ba", "radius": 80, "default": true,
+    "ipls": { "base": ["ba_int_placement_ba_interior_0_dlc_int_01_ba_milo_"], "byStyle": {} },
+    "styles": { "default": "edgy", "values": ["trad", "edgy", "glam"] },
+    "styleSets": { "trad": ["Int01_ba_Style01"], "edgy": ["Int01_ba_Style02"], "glam": ["Int01_ba_Style03"] },
+    "variants": {
+      "clubname": { "default": "galaxy", "values": { "galaxy": { "sets": ["Int01_ba_clubname_01"] }, "studio": { "sets": ["Int01_ba_clubname_02"] }, "omega": { "sets": ["Int01_ba_clubname_03"] }, "technologie": { "sets": ["Int01_ba_clubname_04"] }, "gefangnis": { "sets": ["Int01_ba_clubname_05"] }, "maisonette": { "sets": ["Int01_ba_clubname_06"] }, "tony": { "sets": ["Int01_ba_clubname_07"] }, "palace": { "sets": ["Int01_ba_clubname_08"] }, "paradise": { "sets": ["Int01_ba_clubname_09"] } } },
+      "podium": { "default": "edgy", "values": { "trad": { "sets": ["Int01_ba_style01_podium"] }, "edgy": { "sets": ["Int01_ba_style02_podium"] }, "glam": { "sets": ["Int01_ba_style03_podium"] } } },
+      "speakers": { "default": "upgrade", "values": { "basic": { "sets": ["Int01_ba_equipment_setup"] }, "upgrade": { "sets": ["Int01_ba_equipment_setup", "Int01_ba_equipment_upgrade"] } } },
+      "turntables": { "default": "style01", "values": { "style01": { "sets": ["Int01_ba_dj01"] }, "style02": { "sets": ["Int01_ba_dj02"] }, "style03": { "sets": ["Int01_ba_dj03"] }, "style04": { "sets": ["Int01_ba_dj04"] } } },
+      "droplets": { "default": null, "values": { "yellow": { "sets": ["DJ_01_Lights_01"] }, "green": { "sets": ["DJ_02_Lights_01"] }, "white": { "sets": ["DJ_03_Lights_01"] }, "purple": { "sets": ["DJ_04_Lights_01"] } } },
+      "neons": { "default": null, "values": { "yellow": { "sets": ["DJ_01_Lights_02"] }, "white": { "sets": ["DJ_02_Lights_02"] }, "purple": { "sets": ["DJ_03_Lights_02"] }, "cyan": { "sets": ["DJ_04_Lights_02"] } } },
+      "bands": { "default": "cyan", "values": { "yellow": { "sets": ["DJ_01_Lights_03"] }, "green": { "sets": ["DJ_02_Lights_03"] }, "white": { "sets": ["DJ_03_Lights_03"] }, "cyan": { "sets": ["DJ_04_Lights_03"] } } },
+      "lasers": { "default": null, "values": { "yellow": { "sets": ["DJ_01_Lights_04"] }, "green": { "sets": ["DJ_02_Lights_04"] }, "white": { "sets": ["DJ_03_Lights_04"] }, "purple": { "sets": ["DJ_04_Lights_04"] } } }
+    },
+    "tint": null,
+    "tints": { "trophies": { "sets": ["Int01_ba_trophy01", "Int01_ba_trophy02", "Int01_ba_trophy03"], "default": 2, "max": 2 } },
+    "options": {
+      "security": { "sets": ["Int01_ba_security_upgrade"], "default": true },
+      "bar": { "sets": ["Int01_ba_bar_content"], "default": true },
+      "booze": { "sets": ["Int01_ba_booze_01", "Int01_ba_booze_02", "Int01_ba_booze_03"], "default": true },
+      "trophy_number1": { "sets": ["Int01_ba_trophy01"], "default": true },
+      "trophy_battler": { "sets": ["Int01_ba_trophy02"], "default": false },
+      "trophy_dancer": { "sets": ["Int01_ba_trophy03"], "default": false },
+      "clutter": { "sets": ["Int01_ba_Clutter"], "default": false },
+      "worklamps": { "sets": ["Int01_ba_Worklamps"], "default": false },
+      "truck": { "sets": ["Int01_ba_deliverytruck"], "default": false },
+      "dryice": { "sets": ["Int01_ba_dry_ice"], "default": false },
+      "lightrigsoff": { "sets": ["light_rigs_off"], "default": false },
+      "rooflightsoff": { "sets": ["Int01_ba_lightgrid_01"], "default": false },
+      "tradlights": { "sets": ["Int01_ba_trad_lights"], "default": false },
+      "chest": { "sets": ["Int01_ba_trophy04"], "default": false },
+      "vault_ammunition": { "sets": ["Int01_ba_trophy05"], "default": false },
+      "vault_meth": { "sets": ["Int01_ba_trophy07"], "default": false },
+      "vault_fakeid": { "sets": ["Int01_ba_trophy08"], "default": false },
+      "vault_weed": { "sets": ["Int01_ba_trophy09"], "default": false },
+      "vault_coke": { "sets": ["Int01_ba_trophy10"], "default": false },
+      "vault_cash": { "sets": ["Int01_ba_trophy11"], "default": false },
+      "barriers": { "sets": [], "ipls": ["ba_barriers_case0", "ba_barriers_case1", "ba_barriers_case2", "ba_barriers_case3", "ba_barriers_case4", "ba_barriers_case5", "ba_barriers_case6", "ba_barriers_case7", "ba_barriers_case8", "ba_barriers_case9"], "default": true },
+      "posters": { "sets": [], "ipls": [
+        "ba_case0_dixon", "ba_case0_madonna", "ba_case0_solomun", "ba_case0_taleofus",
+        "ba_case1_dixon", "ba_case1_madonna", "ba_case1_solomun", "ba_case1_taleofus",
+        "ba_case2_dixon", "ba_case2_madonna", "ba_case2_solomun", "ba_case2_taleofus",
+        "ba_case3_dixon", "ba_case3_madonna", "ba_case3_solomun", "ba_case3_taleofus",
+        "ba_case4_dixon", "ba_case4_madonna", "ba_case4_solomun", "ba_case4_taleofus",
+        "ba_case5_dixon", "ba_case5_madonna", "ba_case5_solomun", "ba_case5_taleofus",
+        "ba_case6_dixon", "ba_case6_madonna", "ba_case6_solomun", "ba_case6_taleofus",
+        "ba_case7_dixon", "ba_case7_madonna", "ba_case7_solomun", "ba_case7_taleofus",
+        "ba_case8_dixon", "ba_case8_madonna", "ba_case8_solomun", "ba_case8_taleofus",
+        "ba_case9_dixon", "ba_case9_madonna", "ba_case9_solomun", "ba_case9_taleofus"
+      ], "default": true },
+      "forsale": { "sets": [], "ipls": ["ba_case0_forsale", "ba_case1_forsale", "ba_case2_forsale", "ba_case3_forsale", "ba_case4_forsale", "ba_case5_forsale", "ba_case6_forsale", "ba_case7_forsale", "ba_case8_forsale", "ba_case9_forsale"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S1", "S4:docs/fivem/recherche-remplissage-coffre-reserve.md", "S6:bob74_ipl/dlc_afterhours/nightclubs"], "verified": null,
+    "notes": "Exterior locations (case 0-9): Mesa, Mission Row, Strawberry, Vinewood West, Cypress Flats, Del Perro, Airport (LSIA), Elysian Island, Downtown Vinewood, Vespucci Canals. Dry ice particles (scr_ba_club_smoke_machine) are a script effect, not handled by data. Poster IPL names follow bob74's pattern ba_caseX_<name>; to check each in S1."
+  },
+  {
+    "id": "afterhours.warehouse.main", "name": "Nightclub warehouse", "family": "afterhours", "group": "online",
+    "dlc": "mpbattle", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1505.783, -3012.587, -80.0], "entry": null, "archetype": "ba_dlc_int_02_ba", "radius": 80, "default": true,
+    "ipls": { "base": ["ba_int_placement_ba_interior_1_dlc_int_02_ba_milo_"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "level": {
+        "default": "level1",
+        "values": {
+          "level1": { "sets": ["Int02_ba_floor01", "Int02_ba_DeskPC", "Int02_ba_sec_desks_L1"] },
+          "level2": { "sets": ["Int02_ba_floor02", "Int02_ba_sec_desks_L2345"] },
+          "level3": { "sets": ["Int02_ba_floor03", "Int02_ba_sec_desks_L2345"] },
+          "level4": { "sets": ["Int02_ba_floor04", "Int02_ba_sec_desks_L2345"] },
+          "level5": { "sets": ["Int02_ba_floor05", "Int02_ba_sec_desks_L2345"] }
+        }
+      },
+      "equipment": {
+        "default": "upgrade",
+        "values": { "upgrade": { "sets": ["Int02_ba_equipment_upgrade"] }, "basic": { "sets": ["Int02_ba_FanBlocker01"] } }
+      }
+    },
+    "tint": null,
+    "options": {
+      "clutter": { "sets": ["Int02_ba_clutterstuff"], "default": true },
+      "security": {
+        "sets": ["Int02_ba_sec_upgrade_desk", "Int02_ba_sec_upgrade_strg", "Int02_ba_sec_upgrade_grg"],
+        "default": true
+      },
+      "truckmod": { "sets": ["Int02_ba_truckmod"], "default": false },
+      "storageblocker": { "sets": ["Int02_ba_storage_blocker"], "default": false },
+      "garageblocker": { "sets": ["Int02_ba_garage_blocker"], "default": false },
+      "coke_eqp": { "sets": ["Int02_ba_coke_EQP"], "default": true },
+      "coke01": { "sets": ["Int02_ba_coke01"], "default": true },
+      "coke02": { "sets": ["Int02_ba_coke02"], "default": true },
+      "meth_eqp": { "sets": ["Int02_ba_meth_EQP"], "default": true },
+      "meth01": { "sets": ["Int02_ba_meth01"], "default": true },
+      "meth02": { "sets": ["Int02_ba_meth02"], "default": true },
+      "meth03": { "sets": ["Int02_ba_meth03"], "default": true },
+      "meth04": { "sets": ["Int02_ba_meth04"], "default": true },
+      "weed_eqp": { "sets": ["Int02_ba_Weed_EQP"], "default": true },
+      "weed01": { "sets": ["Int02_ba_Weed01"], "default": true },
+      "weed02": { "sets": ["Int02_ba_Weed02"], "default": true },
+      "weed03": { "sets": ["Int02_ba_Weed03"], "default": true },
+      "weed04": { "sets": ["Int02_ba_Weed04"], "default": true },
+      "weed05": { "sets": ["Int02_ba_Weed05"], "default": true },
+      "weed06": { "sets": ["Int02_ba_Weed06"], "default": true },
+      "weed07": { "sets": ["Int02_ba_Weed07"], "default": true },
+      "weed08": { "sets": ["Int02_ba_Weed08"], "default": true },
+      "weed09": { "sets": ["Int02_ba_Weed09"], "default": true },
+      "weed10": { "sets": ["Int02_ba_Weed10"], "default": true },
+      "weed11": { "sets": ["Int02_ba_Weed11"], "default": true },
+      "weed12": { "sets": ["Int02_ba_Weed12"], "default": true },
+      "weed13": { "sets": ["Int02_ba_Weed13"], "default": true },
+      "weed14": { "sets": ["Int02_ba_Weed14"], "default": true },
+      "weed15": { "sets": ["Int02_ba_Weed15"], "default": true },
+      "weed16": { "sets": ["Int02_ba_Weed16"], "default": true },
+      "forged_eqp": { "sets": ["Int02_ba_Forged_EQP"], "default": true },
+      "forged01": { "sets": ["Int02_ba_Forged01"], "default": true },
+      "forged02": { "sets": ["Int02_ba_Forged02"], "default": true },
+      "forged03": { "sets": ["Int02_ba_Forged03"], "default": true },
+      "forged04": { "sets": ["Int02_ba_Forged04"], "default": true },
+      "forged05": { "sets": ["Int02_ba_Forged05"], "default": true },
+      "forged06": { "sets": ["Int02_ba_Forged06"], "default": true },
+      "forged07": { "sets": ["Int02_ba_Forged07"], "default": true },
+      "forged08": { "sets": ["Int02_ba_Forged08"], "default": true },
+      "forged09": { "sets": ["Int02_ba_Forged09"], "default": true },
+      "forged10": { "sets": ["Int02_ba_Forged10"], "default": true },
+      "forged11": { "sets": ["Int02_ba_Forged11"], "default": true },
+      "forged12": { "sets": ["Int02_ba_Forged12"], "default": true },
+      "cash_eqp": { "sets": ["Int02_ba_Cash_EQP"], "default": true },
+      "cash01": { "sets": ["Int02_ba_Cash01"], "default": true },
+      "cash02": { "sets": ["Int02_ba_Cash02"], "default": true },
+      "cash03": { "sets": ["Int02_ba_Cash03"], "default": true },
+      "cash04": { "sets": ["Int02_ba_Cash04"], "default": true },
+      "cash05": { "sets": ["Int02_ba_Cash05"], "default": true },
+      "cash06": { "sets": ["Int02_ba_Cash06"], "default": true },
+      "cash07": { "sets": ["Int02_ba_Cash07"], "default": true },
+      "cash08": { "sets": ["Int02_ba_Cash08"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S9", "S5:am_mp_business_hub", "S5:am_mp_nightclub"],
+    "verified": null,
+    "notes": "Not in bob74. S5 (am_mp_business_hub): one interior shows the five storage floors under the club; Int02_ba_floor01..05 = the floor being viewed, the PC desk and the level 1 desks on floor 1, the level 2-5 desks on the others. Equipment upgrade or the fan blocker, clutter always on. Security upgrade: the game uses sec_upgrade_desk02 instead of sec_upgrade_desk on floors 2 to 5 (not mirrored here). Storage and garage blockers close the areas not bought; truckmod = the Terrorbyte workshop (floor 5). Goods: equipment of each business and stock slots filled one by one (numbered options)."
+  },
+  {
+    "id": "afterhours.terrorbyte.main", "name": "Terrorbyte", "family": "afterhours", "group": "online",
+    "dlc": "mpbattle", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1421.015, -3012.587, -80.0], "entry": null, "archetype": "ba_dlc_int_03_ba", "radius": 80, "default": true,
+    "ipls": { "base": ["ba_int_placement_ba_interior_2_dlc_int_03_ba_milo_"], "byStyle": {} },
+    "styles": {
+      "default": "design01",
+      "values": [
+        "design01", "design02", "design03", "design04", "design05", "design06", "design07", "design08",
+        "design09", "design10", "design11", "design12", "design13", "design14", "design15", "design16",
+        "design17", "design18", "design19", "design20", "design21", "design22", "design23", "design24",
+        "design25"
+      ]
+    },
+    "styleSets": {
+      "design01": ["Int_03_ba_Design_01"],
+      "design02": ["Int_03_ba_Design_02"],
+      "design03": ["Int_03_ba_Design_03"],
+      "design04": ["Int_03_ba_Design_04"],
+      "design05": ["Int_03_ba_Design_05"],
+      "design06": ["Int_03_ba_Design_06"],
+      "design07": ["Int_03_ba_Design_07"],
+      "design08": ["Int_03_ba_Design_08"],
+      "design09": ["Int_03_ba_Design_09"],
+      "design10": ["Int_03_ba_Design_10"],
+      "design11": ["Int_03_ba_Design_11"],
+      "design12": ["Int_03_ba_Design_12"],
+      "design13": ["Int_03_ba_Design_13"],
+      "design14": ["Int_03_ba_Design_14"],
+      "design15": ["Int_03_ba_Design_15"],
+      "design16": ["Int_03_ba_Design_16"],
+      "design17": ["Int_03_ba_Design_17"],
+      "design18": ["Int_03_ba_Design_18"],
+      "design19": ["Int_03_ba_Design_19"],
+      "design20": ["Int_03_ba_Design_20"],
+      "design21": ["Int_03_ba_Design_21"],
+      "design22": ["Int_03_ba_Design_22"],
+      "design23": ["Int_03_ba_Design_23"],
+      "design24": ["Int_03_ba_Design_24"],
+      "design25": ["Int_03_ba_Design_25"]
+    },
+    "variants": {
+      "lightrig": {
+        "default": "rig1",
+        "values": {
+          "rig1": { "sets": ["Int_03_ba_Light_Rig1"] },
+          "rig2": { "sets": ["Int_03_ba_Light_Rig2"] },
+          "rig3": { "sets": ["Int_03_ba_Light_Rig3"] },
+          "rig4": { "sets": ["Int_03_ba_Light_Rig4"] },
+          "rig5": { "sets": ["Int_03_ba_Light_Rig5"] },
+          "rig6": { "sets": ["Int_03_ba_Light_Rig6"] },
+          "rig7": { "sets": ["Int_03_ba_Light_Rig7"] },
+          "rig8": { "sets": ["Int_03_ba_Light_Rig8"] },
+          "rig9": { "sets": ["Int_03_ba_Light_Rig9"] }
+        }
+      }
+    },
+    "tint": {
+      "sets": [
+        "Int_03_ba_Design_01", "Int_03_ba_Design_02", "Int_03_ba_Design_03", "Int_03_ba_Design_04",
+        "Int_03_ba_Design_05", "Int_03_ba_Design_06", "Int_03_ba_Design_07", "Int_03_ba_Design_08",
+        "Int_03_ba_Design_09", "Int_03_ba_Design_10", "Int_03_ba_Design_11", "Int_03_ba_Design_12",
+        "Int_03_ba_Design_13", "Int_03_ba_Design_14", "Int_03_ba_Design_15", "Int_03_ba_Design_16",
+        "Int_03_ba_Design_17", "Int_03_ba_Design_18", "Int_03_ba_Design_19", "Int_03_ba_Design_20",
+        "Int_03_ba_Design_21", "Int_03_ba_Design_22", "Int_03_ba_Design_23", "Int_03_ba_Design_24",
+        "Int_03_ba_Design_25", "Int_03_ba_Tint", "Int_03_ba_Light_Rig1", "Int_03_ba_Light_Rig2",
+        "Int_03_ba_Light_Rig3", "Int_03_ba_Light_Rig4", "Int_03_ba_Light_Rig5", "Int_03_ba_Light_Rig6",
+        "Int_03_ba_Light_Rig7", "Int_03_ba_Light_Rig8", "Int_03_ba_Light_Rig9", "Int_03_ba_weapons_mod",
+        "Int_03_ba_drone", "Int_03_ba_bikemod"
+      ],
+      "default": 1,
+      "min": 1,
+      "max": 9
+    },
+    "options": {
+      "shell": { "sets": ["Int_03_ba_Tint"], "default": true },
+      "weapons": { "sets": ["Int_03_ba_weapons_mod"], "default": true },
+      "drone": { "sets": ["Int_03_ba_drone"], "default": true },
+      "bikemod": { "sets": ["Int_03_ba_bikemod"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S9", "S5:am_mp_hacker_truck"],
+    "verified": null,
+    "notes": "Not in bob74. S5 (am_mp_hacker_truck): one of 25 designs (Int_03_ba_Design_01..25), Int_03_ba_Tint always on, every set tinted with the colour (1-9); the game turns on the light rig of the same number as the colour (Int_03_ba_Light_Rig1..9, a separate choice here). Upgrades: weapon workshop, drone station, bike workshop."
+  }
+]

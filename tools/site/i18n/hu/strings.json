@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Nyelv",
+    "search": "Keresés a DisDev IPL-ben",
+    "footer": "A DisDev IPL ingyenes erőforrás, nincs kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és nem tőlük származik, nem általuk jóváhagyott, szponzorált vagy támogatott. A játék egyetlen fájlját sem tartalmazza. A Grand Theft Auto, a GTA V és a kapcsolódó nevek és képek a Take-Two Interactive / Rockstar Games védjegyei és/vagy © jogvédett anyagai.",
+    "nav_footer": "Nincs kapcsolatban a Rockstar Games-szel.",
+    "license": "A kód és a dokumentáció az <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">MIT licenc</a> alatt áll. A játék nevei (IPL-ek, belső terek, entity setek) a játék adatai, és a Rockstar Games tulajdonai; a hivatkozott képek a forrásoldalukon maradnak.",
+    "toLight": "Váltás világos témára",
+    "toDark": "Váltás sötét témára",
+    "top": "Vissza a tetejére",
+    "lbClose": "Bezárás",
+    "lbPrev": "Előző",
+    "lbNext": "Következő",
+    "lbOpen": "Kép nagyítása",
+    "lbImage": "Kép"
+  },
+  "titles": {
+    "home": "Főoldal",
+    "install": "Telepítés",
+    "config": "Beállítás",
+    "command": "Konzolparancs",
+    "api": "Fejlesztői API",
+    "debug": "Hibakereső eszköz",
+    "catalogue": "Belső terek",
+    "migrate": "Áttérés a bob74_ipl-ről",
+    "faq": "GYIK",
+    "menu": "Játékon belüli menü"
+  },
+  "cards": {
+    "install": "Két perc: egy mappa, egy sor a server.cfg-ben.",
+    "catalogue": "Minden belső tér azonosítóval, koordinátákkal, stílusokkal és entity setekkel.",
+    "api": "Szerver- és kliensexportok, mindegyikhez egy Lua-példával.",
+    "migrate": "Melyik disdev-ipl azonosító váltja ki az egyes bob74_ipl objektumokat.",
+    "menu": "Az /ipl menü: módosíts bármely helyet a játékban, képekkel.",
+    "debug": "Helyek ellenőrzése a játékban: dump, belépési pont, teleportálás.",
+    "config": "Választható: helycsoportok, stílusok és a békén hagyandó helyek.",
+    "command": "Módosíts bármely helyet a szerver konzoljáról."
+  },
+  "words": {
+    "copy": "Másolás",
+    "copied": "Másolva",
+    "yes": "Igen",
+    "no": "Nem",
+    "none": "nincs",
+    "interiors": "belső tér",
+    "interior": "belső tér",
+    "families": "család",
+    "languages": "nyelv",
+    "license": "licenc",
+    "picturesNote": "A képek a GTA Wikiről vannak hivatkozva (a szövegei CC BY-SA 3.0 alatt állnak), és soha nem tároljuk őket ezen az oldalon. A Rockstar Games tulajdonában vannak.",
+    "aiNote": "A banner és a kártyák illusztrációit mesterséges intelligencia (ChatGPT) készítette: nem Rockstar-grafikák.",
+    "menuCaption": "A menü böngészős teszt-megjelenítésben: a játék képei csak a játékban léteznek, itt helyőrzők."
+  },
+  "cat": {
+    "intro": "@@COUNT@@ belső tér @@FAMILIES@@ családban, az erőforrás katalógusából olvasva (<code>disdev-ipl/data/*.json</code>). A nevek a játék angol nevei maradnak. Válassz egy családot:",
+    "familyIntro": "DLC-csomag: @@PACKS@@. Minimális játék build: @@BUILD@@.",
+    "notTested": "Játékban még nem tesztelve: az entity setek a bob74_ipl-ből és a játék scriptjeiből származnak, és az első kiadás előtt játékban ellenőrizzük őket.",
+    "id": "Azonosító",
+    "group": "Csoport",
+    "pack": "DLC-csomag",
+    "minBuild": "Minimális build",
+    "default": "Alapból betöltve",
+    "enhancedOnly": "Csak Enhanced",
+    "archetype": "Archetype",
+    "archetypeNull": "nincs rögzítve (ehhez a belső térhez nincs MLO-ellenőrzés)",
+    "radius": "Sugár",
+    "verified": "Játékban ellenőrizve",
+    "notVerified": "Játékban még nem tesztelve",
+    "coords": "Koordináták",
+    "entry": "Belépési pont",
+    "entryNull": "még nincs rögzítve: ez a vector4 0.0 heading értéket használ",
+    "ipls": "IPL-ek",
+    "iplsBase": "Mindig betöltve",
+    "iplsRemove": "Aktív állapotban eltávolítva",
+    "styles": "Stílusok",
+    "style": "Stílus",
+    "defaultMark": "alapértelmezett",
+    "sets": "Entity setek",
+    "tint": "Árnyalat",
+    "tints": "Árnyalatcsoportok",
+    "tintRange": "érték @@MIN@@-tól @@MAX@@-ig, alapértelmezett @@DEFAULT@@",
+    "variants": "Változatok",
+    "variantGroup": "Csoport",
+    "variantValues": "Értékek",
+    "variantNone": "Alapértelmezett: nincs",
+    "options": "Opciók",
+    "option": "Opció",
+    "exclusive": "Ugyanaz a hely, mint",
+    "signage": "Felirat",
+    "special": "Különleges viselkedés",
+    "notes": "Megjegyzések",
+    "sources": "Források",
+    "pictures": "Képek a GTA Wikin",
+    "example": "Példa",
+    "exampleServer": "szerver: ugyanaz a választás minden játékosnak, újraindítás után is megmarad",
+    "exampleClient": "kliens: helyezd el a saját objektumaidat, amint a belső tér kész",
+    "bob74": "bob74_ipl",
+    "bob74Default": "a bob74_ipl export nélkül tölti be (@@FILE@@)",
+    "bob74None": "nincs a bob74_ipl-ben",
+    "entryCandidate": "a játék fájljaiból vett jelölt pont, a játékban még nem mérték",
+    "objects": "Objektumok",
+    "onlyStyles": "csak ebben:",
+    "yacht": "A jacht helyzete",
+    "pictureCredit": "Kép: GTA Wiki, @@PAGE@@ cikk (CC BY-SA 3.0)",
+    "allFamilies": "Minden család"
+  },
+  "migrate": {
+    "cols": [
+      "bob74_ipl export",
+      "disdev-ipl id",
+      "Név"
+    ],
+    "defaultTitle": "A bob74_ipl indításkor tölti be, exportobjektum nélkül",
+    "newTitle": "Nincs a bob74_ipl-ben"
+  },
+  "why": {
+    "title": "Miért a DisDev IPL a bob74_ipl helyett",
+    "intro": "A [bob74_ipl](https://github.com/Bob74/bob74_ipl) Bob74 munkája, a FiveM történelmi IPL-betöltője, és az a referencia, amelyet helyszínről helyszínre tanulmányoztunk. A DisDev IPL megtartja, amit csinál, és az alábbiakat adja hozzá. A számokat a katalógusunkban és a bob74_ipl @@VERSION@@ verziójában számoltuk (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "Hogyan számoltunk"
+    ],
+    "rows": {
+      "places": [
+        "Helyszínek",
+        "A katalógusunk bejegyzései; a bob74_ipl esetén azok, amelyek forrásai egy bob74_ipl fájlt neveznek meg (nyitott pull requestek nélkül)."
+      ],
+      "sets": [
+        "Entity setek",
+        "A katalógusunk különböző entity set nevei; a bob74_ipl esetén azok, amelyek a Lua fájljaiban is szerepelnek."
+      ],
+      "ipls": [
+        "IPL nevek",
+        "A katalógusunk különböző IPL nevei; a bob74_ipl esetén azok, amelyek a Lua fájljaiban is szerepelnek."
+      ],
+      "yachts": [
+        "Jachtok",
+        "Helyszínek, amelyek azonosítójában szerepel a „yacht”; a bob74_ipl esetén azok, amelyeket betölt."
+      ],
+      "states": [
+        "A történet világállapotai",
+        "<code>world.state.*</code> helyszínek (a történet küldetései által beállított térképállapotok); a bob74_ipl esetén azok, amelyeket betölt."
+      ]
+    },
+    "addsTitle": "Amit a DisDev IPL hozzáad",
+    "adds": [
+      "**Játékon belüli menü `/ipl`**: minden helyszín a játék képeivel (galéria), egy helyszíni panel a módosításhoz és a saját scriptbe másolható kód.",
+      "**A szerver által mentett beállítások**: amit a menüben, a konzolban vagy az API-val választasz, újraindítás után is megmarad, fájlszerkesztés nélkül.",
+      "**Több helyszín**: magánjachtok, Terrorbyte, Avenger, a Doomsday tengeralattjárója, silója és IAA-ja, a Cayo Perico-i birtok, az Arena War arénája és műhelye, a Diamond Casino-rablás hátsó részei, árkádgépek, a történet világállapotai.",
+      "**Játékforrások minden helyszínhez**: minden bejegyzés megnevezi, honnan származnak az adatai (a játék fájljai és scriptjei), és automatikus ellenőrzések (katalógusformátum, helyszínek, offline tesztek) futnak minden változtatáskor.",
+      "**Opciók csak a megfelelő stílusban**: egy opciót, amely a játékban csak néhány stílusban létezik, csak azokban kínálunk.",
+      "**Teleport padlóra**: a mért belépési pont, egyébként a helyszín alatt talált padló.",
+      "**Dokumentált exportok**: @@S@@ szerver- és @@C@@ kliensexport, egyetlen forma minden helyszínhez, mindegyik aláírással és példával a [Fejlesztői API](api.md) oldalon.",
+      "**Hibakereső eszközök**: `/ipldebug` a `dump` (minden környező helyszín állapota), `entry` (belépési pont mérése), `find` (egy modell legközelebbi térképobjektuma) és `pictures` parancsokkal.",
+      "**Dokumentációs oldal 14 nyelven**; a játékon belüli menü angolul és franciául."
+    ],
+    "migrateTitle": "Átállás a bob74_ipl-ről 2 perc alatt",
+    "migrate": "A `server.cfg` fájlban töröld az `ensure bob74_ipl` sort, és add hozzá az `ensure disdev-ipl` sort: a normál világ minden helyszíne az alapértelmezett stílusával töltődik be, más teendő nincs. A bob74_ipl objektumainak (`exports.bob74_ipl:GetXxxObject()`) nincs azonos nevű másolata: mindegyik egy katalógusazonosítónak felel meg, és a `SetStyle(id, choices)` váltja fel a stílushívásait. Az [átállási oldal](migrate-from-bob74.md) megadja minden objektum azonosítóját."
+  },
+  "home": {
+    "installTitle": "Telepítés 2 perc alatt",
+    "kindsTitle": "Böngészés a helyek fajtája szerint",
+    "kindsText": "Hétféle hely, az alapjátéktól a GTA Online legújabb frissítéséig. Nyisd meg valamelyiket a családjaiért, majd az egyes helyekért azonosítóval, stílusokkal és másolható kóddal.",
+    "docsTitle": "Dokumentáció",
+    "lead": "A GTA V és a GTA Online minden belső tere és térképállapota egyetlen ingyenes FiveM erőforrásban. Add hozzá, és a normál világ minden belső tere letöltődik egy tiszta alapstílussal. Egy szerver-API bármelyik belső tér stílusát megváltoztatja, és minden játékos ugyanazt látja."
+  },
+  "categories": {
+    "base": {
+      "name": "Alapjáték és történet",
+      "text": "Térképjavítások, boltok, kórházak, a történetmód házai és North Yankton."
+    },
+    "homes": {
+      "name": "Lakások",
+      "text": "Apartmanok, High Life lakások, penthouse-ok, cölöpházak és búvóhelyek."
+    },
+    "yachts": {
+      "name": "Jachtok",
+      "text": "A GTA Online minden magánjachtja a stílusaival és felszereltségével."
+    },
+    "offices": {
+      "name": "Irodák és ügynökségek",
+      "text": "CEO-irodák, ügynökségek, raktárak és a Money Fronts frissítés helyei."
+    },
+    "business": {
+      "name": "Bűnözői vállalkozások",
+      "text": "Motorosklubok, garázsok, bunkerek, hangárok, műhelyek és laborok."
+    },
+    "heists": {
+      "name": "Rablások és bázisok",
+      "text": "Rablástervező szobák, a Doomsday létesítmény, a kaszinó trezorja, Cayo Perico és a Kortz Center."
+    },
+    "venues": {
+      "name": "Klubok, aréna és kaszinó",
+      "text": "Éjszakai klubok, az Arena War aréna és a Diamond Casino."
+    }
+  }
+}

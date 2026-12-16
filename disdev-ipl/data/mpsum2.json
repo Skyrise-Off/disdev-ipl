@@ -1,0 +1,38 @@
+[
+  {
+    "id": "enterprises.fix.simeon", "name": "Simeon showroom update (Criminal Enterprises)", "family": "enterprises", "group": "world",
+    "dlc": "mpsum2", "minBuild": 2699, "enhancedOnly": false,
+    "coords": [-50.2248, -1098.8325, 26.049742], "entry": [-57.66, -1097.6, 26.42, 0.0], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["reh_simeonfix"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/gta_mpsum2/simeonfix"], "verified": null,
+    "notes": "Loaded on top of story.showroom.simeon (same interior). A PDM MLO replaces both: disable both ids (bob74 issue #184)."
+  },
+  {
+    "id": "enterprises.warehouse.vehicles", "name": "Vehicle warehouse (Criminal Enterprises)", "family": "enterprises", "group": "online",
+    "dlc": "mpsum2", "minBuild": 2699, "enhancedOnly": false,
+    "coords": [800.13696, -3001.4297, -65.14074], "entry": [813.92, -3001.28, -69.0, 84.8], "entryVerified": false, "archetype": "reh_dlc_int_03_sum2", "radius": 80, "default": true,
+    "ipls": { "base": ["reh_int_placement_sum2_interior_0_dlc_int_03_sum2_milo_"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "lights": { "default": "1", "values": { "1": { "sets": ["entity_set_light_option_1"] }, "2": { "sets": ["entity_set_light_option_2"] }, "3": { "sets": ["entity_set_light_option_3"] } } }
+    },
+    "tint": { "sets": ["entity_set_tint_options"], "default": 1, "max": 4 },
+    "options": {
+      "office": { "sets": ["entity_set_office"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:fm_content_kortz_entry", "S6:bob74_ipl/gta_mpsum2/vehicle_warehouse"], "verified": null,
+    "notes": "S5: the game turns on one light option at a time (never the three together as bob74 does), entity_set_office from the first upgrade, and entity_set_tint_options with tint 1 to 4."
+  },
+  {
+    "id": "enterprises.warehouse.main", "name": "Warehouse (Criminal Enterprises)", "family": "enterprises", "group": "online",
+    "dlc": "mpsum2", "minBuild": 2699, "enhancedOnly": false,
+    "coords": [849.1047, -3000.209, -45.974354], "entry": [844.68, -3004.97, -44.4, 91.5], "entryVerified": false, "archetype": "reh_dlc_int_04_sum2", "radius": 80, "default": true,
+    "ipls": { "base": ["reh_int_placement_sum2_interior_1_dlc_int_04_sum2_milo_"], "byStyle": {} },
+    "styles": { "default": "style5", "values": ["style1", "style2", "style3", "style4", "style5"] },
+    "styleSets": { "style1": ["entity_set_style_1"], "style2": ["entity_set_style_2"], "style3": ["entity_set_style_3"], "style4": ["entity_set_style_4"], "style5": ["entity_set_style_5"] },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/gta_mpsum2/warehouse"], "verified": null
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Dil",
+    "search": "DisDev IPL'de ara",
+    "footer": "DisDev IPL ücretsiz bir kaynaktır; Rockstar Games veya Take-Two Interactive ile bağlantılı değildir, onlar tarafından onaylanmamış, desteklenmemiş veya tavsiye edilmemiştir. Oyuna ait hiçbir dosya içermez. Grand Theft Auto, GTA V ve ilgili adlar ile görseller Take-Two Interactive / Rockstar Games'in ticari markaları ve/veya telif hakkındadır.",
+    "nav_footer": "Rockstar Games ile bağlantılı değildir.",
+    "license": "Kod ve belgeler <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">MIT Lisansı</a> altındadır. Oyundaki adlar (IPL'ler, interior'lar, entity set'ler) oyunun gerçekleridir ve Rockstar Games'e aittir; bağlantı verilen görseller kaynak sitesinde kalır.",
+    "toLight": "Açık temaya geç",
+    "toDark": "Koyu temaya geç",
+    "top": "Başa dön",
+    "lbClose": "Kapat",
+    "lbPrev": "Önceki",
+    "lbNext": "Sonraki",
+    "lbOpen": "Görseli büyüt",
+    "lbImage": "Görsel"
+  },
+  "titles": {
+    "home": "Ana sayfa",
+    "install": "Kurulum",
+    "config": "Yapılandırma",
+    "command": "Konsol komutu",
+    "api": "Geliştirici API'si",
+    "debug": "Hata ayıklama aracı",
+    "catalogue": "Interior'lar",
+    "migrate": "bob74_ipl'den geçiş",
+    "faq": "SSS",
+    "menu": "Oyun içi menü"
+  },
+  "cards": {
+    "install": "İki dakika: bir klasör, server.cfg içinde bir satır.",
+    "catalogue": "Her interior; id'si, koordinatları, stilleri ve entity set'leriyle.",
+    "api": "Sunucu ve istemci export'ları, her biri için bir Lua örneğiyle.",
+    "migrate": "Her bob74_ipl nesnesinin yerini hangi disdev-ipl id'si alır.",
+    "menu": "/ipl menüsü: oyunda her mekânı görsellerle değiştir.",
+    "debug": "Mekânları oyunda denetle: döküm, giriş noktası, ışınlanma.",
+    "config": "İsteğe bağlı: mekân grupları, stiller ve dokunulmayacak mekânlar.",
+    "command": "Her mekânı sunucu konsolundan değiştir."
+  },
+  "words": {
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "yes": "Evet",
+    "no": "Hayır",
+    "none": "yok",
+    "interiors": "interior",
+    "interior": "interior",
+    "families": "aile",
+    "languages": "dil",
+    "license": "lisans",
+    "picturesNote": "Görseller GTA Wiki’den bağlanır (metinleri CC BY-SA 3.0 altındadır) ve bu sitede asla saklanmaz. Rockstar Games’e aittir.",
+    "aiNote": "Banner ve kartların illüstrasyonları yapay zekâ (ChatGPT) ile üretildi: Rockstar çalışması değildir.",
+    "menuCaption": "Menü, tarayıcıda bir test görüntüsünde: oyunun görselleri yalnızca oyunda bulunur, burada yer tutucudur."
+  },
+  "cat": {
+    "intro": "@@FAMILIES@@ ailede @@COUNT@@ interior, kaynağın kataloğundan okunur (<code>disdev-ipl/data/*.json</code>). Adlar oyunun İngilizce adları olarak kalır. Bir aile seç:",
+    "familyIntro": "DLC paketi: @@PACKS@@. Minimum oyun build'i: @@BUILD@@.",
+    "notTested": "Henüz oyunda test edilmedi: entity set'ler bob74_ipl'den ve oyun script'lerinden gelir, ilk sürümden önce oyunda kontrol edilir.",
+    "id": "ID",
+    "group": "Grup",
+    "pack": "DLC paketi",
+    "minBuild": "Asgari build",
+    "default": "Varsayılan olarak yüklenir",
+    "enhancedOnly": "Yalnızca Enhanced",
+    "archetype": "Archetype",
+    "archetypeNull": "kayıtlı değil (bu interior için MLO kontrolü yok)",
+    "radius": "Yarıçap",
+    "verified": "Oyunda kontrol edildi",
+    "notVerified": "Henüz oyunda test edilmedi",
+    "coords": "Koordinatlar",
+    "entry": "Giriş noktası",
+    "entryNull": "henüz kayıtlı değil: bu vector4 heading olarak 0.0 kullanır",
+    "ipls": "IPL'ler",
+    "iplsBase": "Her zaman yüklü",
+    "iplsRemove": "Etkinken kaldırılır",
+    "styles": "Stiller",
+    "style": "Stil",
+    "defaultMark": "varsayılan",
+    "sets": "Entity set'ler",
+    "tint": "Renk tonu",
+    "tints": "Renk tonu grupları",
+    "tintRange": "değer @@MIN@@ ile @@MAX@@ arası, varsayılan @@DEFAULT@@",
+    "variants": "Varyantlar",
+    "variantGroup": "Grup",
+    "variantValues": "Değerler",
+    "variantNone": "Varsayılan: yok",
+    "options": "Seçenekler",
+    "option": "Seçenek",
+    "exclusive": "Şununla aynı yer",
+    "signage": "Tabela",
+    "special": "Özel davranış",
+    "notes": "Notlar",
+    "sources": "Kaynaklar",
+    "pictures": "GTA Wiki'deki görseller",
+    "example": "Örnek",
+    "exampleServer": "sunucu: her oyuncu için aynı seçimler, yeniden başlatmadan sonra korunur",
+    "exampleClient": "istemci: interior hazır olunca kendi nesnelerini yerleştir",
+    "bob74": "bob74_ipl",
+    "bob74Default": "bob74_ipl tarafından export olmadan yüklenir (@@FILE@@)",
+    "bob74None": "bob74_ipl içinde yok",
+    "entryCandidate": "oyun dosyalarından alınmış aday nokta, henüz oyunda ölçülmedi",
+    "objects": "Nesneler",
+    "onlyStyles": "yalnızca",
+    "yacht": "Yatın konumu",
+    "pictureCredit": "Görsel: GTA Wiki, @@PAGE@@ maddesi (CC BY-SA 3.0)",
+    "allFamilies": "Tüm aileler"
+  },
+  "migrate": {
+    "cols": [
+      "bob74_ipl export'u",
+      "disdev-ipl id'si",
+      "Ad"
+    ],
+    "defaultTitle": "bob74_ipl tarafından başlangıçta, export nesnesi olmadan yüklenir",
+    "newTitle": "bob74_ipl içinde yok"
+  },
+  "why": {
+    "title": "Neden bob74_ipl yerine DisDev IPL",
+    "intro": "Bob74'ün [bob74_ipl](https://github.com/Bob74/bob74_ipl) projesi FiveM'in tarihî IPL yükleyicisi ve mekân mekân incelediğimiz referanstır. DisDev IPL onun yaptıklarını korur ve aşağıdakileri ekler. Sayılar kataloğumuzda ve bob74_ipl @@VERSION@@ sürümünde sayıldı (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "Nasıl saydık"
+    ],
+    "rows": {
+      "places": [
+        "Mekânlar",
+        "Kataloğumuzdaki girişler; bob74_ipl için kaynakları bir bob74_ipl dosyasını gösterenler (açık pull request'ler sayılmadı)."
+      ],
+      "sets": [
+        "Entity set'ler",
+        "Kataloğumuzdaki farklı entity set adları; bob74_ipl için Lua dosyalarında da yazılı olanlar."
+      ],
+      "ipls": [
+        "IPL adları",
+        "Kataloğumuzdaki farklı IPL adları; bob74_ipl için Lua dosyalarında da yazılı olanlar."
+      ],
+      "yachts": [
+        "Yatlar",
+        "Kimliğinde \"yacht\" geçen mekânlar; bob74_ipl için onun yükledikleri."
+      ],
+      "states": [
+        "Hikâye dünya durumları",
+        "<code>world.state.*</code> mekânları (hikâye görevlerinin belirlediği harita durumları); bob74_ipl için onun yükledikleri."
+      ]
+    },
+    "addsTitle": "DisDev IPL neler ekler",
+    "adds": [
+      "**Oyun içi menü `/ipl`**: oyundan görsellerle (galeri) her mekân, yerinde değiştirmek için bir panel ve kendi script'ine kopyalayacağın kod.",
+      "**Sunucunun kaydettiği ayarlar**: menüde, konsolda veya API'de seçtiklerin yeniden başlatmadan sonra da kalır, hiçbir dosyayı düzenlemeden.",
+      "**Daha fazla mekân**: özel yatlar, Terrorbyte, Avenger, Doomsday denizaltısı, silosu ve IAA'sı, Cayo Perico malikânesi, Arena War arenası ve atölyesi, Diamond Casino soygununun arka alanları, atari makineleri, hikâye dünya durumları.",
+      "**Her mekân için oyun kaynakları**: her giriş verilerinin nereden geldiğini (oyun dosyaları ve script'leri) belirtir, otomatik kontroller (katalog biçimi, mekânlar, çevrimdışı testler) her değişiklikte çalışır.",
+      "**Seçenekler yalnızca doğru stilde**: oyunun yalnızca bazı stillerde sunduğu bir seçenek yalnızca o stillerde sunulur.",
+      "**Zemine ışınlanma**: ölçülmüş giriş noktası, yoksa mekânın altında bulunan bir zemin.",
+      "**Belgelenmiş export'lar**: @@S@@ sunucu ve @@C@@ istemci export'u, tüm mekânlar için tek biçim, her biri [Geliştirici API](api.md) sayfasında imzası ve bir örneğiyle.",
+      "**Hata ayıklama araçları**: `dump` (çevrendeki her mekânın durumu), `entry` (bir giriş noktası ölçme), `find` (bir modelin en yakın harita nesnesi) ve `pictures` ile `/ipldebug`.",
+      "**14 dilde belge sitesi**; oyun içi menü İngilizce ve Fransızca."
+    ],
+    "migrateTitle": "bob74_ipl'den 2 dakikada geçiş",
+    "migrate": "`server.cfg` içinde `ensure bob74_ipl` satırını kaldır ve `ensure disdev-ipl` ekle: normal dünyanın her mekânı varsayılan stiliyle yüklenir, başka bir şey yapmana gerek yok. bob74_ipl nesnelerinin (`exports.bob74_ipl:GetXxxObject()`) aynı adla bir kopyası yoktur: her biri bir katalog kimliğine karşılık gelir ve `SetStyle(id, choices)` stil çağrılarının yerini alır. [Geçiş sayfası](migrate-from-bob74.md) her nesnenin kimliğini verir."
+  },
+  "home": {
+    "installTitle": "2 dakikada kurulum",
+    "kindsTitle": "Mekân türüne göre gözat",
+    "kindsText": "Temel oyundan GTA Online’ın son güncellemesine kadar yedi tür mekân. Birini aç, ailelerini gör; ardından her mekânı kimliği, stilleri ve kopyalanacak koduyla inceleyin.",
+    "docsTitle": "Dokümantasyon",
+    "lead": "Tüm GTA V ve GTA Online interior'ları ve harita durumları tek bir ücretsiz FiveM kaynağında. Ekle, normal dünyadaki her interior temiz bir varsayılan stille yüklensin. Tek bir sunucu API'si herhangi bir interior'ın stilini değiştirir ve her oyuncu aynı şeyi görür."
+  },
+  "categories": {
+    "base": {
+      "name": "Temel oyun ve hikâye",
+      "text": "Harita düzeltmeleri, dükkânlar, hastaneler, hikâye evleri ve North Yankton."
+    },
+    "homes": {
+      "name": "Konutlar",
+      "text": "Daireler, High Life evleri, çatı katları, kazıklı evler ve sığınaklar."
+    },
+    "yachts": {
+      "name": "Yatlar",
+      "text": "GTA Online’ın her özel yatı, stilleri ve donanımlarıyla."
+    },
+    "offices": {
+      "name": "Ofisler ve ajanslar",
+      "text": "CEO ofisleri, ajanslar, depolar ve Money Fronts güncellemesinin mekânları."
+    },
+    "business": {
+      "name": "Suç işletmeleri",
+      "text": "Motorcu kulüp evleri, garajlar, sığınaklar, hangarlar, atölyeler ve laboratuvarlar."
+    },
+    "heists": {
+      "name": "Soygunlar ve üsler",
+      "text": "Soygun planlama odaları, Doomsday tesisi, Casino kasası, Cayo Perico ve Kortz Center."
+    },
+    "venues": {
+      "name": "Kulüpler, arena ve kumarhane",
+      "text": "Gece kulüpleri, Arena War arenası ve Diamond Casino."
+    }
+  }
+}

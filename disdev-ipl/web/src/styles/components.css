@@ -1,0 +1,590 @@
+/*
+ * DisDev IPL - every GTA V interior and map state for FiveM (standalone)
+ * By DisDev - Discord: https://discord.gg/DrSNm7w7tP - https://github.com/Skyrise-Off/disdev-ipl
+ * MIT License - see LICENSE. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+ */
+
+/* Base, layout primitives and common components (DisDev design system, the parts the menu uses). Tokens only.
+   CEF 103: no :has(), no color-mix(), no backdrop-filter, no nesting, scrollbars through ::-webkit-scrollbar. */
+@layer dd-tokens, dd-base, dd-ui, dd-screen;
+
+@layer dd-base {
+  html {
+    font-size: var(--dd-font-root);
+  }
+  html,
+  body,
+  #root {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    overflow: hidden;
+  }
+  body {
+    color: var(--dd-color-text);
+    font-family: var(--dd-font-sans);
+    font-size: var(--dd-fs-body);
+    line-height: var(--dd-lh-body);
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  ::selection {
+    background: var(--dd-selection);
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+  }
+  :focus {
+    outline: none;
+  }
+  :focus-visible {
+    box-shadow: var(--dd-focus-ring);
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  ::-webkit-scrollbar {
+    width: var(--dd-space-2);
+    height: var(--dd-space-2);
+  }
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    border: var(--dd-stroke-strong) solid transparent;
+    border-radius: var(--dd-radius-pill);
+    background: var(--dd-color-scroll-thumb);
+    background-clip: padding-box;
+  }
+  .dd-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .dd-icon {
+    flex: none;
+    width: var(--dd-size-icon-md);
+    height: var(--dd-size-icon-md);
+  }
+
+  /* layout primitives: the parent owns the spacing (gap), never the child */
+  .dd-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--dd-space-4);
+    min-width: 0;
+  }
+  .dd-inline,
+  .dd-cluster {
+    display: flex;
+    align-items: center;
+    gap: var(--dd-space-2);
+    min-width: 0;
+  }
+  .dd-cluster {
+    flex-wrap: wrap;
+  }
+  .dd-stack > *,
+  .dd-inline > *,
+  .dd-cluster > * {
+    min-width: 0;
+  }
+  [data-gap='1'] {
+    gap: var(--dd-space-1);
+  }
+  [data-gap='2'] {
+    gap: var(--dd-space-2);
+  }
+  [data-gap='3'] {
+    gap: var(--dd-space-3);
+  }
+  [data-gap='4'] {
+    gap: var(--dd-space-4);
+  }
+  [data-gap='5'] {
+    gap: var(--dd-space-5);
+  }
+  [data-gap='6'] {
+    gap: var(--dd-space-6);
+  }
+  [data-justify='between'] {
+    justify-content: space-between;
+  }
+  [data-justify='end'] {
+    justify-content: flex-end;
+  }
+  [data-align='start'] {
+    align-items: flex-start;
+  }
+  [data-align='baseline'] {
+    align-items: baseline;
+  }
+  .dd-grow {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
+
+@layer dd-ui {
+  /* ---------------------------------------------------------------- Button */
+  .dd-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--dd-space-2);
+    min-height: var(--dd-size-control-md);
+    max-width: 100%;
+    flex-shrink: 0;
+    margin: 0;
+    padding: var(--dd-space-1) var(--dd-space-4);
+    border: var(--dd-stroke-hair) solid transparent;
+    border-radius: var(--dd-radius-control);
+    background: transparent;
+    font-size: var(--dd-fs-label);
+    font-weight: var(--dd-fw-subheading);
+    line-height: var(--dd-lh-label);
+    text-align: center;
+    overflow-wrap: break-word;
+    cursor: pointer;
+    transition:
+      background var(--dd-duration-fast) var(--dd-ease-out),
+      border-color var(--dd-duration-fast) var(--dd-ease-out),
+      color var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .dd-btn:disabled {
+    opacity: var(--dd-opacity-disabled);
+    cursor: not-allowed;
+  }
+  .dd-btn--sm {
+    min-height: var(--dd-size-control-sm);
+    padding: 0 var(--dd-space-3);
+    font-size: var(--dd-fs-small);
+  }
+  .dd-btn--sm .dd-icon {
+    width: var(--dd-size-icon-sm);
+    height: var(--dd-size-icon-sm);
+  }
+  .dd-btn--primary {
+    background: var(--dd-color-primary);
+    color: var(--dd-color-text-on-accent);
+  }
+  .dd-btn--primary:not(:disabled):hover {
+    background: var(--dd-color-primary-hover);
+  }
+  .dd-btn--secondary {
+    border-color: var(--dd-color-border);
+    background: var(--dd-color-fill);
+  }
+  .dd-btn--secondary:not(:disabled):hover {
+    border-color: var(--dd-color-border-strong);
+    background: var(--dd-color-fill-2);
+  }
+  .dd-btn--ghost:not(:disabled):hover {
+    background: var(--dd-color-hover);
+  }
+  .dd-btn--danger {
+    border-color: var(--dd-color-danger-border);
+    background: var(--dd-color-danger-bg);
+    color: var(--dd-color-danger-text);
+  }
+  .dd-btn--danger:not(:disabled):hover {
+    border-color: var(--dd-color-danger);
+  }
+  .dd-btn--link {
+    min-height: var(--dd-size-control-sm);
+    padding: 0 var(--dd-space-2);
+    color: var(--dd-color-accent-text);
+  }
+  .dd-btn--link:not(:disabled):hover {
+    background: var(--dd-color-accent-bg);
+  }
+  .dd-icon-btn {
+    width: var(--dd-size-control-md);
+    padding: 0;
+  }
+
+  /* ---------------------------------------------------------------- Switch */
+  .dd-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--dd-space-3);
+    min-height: var(--dd-size-control-md);
+    padding: 0 var(--dd-space-1) 0 0;
+    border: 0;
+    border-radius: var(--dd-radius-control);
+    background: none;
+    font-size: var(--dd-fs-label);
+    font-weight: var(--dd-fw-label);
+    cursor: pointer;
+  }
+  .dd-switch__track {
+    position: relative;
+    flex: none;
+    width: calc(var(--dd-size-icon-md) * 2);
+    height: var(--dd-size-icon-md);
+    border-radius: var(--dd-radius-pill);
+    background: var(--dd-color-fill-2);
+    transition: background var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .dd-switch__knob {
+    position: absolute;
+    top: var(--dd-stroke-mark);
+    left: var(--dd-stroke-mark);
+    width: calc(var(--dd-size-icon-md) - 2 * var(--dd-stroke-mark));
+    height: calc(var(--dd-size-icon-md) - 2 * var(--dd-stroke-mark));
+    border-radius: 50%;
+    background: var(--dd-color-text);
+    transition: transform var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .dd-switch.is-on .dd-switch__track {
+    background: var(--dd-color-accent);
+  }
+  .dd-switch.is-on .dd-switch__knob {
+    transform: translateX(var(--dd-size-icon-md));
+  }
+  .dd-switch:disabled {
+    opacity: var(--dd-opacity-disabled);
+    cursor: not-allowed;
+  }
+  .dd-switch__text {
+    text-align: left;
+    overflow-wrap: break-word;
+  }
+
+  /* ---------------------------------------------------------------- Segmented control */
+  /* a segmented control never wraps (more than 5 values = a grid of chips, see .ipl-choices) */
+  .dd-seg {
+    display: inline-flex;
+    flex-wrap: nowrap;
+    max-width: 100%;
+    gap: var(--dd-space-1);
+    min-height: var(--dd-size-control-md);
+    padding: var(--dd-space-1);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-radius: var(--dd-radius-control);
+    background: var(--dd-color-fill);
+  }
+  .dd-seg__opt {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--dd-space-1);
+    min-height: calc(var(--dd-size-control-md) - 2 * var(--dd-space-1) - 2 * var(--dd-stroke-hair));
+    min-width: 0;
+    max-width: 100%;
+    padding: 0 var(--dd-space-3);
+    border: 0;
+    /* nested radius = outer radius - padding of .dd-seg */
+    border-radius: calc(var(--dd-radius-control) - var(--dd-space-1));
+    background: transparent;
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-label);
+    font-weight: var(--dd-fw-label);
+    white-space: nowrap;
+    text-align: center;
+    cursor: pointer;
+    transition:
+      background var(--dd-duration-fast) var(--dd-ease-out),
+      color var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .dd-seg__opt:hover:not(:disabled) {
+    background: var(--dd-color-hover);
+    color: var(--dd-color-text);
+  }
+  .dd-seg__opt.is-active {
+    background: var(--dd-color-select);
+    color: var(--dd-color-text);
+  }
+  .dd-seg__opt .dd-icon {
+    width: var(--dd-size-icon-sm);
+    height: var(--dd-size-icon-sm);
+    color: var(--dd-color-accent-text);
+  }
+
+  /* ---------------------------------------------------------------- Fields */
+  .dd-field {
+    display: flex;
+    align-items: center;
+    gap: var(--dd-space-2);
+    height: var(--dd-size-control-md);
+    min-width: 0;
+    padding: 0 var(--dd-space-3);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-radius: var(--dd-radius-control);
+    background: var(--dd-color-fill);
+    transition:
+      border-color var(--dd-duration-fast) var(--dd-ease-out),
+      box-shadow var(--dd-duration-fast) var(--dd-ease-out);
+  }
+  .dd-field:hover {
+    border-color: var(--dd-color-border-strong);
+  }
+  .dd-field.is-focus {
+    border-color: var(--dd-color-accent);
+    box-shadow: var(--dd-focus-field);
+  }
+  .dd-field.is-invalid {
+    border-color: var(--dd-color-danger);
+  }
+  .dd-field > .dd-icon {
+    color: var(--dd-color-text-muted);
+  }
+  .dd-field input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    outline: none;
+    box-shadow: none;
+    user-select: text;
+  }
+  .dd-field input::placeholder {
+    color: var(--dd-color-text-muted);
+  }
+  .dd-field__count {
+    flex: none;
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-small);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------------------------------------------------------------- Chips (state of an interior) */
+  .dd-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--dd-space-1);
+    flex: none;
+    max-width: 100%;
+    min-height: calc(var(--dd-size-control-sm) - var(--dd-space-2));
+    padding: 0 var(--dd-space-2);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-radius: var(--dd-radius-pill);
+    background: var(--dd-color-surface-2);
+    color: var(--dd-color-text-muted);
+    font-size: var(--dd-fs-small);
+    font-weight: var(--dd-fw-label);
+    line-height: var(--dd-lh-small);
+    white-space: nowrap;
+  }
+  .dd-chip::before {
+    content: '';
+    flex: none;
+    width: var(--dd-size-dot);
+    height: var(--dd-size-dot);
+    border-radius: 50%;
+    background: currentColor;
+  }
+  .dd-chip--on {
+    border-color: var(--dd-color-success-border);
+    background: var(--dd-color-success-bg);
+    color: var(--dd-color-success-text);
+  }
+  .dd-chip--modified {
+    border-color: var(--dd-color-accent-border);
+    background: var(--dd-color-accent-bg);
+    color: var(--dd-color-accent-text);
+  }
+  .dd-chip--unavailable {
+    border-color: var(--dd-color-warning-border);
+    background: var(--dd-color-warning-bg);
+    color: var(--dd-color-warning-text);
+  }
+  .dd-chip--plain::before {
+    display: none;
+  }
+
+  /* ---------------------------------------------------------------- Banner */
+  .dd-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--dd-space-3);
+    padding: var(--dd-space-3) var(--dd-space-4);
+    border: var(--dd-stroke-hair) solid var(--dd-color-info-border);
+    border-radius: var(--dd-radius-inner);
+    background: var(--dd-color-info-bg);
+    color: var(--dd-color-text);
+    font-size: var(--dd-fs-small);
+    line-height: var(--dd-lh-small);
+  }
+  .dd-banner > .dd-icon {
+    color: var(--dd-color-info-text);
+  }
+  .dd-banner--warning {
+    border-color: var(--dd-color-warning-border);
+    background: var(--dd-color-warning-bg);
+  }
+  .dd-banner--warning > .dd-icon {
+    color: var(--dd-color-warning-text);
+  }
+  .dd-banner__text {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+
+  /* ---------------------------------------------------------------- Spinner */
+  .dd-spinner {
+    flex: none;
+    width: var(--dd-size-icon-sm);
+    height: var(--dd-size-icon-sm);
+    border: var(--dd-stroke-strong) solid var(--dd-color-track);
+    border-top-color: var(--dd-color-accent-text);
+    border-radius: 50%;
+    animation: dd-spin 0.8s linear infinite;
+  }
+  @keyframes dd-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  /* ---------------------------------------------------------------- Modal (centred, the window never moves) */
+  .dd-modal-wrap {
+    position: fixed;
+    inset: 0;
+    z-index: var(--dd-z-modal);
+    display: grid;
+    place-items: center;
+    background: var(--dd-material-scrim-modal);
+    animation: dd-fade var(--dd-duration-fast) linear;
+  }
+  .dd-modal {
+    width: min(90vw, var(--dd-container-sm));
+    max-height: 86vh;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--dd-space-2);
+    padding: var(--dd-space-5);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border-strong);
+    border-radius: var(--dd-radius-panel);
+    background: var(--dd-material-dialog);
+    box-shadow: var(--dd-shadow-modal);
+  }
+  /* title, sentence and buttons share the same 20 px inset (padding of .dd-modal) */
+  .dd-modal__head {
+    font-size: var(--dd-fs-heading);
+    font-weight: var(--dd-fw-heading);
+    line-height: var(--dd-lh-heading);
+    overflow-wrap: anywhere;
+  }
+  .dd-modal__body {
+    min-height: 0;
+    overflow-y: auto;
+    color: var(--dd-color-text-muted);
+    line-height: var(--dd-lh-body);
+    overflow-wrap: break-word;
+  }
+  .dd-modal__foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--dd-space-3);
+    padding-top: var(--dd-space-3);
+  }
+  .dd-modal__foot > .dd-btn {
+    flex: 1 1 0;
+    min-width: fit-content;
+    white-space: normal;
+  }
+  @keyframes dd-fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  /* ---------------------------------------------------------------- Toast (bottom centre of the panel) */
+  .dd-toasts {
+    position: absolute;
+    left: 0;
+    right: 0;
+    /* above the footer of the fiche (control + its padding), never inside it */
+    bottom: calc(var(--dd-size-control-md) + var(--dd-space-6) + var(--dd-space-2));
+    z-index: var(--dd-z-toast);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--dd-space-2);
+    padding: 0 var(--dd-inset-page);
+    pointer-events: none;
+  }
+  .dd-toast {
+    display: flex;
+    align-items: center;
+    gap: var(--dd-space-3);
+    max-width: min(100%, var(--dd-container-sm));
+    min-height: var(--dd-size-control-md);
+    padding: var(--dd-space-2) var(--dd-space-2) var(--dd-space-2) var(--dd-space-4);
+    border: var(--dd-stroke-hair) solid var(--dd-color-border);
+    border-radius: var(--dd-radius-card);
+    background: var(--dd-material-modal);
+    box-shadow: var(--dd-shadow-pop);
+    pointer-events: auto;
+    animation: dd-fade var(--dd-duration-open) var(--dd-ease-out);
+  }
+  .dd-toast > .dd-icon {
+    color: var(--dd-color-success-text);
+  }
+  .dd-toast--info > .dd-icon {
+    color: var(--dd-color-info-text);
+  }
+  .dd-toast--error {
+    border-color: var(--dd-color-danger-border);
+  }
+  .dd-toast--error > .dd-icon {
+    color: var(--dd-color-danger-text);
+  }
+  .dd-toast__text {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+  .dd-toast__bar {
+    position: absolute;
+    left: var(--dd-space-4);
+    right: var(--dd-space-4);
+    bottom: 0;
+    height: var(--dd-stroke-strong);
+    border-radius: var(--dd-radius-pill);
+    background: var(--dd-color-accent);
+    transform-origin: left center;
+    animation: dd-countdown linear forwards;
+  }
+  .dd-toast.is-paused .dd-toast__bar {
+    animation-play-state: paused;
+  }
+  .dd-toast--undo {
+    position: relative;
+  }
+  @keyframes dd-countdown {
+    to {
+      transform: scaleX(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dd-modal-wrap,
+    .dd-toast {
+      animation: none;
+    }
+    .dd-switch__track,
+    .dd-switch__knob {
+      transition: none;
+    }
+  }
+}

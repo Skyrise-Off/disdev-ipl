@@ -1,0 +1,12 @@
+[
+  {
+    "id": "bounties.workshop.enhanced", "name": "Bottom Dollar Bounties workshop (Enhanced)", "family": "bounties", "group": "online",
+    "dlc": "mp2024_01_g9ec", "minBuild": 3889, "enhancedOnly": true,
+    "coords": [649.74, -2688.76, -50.0], "entry": null, "archetype": "m24_1_dlc_int_mod", "radius": 80, "default": true,
+    "ipls": { "base": ["m24_1_int_placement_m24_1_g9ec_interior_0_dlc_int_mod_milo_"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Interior of the Enhanced edition only (pack mp2024_01_g9ec). Listing only: no entity set."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "chopshop.garage.enhanced", "name": "The Chop Shop garage (Enhanced)", "family": "chopshop", "group": "online",
+    "dlc": "mp2023_02_g9ec", "minBuild": 3889, "enhancedOnly": true,
+    "coords": [1000.0, -2274.0, -50.0], "entry": null, "archetype": "m23_2_dlc_int_garage", "radius": 80, "default": true,
+    "ipls": { "base": ["m23_2_int_placement_m23_2_g9ec_interior_0_dlc_int_garage_milo_"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Interior of the Enhanced edition only (pack mp2023_02_g9ec). Listing only: no entity set."
+  }
+]

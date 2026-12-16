@@ -1,0 +1,87 @@
+[
+  {
+    "id": "heist.carrier.main", "name": "Aircraft carrier (Heists)", "family": "heist", "group": "online",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3082.3117, -4717.1191, 15.2622], "entry": [3058.0, -4700.8, 6.08, 0.0], "entryVerified": false, "archetype": null, "radius": 300, "default": true,
+    "ipls": { "base": ["hei_carrier", "hei_carrier_int1", "hei_carrier_int2", "hei_carrier_int3", "hei_carrier_int4", "hei_carrier_int5", "hei_carrier_int6", "hei_carrier_lodlights"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_heists/carrier"], "verified": null
+  },
+  {
+    "id": "heist.yacht.main", "name": "Heist yacht", "family": "heist", "group": "online",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-2043.974, -1031.582, 11.981], "entry": [-2023.45, -1038.18, 8.06, 0.0], "entryVerified": false, "archetype": null, "radius": 200, "default": true,
+    "ipls": { "base": ["hei_yacht_heist", "hei_yacht_heist_bar", "hei_yacht_heist_bar_lod", "hei_yacht_heist_bedrm", "hei_yacht_heist_bedrm_lod", "hei_yacht_heist_bridge", "hei_yacht_heist_bridge_lod", "hei_yacht_heist_enginrm", "hei_yacht_heist_enginrm_lod", "hei_yacht_heist_lod", "hei_yacht_heist_lounge", "hei_yacht_heist_lounge_lod", "hei_yacht_heist_slod"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["yachtWater"],
+    "sources": ["S1", "S6:bob74_ipl/dlc_heists/yacht"], "verified": null,
+    "notes": "Jacuzzi water: object apa_mp_apa_yacht_jacuzzi_ripple1 at (-2023.773, -1038.0, 5.40), created by the engine (special yachtWater)."
+  },
+  {
+    "id": "world.fix.bahamamamas", "name": "Bahama Mamas West", "family": "world", "group": "world",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1395.68, -600.04, 29.75], "entry": [-1387.08, -588.4, 30.32, 0.0], "entryVerified": false, "archetype": "v_bahama", "radius": 60, "default": true,
+    "ipls": { "base": ["hei_sm_16_interior_v_bahama_milo_"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S6:bob74_ipl/gtav/base"], "verified": null
+  },
+  {
+    "id": "gtao.apartment.integrityway", "name": "High-end apartment (4 Integrity Way, Apt 30)", "family": "gtao", "group": "online",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-35.31277, -580.4199, 88.71221], "entry": [-18.47, -591.43, 90.11, 339.3], "entryVerified": false, "archetype": "hei_dlc_apart_high_new", "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/gta_online/apartment_hi_1"], "verified": null
+  },
+  {
+    "id": "gtao.apartment.delperro", "name": "High-end apartment (Del Perro Heights, Apt 7)", "family": "gtao", "group": "online",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1477.14, -538.7499, 55.5264], "entry": [-1471.88, -530.75, 63.35, 0.0], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/gta_online/apartment_hi_2"], "verified": null,
+    "notes": "Probably archetype hei_dlc_apart_high_new (same model as 4 Integrity Way); not matched in S2."
+  },
+  {
+    "id": "heist.bank.pacific", "name": "Pacific Standard Bank", "family": "heist", "group": "world",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [247.91, 218.04, 106.28], "entry": null, "archetype": "hei_heist_ornate_bank", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Placement hei_hw1_02_interior_2_heist_ornate_bank_milo_. Part of the map: listed for the teleports and the custom MLO check, nothing is requested."
+  },
+  {
+    "id": "heist.bank.greatocean", "name": "Fleeca bank (Great Ocean Highway)", "family": "heist", "group": "world",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-2962.59, 478.24, 15.77], "entry": null, "archetype": "hei_generic_bank_dlc", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Placement hei_ch1_01_interior_0_generic_bank_dlc_milo_. Part of the map: listed for the teleports and the custom MLO check, nothing is requested."
+  },
+  {
+    "id": "heist.police.missionrow", "name": "Mission Row police station", "family": "heist", "group": "world",
+    "dlc": "mpheist", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [442.43, -985.07, 30.89], "entry": null, "archetype": "hei_heist_police_dlc", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Placement hei_dt1_19_interior_0_heist_police_dlc_milo_. Part of the map: listed for the teleports and the custom MLO check, nothing is requested."
+  }
+]

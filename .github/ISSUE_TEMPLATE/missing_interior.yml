@@ -1,0 +1,22 @@
+name: Missing or wrong interior
+description: An interior, style, entity set or IPL of the game is missing or wrong in the catalogue.
+labels: [catalogue]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: Name of the place in the game and its update (DLC).
+    validations:
+      required: true
+  - type: input
+    id: interior
+    attributes:
+      label: Interior id (if it is in the catalogue)
+  - type: textarea
+    id: facts
+    attributes:
+      label: Facts
+      description: IPL names, entity set names, coordinates, and where you read them (game scripts, a data dump, a page). Please do not paste files of the game.
+    validations:
+      required: true

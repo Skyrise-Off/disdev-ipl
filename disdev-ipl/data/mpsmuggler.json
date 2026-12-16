@@ -1,0 +1,37 @@
+[
+  {
+    "id": "smuggler.hangar.main", "name": "Aircraft hangar", "family": "smuggler", "group": "online",
+    "dlc": "mpsmuggler", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1267.0, -3013.135, -49.5], "entry": [-1253.66, -2998.8, -48.49, 0.0], "entryVerified": false, "archetype": "sm_smugdlc_int_01", "radius": 120, "default": true,
+    "ipls": { "base": ["sm_smugdlc_interior_placement_interior_0_smugdlc_int_01_milo_"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "floor": { "default": "plain", "values": { "plain": { "sets": ["set_floor_1"] }, "raw": { "sets": ["set_floor_2"] } } },
+      "decal": { "default": "decal1", "values": { "decal1": { "sets": ["set_floor_decal_1"] }, "decal2": { "sets": ["set_floor_decal_2"] }, "decal3": { "sets": ["set_floor_decal_3"] }, "decal4": { "sets": ["set_floor_decal_4"] }, "decal5": { "sets": ["set_floor_decal_5"] }, "decal6": { "sets": ["set_floor_decal_6"] }, "decal7": { "sets": ["set_floor_decal_7"] }, "decal8": { "sets": ["set_floor_decal_8"] }, "decal9": { "sets": ["set_floor_decal_9"] } } },
+      "office": { "default": "basic", "values": { "basic": { "sets": ["set_office_basic"] }, "modern": { "sets": ["set_office_modern"] }, "traditional": { "sets": ["set_office_traditional"] } } },
+      "bedroom": { "default": "modern", "values": { "modern": { "sets": ["set_bedroom_modern"] }, "traditional": { "sets": ["set_bedroom_traditional"] } } },
+      "blinds": { "default": "open", "values": { "open": { "sets": ["set_bedroom_blinds_open"] }, "closed": { "sets": ["set_bedroom_blinds_closed"] } } },
+      "ceilinglights": { "default": "yellow", "values": { "yellow": { "sets": ["set_lighting_hangar_a"] }, "b": { "sets": ["set_lighting_hangar_b"] }, "c": { "sets": ["set_lighting_hangar_c"] } } },
+      "walllights": { "default": "neutral", "values": { "neutral": { "sets": ["set_lighting_wall_neutral"] }, "tint01": { "sets": ["set_lighting_wall_tint01"] }, "tint02": { "sets": ["set_lighting_wall_tint02"] }, "tint03": { "sets": ["set_lighting_wall_tint03"] }, "tint04": { "sets": ["set_lighting_wall_tint04"] }, "tint05": { "sets": ["set_lighting_wall_tint05"] }, "tint06": { "sets": ["set_lighting_wall_tint06"] }, "tint07": { "sets": ["set_lighting_wall_tint07"] }, "tint08": { "sets": ["set_lighting_wall_tint08"] }, "tint09": { "sets": ["set_lighting_wall_tint09"] } } }
+    },
+    "tint": { "sets": ["set_tint_shell"], "default": 1, "max": 9 },
+    "tints": {
+      "decal": { "sets": ["set_floor_decal_1", "set_floor_decal_2", "set_floor_decal_3", "set_floor_decal_4", "set_floor_decal_5", "set_floor_decal_6", "set_floor_decal_7", "set_floor_decal_8", "set_floor_decal_9"], "default": 1, "max": 9 },
+      "crane": { "sets": ["set_crane_tint"], "default": 1, "max": 9 },
+      "modarea": { "sets": ["set_modarea"], "default": 1, "max": 9 },
+      "bedroom": { "sets": ["set_bedroom_tint"], "default": 1, "max": 9 },
+      "fakelights": { "sets": ["set_lighting_tint_props"], "default": 2, "max": 2 }
+    },
+    "options": {
+      "shell": { "sets": ["set_tint_shell"], "default": true },
+      "crane": { "sets": ["set_crane_tint"], "default": true },
+      "modarea": { "sets": ["set_modarea"], "default": true },
+      "bedroomtint": { "sets": ["set_bedroom_tint"], "default": true },
+      "fakelights": { "sets": ["set_lighting_tint_props"], "default": true },
+      "clutter": { "sets": ["set_bedroom_clutter"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_smuggler/hangar"], "verified": null,
+    "notes": "Shell tint default not recorded from bob74 (1 used). Which floor set is 'plain' to check in game."
+  }
+]

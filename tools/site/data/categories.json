@@ -1,0 +1,12 @@
+{
+  "_comment": "Kinds of places of the home page and of the catalogue: id, Tabler icon of the site sprite, picture family (key of pictures.json) and the families it holds. Every family of the catalogue must be in exactly one category (tools/site/lib/data.js checks it). Names and texts: tools/site/i18n/<lang>/strings.json, key categories.",
+  "categories": [
+    { "id": "base", "picture": "world", "families": ["world", "story", "northyankton"] },
+    { "id": "homes", "picture": "mansions", "families": ["gtao", "highlife", "apartment", "mansions"] },
+    { "id": "yachts", "picture": "yacht", "families": ["yacht", "summer"] },
+    { "id": "offices", "picture": "executive", "families": ["executive", "contract", "moneyfronts", "enterprises"] },
+    { "id": "business", "picture": "gunrunning", "families": ["biker", "importexport", "gunrunning", "smuggler", "tuner", "chopshop", "bounties", "drugwars"] },
+    { "id": "heists", "picture": "cayoperico", "families": ["heist", "casinoheist", "cayoperico", "doomsday", "sabotage", "mercenaries", "kortz"] },
+    { "id": "venues", "picture": "afterhours", "families": ["afterhours", "arena", "casino"] }
+  ]
+}

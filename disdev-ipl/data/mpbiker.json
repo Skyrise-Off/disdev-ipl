@@ -1,0 +1,209 @@
+[
+  {
+    "id": "biker.clubhouse.1", "name": "Biker clubhouse 1 (warehouse style)", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1107.04, -3157.399, -37.51859], "entry": [1110.14, -3164.25, -37.52, 356.0], "entryVerified": false, "archetype": "bkr_biker_dlc_int_01", "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_biker_interior_placement_interior_0_biker_dlc_int_01_milo_"], "byStyle": {} },
+    "styles": { "default": "plain", "values": ["brick", "plain"] },
+    "styleSets": { "brick": ["walls_01"], "plain": ["walls_02"] },
+    "variants": {
+      "furnishings": { "default": "set1", "values": { "set1": { "sets": ["furnishings_01"] }, "set2": { "sets": ["furnishings_02"] } } },
+      "decoration": { "default": "set1", "values": { "set1": { "sets": ["decorative_01"] }, "set2": { "sets": ["decorative_02"] } } },
+      "mural": { "default": "mural01", "values": { "mural01": { "sets": ["mural_01"] }, "mural02": { "sets": ["mural_02"] }, "mural03": { "sets": ["mural_03"] }, "mural04": { "sets": ["mural_04"] }, "mural05": { "sets": ["mural_05"] }, "mural06": { "sets": ["mural_06"] }, "mural07": { "sets": ["mural_07"] }, "mural08": { "sets": ["mural_08"] }, "mural09": { "sets": ["mural_09"] } } },
+      "gunlocker": { "default": "off", "values": { "on": { "sets": ["gun_locker"] }, "off": { "sets": ["no_gun_locker"] } } },
+      "modbooth": { "default": "off", "values": { "on": { "sets": ["mod_booth"] }, "off": { "sets": ["no_mod_booth"] } } },
+      "stash_meth": { "default": null, "values": { "1": { "sets": ["meth_stash1"] }, "2": { "sets": ["meth_stash1", "meth_stash2"] }, "3": { "sets": ["meth_stash1", "meth_stash2", "meth_stash3"] } } },
+      "stash_cash": { "default": null, "values": { "1": { "sets": ["cash_stash1"] }, "2": { "sets": ["cash_stash1", "cash_stash2"] }, "3": { "sets": ["cash_stash1", "cash_stash2", "cash_stash3"] } } },
+      "stash_weed": { "default": null, "values": { "1": { "sets": ["weed_stash1"] }, "2": { "sets": ["weed_stash1", "weed_stash2"] }, "3": { "sets": ["weed_stash1", "weed_stash2", "weed_stash3"] } } },
+      "stash_coke": { "default": null, "values": { "1": { "sets": ["coke_stash1"] }, "2": { "sets": ["coke_stash1", "coke_stash2"] }, "3": { "sets": ["coke_stash1", "coke_stash2", "coke_stash3"] } } },
+      "stash_counterfeit": { "default": null, "values": { "1": { "sets": ["counterfeit_stash1"] }, "2": { "sets": ["counterfeit_stash1", "counterfeit_stash2"] }, "3": { "sets": ["counterfeit_stash1", "counterfeit_stash2", "counterfeit_stash3"] } } },
+      "stash_documents": { "default": null, "values": { "1": { "sets": ["id_stash1"] }, "2": { "sets": ["id_stash1", "id_stash2"] }, "3": { "sets": ["id_stash1", "id_stash2", "id_stash3"] } } }
+    },
+    "tint": { "sets": ["walls_01", "walls_02"], "default": 3, "max": 9 },
+    "tints": { "furnishings": { "sets": ["furnishings_01", "furnishings_02"], "default": 3, "max": 9 } },
+    "options": {}, "timecycles": [], "exclusiveWith": [], "signage": "biker_club_name",
+    "sources": ["S2", "S4:docs/fivem/recherche-remplissage-coffre-reserve.md", "S6:bob74_ipl/dlc_bikers/clubhouse1"], "verified": null,
+    "notes": "Stash fill levels modelled as cumulative (bob74); stash names checked against S4 (R3)."
+  },
+  {
+    "id": "biker.clubhouse.2", "name": "Biker clubhouse 2 (barn style)", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [998.4809, -3164.711, -38.90733], "entry": [998.82, -3164.34, -38.91, 266.9], "entryVerified": false, "archetype": "bkr_biker_dlc_int_02", "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_biker_interior_placement_interior_1_biker_dlc_int_02_milo_"], "byStyle": {} },
+    "styles": { "default": "brick", "values": ["brick", "plain"] },
+    "styleSets": { "brick": ["walls_01"], "plain": ["walls_02"] },
+    "variants": {
+      "furnishings": { "default": "set2", "values": { "set1": { "sets": ["furnishings_01"] }, "set2": { "sets": ["furnishings_02"] } } },
+      "decoration": { "default": "set2", "values": { "set1": { "sets": ["decorative_01"] }, "set2": { "sets": ["decorative_02"] } } },
+      "mural": { "default": "mural09", "values": { "mural01": { "sets": ["mural_01"] }, "mural02": { "sets": ["mural_02"] }, "mural03": { "sets": ["mural_03"] }, "mural04": { "sets": ["mural_04"] }, "mural05": { "sets": ["mural_05"] }, "mural06": { "sets": ["mural_06"] }, "mural07": { "sets": ["mural_07"] }, "mural08": { "sets": ["mural_08"] }, "mural09": { "sets": ["mural_09"] } } },
+      "gunlocker": { "default": "off", "values": { "on": { "sets": ["gun_locker"] }, "off": { "sets": ["no_gun_locker"] } } },
+      "modbooth": { "default": "off", "values": { "on": { "sets": ["mod_booth"] }, "off": { "sets": ["no_mod_booth"] } } },
+      "stash_meth": { "default": null, "values": { "small": { "sets": ["meth_small"] }, "medium": { "sets": ["meth_medium"] }, "large": { "sets": ["meth_large"] } } },
+      "stash_cash": { "default": null, "values": { "small": { "sets": ["cash_small"] }, "medium": { "sets": ["cash_medium"] }, "large": { "sets": ["cash_large"] } } },
+      "stash_weed": { "default": null, "values": { "small": { "sets": ["weed_small"] }, "medium": { "sets": ["weed_medium"] }, "large": { "sets": ["weed_large"] } } },
+      "stash_coke": { "default": null, "values": { "small": { "sets": ["coke_small"] }, "medium": { "sets": ["coke_medium"] }, "large": { "sets": ["coke_large"] } } },
+      "stash_counterfeit": { "default": null, "values": { "small": { "sets": ["counterfeit_small"] }, "medium": { "sets": ["counterfeit_medium"] }, "large": { "sets": ["counterfeit_large"] } } },
+      "stash_documents": { "default": null, "values": { "small": { "sets": ["id_small"] }, "medium": { "sets": ["id_medium"] }, "large": { "sets": ["id_large"] } } }
+    },
+    "tint": { "sets": ["walls_01", "walls_02"], "default": 8, "max": 9 },
+    "tints": {
+      "lowerwalls": { "sets": ["lower_walls_default"], "default": 8, "max": 9 },
+      "furnishings": { "sets": ["furnishings_01", "furnishings_02"], "default": 8, "max": 9 }
+    },
+    "options": { "lowerwalls": { "sets": ["lower_walls_default"], "default": true } },
+    "timecycles": [], "exclusiveWith": [], "signage": "biker_club_name",
+    "sources": ["S2", "S6:bob74_ipl/dlc_bikers/clubhouse2"], "verified": null,
+    "notes": "Stash set names (*_small/_medium/_large) and whether they stack: to check against S5."
+  },
+  {
+    "id": "biker.lab.cocaine", "name": "Cocaine lockup", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1093.6, -3196.6, -38.99841], "entry": null, "archetype": "bkr_biker_dlc_int_ware03", "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_biker_interior_placement_interior_4_biker_dlc_int_ware03_milo_"], "byStyle": {} },
+    "styles": { "default": "basic", "values": ["basic", "upgrade"] },
+    "styleSets": {
+      "basic": ["set_up", "equipment_basic", "production_basic", "table_equipment"],
+      "upgrade": ["set_up", "equipment_upgrade", "production_upgrade", "table_equipment", "table_equipment_upgrade"]
+    },
+    "variants": {
+      "security": { "default": "low", "values": { "low": { "sets": ["security_low"] }, "high": { "sets": ["security_high"] } } },
+      "press": { "default": "basic", "values": { "basic": { "sets": ["coke_press_basic"] }, "upgrade": { "sets": ["coke_press_upgrade"] } } }
+    },
+    "tint": null,
+    "options": {
+      "cut_01": { "sets": ["coke_cut_01"], "default": false }, "cut_02": { "sets": ["coke_cut_02"], "default": false }, "cut_03": { "sets": ["coke_cut_03"], "default": false },
+      "cut_04": { "sets": ["coke_cut_04"], "default": false }, "cut_05": { "sets": ["coke_cut_05"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S4:am_mp_biker_warehouse", "S6:bob74_ipl/dlc_bikers/cocaine"], "verified": null,
+    "notes": "Game logic (S4, R2): table_equipment_upgrade is added on top of table_equipment; the press set only exists while the lab is idle (variant press = null while producing); security_low is the game default. bob74 swaps table sets and loads no security set."
+  },
+  {
+    "id": "biker.lab.counterfeit", "name": "Counterfeit cash factory", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1121.897, -3195.338, -40.4025], "entry": [1118.72, -3193.27, -40.4, 177.3], "entryVerified": false, "archetype": "bkr_biker_dlc_int_ware04", "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_biker_interior_placement_interior_5_biker_dlc_int_ware04_milo_"], "byStyle": {} },
+    "styles": { "default": "basicprod", "values": ["basic", "basicprod", "upgrade", "upgradeprod"] },
+    "styleSets": {
+      "basic": ["counterfeit_standard_equip_no_prod"],
+      "basicprod": ["counterfeit_standard_equip"],
+      "upgrade": ["counterfeit_upgrade_equip_no_prod"],
+      "upgradeprod": ["counterfeit_upgrade_equip"]
+    },
+    "variants": {
+      "security": { "default": "high", "values": { "low": { "sets": ["counterfeit_low_security"] }, "high": { "sets": ["counterfeit_security"] } } },
+      "dryer1": { "default": "open", "values": { "on": { "sets": ["dryera_on"] }, "off": { "sets": ["dryera_off"] }, "open": { "sets": ["dryera_open"] } } },
+      "dryer2": { "default": "on", "values": { "on": { "sets": ["dryerb_on"] }, "off": { "sets": ["dryerb_off"] }, "open": { "sets": ["dryerb_open"] } } },
+      "dryer3": { "default": "on", "values": { "on": { "sets": ["dryerc_on"] }, "off": { "sets": ["dryerc_off"] }, "open": { "sets": ["dryerc_open"] } } },
+      "dryer4": { "default": "on", "values": { "on": { "sets": ["dryerd_on"] }, "off": { "sets": ["dryerd_off"] }, "open": { "sets": ["dryerd_open"] } } }
+    },
+    "tint": null,
+    "options": {
+      "cash": { "sets": ["counterfeit_cashpile20a", "counterfeit_cashpile20b", "counterfeit_cashpile20c", "counterfeit_cashpile20d"], "default": true },
+      "specialchairs": { "sets": ["special_chairs"], "default": false },
+      "cutter": { "sets": ["money_cutter"], "default": true },
+      "setup": { "sets": ["counterfeit_setup"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:am_mp_biker_warehouse", "S6:bob74_ipl/dlc_bikers/counterfeit_cash"], "verified": null,
+    "notes": "S5: the game shows the four counterfeit_cashpile20a-d sets together while there is stock, and never uses the 10 and 100 piles listed by bob74 (removed)."
+  },
+  {
+    "id": "biker.lab.documents", "name": "Document forgery office", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1165.0, -3196.6, -39.01306], "entry": null, "archetype": "bkr_biker_dlc_int_ware05", "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_biker_interior_placement_interior_6_biker_dlc_int_ware05_milo_"], "byStyle": {} },
+    "styles": { "default": "basic", "values": ["basic", "upgrade"] },
+    "styleSets": { "basic": ["interior_basic"], "upgrade": ["interior_upgrade"] },
+    "variants": {
+      "equipment": { "default": "basic", "values": { "basic": { "sets": ["equipment_basic"] }, "upgrade": { "sets": ["equipment_upgrade"] } } },
+      "security": { "default": "low", "values": { "low": { "sets": ["security_low"] }, "high": { "sets": ["security_high"] } } }
+    },
+    "tint": null,
+    "options": {
+      "chairs": { "sets": ["chair01", "chair02", "chair03", "chair04", "chair05", "chair06", "chair07"], "default": true },
+      "production": { "sets": ["production"], "default": false },
+      "setup": { "sets": ["set_up"], "default": false },
+      "clutter": { "sets": ["clutter"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_bikers/document_forgery"], "verified": null
+  },
+  {
+    "id": "biker.lab.meth", "name": "Meth lab", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1009.5, -3196.6, -38.99682], "entry": null, "archetype": "bkr_biker_dlc_int_ware01", "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_biker_interior_placement_interior_2_biker_dlc_int_ware01_milo_"], "byStyle": {} },
+    "styles": { "default": "empty", "values": ["empty", "basic", "upgrade"] },
+    "styleSets": {
+      "empty": ["meth_lab_empty"],
+      "basic": ["meth_lab_basic", "meth_lab_setup"],
+      "upgrade": ["meth_lab_upgrade", "meth_lab_setup"]
+    },
+    "tint": null,
+    "options": {
+      "security": { "sets": ["meth_lab_security_high"], "default": false },
+      "production": { "sets": ["meth_lab_production"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S4:am_mp_biker_warehouse", "S6:bob74_ipl/dlc_bikers/meth"], "verified": null,
+    "notes": "S4 (R1): the game has no low security set; meth_lab_production follows supplies. The game also sets timecycle mp_bkr_ware01 (not applied: the timecycles field needs a room id)."
+  },
+  {
+    "id": "biker.lab.weed", "name": "Weed farm", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1051.491, -3196.536, -39.14842], "entry": [1049.6, -3196.6, -38.5, 0.0], "entryVerified": false, "archetype": "bkr_biker_dlc_int_ware02", "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_biker_interior_placement_interior_3_biker_dlc_int_ware02_milo_"], "byStyle": {} },
+    "styles": { "default": "upgrade", "values": ["standard", "upgrade"] },
+    "styleSets": { "standard": ["weed_standard_equip"], "upgrade": ["weed_upgrade_equip"] },
+    "variants": {
+      "security": { "default": "basic", "values": { "basic": { "sets": ["weed_low_security"] }, "upgrade": { "sets": ["weed_security_upgrade"] } } },
+      "plant_a": { "default": "medium", "values": { "small": { "sets": ["weed_growtha_stage1"] }, "medium": { "sets": ["weed_growtha_stage1", "weed_growtha_stage2"] }, "full": { "sets": ["weed_growtha_stage1", "weed_growtha_stage2", "weed_growtha_stage3"] } } },
+      "plant_b": { "default": "full", "values": { "small": { "sets": ["weed_growthb_stage1"] }, "medium": { "sets": ["weed_growthb_stage1", "weed_growthb_stage2"] }, "full": { "sets": ["weed_growthb_stage1", "weed_growthb_stage2", "weed_growthb_stage3"] } } },
+      "plant_c": { "default": "medium", "values": { "small": { "sets": ["weed_growthc_stage1"] }, "medium": { "sets": ["weed_growthc_stage1", "weed_growthc_stage2"] }, "full": { "sets": ["weed_growthc_stage1", "weed_growthc_stage2", "weed_growthc_stage3"] } } },
+      "plant_d": { "default": "full", "values": { "small": { "sets": ["weed_growthd_stage1"] }, "medium": { "sets": ["weed_growthd_stage1", "weed_growthd_stage2"] }, "full": { "sets": ["weed_growthd_stage1", "weed_growthd_stage2", "weed_growthd_stage3"] } } },
+      "plant_e": { "default": "medium", "values": { "small": { "sets": ["weed_growthe_stage1"] }, "medium": { "sets": ["weed_growthe_stage1", "weed_growthe_stage2"] }, "full": { "sets": ["weed_growthe_stage1", "weed_growthe_stage2", "weed_growthe_stage3"] } } },
+      "plant_f": { "default": "full", "values": { "small": { "sets": ["weed_growthf_stage1"] }, "medium": { "sets": ["weed_growthf_stage1", "weed_growthf_stage2"] }, "full": { "sets": ["weed_growthf_stage1", "weed_growthf_stage2", "weed_growthf_stage3"] } } },
+      "plant_g": { "default": "medium", "values": { "small": { "sets": ["weed_growthg_stage1"] }, "medium": { "sets": ["weed_growthg_stage1", "weed_growthg_stage2"] }, "full": { "sets": ["weed_growthg_stage1", "weed_growthg_stage2", "weed_growthg_stage3"] } } },
+      "plant_h": { "default": "full", "values": { "small": { "sets": ["weed_growthh_stage1"] }, "medium": { "sets": ["weed_growthh_stage1", "weed_growthh_stage2"] }, "full": { "sets": ["weed_growthh_stage1", "weed_growthh_stage2", "weed_growthh_stage3"] } } },
+      "plant_i": { "default": "full", "values": { "small": { "sets": ["weed_growthi_stage1"] }, "medium": { "sets": ["weed_growthi_stage1", "weed_growthi_stage2"] }, "full": { "sets": ["weed_growthi_stage1", "weed_growthi_stage2", "weed_growthi_stage3"] } } },
+      "light_a": { "default": "standard", "values": { "standard": { "sets": ["light_growtha_stage23_standard"] }, "upgrade": { "sets": ["light_growtha_stage23_upgrade"] } } },
+      "light_b": { "default": "standard", "values": { "standard": { "sets": ["light_growthb_stage23_standard"] }, "upgrade": { "sets": ["light_growthb_stage23_upgrade"] } } },
+      "light_c": { "default": "standard", "values": { "standard": { "sets": ["light_growthc_stage23_standard"] }, "upgrade": { "sets": ["light_growthc_stage23_upgrade"] } } },
+      "light_d": { "default": "standard", "values": { "standard": { "sets": ["light_growthd_stage23_standard"] }, "upgrade": { "sets": ["light_growthd_stage23_upgrade"] } } },
+      "light_e": { "default": "standard", "values": { "standard": { "sets": ["light_growthe_stage23_standard"] }, "upgrade": { "sets": ["light_growthe_stage23_upgrade"] } } },
+      "light_f": { "default": "standard", "values": { "standard": { "sets": ["light_growthf_stage23_standard"] }, "upgrade": { "sets": ["light_growthf_stage23_upgrade"] } } },
+      "light_g": { "default": "standard", "values": { "standard": { "sets": ["light_growthg_stage23_standard"] }, "upgrade": { "sets": ["light_growthg_stage23_upgrade"] } } },
+      "light_h": { "default": "standard", "values": { "standard": { "sets": ["light_growthh_stage23_standard"] }, "upgrade": { "sets": ["light_growthh_stage23_upgrade"] } } },
+      "light_i": { "default": "standard", "values": { "standard": { "sets": ["light_growthi_stage23_standard"] }, "upgrade": { "sets": ["light_growthi_stage23_upgrade"] } } }
+    },
+    "tint": null,
+    "options": {
+      "hoses": { "sets": ["weed_hosea", "weed_hoseb", "weed_hosec", "weed_hosed", "weed_hosee", "weed_hosef", "weed_hoseg", "weed_hoseh", "weed_hosei"], "default": false },
+      "production": { "sets": ["weed_production"], "default": false },
+      "setup": { "sets": ["weed_set_up"], "default": false },
+      "drying": { "sets": ["weed_drying"], "default": false },
+      "chairs": { "sets": ["weed_chairs"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S4:am_mp_biker_warehouse", "S6:bob74_ipl/dlc_bikers/weed"], "verified": null,
+    "notes": "S4 (R1): growth stages are cumulative; timecycles mp_bkr_ware02_standard / _upgrade / _dry used by the game (not applied: the timecycles field needs a room id)."
+  },
+  {
+    "id": "biker.clubhouse.lost", "name": "The Lost MC clubhouse (East Vinewood)", "family": "biker", "group": "online",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [981.27124, -97.90472, 76.03229], "entry": [983.27, -99.32, 74.85, 0.0], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["bkr_bi_hw1_13_int"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1"], "verified": null,
+    "notes": "Not managed by bob74. coords = S1 IPL centre."
+  },
+  {
+    "id": "world.fix.bikerdoor", "name": "Biker door fix (Rancho)", "family": "world", "group": "world",
+    "dlc": "mpbiker", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [972.7622, -1830.8691, 32.242096], "entry": null, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["bkr_bi_id1_23_door"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/gtav/base"], "verified": null
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "casino.building.main", "name": "Diamond Casino & Resort", "family": "casino", "group": "online",
+    "dlc": "mpvinewood", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [1100.0, 220.0, -50.0], "entry": [1087.94, 216.98, -49.2, 0.0], "entryVerified": false, "archetype": null, "radius": 150, "default": true,
+    "ipls": { "base": ["hei_dlc_windows_casino", "vw_dlc_casino_door", "hei_dlc_casino_door", "vw_casino_main"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "variants": {
+      "aircon": { "default": "normal", "values": { "normal": { "sets": [], "ipls": ["hei_dlc_casino_aircon"] }, "broken": { "sets": [], "ipls": ["ch_dlc_casino_aircon_broken"] } } }
+    },
+    "options": {
+      "cameras": { "sets": [], "ipls": ["ch_h3_casino_cameras"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_casino/casino", "S5:gb_casino_heist", "S5:fm_mission_controller"], "verified": null,
+    "notes": "coords = casino interior origin used by bob74 for the garage and car park; the main hall point to check with /ipldebug. Roof states of the Diamond Casino Heist, not in bob74 (S1 ipls.json, confirmed by S5): gb_casino_heist (prep mission) removes hei_dlc_casino_aircon and requests ch_dlc_casino_aircon_broken (roof air conditioning sabotaged); fm_mission_controller removes ch_h3_casino_cameras when the crew has disabled the security cameras (present in normal play, so on by default). Not added: hei_dlc_casino_door_broken and hei_vw_dlc_casino_door_replay (S1 only, no game script loads them), ch_cutscene_casino (cutscene only, requested and removed by the scripts around a cutscene), vw_casino_billboard (S1 only, city billboard at 613, -163)."
+  },
+  {
+    "id": "casino.garage.main", "name": "Diamond Casino garage and car park", "family": "casino", "group": "online",
+    "dlc": "mpvinewood", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [1100.0, 220.0, -50.0], "entry": null, "archetype": null, "radius": 120, "default": true,
+    "ipls": { "base": ["vw_casino_garage", "vw_casino_carpark"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_casino/casino"], "verified": null
+  },
+  {
+    "id": "casino.penthouse.main", "name": "Diamond Casino penthouse", "family": "casino", "group": "online",
+    "dlc": "mpvinewood", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [976.636, 70.295, 115.164], "entry": [969.82, 63.1, 112.56, 244.2], "entryVerified": false, "archetype": "vw_dlc_casino_apart", "radius": 80, "default": true,
+    "ipls": { "base": ["vw_casino_penthouse"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "pattern": { "default": "pattern01", "values": { "pattern01": { "sets": ["Set_Pent_Pattern_01"] }, "pattern02": { "sets": ["Set_Pent_Pattern_02"] }, "pattern03": { "sets": ["Set_Pent_Pattern_03"] }, "pattern04": { "sets": ["Set_Pent_Pattern_04"] }, "pattern05": { "sets": ["Set_Pent_Pattern_05"] }, "pattern06": { "sets": ["Set_Pent_Pattern_06"] }, "pattern07": { "sets": ["Set_Pent_Pattern_07"] }, "pattern08": { "sets": ["Set_Pent_Pattern_08"] }, "pattern09": { "sets": ["Set_Pent_Pattern_09"] } } },
+      "spabar": { "default": "open", "values": { "open": { "sets": ["Set_Pent_Spa_Bar_Open"] }, "closed": { "sets": ["Set_Pent_Spa_Bar_Closed"] } } },
+      "mediabar": { "default": "open", "values": { "open": { "sets": ["Set_Pent_Media_Bar_Open"] }, "closed": { "sets": ["Set_Pent_Media_Bar_Closed"] } } },
+      "dealer": { "default": "open", "values": { "open": { "sets": ["Set_Pent_Dealer"] }, "closed": { "sets": ["Set_Pent_NoDealer"] } } },
+      "arcade": { "default": null, "values": { "retro": { "sets": ["Set_Pent_Arcade_Retro"] }, "modern": { "sets": ["Set_Pent_Arcade_Modern"] } } },
+      "barlight": { "default": null, "values": { "light0": { "sets": ["set_pent_bar_light_0"] }, "light1": { "sets": ["set_pent_bar_light_01"] }, "light2": { "sets": ["set_pent_bar_light_02"] } } },
+      "barparty": { "default": null, "values": { "party0": { "sets": ["set_pent_bar_party_0"] }, "party1": { "sets": ["set_pent_bar_party_1"] }, "party2": { "sets": ["set_pent_bar_party_2"] }, "after": { "sets": ["set_pent_bar_party_after"] } } }
+    },
+    "tint": { "sets": ["Set_Pent_Tint_Shell"], "default": 1, "max": 3 },
+    "tints": { "pattern": { "sets": ["Set_Pent_Pattern_01", "Set_Pent_Pattern_02", "Set_Pent_Pattern_03", "Set_Pent_Pattern_04", "Set_Pent_Pattern_05", "Set_Pent_Pattern_06", "Set_Pent_Pattern_07", "Set_Pent_Pattern_08", "Set_Pent_Pattern_09"], "default": 1, "max": 3 } },
+    "options": {
+      "shell": { "sets": ["Set_Pent_Tint_Shell"], "default": true },
+      "barclutter": { "sets": ["Set_Pent_Bar_Clutter"], "default": false },
+      "clutter_1": { "sets": ["Set_Pent_Clutter_01"], "default": false },
+      "clutter_2": { "sets": ["Set_Pent_Clutter_02"], "default": false },
+      "clutter_3": { "sets": ["Set_Pent_Clutter_03"], "default": false },
+      "block_guest": { "sets": ["Set_Pent_GUEST_BLOCKER"], "default": false },
+      "block_lounge": { "sets": ["Set_Pent_LOUNGE_BLOCKER"], "default": false },
+      "block_office": { "sets": ["Set_Pent_OFFICE_BLOCKER"], "default": false },
+      "block_cinema": { "sets": ["Set_Pent_CINE_BLOCKER"], "default": false },
+      "block_spa": { "sets": ["Set_Pent_SPA_BLOCKER"], "default": false },
+      "block_bar": { "sets": ["Set_Pent_BAR_BLOCKER"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_casino/penthouse"], "verified": null,
+    "notes": "Tint ranges (0-3) as used by bob74 for the shell; pattern tint max to check against S5."
+  }
+]

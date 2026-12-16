@@ -1,0 +1,231 @@
+[
+  {
+    "id": "arena.arena.main", "name": "Arena War arena", "family": "arena", "group": "online",
+    "dlc": "mpchristmas2018", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [2800.0, -3800.0, 100.0], "entry": null, "archetype": "xs_x18_int_01", "radius": 300, "default": false,
+    "ipls": { "base": ["xs_arena_interior"], "byStyle": {} },
+    "styles": { "default": "dystopian", "values": ["dystopian", "scifi", "wasteland"] },
+    "styleSets": {
+      "dystopian": ["Set_Dystopian_Scene", "Set_Turrets"],
+      "scifi": ["Set_Scifi_Scene", "set_turrets_scifi"],
+      "wasteland": ["Set_Wasteland_Scene", "set_turrets_wasteland"]
+    },
+    "variants": {
+      "dystopian_layout": {
+        "default": "layout01",
+        "styles": ["dystopian"],
+        "values": {
+          "layout01": { "sets": ["Set_Dystopian_01"] },
+          "layout02": { "sets": ["Set_Dystopian_02"] },
+          "layout03": { "sets": ["Set_Dystopian_03"] },
+          "layout04": { "sets": ["Set_Dystopian_04"] },
+          "layout05": { "sets": ["Set_Dystopian_05"] },
+          "layout06": { "sets": ["Set_Dystopian_06"] },
+          "layout07": { "sets": ["Set_Dystopian_07"] },
+          "layout08": { "sets": ["Set_Dystopian_08"] },
+          "layout09": { "sets": ["Set_Dystopian_09"] },
+          "layout10": { "sets": ["Set_Dystopian_10"] },
+          "layout12": { "sets": ["Set_Dystopian_12"] },
+          "layout17": { "sets": ["Set_Dystopian_17"] }
+        }
+      },
+      "scifi_layout": {
+        "default": "layout01",
+        "styles": ["scifi"],
+        "values": {
+          "layout01": { "sets": ["Set_Scifi_01"] },
+          "layout02": { "sets": ["Set_Scifi_02"] },
+          "layout03": { "sets": ["Set_Scifi_03"] },
+          "layout04": { "sets": ["Set_Scifi_04"] },
+          "layout05": { "sets": ["Set_Scifi_05"] },
+          "layout06": { "sets": ["Set_Scifi_06"] },
+          "layout07": { "sets": ["Set_Scifi_07"] },
+          "layout08": { "sets": ["Set_Scifi_08"] },
+          "layout09": { "sets": ["Set_Scifi_09"] },
+          "layout10": { "sets": ["Set_Scifi_10"] }
+        }
+      },
+      "wasteland_layout": {
+        "default": "layout01",
+        "styles": ["wasteland"],
+        "values": {
+          "layout01": { "sets": ["Set_Wasteland_01"] },
+          "layout02": { "sets": ["Set_Wasteland_02"] },
+          "layout03": { "sets": ["Set_Wasteland_03"] },
+          "layout04": { "sets": ["Set_Wasteland_04"] },
+          "layout05": { "sets": ["Set_Wasteland_05"] },
+          "layout06": { "sets": ["Set_Wasteland_06"] },
+          "layout07": { "sets": ["Set_Wasteland_07"] },
+          "layout08": { "sets": ["Set_Wasteland_08"] },
+          "layout09": { "sets": ["Set_Wasteland_09"] },
+          "layout10": { "sets": ["Set_Wasteland_10"] }
+        }
+      },
+      "lights": {
+        "default": "midday",
+        "styles": ["dystopian", "wasteland"],
+        "values": {
+          "atlantis": { "sets": ["Set_Lights_atlantis"] },
+          "evening": { "sets": ["Set_Lights_evening"] },
+          "hell": { "sets": ["Set_Lights_hell"] },
+          "midday": { "sets": ["Set_Lights_midday"] },
+          "morning": { "sets": ["Set_Lights_morning"] },
+          "night": { "sets": ["Set_Lights_night"] },
+          "saccharine": { "sets": ["Set_Lights_saccharine"] },
+          "sandstorm": { "sets": ["Set_Lights_sandstorm"] },
+          "storm": { "sets": ["Set_Lights_storm"] },
+          "toxic": { "sets": ["Set_Lights_toxic"] }
+        }
+      },
+      "lights_scifi": {
+        "default": "midday",
+        "styles": ["scifi"],
+        "values": {
+          "atlantis": { "sets": ["Set_Lights_atlantis"] },
+          "evening": { "sets": ["Set_Lights_evening"] },
+          "hell": { "sets": ["Set_Lights_hell"] },
+          "midday": { "sets": ["Set_Lights_midday"] },
+          "morning": { "sets": ["Set_Lights_morning"] },
+          "night": { "sets": ["set_lights_sfnight"] },
+          "saccharine": { "sets": ["Set_Lights_saccharine"] },
+          "sandstorm": { "sets": ["Set_Lights_sandstorm"] },
+          "storm": { "sets": ["Set_Lights_storm"] },
+          "toxic": { "sets": ["Set_Lights_toxic"] }
+        }
+      }
+    },
+    "tint": null,
+    "options": {
+      "crowd": { "sets": ["Set_Crowd_A", "Set_Crowd_B", "Set_Crowd_C", "Set_Crowd_D"], "default": true },
+      "teambands": { "sets": ["Set_Team_Band_A", "Set_Team_Band_B", "Set_Team_Band_C", "Set_Team_Band_D"], "default": false },
+      "fence_closed": { "sets": ["Set_Pit_Fence_Closed"], "default": false },
+      "fence_demolition": { "sets": ["Set_Pit_Fence_Demolition"], "default": false },
+      "fence_oval": { "sets": ["Set_Pit_Fence_Oval"], "default": false },
+      "fence_ovala": { "sets": ["set_pit_fence_ovala"], "default": false },
+      "fence_ovalb": { "sets": ["set_pit_fence_ovalb"], "default": false },
+      "fence_wall": { "sets": ["Set_Pit_Fence_Wall"], "default": false },
+      "wall_nopit": { "sets": ["set_wall_no_pit"], "default": false },
+      "centreline_dystopian": { "sets": ["set_centreline_dystopian_05"], "default": false, "styles": ["dystopian"] },
+      "centreline_scifi": { "sets": ["set_centreline_scifi_05"], "default": false, "styles": ["scifi"] },
+      "centreline_wasteland": { "sets": ["Set_CentreLine_Wasteland_05"], "default": false, "styles": ["wasteland"] }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S9", "S5:fm_mission_controller"],
+    "verified": null,
+    "notes": "Not in bob74. Off by default (an event arena above the sea). S5 (fm_mission_controller, the arena of a job): one theme (Set_<Theme>_Scene with its turrets), one layout of that theme (Set_<Theme>_ + the number; only the numbers declared by the interior), one lighting (Set_Lights_*, set_lights_sfnight for the sci-fi night; the game also sets the weather and the time, not done here), the crowd (tinted by the job, tint 0 here), the team banners (tinted with the team colour) and the pit pieces the creator places (fences, walls, centre line). Unknown: set_pit_high, set_pit_mid, set_pit_low, set_animation_seats (in no script)."
+  },
+  {
+    "id": "arena.arena.vip", "name": "Arena War VIP lounge", "family": "arena", "group": "online",
+    "dlc": "mpchristmas2018", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [2804.1914, -3930.725, 185.43402], "entry": null, "archetype": "xs_arena_vip", "radius": 60, "default": false,
+    "ipls": { "base": ["xs_arena_interior_vip"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1"], "verified": null,
+    "notes": "Not in bob74. coords = S1 IPL centre."
+  },
+  {
+    "id": "arena.workshop.main", "name": "Arena workshop", "family": "arena", "group": "online",
+    "dlc": "mpchristmas2018", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [205.0, 5180.0, -90.0], "entry": null, "archetype": "xs_x18_int_mod", "radius": 120, "default": true,
+    "ipls": { "base": ["xs_arena_interior_mod"], "byStyle": {} },
+    "styles": {
+      "default": "style01",
+      "values": ["style01", "style02", "style03", "style04", "style05", "style06", "style07", "style08", "style09"]
+    },
+    "styleSets": {
+      "style01": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_01"],
+      "style02": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_02"],
+      "style03": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_03"],
+      "style04": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_04"],
+      "style05": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_05"],
+      "style06": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_06"],
+      "style07": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_07"],
+      "style08": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_08"],
+      "style09": ["Set_Int_MOD_SHELL_DEF", "Set_Mod1_Style_09"]
+    },
+    "variants": {
+      "booth": {
+        "default": "standard",
+        "values": {
+          "standard": { "sets": ["Set_Int_MOD_BOOTH_DEF"] },
+          "benny": { "sets": ["Set_Int_MOD_BOOTH_BEN"] },
+          "weapons": { "sets": ["Set_Int_MOD_BOOTH_WP"] },
+          "combo": { "sets": ["Set_Int_MOD_BOOTH_COMBO"] }
+        }
+      },
+      "crowd": { "default": "off", "values": { "on": { "sets": ["set_arena_peds"] }, "off": { "sets": ["set_arena_no peds"] } } },
+      "office": {
+        "default": "standard",
+        "values": {
+          "standard": { "sets": ["SET_OFFICE_STANDARD"] },
+          "industrial": { "sets": ["SET_OFFICE_INDUSTRIAL"] },
+          "hitech": { "sets": ["SET_OFFICE_HITECH"] }
+        }
+      }
+    },
+    "tint": {
+      "sets": [
+        "Set_Int_MOD_SHELL_DEF", "Set_Int_MOD_BOOTH_DEF", "Set_Int_MOD_BOOTH_BEN", "Set_Int_MOD_BOOTH_WP",
+        "Set_Int_MOD_BOOTH_COMBO", "SET_OFFICE_STANDARD", "SET_OFFICE_INDUSTRIAL", "SET_OFFICE_HITECH",
+        "Set_Mod1_Style_01", "Set_Mod1_Style_02", "Set_Mod1_Style_03", "Set_Mod1_Style_04", "Set_Mod1_Style_05",
+        "Set_Mod1_Style_06", "Set_Mod1_Style_07", "Set_Mod1_Style_08", "Set_Mod1_Style_09"
+      ],
+      "default": 1,
+      "min": 1,
+      "max": 9
+    },
+    "options": {
+      "bedroomblocker": { "sets": ["Set_Int_MOD_BEDROOM_BLOCKER"], "default": true },
+      "construction_01": { "sets": ["Set_Int_MOD_CONSTRUCTION_01"], "default": false },
+      "construction_02": { "sets": ["Set_Int_MOD_CONSTRUCTION_02"], "default": false },
+      "construction_03": { "sets": ["Set_Int_MOD_CONSTRUCTION_03"], "default": false },
+      "bandito_rc": { "sets": ["SET_BANDITO_RC"], "default": false },
+      "xmas": { "sets": ["SET_XMAS_DECORATIONS"], "default": false },
+      "trinket01": { "sets": ["SET_OFFICE_TRINKET_01"], "default": false },
+      "trinket02": { "sets": ["SET_OFFICE_TRINKET_02"], "default": false },
+      "trinket03": { "sets": ["SET_OFFICE_TRINKET_03"], "default": false },
+      "trinket04": { "sets": ["SET_OFFICE_TRINKET_04"], "default": false },
+      "trinket06": { "sets": ["SET_OFFICE_TRINKET_06"], "default": false },
+      "trinket07": { "sets": ["SET_OFFICE_TRINKET_07"], "default": false },
+      "trophy01": { "sets": ["Set_Int_MOD_TROPHY_CAREER"], "default": false },
+      "trophy02": { "sets": ["Set_Int_MOD_TROPHY_SCORE"], "default": false },
+      "trophy03": { "sets": ["Set_Int_MOD_TROPHY_WAGEWORKER"], "default": false },
+      "trophy04": { "sets": ["Set_Int_MOD_TROPHY_TIME_SERVED"], "default": false },
+      "trophy05": { "sets": ["Set_Int_MOD_TROPHY_GOT_ONE"], "default": false },
+      "trophy06": { "sets": ["Set_Int_MOD_TROPHY_OUTTA_HERE"], "default": false },
+      "trophy07": { "sets": ["Set_Int_MOD_TROPHY_SHUNT"], "default": false },
+      "trophy08": { "sets": ["Set_Int_MOD_TROPHY_BOBBY"], "default": false },
+      "trophy09": { "sets": ["Set_Int_MOD_TROPHY_KILLED"], "default": false },
+      "trophy10": { "sets": ["Set_Int_MOD_TROPHY_CROWD"], "default": false },
+      "trophy11": { "sets": ["Set_Int_MOD_TROPHY_DUCK"], "default": false },
+      "trophy12": { "sets": ["Set_Int_MOD_TROPHY_BANDITO"], "default": false },
+      "trophy13": { "sets": ["Set_Int_MOD_TROPHY_SPINNER"], "default": false },
+      "trophy14": { "sets": ["Set_Int_MOD_TROPHY_LENS"], "default": false },
+      "trophy15": { "sets": ["Set_Int_MOD_TROPHY_WAR"], "default": false },
+      "trophy16": { "sets": ["Set_Int_MOD_TROPHY_UNSTOPPABLE"], "default": false },
+      "trophy17": { "sets": ["Set_Int_MOD_TROPHY_CONTACT"], "default": false },
+      "trophy18": { "sets": ["Set_Int_MOD_TROPHY_TOWER"], "default": false },
+      "trophy19": { "sets": ["Set_Int_MOD_TROPHY_STEP"], "default": false },
+      "trophy20": { "sets": ["Set_Int_MOD_TROPHY_PEGASUS"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:am_mp_arena_garage", "S8:arenawar.tv"],
+    "verified": null,
+    "notes": "Not in bob74. S5 (am_mp_arena_garage, level 0 = xs_x18_int_mod): the shell set is always on, then one booth (default, Benny, weapons or both upgrades), the bedroom blocker without the bedroom upgrade, an office when bought (on by default here: without it the office level is bare), one of nine styles (Set_Mod1_Style_01..09), and set_arena_peds or \"set_arena_no peds\" (the game always activates one of them). The game always tints the shell, booth, office and style with the colour chosen on arenawar.tv (1 to 9, 1 when none) and never leaves them at 0, so the tint is 1 to 9 here (tint 0 is the likely cause of the untextured office seen in game on 14/12). Choices mirror the arenawar.tv upgrades (S8): booth (mechanic, Benny's, weapons), office, personal quarters (bedroom blocker off), style and colour. Extras (S5 am_mp_arena_garage): the RC Bandito station, the Christmas decorations, six office trinkets (05 does not exist) and the 20 career trophies (Set_Int_MOD_TROPHY_*, in the order of the game table), each shown when won. Unknown: set_bench_clutter, one hash-only set."
+  },
+  {
+    "id": "arena.workshop.upper", "name": "Arena workshop (upper level)", "family": "arena", "group": "online",
+    "dlc": "mpchristmas2018", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [170.0, 5190.0, 10.0], "entry": null, "archetype": "xs_x18_int_mod2", "radius": 60, "default": true,
+    "ipls": { "base": ["xs_arena_interior_mod_2"], "byStyle": {} },
+    "styles": { "default": "style01", "values": ["style01", "style02", "style03", "style04", "style05", "style06", "style07", "style08", "style09"] },
+    "styleSets": { "style01": ["Set_Mod2_Style_01"], "style02": ["Set_Mod2_Style_02"], "style03": ["Set_Mod2_Style_03"], "style04": ["Set_Mod2_Style_04"], "style05": ["Set_Mod2_Style_05"], "style06": ["Set_Mod2_Style_06"], "style07": ["Set_Mod2_Style_07"], "style08": ["Set_Mod2_Style_08"], "style09": ["Set_Mod2_Style_09"] },
+    "variants": {
+      "floor": { "default": "b1", "values": { "b1": { "sets": ["Set_Int_MOD2_B1"] }, "b2": { "sets": ["Set_Int_MOD2_B2"] } } }
+    },
+    "tint": { "sets": ["Set_Int_MOD2_B1", "Set_Int_MOD2_B2", "Set_Int_MOD2_B_TINT", "Set_Mod2_Style_01", "Set_Mod2_Style_02", "Set_Mod2_Style_03", "Set_Mod2_Style_04", "Set_Mod2_Style_05", "Set_Mod2_Style_06", "Set_Mod2_Style_07", "Set_Mod2_Style_08", "Set_Mod2_Style_09"], "default": 1, "min": 1, "max": 9 },
+    "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S5:am_mp_arena_garage", "S8:arenawar.tv"], "verified": null,
+    "notes": "Not in bob74. S5 (am_mp_arena_garage, levels 1 and 2 = xs_x18_int_mod2 at 170, 5190, 10): the vehicle storage floors B1 and B2 share this interior; the game shows Set_Int_MOD2_B1 or Set_Int_MOD2_B2 with Set_Int_MOD2_B_TINT (always on) and one of nine styles (Set_Mod2_Style_01..09), all tinted 1 to 9 like the main workshop. The storage floors are an arenawar.tv upgrade (S8)."
+  }
+]

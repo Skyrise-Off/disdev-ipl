@@ -1,0 +1,21 @@
+# Menu i spillet `/ipl`
+
+{: .warning }
+Ikke testet i spillet endnu.
+
+Skriv `/ipl` i spillet for at åbne menuen. Den viser hvert sted i kataloget med billeder fra spillet og lader dig ændre det. Det, du vælger, gælder for alle spillere og bevares efter en genstart (`Config.Persist`). Menuen findes på engelsk og fransk og følger spillets sprog.
+
+@@MENUSHOT@@
+
+{: .note }
+Hvem der kan bruge den: spillere med ACE `command.ipl`, den samme, der giver adgang til [konsolkommandoen](console-command.md) i F8-konsollen.
+
+## Hvad du kan gøre
+
+- **Finde et sted**: vælg en familie til venstre eller skriv i søgefeltet. Filteret “Modified” viser de steder, der afviger fra deres indstilling i `config.lua`.
+- **Se, før du vælger**: hver stilart, variant og indstilling viser et billede fra spillets websted, når spillet har et.
+- **Ændre det**: slå et sted til eller fra, vælg en stilart, en nuance, en variant eller en indstilling, eller skriv navnet på et skilt. Ændringen gælder med det samme for alle spillere.
+- **Fortryd**: “Undo” efter en ændring, “Reset” for ét sted, “Reset all” for alle steder.
+- **Redigere på stedet**: når du står i et sted, åbner “Edit on the spot” et lille panel i siden af skærmen. Du går videre; tasten F3 (kan ændres i FiveM’s tastindstillinger) skifter mellem musen og spillet.
+- **Kopiere koden**: delen “Code” skriver dine valg som linjer til `config.lua`, som serverscript eller som natives til et klientscript, klar til at indsætte.
+- **Gå derhen**: teleporterer dig til stedet, kun for admins, der må bruge [fejlsøgningsværktøjet](debug-tool.md).

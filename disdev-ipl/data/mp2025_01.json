@@ -1,0 +1,70 @@
+[
+  {
+    "id": "moneyfronts.fix.base", "name": "Money Fronts map fixes and additions", "family": "moneyfronts", "group": "world",
+    "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
+    "coords": [928.5667, 1634.6355, 34.86894], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["m25_1_legacy_fixes", "m25_1_bobcat", "m25_1_garage", "m25_1_quikpharma"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S5:building_controller", "S6:bob74_ipl/dlc_money/base"], "verified": null,
+    "notes": "IPLs spread over the map; coords = m25_1_legacy_fixes centre (site only). m25_1_mp2025_01_additions removed (in no dump and no game script): the other IPLs S5 building_controller loads with the legacy fixes (car wash, heli tours, Smoke on the Water) belong to moneyfronts.carwash.main and moneyfronts.office.main (option exteriors)."
+  },
+  {
+    "id": "moneyfronts.carwash.main", "name": "Hands On Car Wash (back office)", "family": "moneyfronts", "group": "online",
+    "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
+    "coords": [26.074, -1398.979, -75.0], "entry": [24.82, -1388.48, -73.53, 0.0], "entryVerified": false, "archetype": "m25_1_int_tycoon_car_wash", "radius": 60, "default": true,
+    "ipls": { "base": ["m25_1_carwash"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": { "tints": { "sets": ["set_carwash_tints"], "default": true } },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_money/carwash"], "verified": null,
+    "notes": "Business name from GTA Online (S7, to check). The car wash exterior IPL m25_1_carwash sits next to the base map Carwash_with_spinners (world.fix.misc)."
+  },
+  {
+    "id": "moneyfronts.office.main", "name": "Money Fronts office (Higgins Helitours / Smoke on the Water)", "family": "moneyfronts", "group": "online",
+    "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
+    "coords": [-1160.493, -1538.932, -50.0], "entry": [-1164.21, -1541.17, -49.0, 0.0], "entryVerified": false, "archetype": "m25_1_int_tycoon_smoke_heli", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": { "default": "heli", "values": ["heli", "smoke"] },
+    "styleSets": { "heli": ["set_heli", "set_heli_tint"], "smoke": ["set_smoke", "set_smoke_tint"] },
+    "tint": null,
+    "options": { "exteriors": { "sets": [], "ipls": ["m25_1_helitours", "m25_1_smokeonthewater"], "default": true } },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S1", "S6:bob74_ipl/dlc_money/office"], "verified": null
+  },
+  {
+    "id": "moneyfronts.event.construction.vinewood", "name": "Construction site (Vinewood Hills, before the mansion)", "family": "moneyfronts", "group": "world",
+    "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
+    "coords": [678.04, 769.674, 205.0], "entry": [649.42, 771.81, 205.06, 269.0], "entryVerified": false, "archetype": null, "radius": 120, "default": false,
+    "ipls": { "base": ["m25_1_ch2_04_construction"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": ["mansions.villa.vinewood"], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_money/construction"], "verified": null,
+    "notes": "Never loaded by bob74's client.lua. Same site as the Vinewood Residence (mp2025_02)."
+  },
+  {
+    "id": "moneyfronts.event.construction.richman", "name": "Construction site (Richman, before the mansion)", "family": "moneyfronts", "group": "world",
+    "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
+    "coords": [-1671.08, 494.0945, 128.0], "entry": null, "archetype": null, "radius": 120, "default": false,
+    "ipls": { "base": ["m25_1_cs1_06e_construction"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": ["mansions.villa.richman"], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_money/construction"], "verified": null,
+    "notes": "Never loaded by bob74's client.lua. Same site as the Richman Villa (mp2025_02)."
+  },
+  {
+    "id": "moneyfronts.studio.low", "name": "Money Fronts studio (low, unmanaged by bob74)", "family": "moneyfronts", "group": "online",
+    "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
+    "coords": [-24.58899, -73.79967, -75.0], "entry": null, "archetype": "m25_1_int_tycoon_studio_lo", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"], "verified": null,
+    "notes": "Listed for the site and the conflict check; role and entity sets to extract from S5."
+  },
+  {
+    "id": "moneyfronts.studio.mid", "name": "Money Fronts studio (mid, unmanaged by bob74)", "family": "moneyfronts", "group": "online",
+    "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
+    "coords": [60.36966, -80.918205, -75.0], "entry": null, "archetype": "m25_1_int_tycoon_studio_mid", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"], "verified": null,
+    "notes": "Listed for the site and the conflict check; role and entity sets to extract from S5."
+  }
+]

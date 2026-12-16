@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Limbă",
+    "search": "Caută în DisDev IPL",
+    "footer": "DisDev IPL este o resursă gratuită, neafiliată, neaprobată, nesponsorizată și nerecomandată de Rockstar Games sau Take-Two Interactive. Nu conține niciun fișier al jocului. Grand Theft Auto, GTA V și numele și imaginile asociate sunt mărci comerciale și/sau © Take-Two Interactive / Rockstar Games.",
+    "nav_footer": "Neafiliat cu Rockstar Games.",
+    "license": "Codul și documentația sunt sub <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">licența MIT</a>. Numele din joc (IPL-uri, interioare, entity set-uri) sunt fapte ale jocului și aparțin Rockstar Games; imaginile cu link rămân pe site-ul lor sursă.",
+    "toLight": "Treci la tema deschisă",
+    "toDark": "Treci la tema întunecată",
+    "top": "Înapoi sus",
+    "lbClose": "Închide",
+    "lbPrev": "Anterior",
+    "lbNext": "Următor",
+    "lbOpen": "Mărește imaginea",
+    "lbImage": "Imagine"
+  },
+  "titles": {
+    "home": "Acasă",
+    "install": "Instalare",
+    "config": "Configurare",
+    "command": "Comandă de consolă",
+    "api": "API pentru dezvoltatori",
+    "debug": "Instrument de depanare",
+    "catalogue": "Interioare",
+    "migrate": "Migrare de la bob74_ipl",
+    "faq": "Întrebări frecvente",
+    "menu": "Meniu în joc"
+  },
+  "cards": {
+    "install": "Două minute: un folder, o linie în server.cfg.",
+    "catalogue": "Fiecare interior cu id-ul, coordonatele, stilurile și entity set-urile lui.",
+    "api": "Export-uri de server și de client, cu un exemplu Lua pentru fiecare.",
+    "migrate": "Ce id disdev-ipl înlocuiește fiecare obiect bob74_ipl.",
+    "menu": "Meniul /ipl: schimbă orice loc în joc, cu imagini.",
+    "debug": "Verifică locurile în joc: dump, punct de intrare, teleportare.",
+    "config": "Opțional: grupuri de locuri, stiluri și locuri care rămân neatinse.",
+    "command": "Schimbă orice loc din consola serverului."
+  },
+  "words": {
+    "copy": "Copiază",
+    "copied": "Copiat",
+    "yes": "Da",
+    "no": "Nu",
+    "none": "niciunul",
+    "interiors": "interioare",
+    "interior": "interior",
+    "families": "familii",
+    "languages": "limbi",
+    "license": "licență",
+    "picturesNote": "Imaginile sunt legate de pe GTA Wiki (textele lui sunt sub CC BY-SA 3.0) și nu sunt niciodată stocate pe acest site. Aparțin Rockstar Games.",
+    "aiNote": "Ilustrațiile bannerului și ale cardurilor au fost generate cu IA (ChatGPT): nu sunt grafică Rockstar.",
+    "menuCaption": "Meniul într-o randare de test în browser: imaginile jocului există doar în joc, aici sunt înlocuitoare."
+  },
+  "cat": {
+    "intro": "@@COUNT@@ interioare în @@FAMILIES@@ familii, citite din catalogul resursei (<code>disdev-ipl/data/*.json</code>). Numele rămân numele englezești din joc. Alege o familie:",
+    "familyIntro": "Pachet DLC: @@PACKS@@. Build minim al jocului: @@BUILD@@.",
+    "notTested": "Netestat încă în joc: entity set-urile vin din bob74_ipl și din script-urile jocului și se verifică în joc înainte de prima versiune.",
+    "id": "ID",
+    "group": "Grup",
+    "pack": "Pachet DLC",
+    "minBuild": "Build minim",
+    "default": "Încărcat implicit",
+    "enhancedOnly": "Doar Enhanced",
+    "archetype": "Archetype",
+    "archetypeNull": "neînregistrat (fără verificare MLO pentru acest interior)",
+    "radius": "Rază",
+    "verified": "Verificat în joc",
+    "notVerified": "Netestat încă în joc",
+    "coords": "Coordonate",
+    "entry": "Punct de intrare",
+    "entryNull": "neînregistrat încă: acest vector4 folosește heading 0.0",
+    "ipls": "IPL-uri",
+    "iplsBase": "Mereu încărcate",
+    "iplsRemove": "Eliminate cât timp este activ",
+    "styles": "Stiluri",
+    "style": "Stil",
+    "defaultMark": "implicit",
+    "sets": "Entity set-uri",
+    "tint": "Nuanță",
+    "tints": "Grupuri de nuanțe",
+    "tintRange": "valoare de la @@MIN@@ la @@MAX@@, implicit @@DEFAULT@@",
+    "variants": "Variante",
+    "variantGroup": "Grup",
+    "variantValues": "Valori",
+    "variantNone": "Implicit: niciuna",
+    "options": "Opțiuni",
+    "option": "Opțiune",
+    "exclusive": "Același loc cu",
+    "signage": "Panou",
+    "special": "Comportament special",
+    "notes": "Note",
+    "sources": "Surse",
+    "pictures": "Imagini pe GTA Wiki",
+    "example": "Exemplu",
+    "exampleServer": "server: aceleași alegeri pentru toți jucătorii, păstrate după repornire",
+    "exampleClient": "client: pune-ți propriile obiecte când interiorul este gata",
+    "bob74": "bob74_ipl",
+    "bob74Default": "încărcat de bob74_ipl fără export (@@FILE@@)",
+    "bob74None": "nu este în bob74_ipl",
+    "entryCandidate": "punct candidat luat din fișierele jocului, încă nemăsurat în joc",
+    "objects": "Obiecte",
+    "onlyStyles": "doar în",
+    "yacht": "Poziția iahtului",
+    "pictureCredit": "Imagine: GTA Wiki, articolul @@PAGE@@ (CC BY-SA 3.0)",
+    "allFamilies": "Toate familiile"
+  },
+  "migrate": {
+    "cols": [
+      "export bob74_ipl",
+      "id disdev-ipl",
+      "Nume"
+    ],
+    "defaultTitle": "Încărcat de bob74_ipl la pornire, fără obiect de export",
+    "newTitle": "Nu este în bob74_ipl"
+  },
+  "why": {
+    "title": "De ce DisDev IPL în loc de bob74_ipl",
+    "intro": "[bob74_ipl](https://github.com/Bob74/bob74_ipl), de Bob74, este încărcătorul de IPL istoric al FiveM și referința pe care am studiat-o loc cu loc. DisDev IPL păstrează ce face și adaugă ce urmează. Cifre numărate în catalogul nostru și în bob74_ipl @@VERSION@@ (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "Cum am numărat"
+    ],
+    "rows": {
+      "places": [
+        "Locuri",
+        "Intrările catalogului nostru; pentru bob74_ipl, cele ale căror surse citează un fișier bob74_ipl (pull request-urile deschise nu sunt numărate)."
+      ],
+      "sets": [
+        "Entity seturi",
+        "Nume distincte de entity seturi din catalogul nostru; pentru bob74_ipl, cele scrise și în fișierele sale Lua."
+      ],
+      "ipls": [
+        "Nume de IPL",
+        "Nume distincte de IPL din catalogul nostru; pentru bob74_ipl, cele scrise și în fișierele sale Lua."
+      ],
+      "yachts": [
+        "Iahturi",
+        "Locuri cu „yacht” în id; pentru bob74_ipl, cele pe care le încarcă."
+      ],
+      "states": [
+        "Stări ale lumii din poveste",
+        "Locuri <code>world.state.*</code> (stări ale hărții puse de misiunile poveștii); pentru bob74_ipl, cele pe care le încarcă."
+      ]
+    },
+    "addsTitle": "Ce adaugă DisDev IPL",
+    "adds": [
+      "**Meniu în joc `/ipl`**: fiecare loc cu imagini din joc (galerie), un panou pe loc pentru a-l schimba și codul de copiat în propriul script.",
+      "**Setări salvate de server**: ce alegi în meniu, consolă sau API rămâne după o repornire, fără să editezi vreun fișier.",
+      "**Mai multe locuri**: iahturi private, Terrorbyte, Avenger, submarinul, silozul și IAA din Doomsday, complexul de pe Cayo Perico, arena și atelierul din Arena War, zonele din spate ale jafului de la Diamond Casino, aparatele din sala de jocuri, stări ale lumii din poveste.",
+      "**Surse din joc pentru fiecare loc**: fiecare intrare spune de unde vin datele sale (fișiere și scripturi ale jocului), iar controale automate (formatul catalogului, locuri, teste offline) rulează la fiecare schimbare.",
+      "**Opțiuni doar în stilul potrivit**: o opțiune pe care jocul o are doar în unele stiluri este oferită doar în acele stiluri.",
+      "**Teleportare pe o podea**: punctul de intrare măsurat, altfel o podea găsită sub loc.",
+      "**Exporturi documentate**: @@S@@ exporturi de server și @@C@@ de client, o singură formă pentru toate locurile, fiecare cu semnătură și exemplu pe pagina [API pentru dezvoltatori](api.md).",
+      "**Unelte de depanare**: `/ipldebug` cu `dump` (starea fiecărui loc din jurul tău), `entry` (măsurarea unui punct de intrare), `find` (cel mai apropiat obiect de hartă al unui model) și `pictures`.",
+      "**Site de documentație în 14 limbi**; meniul din joc în engleză și franceză."
+    ],
+    "migrateTitle": "Trecerea de la bob74_ipl în 2 minute",
+    "migrate": "În `server.cfg`, scoate `ensure bob74_ipl` și adaugă `ensure disdev-ipl`: fiecare loc al lumii normale se încarcă cu stilul său implicit, nimic altceva de făcut. Obiectele bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) nu au o copie cu același nume: fiecare corespunde unui id din catalog, iar `SetStyle(id, choices)` îi înlocuiește apelurile de stil. [Pagina de migrare](migrate-from-bob74.md) dă id-ul fiecărui obiect."
+  },
+  "home": {
+    "installTitle": "Instalare în 2 minute",
+    "kindsTitle": "Răsfoiește după tipul de loc",
+    "kindsText": "Șapte tipuri de locuri, de la jocul de bază la ultima actualizare GTA Online. Deschide unul ca să vezi familiile lui, apoi fiecare loc cu id, stiluri și cod de copiat.",
+    "docsTitle": "Documentație",
+    "lead": "Toate interioarele și stările hărții din GTA V și GTA Online într-o singură resursă FiveM gratuită. Adaug-o și fiecare interior al lumii normale se încarcă cu un stil implicit curat. Un singur API de server schimbă stilul oricărui interior, iar toți jucătorii văd același lucru."
+  },
+  "categories": {
+    "base": {
+      "name": "Jocul de bază și povestea",
+      "text": "Corecturi ale hărții, magazine, spitale, casele din modul poveste și North Yankton."
+    },
+    "homes": {
+      "name": "Locuințe",
+      "text": "Apartamente, locuințe High Life, penthouse-uri, case pe piloni și ascunzători."
+    },
+    "yachts": {
+      "name": "Iahturi",
+      "text": "Fiecare iaht privat din GTA Online, cu stilurile și amenajările lui."
+    },
+    "offices": {
+      "name": "Birouri și agenții",
+      "text": "Birouri CEO, agenții, depozite și locurile din actualizarea Money Fronts."
+    },
+    "business": {
+      "name": "Afaceri criminale",
+      "text": "Sedii de motocicliști, garaje, buncăre, hangare, ateliere și laboratoare."
+    },
+    "heists": {
+      "name": "Jafuri și baze",
+      "text": "Camere de planificare a jafurilor, instalația Doomsday, seiful Casino-ului, Cayo Perico și Kortz Center."
+    },
+    "venues": {
+      "name": "Cluburi, arenă și cazinou",
+      "text": "Cluburi de noapte, arena din Arena War și Diamond Casino."
+    }
+  }
+}

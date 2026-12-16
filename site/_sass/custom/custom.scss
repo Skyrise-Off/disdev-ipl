@@ -1,0 +1,377 @@
+// DisDev IPL site, same look as DisDev GTA Docs, on top of Just the Docs. Same tokens, header, footer, cards, lightbox and back-to-top as DisDev Item Images
+// (item-images/_sass/custom/custom.scss): keep the shared blocks marked "shared" identical in both sites.
+// Compiled once per colour scheme (dd-dark = default, dd-light = switch in the header). Text pairs meet WCAG AA in both.
+// Surfaces: radius 16 outside, 8 inside with an 8 px inset (16 = 8 + 8). One soft shadow for raised cards.
+
+// ---- Tokens (shared) ----
+$dd-light: variable-exists(color-scheme) and $color-scheme == light;
+$dd-surface: if($dd-light, #ffffff, #23252f);
+$dd-surface-hover: if($dd-light, #f6f6fa, #292c38);
+$dd-edge: if($dd-light, rgba(0, 0, 0, 0.1), rgba(255, 255, 255, 0.08));
+$dd-edge-strong: if($dd-light, rgba(0, 0, 0, 0.22), rgba(255, 255, 255, 0.22));
+$dd-strong: if($dd-light, #1f1e24, #ffffff);
+$dd-muted: if($dd-light, #5c5962, #e6e1e8);
+$dd-soft: if($dd-light, rgba(0, 0, 0, 0.05), rgba(255, 255, 255, 0.06));
+$dd-media: if($dd-light, radial-gradient(circle at 50% 42%, #f4f5f9 0%, #e3e5ec 70%, #d9dce5 100%), radial-gradient(circle at 50% 42%, #454b5e 0%, #2a2e3b 62%, #20232d 100%));
+$dd-shadow: if($dd-light, (0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 14px rgba(0, 0, 0, 0.06)), (0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.22)));
+$dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba(0, 0, 0, 0.12)), (0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35)));
+
+// ---- Navigation cards (_includes/cards.html; shared look) ----
+.dd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 16px; margin: 1.5rem 0 2rem; }
+.dd-cards--small { grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 12px; }
+.dd-card { display: flex; flex-direction: column; padding: 8px; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-surface; box-shadow: $dd-shadow; color: $body-text-color; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease; -webkit-tap-highlight-color: transparent; }
+.dd-card:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.dd-card-media { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: $dd-media; }
+.dd-card-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.dd-card-media--cover img { object-fit: cover; object-position: center 35%; }
+.dd-card-media--contain img { inset: 8% 8%; width: 84%; height: 84%; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
+.dd-card-media--icon img { inset: 22% 0; height: 56%; }
+// Placeholder icon (no picture): DisDev glass icon centred in the frame, optional step number (tutorials).
+.dd-card-media--placeholder img { inset: 16% 0; width: 100%; height: 68%; object-fit: contain; filter: drop-shadow(0 6px 12px rgba(59, 91, 255, 0.25)); }
+// No picture at all: monochrome glyph (Tabler photo-off) in the muted text colour of the current theme.
+.dd-noimg { width: auto; height: 38%; aspect-ratio: 1; color: $dd-muted; }
+.dd-card-noimg { display: contents; }
+.dd-card-num { position: absolute; right: 10px; bottom: 8px; min-width: 1.6rem; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; line-height: 1.4; text-align: center; color: #fff; background: linear-gradient(135deg, #3b5bff, #8b3dff); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); }
+.dd-card-body { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 10px 6px 6px; }
+.dd-card-title { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 1rem; line-height: 1.3; color: $dd-strong; }
+.dd-cards--small .dd-card-title { font-size: 0.9rem; }
+.dd-card-text { font-size: 0.8rem; line-height: 1.4; color: $dd-muted; }
+.dd-card-badge { align-self: flex-start; margin-top: auto; padding: 2px 8px; border-radius: 999px; font-size: 0.7rem; background: $dd-soft; color: $body-text-color; }
+@media (hover: hover) {
+  .dd-card:hover { transform: translateY(-2px); border-color: rgba($link-color, 0.6); background: $dd-surface-hover; box-shadow: $dd-shadow-hover; text-decoration: none; }
+  .dd-card:hover .dd-card-title { color: $link-color; }
+}
+
+// ---- Catalogue cards (vehicles, weapons, heists): same surface as the Item Images item cards ----
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(215px, 100%), 1fr)); gap: 16px; margin: 1rem 0 1.5rem; }
+.vcard { display: flex; flex-direction: column; min-width: 0; padding: 8px; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-surface; box-shadow: $dd-shadow; scroll-margin-top: 4rem; transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease; }
+@media (min-width: 50rem) { .vgrid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.vgrid-disdev .vcard { border-color: $link-color; }
+.vgrid .vcard { content-visibility: auto; contain-intrinsic-size: auto 330px; }
+.vcard:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
+@media (hover: hover) { .vcard:hover { border-color: rgba($link-color, 0.55); background: $dd-surface-hover; box-shadow: $dd-shadow-hover; } }
+.vpic { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: $dd-media; }
+.vpic img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); transition: transform 0.15s ease; }
+@media (hover: hover) { .vcard:hover .vpic img { transform: scale(1.04); } }
+.vnopic img { inset: 16% 0; width: 100%; height: 68%; filter: drop-shadow(0 6px 12px rgba(59, 91, 255, 0.25)); }
+.vbody { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 10px 6px 6px; min-width: 0; }
+.vcard .vname, .vcard a.vname { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 600; font-size: 0.95rem; line-height: 1.35; color: $dd-strong; text-decoration: none; }
+@media (hover: hover) { .vcard a.vname:hover { color: $link-color; } }
+.vsub { display: flex; align-items: center; gap: 6px; min-width: 0; font-size: 0.75rem; line-height: 1.3; color: $link-color; text-decoration: none; }
+.vsub img { flex: none; width: auto; height: 14px; max-width: 40px; object-fit: contain; }
+.vsub span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.vsub--none { color: $dd-muted; }
+@media (hover: hover) { a.vsub:hover { opacity: 0.8; } }
+
+// Banner image at the top of a section page
+.dd-banner { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0.5rem 0 1.25rem; border-radius: 16px; object-fit: cover; box-shadow: $dd-shadow; }
+
+// ---------- Logo frame: one class for every logo (cards, brand pages, tables) ----------
+// Every logo sits centred in the same 16:9 frame. Its width (--logo-w) is computed by the build from
+// the logo's own ratio so that wide text logos and square badges cover the same visual area.
+.dd-logo { position: relative; display: inline-flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; background: #fff; vertical-align: middle; }
+.dd-logo img, .dd-card-media.dd-logo img { position: static; inset: auto; width: var(--logo-w, 50%); height: auto; max-width: 86%; max-height: 72%; object-fit: contain; }
+.dd-card-media.dd-logo { display: flex; }
+.dd-logo--dark, .dd-card-media.dd-logo--dark { background: radial-gradient(ellipse at center, #2a2f3d, #12141b 75%); border-bottom-color: transparent; }
+.dd-logo--lg { width: 280px; max-width: 100%; border: 1px solid $dd-edge; border-radius: 16px; }
+.dd-logo--sm { width: 96px; border: 1px solid $dd-edge; border-radius: 6px; }
+
+// Fields: inset panel, fixed label column (aligned across cards), one line per value with ellipsis.
+.main-content dl.vfields { display: block; margin: 8px 0 0; padding: 2px 10px; border-radius: 8px; background: $dd-soft; font-size: 0.75rem; line-height: 1.4; }
+.vfields > div { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: center; gap: 8px; min-height: 28px; }
+.vfields > div + div { border-top: 1px solid $dd-edge; }
+.vfields dt, .dd-facts dt { margin: 0; padding: 0; text-align: left; font-weight: 400; color: $dd-muted; }
+.vfields dt::after, .dd-facts dt::after { content: none; }
+.vfields dt { font-size: 0.62rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+.vfields dd { display: flex; align-items: center; gap: 4px; min-width: 0; margin: 0; padding: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.vfields .vval { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.dd-facts .vval { white-space: normal; }
+.vfields code, .comp-table code { min-width: 0; overflow: hidden; text-overflow: ellipsis; padding: 0; border: 0; background: none; font-size: 0.72rem; color: $body-heading-color; }
+.dd-facts dd { margin: 0; padding: 0; min-width: 0; overflow-wrap: anywhere; }
+// Code value with its copy button inside a facts list or a table cell (mission scripts, IPL names and positions).
+.dd-code { display: inline-flex; align-items: center; gap: 2px; }
+.dd-code .vcopy, .main-content td .vcopy { margin-left: 2px; vertical-align: middle; }
+.vmore { margin-top: auto; padding-top: 10px; font-size: 0.75rem; font-weight: 500; text-decoration: none; }
+@media (hover: hover) { .vmore:hover { opacity: 0.8; } }
+
+// Copy button (assets/js/gtadocs.js)
+.vcopy { position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-left: auto; padding: 0; border: 0; border-radius: 6px; background: none; color: $dd-muted; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) { .vcopy:hover { color: $link-color; background: $dd-soft; } }
+.vcopy:focus-visible { outline: 2px solid $link-color; outline-offset: 1px; }
+.vcopy.is-copied { color: if($dd-light, #1a7f37, #4ade80); }
+.vcopy.is-copied::after { content: attr(data-done); position: absolute; bottom: calc(100% + 4px); right: 0; padding: 2px 6px; border-radius: 4px; background: #1f2328; color: #fff; font-size: 0.65rem; white-space: nowrap; pointer-events: none; }
+.comp-table td { vertical-align: middle; }
+.comp-table td:nth-child(2), .comp-table td:nth-child(3) { white-space: nowrap; }
+.comp-table .vcopy { margin-left: 4px; vertical-align: middle; }
+.comp-table tr:target td { background: rgba(124, 58, 237, 0.08); }
+.muted { color: $dd-muted; }
+.tint-swatch { display: inline-block; width: 14px; height: 14px; margin-right: 8px; border-radius: 4px; vertical-align: -2px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15); }
+.weapon-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; margin: 1rem 0; }
+.weapon-head .vpic { border-radius: 16px; }
+.main-content dl.vfields--page { margin: 0; font-size: 0.85rem; }
+.vfields--page > div { grid-template-columns: 5.5rem minmax(0, 1fr); min-height: 34px; }
+@media (max-width: 599px) { .weapon-head { grid-template-columns: minmax(0, 1fr); } }
+
+// Facts list of a brand page (replaces a two-column table with an empty header)
+.main-content dl.dd-facts { margin: 1.25rem 0 1.5rem; padding: 14px 16px; border: 1px solid $dd-edge; border-radius: 16px; box-shadow: $dd-shadow; font-size: 0.9rem; gap: 8px 20px; }
+@media (max-width: 479px) { .main-content dl.dd-facts { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dd-facts > div + div dt { margin-top: 8px; } }
+
+// ---------- Heists ----------
+.vpic--cover img { inset: 0; width: 100%; height: 100%; object-fit: cover; filter: none; }
+.vfields--wide > div { grid-template-columns: 5.6rem minmax(0, 1fr); }
+
+.comp-table td:last-child { min-width: 18rem; } // weapon lists wrap less on phones (the table scrolls sideways)
+
+// ---- Lightbox (shared look): centered, darkened backdrop, fade only, the page behind does not move ----
+.lb-zoomable { cursor: zoom-in; }
+.lb-zoomable:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+html.lb-open, html.lb-open body { overflow: hidden; }
+.lb { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 16px; animation: lightbox-fade 0.12s ease-out; }
+.lb[hidden] { display: none; }
+.lb-backdrop { position: absolute; inset: 0; background: if($dd-light, rgba(20, 22, 30, 0.6), rgba(5, 6, 10, 0.8)); }
+.lb-panel { position: relative; display: flex; flex-direction: column; width: min(680px, 100%); max-height: calc(100dvh - 32px); overflow: auto; overscroll-behavior: contain; padding: 8px; border: 1px solid $dd-edge; border-radius: 20px; background: $dd-surface; box-shadow: 0 24px 64px rgba(0, 0, 0, if($dd-light, 0.3, 0.55)); }
+.lb-media { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; max-height: 60dvh; border-radius: 12px; background: radial-gradient(circle at 50% 45%, #9aa0ab 0%, #7d828e 70%, #727782 100%); }
+.lb-media img { width: 84%; height: 84%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.28)); }
+.lb-media.is-logo { background: #ffffff; }
+.lb-media.is-logo img { width: 60%; height: 60%; filter: none; }
+.lb-btn { display: flex; align-items: center; justify-content: center; padding: 0; border: 0; background: rgba(15, 17, 24, 0.55); color: #fff; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.lb-close { position: absolute; top: 16px; right: 16px; z-index: 1; width: 40px; height: 40px; border-radius: 50%; }
+.lb-prev, .lb-next { position: absolute; top: 50%; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%; }
+.lb-prev { left: 10px; }
+.lb-next { right: 10px; }
+.lb--single .lb-prev, .lb--single .lb-next { display: none; }
+.lb-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (hover: hover) { .lb-btn:hover { background: rgba(15, 17, 24, 0.8); } }
+.lb-info { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px 8px 10px; min-width: 0; }
+.main-content .lb-title, .lb-title { margin: 0 !important; padding: 0; color: $dd-strong; font-size: 1rem !important; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
+.lb-sub { margin-top: -8px; font-size: 0.8rem; color: $link-color; text-align: center; }
+.lb-sub:empty, .lb-credit:empty { display: none; }
+.lb-fields { width: 100%; }
+.lb dl.vfields { display: block; margin: 0; padding: 2px 12px; border-radius: 8px; background: $dd-soft; font-size: 0.85rem; line-height: 1.4; }
+.lb .vfields > div { grid-template-columns: 5.6rem minmax(0, 1fr); min-height: 34px; }
+.lb .vfields dd, .lb .vfields .vval { white-space: normal; overflow-wrap: anywhere; }
+.lb .vfields code { font-size: 0.8rem; }
+.lb .vfields a { text-decoration: none; }
+.lb-credit { width: 100%; margin: 0 !important; padding-top: 12px; border-top: 1px solid $dd-edge; font-size: 0.75rem; color: $dd-muted; text-align: center; }
+@keyframes lightbox-fade { from { opacity: 0; } to { opacity: 1; } }
+
+// ---- Logo and site title (shared) ----
+.site-title { display: flex; align-items: center; gap: 10px; }
+.site-logo-img { flex: none; width: 32px; height: 32px; }
+.site-title-text { font-size: 1.05rem; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+
+// ---- Language menu (shared) ----
+.lang-menu { position: relative; align-self: center; }
+.lang-menu summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0.2em 0.8em; border: 1px solid $dd-edge-strong; border-radius: 999px; color: $link-color; font-size: 0.8rem; white-space: nowrap; cursor: pointer; list-style: none; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary::after { content: ""; width: 6px; height: 6px; margin-left: 2px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.lang-menu summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.lang-menu-list { position: absolute; right: 0; z-index: 20; min-width: 190px; max-height: min(420px, 70dvh); overflow: auto; overscroll-behavior: contain; margin: 6px 0 0; padding: 6px; border: 1px solid $dd-edge; border-radius: 12px; background: $dd-surface; box-shadow: $dd-shadow-hover; list-style: none; }
+.lang-menu-list li { margin: 0; padding: 0; }
+.lang-menu-list li::before { content: none; }
+.lang-menu-list a { display: block; padding: 6px 10px; border-radius: 6px; color: $body-text-color; font-size: 0.85rem; text-decoration: none; }
+.lang-menu-list a[aria-current] { background: rgba($link-color, 0.14); color: $dd-strong; font-weight: 600; }
+@media (hover: hover) { .lang-menu-list a:hover { background: $dd-soft; color: $dd-strong; } }
+.inline-tools { display: none; }
+
+// ---- Repository stats on the home page (shields.io badges) ----
+.dd-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.25rem; }
+.dd-stats a { display: inline-flex; border-radius: 4px; }
+.dd-stats img { display: block; height: 20px; width: auto; }
+.dd-stats a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+
+// ---- Icons (assets/images/icons.svg: Tabler Icons, MIT; Simple Icons, CC0) ----
+.icon { flex: none; width: 16px; height: 16px; vertical-align: -0.15em; }
+.dd-card-title .icon { width: 18px; height: 18px; color: $link-color; }
+// Sidebar: icon in a reserved column, as in Item Images.
+.site-nav .nav-list .nav-list-item > .nav-list-link { position: relative; padding-left: 2.6rem; }
+.site-nav .nav-list .nav-list .nav-list-item > .nav-list-link { padding-left: 2.6rem; }
+.site-nav .nav-list-link > .icon { position: absolute; left: 1.1rem; top: 50%; width: 16px; height: 16px; margin-top: -8px; opacity: 0.85; }
+.breadcrumb-nav-list-item a .icon { width: 14px; height: 14px; margin-right: 5px; }
+// Sidebar: no expander arrow on a section whose children are all reached through cards (nav_exclude).
+.site-nav .nav-list-item:not(:has(> .nav-list > .nav-list-item)) > .nav-list-expander { display: none; }
+
+// ---- Header tools (shared): theme switch, language menu, GitHub, Discord and Patreon ----
+.head-tools { display: flex; align-items: center; gap: 8px; margin-left: auto; padding-right: 1rem; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; padding: 0; border: 1px solid $dd-edge-strong; border-radius: 50%; background: transparent; color: $link-color; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.theme-toggle:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.theme-icon-moon, .theme-light .theme-icon-sun { display: none; }
+.theme-light .theme-icon-moon { display: block; }
+.head-link { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 8px; border-radius: 8px; color: $link-color; font-size: 0.8rem; text-decoration: none; white-space: nowrap; }
+// GitHub and Discord marks: unmodified shapes, dark grey in the light theme (#23252f, the label colour of the GitHub badges) or white, next to their names, linking to them only.
+.dd-mark { color: if($dd-light, #23252f, #ffffff); }
+.head-link:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+// Patreon: the one filled button, in a premium orange; white Patreon mark and text (the colours its brand guidelines allow).
+.head-link.head-link--patreon { padding: 0 12px; border-radius: 999px; background: linear-gradient(135deg, #ff9a3c 0%, #f96854 100%); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.25); color: #ffffff; font-weight: 600; }
+.head-link--patreon .dd-mark { color: #ffffff; }
+@media (hover: hover) {
+  .theme-toggle:hover { border-color: $link-color; }
+  .head-link:hover { background: $dd-soft; text-decoration: none; }
+  .head-link.head-link--patreon:hover { background: linear-gradient(135deg, #ffa955 0%, #fa7a68 100%); color: #ffffff; }
+}
+
+// ---- Long lists of names in columns (companies, brands) ----
+.dd-cols { columns: 15rem auto; column-gap: 2rem; padding-left: 1.1rem; }
+.dd-cols li { break-inside: avoid; margin: 0 0 0.2rem; }
+
+// ---- Footer and the floating back-to-top button (shared) ----
+.foot-links { display: flex; flex-wrap: wrap; gap: 16px; }
+.foot-links a { display: inline-flex; align-items: center; gap: 6px; }
+.to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 50; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid $dd-edge-strong; border-radius: 50%; background: $dd-surface; box-shadow: $dd-shadow-hover; color: $link-color; cursor: pointer; animation: lightbox-fade 0.15s ease-out; -webkit-tap-highlight-color: transparent; }
+.to-top[hidden], .lightbox-open .to-top { display: none; }
+.to-top .icon { width: 20px; height: 20px; }
+.to-top:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+@media (hover: hover) { .to-top:hover { border-color: $link-color; background: $dd-surface-hover; } }
+
+// ---- Small screens: two columns of navigation cards, visible theme and language switch (shared) ----
+@media (max-width: 49.99rem) {
+  .inline-tools { position: relative; z-index: 5; display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 0 0 0.75rem; }
+  .dd-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dd-card-title { font-size: 0.9rem; }
+  .dd-card-text { font-size: 0.75rem; }
+}
+@media (max-width: 479px) {
+  .vgrid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .vcard { flex-direction: row; align-items: stretch; gap: 8px; }
+  .vpic { flex: 0 0 38%; aspect-ratio: auto; min-height: 96px; }
+  .vbody { flex: 1; padding: 2px 4px 2px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dd-card, .vcard, .vpic img { transition: none; }
+  .dd-card:hover { transform: none; }
+  .vcard:hover .vpic img { transform: none; }
+  .lb, .to-top { animation: none; }
+}
+
+// ---- Accent and focus on theme parts ----
+.site-nav .nav-list-link.active, .site-nav .nav-list-link:hover { color: $link-color; }
+.main-content a:not([class]):focus-visible, .site-nav a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+::selection { background: rgba($btn-primary-color, 0.35); }
+
+// ---- Icon, brand, badge and button links (shared rule): never underlined; colour or opacity on hover, ring on focus ----
+.head-link, .foot-links a, .dd-stats a, .dd-card, .btn, .lang-menu-list a, .vcard a, .vsub, .vname, .weapon-head a, a:has(> img:only-child),
+.head-link:hover, .foot-links a:hover, .dd-stats a:hover, .dd-card:hover, .btn:hover, .lang-menu-list a:hover, .vcard a:hover {
+  text-decoration: none;
+  background-image: none;
+}
+.foot-links a:focus-visible, .lang-menu-list a:focus-visible, .vcard a:focus-visible, .weapon-head a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; border-radius: 4px; }
+@media (hover: hover) {
+  .foot-links a:hover { opacity: 0.8; }
+  .dd-stats a:hover { opacity: 0.85; }
+}
+
+// ---- FiveM cards: project avatar (linked from GitHub) and a short description ----
+.vpic--avatar img { position: relative; inset: auto; width: auto; height: 62%; aspect-ratio: 1; border-radius: 14px; filter: none; }
+.vcard .vdesc { margin: 2px 0 6px; font-size: 0.8rem; line-height: 1.45; color: $dd-muted; }
+
+// ---- Places: picture of the place (GTA Wiki, linked) and the "where it is" mini map (CSS dot over the wiki's Los Santos map) ----
+.dd-pin { flex: none; display: inline-flex; padding: 3px; border: 0; border-radius: 6px; background: none; cursor: pointer; color: $dd-muted; }
+.dd-pin svg { display: block; }
+.dd-pin:hover, .dd-pin[aria-expanded="true"] { color: $dd-strong; background: $dd-edge; }
+.dd-pin:focus-visible { outline: 2px solid $dd-edge-strong; }
+.dd-map { position: relative; display: block; width: 100%; max-width: 240px; aspect-ratio: 1; margin: 8px auto 2px; border-radius: 8px; overflow: hidden; background: $dd-media; }
+.dd-map[hidden] { display: none; }
+.dd-map img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dd-map i { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #e5194a; border: 2px solid #fff; box-shadow: 0 0 0 4px rgba(229, 25, 74, 0.35); }
+// Place cards (IPLs and interiors) reuse the vehicle card; pills under the title.
+.dd-pills { display: flex; flex-wrap: wrap; gap: 4px; min-height: 22px; margin: 2px 0 0; }
+.dd-pill { max-width: 100%; padding: 1px 8px; overflow: hidden; border-radius: 999px; background: $dd-soft; border: 1px solid $dd-edge; font-size: 0.68rem; line-height: 1.6; white-space: nowrap; text-overflow: ellipsis; color: $dd-muted; }
+.dd-place-card .vsub { min-height: 1.3em; }
+.dd-pgrid { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+.dd-place-card .vfields > div { grid-template-columns: 4.6rem minmax(0, 1fr); }
+
+// ---- IPL pages: sections by kind of place, search box, filter chips, jump links, "show all" ----
+.dd-toolbar { display: flex; flex-direction: column; gap: 10px; margin: 1rem 0 1.25rem; }
+.dd-search { width: 100%; max-width: 26rem; padding: 8px 12px; border: 1px solid $dd-edge-strong; border-radius: 8px; background: $dd-surface; color: $dd-strong; font: inherit; font-size: 0.9rem; }
+.dd-search:focus-visible { outline: 2px solid $link-color; outline-offset: 1px; }
+.dd-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.dd-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid $dd-edge-strong; border-radius: 999px; background: none; color: $dd-muted; font: inherit; font-size: 0.8rem; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease; }
+.dd-chip b { font-weight: 600; font-size: 0.72rem; opacity: 0.8; }
+.dd-chip:hover { background: $dd-soft; color: $dd-strong; }
+.dd-chip.is-on { background: $link-color; border-color: $link-color; color: $dd-surface; }
+.dd-chip:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.dd-jump { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font-size: 0.8rem; color: $dd-muted; }
+.dd-jump a { text-decoration: none; }
+.dd-sec { margin: 0 0 1.25rem; border-top: 1px solid $dd-edge; scroll-margin-top: 4rem; }
+.dd-sec > summary { display: flex; align-items: center; gap: 10px; padding: 12px 2px; list-style: none; cursor: pointer; }
+.dd-sec > summary::-webkit-details-marker { display: none; }
+.dd-sec > summary::before { content: ""; flex: none; width: 8px; height: 8px; border-right: 2px solid $dd-muted; border-bottom: 2px solid $dd-muted; transform: rotate(-45deg); transition: transform 0.15s ease; }
+.dd-sec[open] > summary::before { transform: rotate(45deg); }
+.dd-sec-title { font-size: 1.15rem; font-weight: 600; color: $dd-strong; }
+.dd-count { padding: 1px 9px; border-radius: 999px; background: $dd-soft; border: 1px solid $dd-edge; font-size: 0.75rem; color: $dd-muted; }
+.dd-sec > summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; border-radius: 6px; }
+.dd-note { margin: 0 0 8px; padding: 10px 14px; border-left: 3px solid $link-color; border-radius: 4px; background: $dd-soft; font-size: 0.85rem; line-height: 1.5; color: $dd-muted; }
+.dd-all { display: block; margin: 4px auto 6px; padding: 8px 20px; border: 1px solid $dd-edge-strong; border-radius: 999px; background: none; color: $link-color; font: inherit; font-size: 0.85rem; cursor: pointer; }
+.dd-all:hover { background: $dd-soft; }
+.dd-empty { margin: 1rem 0; color: $dd-muted; }
+.dd-browse .vgrid { margin-top: 0.25rem; }
+.dd-sec:not(.is-all) .vgrid > .vcard:nth-child(n+13) { display: none; }
+.dd-browse.is-filtering .dd-sec .vgrid > .vcard:nth-child(n+13) { display: flex; }
+.dd-browse.is-filtering .dd-all { display: none; }
+.dd-browse .vcard[hidden], .dd-browse .dd-sec[hidden] { display: none; }
+
+// ---- GTA VI: "new in GTA VI" badge, class icon when the wiki has no picture, portraits framed on the face ----
+.vnew { align-self: flex-start; margin: 2px 0 0; padding: 1px 8px; border-radius: 999px; font-size: 0.7rem; line-height: 1.5; font-weight: 600; color: $link-color; background: rgba($link-color, 0.12); }
+.vnopic--glyph .icon { width: auto; height: 38%; aspect-ratio: 1; color: $dd-muted; }
+.vpic--portrait img { object-position: center 15%; }
+
+// ---- DisDev IPL: interior sections of the catalogue ----
+.main-content h2[id] { scroll-margin-top: 4rem; }
+.dd-tag { display: inline-block; margin-left: 4px; padding: 0 7px; border-radius: 999px; font-size: 0.7rem; line-height: 1.6; vertical-align: middle; background: rgba($btn-primary-color, 0.18); color: $link-color; }
+.main-content dl.dd-facts--interior { grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); font-size: 0.85rem; }
+.dd-facts--interior code { overflow-wrap: anywhere; }
+.main-content dl.dd-facts--interior > div { display: block; min-width: 0; }
+.dd-facts--interior dt { margin: 0 0 2px; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.main-content details { margin: 0.75rem 0 1rem; }
+.main-content details > summary { cursor: pointer; font-weight: 600; color: $dd-strong; }
+.main-content details > summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; border-radius: 4px; }
+
+// ---- Home banner: illustration of the site, dark veil, title, buttons, counted figures ----
+.dd-hero { position: relative; display: flex; flex-direction: column; gap: 14px; margin: 0 0 1.75rem; padding: clamp(20px, 4vw, 40px); overflow: hidden; border: 1px solid $dd-edge; border-radius: 16px; background: #14121c; box-shadow: $dd-shadow; color: #fff; }
+.dd-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; opacity: 0.55; }
+.dd-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(100deg, rgba(20, 18, 28, 0.92) 0%, rgba(40, 24, 90, 0.72) 55%, rgba(20, 18, 28, 0.35) 100%); }
+.dd-hero > :not(.dd-hero-bg) { position: relative; z-index: 2; }
+.dd-hero-brand { display: flex; align-items: center; gap: 14px; }
+.dd-hero-brand img { flex: none; width: 56px; height: 56px; }
+.dd-hero h1 { margin: 0; font-size: clamp(1.8rem, 4.5vw, 2.6rem); line-height: 1.1; color: #fff; }
+.dd-hero p { max-width: 38rem; margin: 0; font-size: clamp(0.95rem, 1.6vw, 1.1rem); line-height: 1.5; color: #f1ecff; }
+.dd-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.dd-hero .btn { margin: 0; }
+.dd-hero .btn-outline { color: #fff; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.45); box-shadow: none; }
+.dd-hero .btn-outline:hover { background: rgba(255, 255, 255, 0.18); }
+.dd-hero-stats { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 4px 0 0; padding: 0; list-style: none; }
+.dd-hero-stats li { margin: 0; padding: 0; font-size: 0.8rem; color: #d9d0f5; }
+.dd-hero-stats b { display: block; font-size: 1.35rem; line-height: 1.2; color: #fff; }
+.dd-lead { max-width: 46rem; }
+.dd-section-title { margin: 2rem 0 0.25rem; }
+.dd-note-small { margin: 0.5rem 0 1.5rem; font-size: 0.8rem; line-height: 1.5; color: $dd-muted; }
+.dd-note-small a { color: inherit; text-decoration: underline; }
+
+// ---- Catalogue: banner of a family, place cards, header of a place ----
+.dd-banner { position: relative; aspect-ratio: 16 / 6; margin: 0 0 1.5rem; overflow: hidden; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-media; box-shadow: $dd-shadow; }
+.dd-banner img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: center 30%; }
+.dd-banner figcaption { position: absolute; left: 10px; bottom: 10px; max-width: calc(100% - 20px); padding: 2px 10px; border-radius: 999px; background: rgba(20, 18, 28, 0.78); font-size: 0.72rem; line-height: 1.6; color: #fff; }
+.dd-banner figcaption a { color: #fff; text-decoration: underline; }
+.dd-pcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 10px; margin: 1rem 0 2rem; padding: 0; list-style: none; }
+.main-content .dd-pcards > li { padding-left: 0; margin: 0; }
+.main-content .dd-pcards > li::before { content: none; }
+.dd-pcard { display: flex; align-items: center; gap: 10px; min-width: 0; margin: 0; padding: 8px; border: 1px solid $dd-edge; border-radius: 12px; background: $dd-surface; color: $body-text-color; text-decoration: none; transition: border-color 0.15s ease, background-color 0.15s ease; }
+.dd-pcard:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.dd-pcard-thumb { flex: none; display: block; width: 64px; height: 44px; overflow: hidden; border-radius: 6px; background: $dd-media; }
+.dd-pcard-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dd-pcard-body { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.dd-pcard-name { overflow: hidden; font-weight: 600; font-size: 0.88rem; line-height: 1.3; white-space: nowrap; text-overflow: ellipsis; color: $dd-strong; }
+.dd-pcard-id { overflow: hidden; font-size: 0.7rem; line-height: 1.3; white-space: nowrap; text-overflow: ellipsis; color: $dd-muted; }
+@media (hover: hover) { .dd-pcard:hover { border-color: rgba($link-color, 0.6); background: $dd-surface-hover; text-decoration: none; } .dd-pcard:hover .dd-pcard-name { color: $link-color; } }
+.dd-place-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 0.5rem 0 0.75rem; }
+.dd-place-pic { flex: none; display: block; width: 200px; max-width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid $dd-edge; border-radius: 10px; background: $dd-media; }
+.dd-place-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dd-place-head .dd-pills { flex: 1; min-width: 12rem; min-height: 0; margin: 0; }
+.dd-place-head .dd-pill { font-size: 0.75rem; }
+.dd-pill--warn { border-color: rgba(255, 170, 60, 0.55); color: $dd-strong; }
+
+// ---- Capture of the in-game menu (menu page) ----
+.dd-shot { margin: 1.25rem 0 1.5rem; }
+.dd-shot img { display: block; width: 100%; height: auto; border: 1px solid $dd-edge; border-radius: 16px; box-shadow: $dd-shadow; }
+.dd-shot figcaption { margin-top: 8px; font-size: 0.8rem; line-height: 1.5; color: $dd-muted; }

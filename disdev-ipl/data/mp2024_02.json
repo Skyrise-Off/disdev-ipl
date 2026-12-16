@@ -1,0 +1,79 @@
+[
+  {
+    "id": "sabotage.fix.base", "name": "Agents of Sabotage map fixes", "family": "sabotage", "group": "world",
+    "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
+    "coords": [-781.4043, 1173.5452, 87.07857], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["m24_2_legacy_fixes", "m24_2_hanger_additions"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S5:building_controller", "S6:bob74_ipl/dlc_agents/base"], "verified": null,
+    "notes": "IPLs spread over the map; coords = m24_2_legacy_fixes centre (site only). m24_2_hanger_additions replaces m24_2_mp2024_02_additions (in no dump and no game script): S5 building_controller loads it with the legacy fixes."
+  },
+  {
+    "id": "sabotage.factory.main", "name": "Garment factory (hacker basement)", "family": "sabotage", "group": "online",
+    "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
+    "coords": [752.31, -997.24, -47.0], "entry": [745.8, -993.12, -46.38, 0.0], "entryVerified": false, "archetype": "m24_2_int_hacker_basement", "radius": 80, "default": true,
+    "ipls": { "base": ["m24_2_garment_factory"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "trophy_egg": { "sets": ["set_pent_rob_egg"], "default": false },
+      "trophy_idol_01": { "sets": ["set_pent_rob_idol_01"], "default": true },
+      "trophy_idol_02": { "sets": ["set_pent_rob_idol_02"], "default": true },
+      "trophy_scarab": { "sets": ["set_zanc_scarab"], "default": false },
+      "trophy_whistle": { "sets": ["set_whistle_drive"], "default": false },
+      "trophy_cargo": { "sets": ["set_cargo"], "default": false },
+      "sonar": { "sets": ["set_sonar"], "default": true },
+      "malware": { "sets": ["set_malware_drive"], "default": true },
+      "rccontroller": { "sets": ["set_rc_controller"], "default": false },
+      "thermal": { "sets": ["set_thermal"], "default": false },
+      "smartkey": { "sets": ["set_smartkey"], "default": false },
+      "drone": { "sets": ["set_pent_drone"], "default": false },
+      "emp": { "sets": ["set_pent_emp"], "default": false },
+      "armor": { "sets": ["set_zanc_armor"], "default": true },
+      "keycard": { "sets": ["set_zanc_keycard"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S1", "S6:bob74_ipl/dlc_agents/factory"], "verified": null,
+    "notes": "S1 also has m24_2_garment_factory_door (718.08, -975.45, 25.50), not loaded by bob74."
+  },
+  {
+    "id": "sabotage.office.main", "name": "Agents of Sabotage office", "family": "sabotage", "group": "online",
+    "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
+    "coords": [2149.71, 4787.76, -47.0], "entry": [2153.5, 4788.41, -45.9, 0.0], "entryVerified": false, "archetype": "m24_2_int_office_gen", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null,
+    "tint": null,
+    "options": {
+      "bed": { "sets": ["set_bed"], "default": true },
+      "laptop": { "sets": ["set_laptop"], "default": true },
+      "booze": { "sets": ["set_24_2"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:am_mp_field_hangar", "S6:bob74_ipl/dlc_agents/office"], "verified": null,
+    "notes": "S5: the game script only knows SET_BED, SET_LAPTOP and SET_24_2 for this office; set_ammo, set_intel, set_weapons, collision_z9mhn5 and collision_9k04j35 (bob74) are never used by the game and were removed. S1 m24_2_hanger_additions (2132.83, 4773.09, 43.52) sits above this office, not loaded by bob74."
+  },
+  {
+    "id": "sabotage.world.airstrip", "name": "Mountain airstrip", "family": "sabotage", "group": "world",
+    "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
+    "coords": [-2106.98, 1468.31, 282.0], "entry": null, "archetype": null, "radius": 120, "default": true,
+    "ipls": { "base": ["m24_2_airstrip"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_agents/airstrip"], "verified": null
+  },
+  {
+    "id": "sabotage.world.hangardoor", "name": "Fort Zancudo hangar door", "family": "sabotage", "group": "world",
+    "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
+    "coords": [-2632.43, 2963.23, 8.5], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["m24_2_prop_m42_hangerdoor_02a"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_agents/hangar_door"], "verified": null
+  },
+  {
+    "id": "sabotage.garage.hacker", "name": "Hacker garage (unmanaged by bob74)", "family": "sabotage", "group": "online",
+    "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
+    "coords": [750.9006, -990.05505, -67.75383], "entry": [744.47, -1005.1, -63.75, 0.0], "entryVerified": false, "archetype": "m24_2_int_hacker_garage", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"], "verified": null,
+    "notes": "Under the garment factory. Entity sets to extract from S5."
+  }
+]

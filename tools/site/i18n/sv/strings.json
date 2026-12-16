@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Språk",
+    "search": "Sök i DisDev IPL",
+    "footer": "DisDev IPL är en gratis resurs och är inte knuten till, godkänd av, sponsrad av eller stödd av Rockstar Games eller Take-Two Interactive. Den innehåller inga filer från spelet. Grand Theft Auto, GTA V och relaterade namn och bilder är varumärken och/eller © Take-Two Interactive / Rockstar Games.",
+    "nav_footer": "Inte knuten till Rockstar Games.",
+    "license": "Kod och dokumentation under <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">MIT-licensen</a>. Spelets namn (IPL:er, interiörer, entity sets) är fakta om spelet och tillhör Rockstar Games; länkade bilder ligger kvar på sin källsida.",
+    "toLight": "Byt till ljust tema",
+    "toDark": "Byt till mörkt tema",
+    "top": "Tillbaka till toppen",
+    "lbClose": "Stäng",
+    "lbPrev": "Föregående",
+    "lbNext": "Nästa",
+    "lbOpen": "Förstora bilden",
+    "lbImage": "Bild"
+  },
+  "titles": {
+    "home": "Start",
+    "install": "Installation",
+    "config": "Konfiguration",
+    "command": "Konsolkommando",
+    "api": "API för utvecklare",
+    "debug": "Felsökningsverktyg",
+    "catalogue": "Interiörer",
+    "migrate": "Byt från bob74_ipl",
+    "faq": "Vanliga frågor",
+    "menu": "Meny i spelet"
+  },
+  "cards": {
+    "install": "Två minuter: en mapp, en rad i server.cfg.",
+    "catalogue": "Varje interiör med id, koordinater, stilar och entity sets.",
+    "api": "Server- och klientexports, med ett Lua-exempel för varje.",
+    "migrate": "Vilket disdev-ipl-id som ersätter varje bob74_ipl-objekt.",
+    "menu": "Menyn /ipl: ändra vilken plats som helst i spelet, med bilder.",
+    "debug": "Kontrollera platser i spelet: dump, ingångspunkt, teleport.",
+    "config": "Valfritt: grupper av platser, stilar och platser som lämnas ifred.",
+    "command": "Ändra vilken plats som helst från serverkonsolen."
+  },
+  "words": {
+    "copy": "Kopiera",
+    "copied": "Kopierat",
+    "yes": "Ja",
+    "no": "Nej",
+    "none": "ingen",
+    "interiors": "interiörer",
+    "interior": "interiör",
+    "families": "familjer",
+    "languages": "språk",
+    "license": "licens",
+    "picturesNote": "Bilderna länkas från GTA Wiki (dess texter har CC BY-SA 3.0) och lagras aldrig på den här webbplatsen. De tillhör Rockstar Games.",
+    "aiNote": "Illustrationerna på bannern och korten har genererats med AI (ChatGPT): de är inte Rockstars bildmaterial.",
+    "menuCaption": "Menyn i en testrendering i webbläsaren: spelets bilder finns bara i spelet, här är de platshållare."
+  },
+  "cat": {
+    "intro": "@@COUNT@@ interiörer i @@FAMILIES@@ familjer, lästa från resursens katalog (<code>disdev-ipl/data/*.json</code>). Namnen förblir spelets engelska namn. Välj en familj:",
+    "familyIntro": "DLC-paket: @@PACKS@@. Lägsta spelbuild: @@BUILD@@.",
+    "notTested": "Inte testad i spelet ännu: entity sets kommer från bob74_ipl och spelets script, och kontrolleras i spelet före första releasen.",
+    "id": "ID",
+    "group": "Grupp",
+    "pack": "DLC-paket",
+    "minBuild": "Lägsta build",
+    "default": "Laddas som standard",
+    "enhancedOnly": "Endast Enhanced",
+    "archetype": "Archetype",
+    "archetypeNull": "inte registrerad (ingen MLO-kontroll för den här interiören)",
+    "radius": "Radie",
+    "verified": "Kontrollerad i spelet",
+    "notVerified": "Inte testad i spelet ännu",
+    "coords": "Koordinater",
+    "entry": "Ingångspunkt",
+    "entryNull": "inte registrerad ännu: denna vector4 använder heading 0.0",
+    "ipls": "IPL:er",
+    "iplsBase": "Alltid laddade",
+    "iplsRemove": "Tas bort när den är aktiv",
+    "styles": "Stilar",
+    "style": "Stil",
+    "defaultMark": "standard",
+    "sets": "Entity sets",
+    "tint": "Nyans",
+    "tints": "Nyansgrupper",
+    "tintRange": "värde @@MIN@@ till @@MAX@@, standard @@DEFAULT@@",
+    "variants": "Varianter",
+    "variantGroup": "Grupp",
+    "variantValues": "Värden",
+    "variantNone": "Standard: ingen",
+    "options": "Alternativ",
+    "option": "Alternativ",
+    "exclusive": "Samma plats som",
+    "signage": "Skylt",
+    "special": "Särskilt beteende",
+    "notes": "Anteckningar",
+    "sources": "Källor",
+    "pictures": "Bilder på GTA Wiki",
+    "example": "Exempel",
+    "exampleServer": "server: samma val för alla spelare, behålls efter en omstart",
+    "exampleClient": "klient: placera dina egna objekt när interiören är redo",
+    "bob74": "bob74_ipl",
+    "bob74Default": "laddas av bob74_ipl utan export (@@FILE@@)",
+    "bob74None": "finns inte i bob74_ipl",
+    "entryCandidate": "kandidatpunkt från spelfilerna, ännu inte uppmätt i spelet",
+    "objects": "Objekt",
+    "onlyStyles": "bara i",
+    "yacht": "Yachtens position",
+    "pictureCredit": "Bild: GTA Wiki, artikeln @@PAGE@@ (CC BY-SA 3.0)",
+    "allFamilies": "Alla familjer"
+  },
+  "migrate": {
+    "cols": [
+      "bob74_ipl export",
+      "disdev-ipl id",
+      "Namn"
+    ],
+    "defaultTitle": "Laddas av bob74_ipl vid start, utan exportobjekt",
+    "newTitle": "Finns inte i bob74_ipl"
+  },
+  "why": {
+    "title": "Varför DisDev IPL i stället för bob74_ipl",
+    "intro": "[bob74_ipl](https://github.com/Bob74/bob74_ipl) av Bob74 är FiveM:s historiska IPL-laddare och referensen vi har studerat plats för plats. DisDev IPL behåller det den gör och lägger till följande. Siffror räknade i vår katalog och i bob74_ipl @@VERSION@@ (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "Hur vi räknade"
+    ],
+    "rows": {
+      "places": [
+        "Platser",
+        "Poster i vår katalog; för bob74_ipl de vars källor nämner en fil i bob74_ipl (öppna pull requests räknas inte)."
+      ],
+      "sets": [
+        "Entity sets",
+        "Olika entity set-namn i vår katalog; för bob74_ipl de som också står i dess Lua-filer."
+      ],
+      "ipls": [
+        "IPL-namn",
+        "Olika IPL-namn i vår katalog; för bob74_ipl de som också står i dess Lua-filer."
+      ],
+      "yachts": [
+        "Yachter",
+        "Platser med \"yacht\" i sitt id; för bob74_ipl de som den laddar."
+      ],
+      "states": [
+        "Världslägen i berättelsen",
+        "Platser <code>world.state.*</code> (kartlägen som berättelsens uppdrag sätter); för bob74_ipl de som den laddar."
+      ]
+    },
+    "addsTitle": "Vad DisDev IPL lägger till",
+    "adds": [
+      "**Meny i spelet `/ipl`**: varje plats med bilder från spelet (galleri), en panel på plats för att ändra den och koden att kopiera till ditt eget skript.",
+      "**Inställningar sparade av servern**: det du väljer i menyn, konsolen eller API:t finns kvar efter en omstart, utan att redigera någon fil.",
+      "**Fler platser**: privata yachter, Terrorbyte, Avenger, ubåt, silo och IAA från Doomsday, området på Cayo Perico, arena och verkstad från Arena War, bakre delarna av Diamond Casino-kuppen, arkadmaskiner, världslägen i berättelsen.",
+      "**Spelkällor för varje plats**: varje post anger var dess data kommer ifrån (spelfiler och skript), och automatiska kontroller (katalogformat, platser, offlinetester) körs vid varje ändring.",
+      "**Alternativ bara i rätt stil**: ett alternativ som spelet bara har i vissa stilar erbjuds bara i dem.",
+      "**Teleport till ett golv**: den uppmätta ingångspunkten, annars ett golv som hittas under platsen.",
+      "**Dokumenterade exports**: @@S@@ server- och @@C@@ klientexports, en form för alla platser, var och en med signatur och exempel på sidan [Utvecklar-API](api.md).",
+      "**Felsökningsverktyg**: `/ipldebug` med `dump` (läget för varje plats runt dig), `entry` (mät en ingångspunkt), `find` (närmaste kartobjekt av en modell) och `pictures`.",
+      "**Dokumentationswebbplats på 14 språk**; menyn i spelet på engelska och franska."
+    ],
+    "migrateTitle": "Byt från bob74_ipl på 2 minuter",
+    "migrate": "Ta bort `ensure bob74_ipl` i `server.cfg` och lägg till `ensure disdev-ipl`: varje plats i den vanliga världen laddas med sin standardstil, inget annat behövs. Objekten i bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) har ingen kopia med samma namn: vart och ett motsvarar ett katalog-id, och `SetStyle(id, choices)` ersätter dess stilanrop. [Bytessidan](migrate-from-bob74.md) anger id för varje objekt."
+  },
+  "home": {
+    "installTitle": "Installera på 2 minuter",
+    "kindsTitle": "Bläddra efter typ av plats",
+    "kindsText": "Sju typer av platser, från grundspelet till den senaste uppdateringen av GTA Online. Öppna en för att se dess familjer, sedan varje plats med id, stilar och kod att kopiera.",
+    "docsTitle": "Dokumentation",
+    "lead": "Alla interiörer och kartlägen i GTA V och GTA Online i en gratis FiveM-resurs. Lägg till den så laddas varje interiör i den vanliga världen med en ren standardstil. Ett server-API ändrar stilen på vilken interiör som helst, och alla spelare ser samma sak."
+  },
+  "categories": {
+    "base": {
+      "name": "Grundspel och story",
+      "text": "Kartkorrigeringar, butiker, sjukhus, storylägets hus och North Yankton."
+    },
+    "homes": {
+      "name": "Bostäder",
+      "text": "Lägenheter, High Life-lägenheter, penthouses, stelthus och gömställen."
+    },
+    "yachts": {
+      "name": "Yachter",
+      "text": "Varje privat yacht i GTA Online, med sina stilar och sin inredning."
+    },
+    "offices": {
+      "name": "Kontor och byråer",
+      "text": "VD-kontor, byråer, lager och platserna från uppdateringen Money Fronts."
+    },
+    "business": {
+      "name": "Kriminella verksamheter",
+      "text": "Klubbhus, garage, bunkrar, hangarer, verkstäder och labb."
+    },
+    "heists": {
+      "name": "Rån och baser",
+      "text": "Planeringsrum för rån, Doomsday-anläggningen, kasinots valv, Cayo Perico och Kortz Center."
+    },
+    "venues": {
+      "name": "Klubbar, arena och kasino",
+      "text": "Nattklubbar, arenan i Arena War och Diamond Casino."
+    }
+  }
+}

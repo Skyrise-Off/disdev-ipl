@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Taal",
+    "search": "Zoek in DisDev IPL",
+    "footer": "DisDev IPL is een gratis resource en is niet gelieerd aan Rockstar Games of Take-Two Interactive, en wordt door hen niet goedgekeurd, gesponsord of ondersteund. Het bevat geen enkel bestand van de game. Grand Theft Auto, GTA V en verwante namen en afbeeldingen zijn handelsmerken en/of © Take-Two Interactive / Rockstar Games.",
+    "nav_footer": "Niet gelieerd aan Rockstar Games.",
+    "license": "Code en documentatie onder de <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">MIT License</a>. Namen uit de game (IPLs, interiors, entity sets) zijn feiten uit de game en zijn eigendom van Rockstar Games; gelinkte afbeeldingen blijven op hun bronsite.",
+    "toLight": "Naar licht thema",
+    "toDark": "Naar donker thema",
+    "top": "Terug naar boven",
+    "lbClose": "Sluiten",
+    "lbPrev": "Vorige",
+    "lbNext": "Volgende",
+    "lbOpen": "Afbeelding vergroten",
+    "lbImage": "Afbeelding"
+  },
+  "titles": {
+    "home": "Home",
+    "install": "Installatie",
+    "config": "Configuratie",
+    "command": "Consolecommando",
+    "api": "Developer-API",
+    "debug": "Debugtool",
+    "catalogue": "Interiors",
+    "migrate": "Overstappen van bob74_ipl",
+    "faq": "FAQ",
+    "menu": "Menu in de game"
+  },
+  "cards": {
+    "install": "Twee minuten: één map, één regel in server.cfg.",
+    "catalogue": "Elke interior met id, coördinaten, stijlen en entity sets.",
+    "api": "Server- en client-exports, elk met een Lua-voorbeeld.",
+    "migrate": "Welke disdev-ipl-id elk bob74_ipl-object vervangt.",
+    "menu": "Het menu /ipl: wijzig elke plek in de game, met afbeeldingen.",
+    "debug": "Plekken in de game controleren: dump, ingangspunt, teleport.",
+    "config": "Optioneel: groepen plekken, stijlen en plekken die met rust blijven.",
+    "command": "Wijzig elke plek vanuit de serverconsole."
+  },
+  "words": {
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd",
+    "yes": "Ja",
+    "no": "Nee",
+    "none": "geen",
+    "interiors": "interiors",
+    "interior": "interior",
+    "families": "families",
+    "languages": "talen",
+    "license": "licentie",
+    "picturesNote": "Afbeeldingen worden gelinkt vanaf de GTA Wiki (de teksten vallen onder CC BY-SA 3.0) en nooit op deze site opgeslagen. Ze behoren aan Rockstar Games.",
+    "aiNote": "De illustraties van de banner en de kaarten zijn met AI (ChatGPT) gemaakt: het is geen artwork van Rockstar.",
+    "menuCaption": "Het menu in een testweergave in de browser: de afbeeldingen van de game bestaan alleen in de game, hier zijn het plaatshouders."
+  },
+  "cat": {
+    "intro": "@@COUNT@@ interiors in @@FAMILIES@@ families, gelezen uit de catalogus van de resource (<code>disdev-ipl/data/*.json</code>). De namen blijven de Engelse namen uit de game. Kies een familie:",
+    "familyIntro": "DLC-pakket: @@PACKS@@. Minimale game-build: @@BUILD@@.",
+    "notTested": "Nog niet getest in de game: de entity sets komen uit bob74_ipl en de scripts van de game, en worden vóór de eerste release in de game gecontroleerd.",
+    "id": "ID",
+    "group": "Groep",
+    "pack": "DLC-pakket",
+    "minBuild": "Minimale build",
+    "default": "Standaard geladen",
+    "enhancedOnly": "Alleen Enhanced",
+    "archetype": "Archetype",
+    "archetypeNull": "niet vastgelegd (geen MLO-controle voor deze interior)",
+    "radius": "Straal",
+    "verified": "In de game gecontroleerd",
+    "notVerified": "Nog niet getest in de game",
+    "coords": "Coördinaten",
+    "entry": "Ingangspunt",
+    "entryNull": "nog niet vastgelegd: deze vector4 gebruikt heading 0.0",
+    "ipls": "IPLs",
+    "iplsBase": "Altijd geladen",
+    "iplsRemove": "Verwijderd zolang actief",
+    "styles": "Stijlen",
+    "style": "Stijl",
+    "defaultMark": "standaard",
+    "sets": "Entity sets",
+    "tint": "Tint",
+    "tints": "Tintgroepen",
+    "tintRange": "waarde @@MIN@@ tot @@MAX@@, standaard @@DEFAULT@@",
+    "variants": "Varianten",
+    "variantGroup": "Groep",
+    "variantValues": "Waarden",
+    "variantNone": "Standaard: geen",
+    "options": "Opties",
+    "option": "Optie",
+    "exclusive": "Zelfde plek als",
+    "signage": "Bord",
+    "special": "Bijzonder gedrag",
+    "notes": "Opmerkingen",
+    "sources": "Bronnen",
+    "pictures": "Afbeeldingen op de GTA Wiki",
+    "example": "Voorbeeld",
+    "exampleServer": "server: dezelfde keuzes voor elke speler, bewaard na een herstart",
+    "exampleClient": "client: plaats je eigen objecten zodra de interior gereed is",
+    "bob74": "bob74_ipl",
+    "bob74Default": "door bob74_ipl geladen zonder export (@@FILE@@)",
+    "bob74None": "niet in bob74_ipl",
+    "entryCandidate": "kandidaatpunt uit de spelbestanden, nog niet in het spel gemeten",
+    "objects": "Objecten",
+    "onlyStyles": "alleen in",
+    "yacht": "Positie van het jacht",
+    "pictureCredit": "Afbeelding: GTA Wiki, artikel @@PAGE@@ (CC BY-SA 3.0)",
+    "allFamilies": "Alle families"
+  },
+  "migrate": {
+    "cols": [
+      "bob74_ipl export",
+      "disdev-ipl id",
+      "Naam"
+    ],
+    "defaultTitle": "Door bob74_ipl bij de start geladen, zonder export-object",
+    "newTitle": "Niet in bob74_ipl"
+  },
+  "why": {
+    "title": "Waarom DisDev IPL in plaats van bob74_ipl",
+    "intro": "[bob74_ipl](https://github.com/Bob74/bob74_ipl), van Bob74, is de historische IPL-loader van FiveM en de referentie die we plek voor plek hebben bestudeerd. DisDev IPL behoudt wat het doet en voegt het volgende toe. Cijfers geteld in onze catalogus en in bob74_ipl @@VERSION@@ (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "Hoe geteld"
+    ],
+    "rows": {
+      "places": [
+        "Plekken",
+        "Items van onze catalogus; voor bob74_ipl de items waarvan de bronnen een bestand van bob74_ipl noemen (open pull requests niet meegeteld)."
+      ],
+      "sets": [
+        "Entity sets",
+        "Verschillende entity-setnamen van onze catalogus; voor bob74_ipl de namen die ook in zijn Lua-bestanden staan."
+      ],
+      "ipls": [
+        "IPL-namen",
+        "Verschillende IPL-namen van onze catalogus; voor bob74_ipl de namen die ook in zijn Lua-bestanden staan."
+      ],
+      "yachts": [
+        "Jachten",
+        "Plekken met \"yacht\" in hun id; voor bob74_ipl de plekken die het laadt."
+      ],
+      "states": [
+        "Wereldstaten van het verhaal",
+        "Plekken <code>world.state.*</code> (kaartstaten van de verhaalmissies); voor bob74_ipl de plekken die het laadt."
+      ]
+    },
+    "addsTitle": "Wat DisDev IPL toevoegt",
+    "adds": [
+      "**Menu in het spel `/ipl`**: elke plek met afbeeldingen uit het spel (galerij), een paneel ter plekke om het te wijzigen en de code om in je eigen script te plakken.",
+      "**Instellingen bewaard door de server**: wat je kiest in het menu, de console of de API blijft na een herstart, zonder een bestand te bewerken.",
+      "**Meer plekken**: privéjachten, Terrorbyte, Avenger, onderzeeër, silo en IAA van Doomsday, het complex op Cayo Perico, arena en werkplaats van Arena War, de achterruimtes van de Diamond Casino-overval, arcadekasten, wereldstaten van het verhaal.",
+      "**Spelbronnen voor elke plek**: elk item noemt waar zijn gegevens vandaan komen (spelbestanden en -scripts), en automatische controles (catalogusformaat, plekken, offline tests) draaien bij elke wijziging.",
+      "**Opties alleen in de juiste stijl**: een optie die het spel alleen in sommige stijlen heeft, wordt alleen in die stijlen aangeboden.",
+      "**Teleport op een vloer**: het gemeten ingangspunt, anders een vloer onder de plek.",
+      "**Gedocumenteerde exports**: @@S@@ server- en @@C@@ client-exports, één vorm voor alle plekken, elk met signatuur en voorbeeld op de pagina [Ontwikkelaars-API](api.md).",
+      "**Debugtools**: `/ipldebug` met `dump` (staat van elke plek om je heen), `entry` (een ingangspunt meten), `find` (dichtstbijzijnde kaartobject van een model) en `pictures`.",
+      "**Documentatiesite in 14 talen**; menu in het spel in het Engels en Frans."
+    ],
+    "migrateTitle": "In 2 minuten overstappen van bob74_ipl",
+    "migrate": "Verwijder in `server.cfg` `ensure bob74_ipl` en voeg `ensure disdev-ipl` toe: elke plek van de normale wereld wordt met zijn standaardstijl geladen, verder niets te doen. De objecten van bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) hebben geen kopie met dezelfde naam: elk komt overeen met een catalogus-id, en `SetStyle(id, choices)` vervangt de stijlaanroepen. De [overstappagina](migrate-from-bob74.md) geeft het id van elk object."
+  },
+  "home": {
+    "installTitle": "Installeren in 2 minuten",
+    "kindsTitle": "Bladeren per soort plek",
+    "kindsText": "Zeven soorten plekken, van de basisgame tot de nieuwste GTA Online-update. Open er een om de families te zien, daarna elke plek met id, stijlen en code om te kopiëren.",
+    "docsTitle": "Documentatie",
+    "lead": "Elke interior en kaartstatus van GTA V en GTA Online in één gratis FiveM-resource. Voeg hem toe en elke interior van de normale wereld wordt geladen met een nette standaardstijl. Eén server-API verandert de stijl van elke interior, en alle spelers zien hetzelfde."
+  },
+  "categories": {
+    "base": {
+      "name": "Basisgame en verhaal",
+      "text": "Kaartcorrecties, winkels, ziekenhuizen, de huizen van het verhaal en North Yankton."
+    },
+    "homes": {
+      "name": "Woningen",
+      "text": "Appartementen, High Life-flats, penthouses, huizen op palen en schuilplaatsen."
+    },
+    "yachts": {
+      "name": "Jachten",
+      "text": "Elk privéjacht van GTA Online, met zijn stijlen en inrichting."
+    },
+    "offices": {
+      "name": "Kantoren en bureaus",
+      "text": "CEO-kantoren, bureaus, magazijnen en de plekken van de Money Fronts-update."
+    },
+    "business": {
+      "name": "Criminele bedrijven",
+      "text": "Clubhuizen, garages, bunkers, hangars, werkplaatsen en labs."
+    },
+    "heists": {
+      "name": "Overvallen en bases",
+      "text": "Planningskamers van overvallen, de Doomsday-faciliteit, de casinokluis, Cayo Perico en het Kortz Center."
+    },
+    "venues": {
+      "name": "Clubs, arena en casino",
+      "text": "Nachtclubs, de arena van Arena War en het Diamond Casino."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "summer.yacht.lost", "name": "The Lost MC yacht", "family": "summer", "group": "online",
+    "dlc": "mpsum", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [3622.4673, -4781.03, 9.71163], "entry": [3635.0, -4781.02, 10.71, 0.0], "entryVerified": false, "archetype": null, "radius": 200, "default": false,
+    "ipls": { "base": ["sum_lost_yacht", "sum_lost_yacht_int"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1"], "verified": null,
+    "notes": "Not in bob74. Off by default (mission location). Archetype probably sum_mpapa_yacht (S2), not matched to these coords."
+  }
+]

@@ -1,0 +1,195 @@
+[
+  {
+    "id": "contract.agency.rockford", "name": "Agency (Rockford Hills)", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-1021.86084, -427.74564, 68.95764], "entry": [-1033.16, -435.54, 72.46, 300.6], "entryVerified": false, "archetype": "sf_dlc_office_sec", "radius": 80, "default": true,
+    "ipls": { "base": ["sf_fixeroffice_bh1_05"], "byStyle": {} },
+    "styles": { "default": "standard", "values": ["standard", "armoury"] },
+    "styleSets": { "standard": ["Entity_Set_Standard_Office"], "armoury": ["Entity_Set_Armoury"] },
+    "variants": {
+      "wallpaper": { "default": "wpaper8", "values": { "wpaper1": { "sets": ["Entity_Set_Wpaper_1"] }, "wpaper2": { "sets": ["Entity_Set_Wpaper_2"] }, "wpaper3": { "sets": ["Entity_Set_Wpaper_3"] }, "wpaper4": { "sets": ["Entity_Set_Wpaper_4"] }, "wpaper5": { "sets": ["Entity_Set_Wpaper_5"] }, "wpaper6": { "sets": ["Entity_Set_Wpaper_6"] }, "wpaper7": { "sets": ["Entity_Set_Wpaper_7"] }, "wpaper8": { "sets": ["Entity_Set_Wpaper_8"] }, "wpaper9": { "sets": ["Entity_Set_Wpaper_9"] } } },
+      "disc": { "default": "disc01", "values": { "disc01": { "sets": ["Entity_set_disc_01"] }, "disc02": { "sets": ["Entity_set_disc_02"] }, "disc03": { "sets": ["Entity_set_disc_03"] }, "disc04": { "sets": ["Entity_set_disc_04"] }, "disc05": { "sets": ["Entity_set_disc_05"] }, "disc06": { "sets": ["Entity_set_disc_06"] } } },
+      "art": { "default": "art1", "values": { "art1": { "sets": ["Entity_Set_Art_1"] }, "art2": { "sets": ["Entity_Set_Art_2"] }, "art3": { "sets": ["Entity_Set_Art_3"] } } }
+    },
+    "tint": null,
+    "options": {
+      "blocker": { "sets": ["Entity_Set_Blocker"], "default": false },
+      "moving": { "sets": ["Entity_Set_Moving"], "default": true },
+      "tint_ag": { "sets": ["Entity_Set_Tint_AG"], "default": true },
+      "spareseats": { "sets": ["Entity_Set_Spare_Seats"], "default": true },
+      "playerseats": { "sets": ["Entity_Set_Player_Seats"], "default": true },
+      "playerdesk": { "sets": ["Entity_Set_Player_Desk"], "default": true },
+      "missions": { "sets": ["Entity_Set_M_Golf_Intro", "Entity_Set_M_Setup", "Entity_Set_M_Nightclub", "Entity_Set_M_Yacht", "Entity_Set_M_Promoter", "Entity_Set_M_Limo_Photo", "Entity_Set_M_Limo_Wallet", "Entity_Set_M_The_Way", "Entity_Set_M_Billionaire", "Entity_Set_M_Families", "Entity_Set_M_Ballas", "Entity_Set_M_Hood", "Entity_Set_M_Fire_Booth", "Entity_Set_M_50", "Entity_Set_M_Taxi", "Entity_Set_M_Gone_Golfing", "Entity_Set_M_Motel", "Entity_Set_M_Construction", "Entity_Set_M_Hit_List", "Entity_Set_M_Tuner", "Entity_Set_M_Attack", "Entity_Set_M_Vehicles", "Entity_Set_M_Trip_01", "Entity_Set_M_Trip_02", "Entity_Set_M_Trip_03"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["exteriorCull:bh1_05_build1", "exteriorCull:bh1_05_em"],
+    "sources": ["S1", "S6:bob74_ipl/dlc_security/office1"], "verified": null,
+    "notes": "The 'missions' option groups the 25 Entity_Set_M_* mission trophies (all on in bob74)."
+  },
+  {
+    "id": "contract.agency.hawick", "name": "Agency (Hawick)", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [383.4156, -59.878227, 108.4595], "entry": [370.15, -56.96, 111.96, 251.8], "entryVerified": false, "archetype": "sf_dlc_office_sec", "radius": 80, "default": true,
+    "ipls": { "base": ["sf_fixeroffice_hw1_08"], "byStyle": {} },
+    "styles": { "default": "armoury", "values": ["standard", "armoury"] },
+    "styleSets": { "standard": ["Entity_Set_Standard_Office"], "armoury": ["Entity_Set_Armoury"] },
+    "variants": {
+      "wallpaper": { "default": "wpaper9", "values": { "wpaper1": { "sets": ["Entity_Set_Wpaper_1"] }, "wpaper2": { "sets": ["Entity_Set_Wpaper_2"] }, "wpaper3": { "sets": ["Entity_Set_Wpaper_3"] }, "wpaper4": { "sets": ["Entity_Set_Wpaper_4"] }, "wpaper5": { "sets": ["Entity_Set_Wpaper_5"] }, "wpaper6": { "sets": ["Entity_Set_Wpaper_6"] }, "wpaper7": { "sets": ["Entity_Set_Wpaper_7"] }, "wpaper8": { "sets": ["Entity_Set_Wpaper_8"] }, "wpaper9": { "sets": ["Entity_Set_Wpaper_9"] } } },
+      "disc": { "default": "disc02", "values": { "disc01": { "sets": ["Entity_set_disc_01"] }, "disc02": { "sets": ["Entity_set_disc_02"] }, "disc03": { "sets": ["Entity_set_disc_03"] }, "disc04": { "sets": ["Entity_set_disc_04"] }, "disc05": { "sets": ["Entity_set_disc_05"] }, "disc06": { "sets": ["Entity_set_disc_06"] } } },
+      "art": { "default": "art2", "values": { "art1": { "sets": ["Entity_Set_Art_1"] }, "art2": { "sets": ["Entity_Set_Art_2"] }, "art3": { "sets": ["Entity_Set_Art_3"] } } }
+    },
+    "tint": null,
+    "options": {
+      "blocker": { "sets": ["Entity_Set_Blocker"], "default": false },
+      "moving": { "sets": ["Entity_Set_Moving"], "default": true },
+      "tint_ag": { "sets": ["Entity_Set_Tint_AG"], "default": true },
+      "spareseats": { "sets": ["Entity_Set_Spare_Seats"], "default": true },
+      "playerseats": { "sets": ["Entity_Set_Player_Seats"], "default": true },
+      "playerdesk": { "sets": ["Entity_Set_Player_Desk"], "default": true },
+      "missions": { "sets": ["Entity_Set_M_Golf_Intro", "Entity_Set_M_Setup", "Entity_Set_M_Nightclub", "Entity_Set_M_Yacht", "Entity_Set_M_Promoter", "Entity_Set_M_Limo_Photo", "Entity_Set_M_Limo_Wallet", "Entity_Set_M_The_Way", "Entity_Set_M_Billionaire", "Entity_Set_M_Families", "Entity_Set_M_Ballas", "Entity_Set_M_Hood", "Entity_Set_M_Fire_Booth", "Entity_Set_M_50", "Entity_Set_M_Taxi", "Entity_Set_M_Gone_Golfing", "Entity_Set_M_Motel", "Entity_Set_M_Construction", "Entity_Set_M_Hit_List", "Entity_Set_M_Tuner", "Entity_Set_M_Attack", "Entity_Set_M_Vehicles", "Entity_Set_M_Trip_01", "Entity_Set_M_Trip_02", "Entity_Set_M_Trip_03"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["exteriorCull:hei_hw1_08_hotplaz01", "exteriorCull:hw1_08_hotplaz_rail", "exteriorCull:hw1_08_emissive_c"],
+    "sources": ["S1", "S6:bob74_ipl/dlc_security/office2"], "verified": null
+  },
+  {
+    "id": "contract.agency.vespucci", "name": "Agency (Vespucci Canals)", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-1004.23035, -761.2084, 66.99069], "entry": [-1002.53, -774.67, 70.49, 359.8], "entryVerified": false, "archetype": "sf_dlc_office_sec", "radius": 80, "default": true,
+    "ipls": { "base": ["sf_fixeroffice_kt1_05"], "byStyle": {} },
+    "styles": { "default": "standard", "values": ["standard", "armoury"] },
+    "styleSets": { "standard": ["Entity_Set_Standard_Office"], "armoury": ["Entity_Set_Armoury"] },
+    "variants": {
+      "wallpaper": { "default": "wpaper2", "values": { "wpaper1": { "sets": ["Entity_Set_Wpaper_1"] }, "wpaper2": { "sets": ["Entity_Set_Wpaper_2"] }, "wpaper3": { "sets": ["Entity_Set_Wpaper_3"] }, "wpaper4": { "sets": ["Entity_Set_Wpaper_4"] }, "wpaper5": { "sets": ["Entity_Set_Wpaper_5"] }, "wpaper6": { "sets": ["Entity_Set_Wpaper_6"] }, "wpaper7": { "sets": ["Entity_Set_Wpaper_7"] }, "wpaper8": { "sets": ["Entity_Set_Wpaper_8"] }, "wpaper9": { "sets": ["Entity_Set_Wpaper_9"] } } },
+      "disc": { "default": "disc02", "values": { "disc01": { "sets": ["Entity_set_disc_01"] }, "disc02": { "sets": ["Entity_set_disc_02"] }, "disc03": { "sets": ["Entity_set_disc_03"] }, "disc04": { "sets": ["Entity_set_disc_04"] }, "disc05": { "sets": ["Entity_set_disc_05"] }, "disc06": { "sets": ["Entity_set_disc_06"] } } },
+      "art": { "default": "art3", "values": { "art1": { "sets": ["Entity_Set_Art_1"] }, "art2": { "sets": ["Entity_Set_Art_2"] }, "art3": { "sets": ["Entity_Set_Art_3"] } } }
+    },
+    "tint": null,
+    "options": {
+      "blocker": { "sets": ["Entity_Set_Blocker"], "default": false },
+      "moving": { "sets": ["Entity_Set_Moving"], "default": true },
+      "tint_ag": { "sets": ["Entity_Set_Tint_AG"], "default": true },
+      "spareseats": { "sets": ["Entity_Set_Spare_Seats"], "default": true },
+      "playerseats": { "sets": ["Entity_Set_Player_Seats"], "default": true },
+      "playerdesk": { "sets": ["Entity_Set_Player_Desk"], "default": true },
+      "missions": { "sets": ["Entity_Set_M_Golf_Intro", "Entity_Set_M_Setup", "Entity_Set_M_Nightclub", "Entity_Set_M_Yacht", "Entity_Set_M_Promoter", "Entity_Set_M_Limo_Photo", "Entity_Set_M_Limo_Wallet", "Entity_Set_M_The_Way", "Entity_Set_M_Billionaire", "Entity_Set_M_Families", "Entity_Set_M_Ballas", "Entity_Set_M_Hood", "Entity_Set_M_Fire_Booth", "Entity_Set_M_50", "Entity_Set_M_Taxi", "Entity_Set_M_Gone_Golfing", "Entity_Set_M_Motel", "Entity_Set_M_Construction", "Entity_Set_M_Hit_List", "Entity_Set_M_Tuner", "Entity_Set_M_Attack", "Entity_Set_M_Vehicles", "Entity_Set_M_Trip_01", "Entity_Set_M_Trip_02", "Entity_Set_M_Trip_03"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["exteriorCull:hei_kt1_05_01", "exteriorCull:kt1_05_glue_b", "exteriorCull:kt1_05_kt_emissive_kt1_05"],
+    "sources": ["S1", "S6:bob74_ipl/dlc_security/office3"], "verified": null,
+    "notes": "Place name from the coordinates (zones.json; the game puts Little Seoul at -589, -707): ids and names of the Little Seoul and Vespucci Canals agencies were swapped in the first drafts."
+  },
+  {
+    "id": "contract.agency.littleseoul", "name": "Agency (Little Seoul)", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-587.87213, -716.84937, 118.10156], "entry": [-595.46, -709.17, 122.64, 0.0], "entryVerified": false, "archetype": "sf_dlc_office_sec", "radius": 80, "default": true,
+    "ipls": { "base": ["sf_fixeroffice_kt1_08"], "byStyle": {} },
+    "styles": { "default": "armoury", "values": ["standard", "armoury"] },
+    "styleSets": { "standard": ["Entity_Set_Standard_Office"], "armoury": ["Entity_Set_Armoury"] },
+    "variants": {
+      "wallpaper": { "default": "wpaper3", "values": { "wpaper1": { "sets": ["Entity_Set_Wpaper_1"] }, "wpaper2": { "sets": ["Entity_Set_Wpaper_2"] }, "wpaper3": { "sets": ["Entity_Set_Wpaper_3"] }, "wpaper4": { "sets": ["Entity_Set_Wpaper_4"] }, "wpaper5": { "sets": ["Entity_Set_Wpaper_5"] }, "wpaper6": { "sets": ["Entity_Set_Wpaper_6"] }, "wpaper7": { "sets": ["Entity_Set_Wpaper_7"] }, "wpaper8": { "sets": ["Entity_Set_Wpaper_8"] }, "wpaper9": { "sets": ["Entity_Set_Wpaper_9"] } } },
+      "disc": { "default": "disc05", "values": { "disc01": { "sets": ["Entity_set_disc_01"] }, "disc02": { "sets": ["Entity_set_disc_02"] }, "disc03": { "sets": ["Entity_set_disc_03"] }, "disc04": { "sets": ["Entity_set_disc_04"] }, "disc05": { "sets": ["Entity_set_disc_05"] }, "disc06": { "sets": ["Entity_set_disc_06"] } } },
+      "art": { "default": "art1", "values": { "art1": { "sets": ["Entity_Set_Art_1"] }, "art2": { "sets": ["Entity_Set_Art_2"] }, "art3": { "sets": ["Entity_Set_Art_3"] } } }
+    },
+    "tint": null,
+    "options": {
+      "blocker": { "sets": ["Entity_Set_Blocker"], "default": false },
+      "moving": { "sets": ["Entity_Set_Moving"], "default": true },
+      "tint_ag": { "sets": ["Entity_Set_Tint_AG"], "default": true },
+      "spareseats": { "sets": ["Entity_Set_Spare_Seats"], "default": true },
+      "playerseats": { "sets": ["Entity_Set_Player_Seats"], "default": true },
+      "playerdesk": { "sets": ["Entity_Set_Player_Desk"], "default": true },
+      "missions": { "sets": ["Entity_Set_M_Golf_Intro", "Entity_Set_M_Setup", "Entity_Set_M_Nightclub", "Entity_Set_M_Yacht", "Entity_Set_M_Promoter", "Entity_Set_M_Limo_Photo", "Entity_Set_M_Limo_Wallet", "Entity_Set_M_The_Way", "Entity_Set_M_Billionaire", "Entity_Set_M_Families", "Entity_Set_M_Ballas", "Entity_Set_M_Hood", "Entity_Set_M_Fire_Booth", "Entity_Set_M_50", "Entity_Set_M_Taxi", "Entity_Set_M_Gone_Golfing", "Entity_Set_M_Motel", "Entity_Set_M_Construction", "Entity_Set_M_Hit_List", "Entity_Set_M_Tuner", "Entity_Set_M_Attack", "Entity_Set_M_Vehicles", "Entity_Set_M_Trip_01", "Entity_Set_M_Trip_02", "Entity_Set_M_Trip_03"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["exteriorCull:hei_kt1_08_buildingtop_a", "exteriorCull:hei_kt1_08_kt1_emissive_ema"],
+    "sources": ["S1", "S6:bob74_ipl/dlc_security/office4"], "verified": null,
+    "notes": "Place name from the coordinates (zones.json; the game puts Little Seoul at -589, -707): ids and names of the Little Seoul and Vespucci Canals agencies were swapped in the first drafts."
+  },
+  {
+    "id": "contract.garage.main", "name": "Agency vehicle workshop (garage)", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-1071.83, -77.96, -95.0], "entry": [-1072.19, -72.29, -90.2, 0.0], "entryVerified": false, "archetype": "sf_dlc_garage_sec", "radius": 80, "default": true,
+    "ipls": { "base": ["sf_int_placement_sec_interior_2_dlc_garage_sec_milo_"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "wallpaper": { "default": "wallpaper07", "values": { "wallpaper01": { "sets": ["Entity_Set_Wallpaper_01"] }, "wallpaper02": { "sets": ["Entity_Set_Wallpaper_02"] }, "wallpaper03": { "sets": ["Entity_Set_Wallpaper_03"] }, "wallpaper04": { "sets": ["Entity_Set_Wallpaper_04"] }, "wallpaper05": { "sets": ["Entity_Set_Wallpaper_05"] }, "wallpaper06": { "sets": ["Entity_Set_Wallpaper_06"] }, "wallpaper07": { "sets": ["Entity_Set_Wallpaper_07"] }, "wallpaper08": { "sets": ["Entity_Set_Wallpaper_08"] }, "wallpaper09": { "sets": ["Entity_Set_Wallpaper_09"] } } },
+      "art": { "default": null, "values": { "art1": { "sets": ["Entity_Set_Art_1"] }, "art2": { "sets": ["Entity_Set_Art_2"] }, "art3": { "sets": ["Entity_Set_Art_3"] }, "art1nomod": { "sets": ["Entity_Set_Art_1_NoMod"] }, "art2nomod": { "sets": ["Entity_Set_Art_2_NoMod"] }, "art3nomod": { "sets": ["Entity_Set_Art_3_NoMod"] } } }
+    },
+    "tint": null,
+    "options": {
+      "workshopwall": { "sets": ["Entity_Set_Workshop_Wall"], "default": false },
+      "tints": { "sets": ["entity_set_tints"], "default": true },
+      "workshoplights": { "sets": ["Entity_Set_Workshop_Lights"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_security/garage"], "verified": null
+  },
+  {
+    "id": "contract.studio.main", "name": "Record A Studios", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-1010.22, -52.21, -100.0], "entry": [-1009.99, -70.01, -99.4, 0.0], "entryVerified": false, "archetype": "sf_dlc_studio_sec", "radius": 80, "default": true,
+    "ipls": { "base": ["sf_int_placement_sec_interior_1_dlc_studio_sec_milo_"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "base": { "sets": ["entity_set_default"], "default": true },
+      "fire": { "sets": ["Entity_Set_Fire"], "default": true },
+      "mission_p3a1": { "sets": ["Entity_Set_FIX_STU_EXT_P3A1"], "default": false },
+      "mission_trip1": { "sets": ["Entity_Set_FIX_TRIP1_INT_P2"], "default": false },
+      "mission_p1": { "sets": ["Entity_Set_FIX_STU_EXT_P1"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_security/studio"], "verified": null,
+    "notes": "What Entity_Set_Fire shows (on in bob74) is to check in game."
+  },
+  {
+    "id": "contract.world.billboards", "name": "The Contract billboards", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-592.6896, 273.1052, 116.302444], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["sf_billboards"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_security/billboards"], "verified": null
+  },
+  {
+    "id": "contract.world.musicrooftop", "name": "Music rooftop (Rockford Hills)", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-854.19, -225.73, 60.0], "entry": [-843.28, -236.25, 61.02, 44.7], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["sf_musicrooftop"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_security/musicrooftop"], "verified": null
+  },
+  {
+    "id": "yacht.agency.01", "name": "The Contract yacht (1)", "family": "yacht", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-3268.469, -1583.509, 9.712], "entry": null, "archetype": "sf_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["sf_yacht_01", "sf_yacht_01_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3262.125, -1586.972, 5.434, 167.5], "jacuzzi": false },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 40 of the game table (S5 mp_prop_special_global_block: position -3262.125, -1586.972, 5.434, heading 167.5). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought. A mission yacht of The Contract; that it takes the same superstructure as the private yachts is to check in game (freemode handles indexes 40 and 41 without jacuzzi)."
+  },
+  {
+    "id": "yacht.agency.02", "name": "The Contract yacht (2)", "family": "yacht", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [-843.619, -4816.552, 9.712], "entry": null, "archetype": "sf_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["sf_yacht_02", "sf_yacht_02_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-850.555, -4818.589, 5.434, 32.5], "jacuzzi": false },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 41 of the game table (S5 mp_prop_special_global_block: position -850.555, -4818.589, 5.434, heading 32.5). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought. A mission yacht of The Contract; that it takes the same superstructure as the private yachts is to check in game (freemode handles indexes 40 and 41 without jacuzzi)."
+  },
+  {
+    "id": "contract.warehouse.main", "name": "Agency warehouse", "family": "contract", "group": "online",
+    "dlc": "mpsecurity", "minBuild": 2545, "enhancedOnly": false,
+    "coords": [2920.0, 4470.0, -100.0], "entry": null, "archetype": "sf_dlc_warehouse_sec", "radius": 80, "default": true,
+    "ipls": { "base": ["sf_int_placement_sec_interior_7_dlc_warehouse_sec_milo_"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Mission interior of The Contract. Listing only: no entity set declared (S9)."
+  }
+]

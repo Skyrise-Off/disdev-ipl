@@ -1,0 +1,592 @@
+[
+  {
+    "id": "apartment.penthouse.eclipse1", "name": "Eclipse Towers penthouse suite 1", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-787.7805, 334.9232, 215.8384], "entry": [-788.28, 340.97, 216.84, 0.0], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": { "modern": ["apa_v_mp_h_01_a"], "moody": ["apa_v_mp_h_02_a"], "vibrant": ["apa_v_mp_h_03_a"], "sharp": ["apa_v_mp_h_04_a"], "monochrome": ["apa_v_mp_h_05_a"], "seductive": ["apa_v_mp_h_06_a"], "regal": ["apa_v_mp_h_07_a"], "aqua": ["apa_v_mp_h_08_a"] } },
+    "styles": { "default": "modern", "values": ["modern", "moody", "vibrant", "sharp", "monochrome", "seductive", "regal", "aqua"] },
+    "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_executive/apartment1"], "verified": null,
+    "notes": "Each style is a different IPL and MLO (apa_v_mp_h_01 verified in S1 for style modern); archetype left null until all 8 are checked."
+  },
+  {
+    "id": "apartment.penthouse.eclipse2", "name": "Eclipse Towers penthouse suite 2", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-773.2258, 322.8252, 194.8862], "entry": [-773.42, 332.38, 196.09, 0.0], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": { "modern": ["apa_v_mp_h_01_b"], "moody": ["apa_v_mp_h_02_b"], "vibrant": ["apa_v_mp_h_03_b"], "sharp": ["apa_v_mp_h_04_b"], "monochrome": ["apa_v_mp_h_05_b"], "seductive": ["apa_v_mp_h_06_b"], "regal": ["apa_v_mp_h_07_b"], "aqua": ["apa_v_mp_h_08_b"] } },
+    "styles": { "default": "modern", "values": ["modern", "moody", "vibrant", "sharp", "monochrome", "seductive", "regal", "aqua"] },
+    "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_executive/apartment2"], "verified": null
+  },
+  {
+    "id": "apartment.penthouse.eclipse3", "name": "Eclipse Towers penthouse suite 3", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-787.7805, 334.9232, 186.1134], "entry": [-786.73, 342.81, 187.11, 0.0], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": { "modern": ["apa_v_mp_h_01_c"], "moody": ["apa_v_mp_h_02_c"], "vibrant": ["apa_v_mp_h_03_c"], "sharp": ["apa_v_mp_h_04_c"], "monochrome": ["apa_v_mp_h_05_c"], "seductive": ["apa_v_mp_h_06_c"], "regal": ["apa_v_mp_h_07_c"], "aqua": ["apa_v_mp_h_08_c"] } },
+    "styles": { "default": "modern", "values": ["modern", "moody", "vibrant", "sharp", "monochrome", "seductive", "regal", "aqua"] },
+    "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_executive/apartment3"], "verified": null
+  },
+  {
+    "id": "apartment.stilts.wildoats", "name": "Stilt house (3655 Wild Oats Drive)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-169.286, 486.4938, 137.4436], "entry": [-167.59, 478.52, 133.84, 344.4], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/gta_online/house_hi_1"], "verified": null,
+    "notes": "Address deduced from the coords. Archetype apa_v_mp_stilts_a or _b (not matched)."
+  },
+  {
+    "id": "apartment.stilts.northconker2044", "name": "Stilt house (2044 North Conker Avenue)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [340.9412, 437.1798, 149.3925], "entry": [341.75, 437.58, 149.39, 122.1], "entryVerified": false, "archetype": "apa_v_mp_stilts_b", "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/gta_online/house_hi_2"], "verified": null,
+    "notes": "Address deduced from the coords."
+  },
+  {
+    "id": "apartment.stilts.northconker2045", "name": "Stilt house (2045 North Conker Avenue)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [373.023, 416.105, 145.7006], "entry": [373.55, 423.36, 145.91, 164.0], "entryVerified": false, "archetype": "apa_v_mp_stilts_a", "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/gta_online/house_hi_3"], "verified": null,
+    "notes": "Address deduced from the coords."
+  },
+  {
+    "id": "apartment.stilts.hillcrest2862", "name": "Stilt house (2862 Hillcrest Avenue)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-676.127, 588.612, 145.1698], "entry": [-682.05, 592.23, 145.39, 217.5], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/gta_online/house_hi_4"], "verified": null,
+    "notes": "Address deduced from the coords."
+  },
+  {
+    "id": "apartment.stilts.hillcrest2868", "name": "Stilt house (2868 Hillcrest Avenue)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-763.107, 615.906, 144.1401], "entry": [-758.81, 618.9, 144.15, 111.1], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/gta_online/house_hi_5"], "verified": null,
+    "notes": "Address deduced from the coords."
+  },
+  {
+    "id": "apartment.stilts.hillcrest2874", "name": "Stilt house (2874 Hillcrest Avenue)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-857.798, 682.563, 152.6529], "entry": [-859.85, 690.9, 152.86, 186.1], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/gta_online/house_hi_6"], "verified": null,
+    "notes": "Address deduced from the coords."
+  },
+  {
+    "id": "apartment.stilts.milton", "name": "Stilt house (2117 Milton Road)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [120.5, 549.952, 184.097], "entry": [117.26, 559.51, 184.3, 184.5], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/gta_online/house_hi_7"], "verified": null,
+    "notes": "Address deduced from the coords."
+  },
+  {
+    "id": "apartment.stilts.madwayne", "name": "Stilt house (2113 Mad Wayne Thunder Drive)", "family": "apartment", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1288.0, 440.748, 97.69459], "entry": [-1289.82, 449.37, 97.9, 177.8], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/gta_online/house_hi_8"], "verified": null,
+    "notes": "Address deduced from the coords."
+  },
+  {
+    "id": "yacht.private.01", "name": "Private yacht (Lago Zancudo 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-3548.293, 1483.525, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp01_1", "apa_yacht_grp01_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3542.82, 1488.25, 5.43, -123.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 0 of the game table (S5 mp_prop_special_global_block: position -3542.82, 1488.25, 5.43, heading -123.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.02", "name": "Private yacht (Lago Zancudo 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-3146.608, 2814.564, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp01_2", "apa_yacht_grp01_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3148.38, 2807.55, 5.43, 91.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 1 of the game table (S5 mp_prop_special_global_block: position -3148.38, 2807.55, 5.43, heading 91.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.03", "name": "Private yacht (Lago Zancudo 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-3278.125, 2147.335, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp01_3", "apa_yacht_grp01_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3280.5, 2140.51, 5.43, 86.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 2 of the game table (S5 mp_prop_special_global_block: position -3280.5, 2140.51, 5.43, heading 86.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.04", "name": "Private yacht (North Chumash 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-2818.55, 4066.759, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp02_1", "apa_yacht_grp02_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-2814.49, 4072.74, 5.43, -108.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 3 of the game table (S5 mp_prop_special_global_block: position -2814.49, 4072.74, 5.43, heading -108.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.05", "name": "Private yacht (North Chumash 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-3251.59, 3692.272, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp02_2", "apa_yacht_grp02_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3254.55, 3685.68, 5.43, 81.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 4 of the game table (S5 mp_prop_special_global_block: position -3254.55, 3685.68, 5.43, heading 81.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.06", "name": "Private yacht (North Chumash 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-2374.649, 4694.171, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp02_3", "apa_yacht_grp02_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-2368.44, 4697.87, 5.43, -133.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 5 of the game table (S5 mp_prop_special_global_block: position -2368.44, 4697.87, 5.43, heading -133.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.07", "name": "Private yacht (Pacific Bluffs 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-3212.171, -216.635, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp03_1", "apa_yacht_grp03_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3205.34, -219.01, 5.43, 176.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 6 of the game table (S5 mp_prop_special_global_block: position -3205.34, -219.01, 5.43, heading 176.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.08", "name": "Private yacht (Pacific Bluffs 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-3449.407, 304.365, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp03_2", "apa_yacht_grp03_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3448.25, 311.502, 5.43, -83.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 7 of the game table (S5 mp_prop_special_global_block: position -3448.25, 311.502, 5.43, heading -83.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.09", "name": "Private yacht (Pacific Bluffs 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-2702.586, -535.141, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp03_3", "apa_yacht_grp03_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-2697.86, -540.612, 5.43, 146.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 8 of the game table (S5 mp_prop_special_global_block: position -2697.86, -540.612, 5.43, heading 146.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.10", "name": "Private yacht (Vespucci Beach 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1991.495, -1529.556, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp04_1", "apa_yacht_grp04_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-1995.73, -1523.69, 5.43, -38.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 9 of the game table (S5 mp_prop_special_global_block: position -1995.73, -1523.69, 5.43, heading -38.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.11", "name": "Private yacht (Vespucci Beach 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-2110.823, -2540.778, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp04_2", "apa_yacht_grp04_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-2117.58, -2543.35, 5.43, 36.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 10 of the game table (S5 mp_prop_special_global_block: position -2117.58, -2543.35, 5.43, heading 36.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.12", "name": "Private yacht (Vespucci Beach 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1604.34, -1879.659, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp04_3", "apa_yacht_grp04_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-1605.07, -1872.47, 5.43, -68.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 11 of the game table (S5 mp_prop_special_global_block: position -1605.07, -1872.47, 5.43, heading -68.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.13", "name": "Private yacht (LSIA 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-745.872, -3919.593, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp05_1", "apa_yacht_grp05_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-753.082, -3919.07, 5.43, 11.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 12 of the game table (S5 mp_prop_special_global_block: position -753.082, -3919.07, 5.43, heading 11.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.14", "name": "Private yacht (LSIA 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-356.531, -3558.048, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp05_2", "apa_yacht_grp05_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-351.061, -3553.32, 5.43, -123.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 13 of the game table (S5 mp_prop_special_global_block: position -351.061, -3553.32, 5.43, heading -123.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.15", "name": "Private yacht (LSIA 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1466.517, -3757.407, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp05_3", "apa_yacht_grp05_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-1460.54, -3761.47, 5.43, 161.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 14 of the game table (S5 mp_prop_special_global_block: position -1460.54, -3761.47, 5.43, heading 161.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.16", "name": "Private yacht (Terminal 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1541.854, -3050.811, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp06_1", "apa_yacht_grp06_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [1546.89, -3045.63, 5.43, -118.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 15 of the game table (S5 mp_prop_special_global_block: position 1546.89, -3045.63, 5.43, heading -118.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.17", "name": "Private yacht (Terminal 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [2483.676, -2428.321, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp06_2", "apa_yacht_grp06_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [2490.89, -2428.85, 5.43, -168.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 16 of the game table (S5 mp_prop_special_global_block: position 2490.89, -2428.85, 5.43, heading -168.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.18", "name": "Private yacht (Terminal 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [2056.745, -2819.654, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp06_3", "apa_yacht_grp06_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [2049.79, -2821.62, 5.43, 31.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 17 of the game table (S5 mp_prop_special_global_block: position 2049.79, -2821.62, 5.43, heading 31.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.19", "name": "Private yacht (Palomino Highlands 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3024.958, -1501.683, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp07_1", "apa_yacht_grp07_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3029.02, -1495.7, 5.43, -108.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 18 of the game table (S5 mp_prop_special_global_block: position 3029.02, -1495.7, 5.43, heading -108.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.20", "name": "Private yacht (Palomino Highlands 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3024.214, -716.796, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp07_2", "apa_yacht_grp07_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3021.25, -723.39, 5.43, 81.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 19 of the game table (S5 mp_prop_special_global_block: position 3021.25, -723.39, 5.43, heading 81.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.21", "name": "Private yacht (Palomino Highlands 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [2970.414, -1998.464, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp07_3", "apa_yacht_grp07_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [2976.62, -1994.76, 5.43, -133.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 20 of the game table (S5 mp_prop_special_global_block: position 2976.62, -1994.76, 5.43, heading -133.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.22", "name": "Private yacht (Tataviam Mountains 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3400.985, 1970.733, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp08_1", "apa_yacht_grp08_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3404.51, 1977.04, 5.43, -103.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 21 of the game table (S5 mp_prop_special_global_block: position 3404.51, 1977.04, 5.43, heading -103.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.23", "name": "Private yacht (Tataviam Mountains 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3418.055, 1195.416, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp08_2", "apa_yacht_grp08_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3411.1, 1193.44, 5.43, 31.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 22 of the game table (S5 mp_prop_special_global_block: position 3411.1, 1193.44, 5.43, heading 31.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.24", "name": "Private yacht (Tataviam Mountains 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3787.178, 2555.369, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp08_3", "apa_yacht_grp08_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3784.8, 2548.54, 5.43, 86.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 23 of the game table (S5 mp_prop_special_global_block: position 3784.8, 2548.54, 5.43, heading 86.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.25", "name": "Private yacht (San Chianski Mountain Range 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [4230.066, 3993.186, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp09_1", "apa_yacht_grp09_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [4225.03, 3988.0, 5.43, 61.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 24 of the game table (S5 mp_prop_special_global_block: position 4225.03, 3988, 5.43, heading 61.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.26", "name": "Private yacht (San Chianski Mountain Range 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [4249.85, 4583.757, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp09_2", "apa_yacht_grp09_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [4250.58, 4576.57, 5.43, 111.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 25 of the game table (S5 mp_prop_special_global_block: position 4250.58, 4576.57, 5.43, heading 111.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.27", "name": "Private yacht (San Chianski Mountain Range 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [4207.316, 3380.295, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp09_3", "apa_yacht_grp09_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [4204.36, 3373.7, 5.43, 81.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 26 of the game table (S5 mp_prop_special_global_block: position 4204.36, 3373.7, 5.43, heading 81.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.28", "name": "Private yacht (Mount Gordo 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3747.977, 5759.708, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp10_1", "apa_yacht_grp10_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3751.68, 5753.5, 5.43, 136.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 27 of the game table (S5 mp_prop_special_global_block: position 3751.68, 5753.5, 5.43, heading 136.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.29", "name": "Private yacht (Mount Gordo 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3484.502, 6310.352, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp10_2", "apa_yacht_grp10_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3490.11, 6305.79, 5.43, 156.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 28 of the game table (S5 mp_prop_special_global_block: position 3490.11, 6305.79, 5.43, heading 156.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.30", "name": "Private yacht (Mount Gordo 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [3686.825, 5205.284, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp10_3", "apa_yacht_grp10_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [3684.85, 5212.24, 5.43, -58.045], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 29 of the game table (S5 mp_prop_special_global_block: position 3684.85, 5212.24, 5.43, heading -58.045). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.31", "name": "Private yacht (Procopio Beach 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [579.624, 7131.513, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp11_1", "apa_yacht_grp11_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [581.595, 7124.56, 5.43, 121.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 30 of the game table (S5 mp_prop_special_global_block: position 581.595, 7124.56, 5.43, heading 121.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.32", "name": "Private yacht (Procopio Beach 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [2011.598, 6906.005, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp11_2", "apa_yacht_grp11_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [2004.46, 6907.16, 5.43, 6.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 31 of the game table (S5 mp_prop_special_global_block: position 2004.46, 6907.16, 5.43, heading 6.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.33", "name": "Private yacht (Procopio Beach 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [1389.811, 6862.578, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp11_3", "apa_yacht_grp11_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [1396.64, 6860.2, 5.43, 176.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 32 of the game table (S5 mp_prop_special_global_block: position 1396.64, 6860.2, 5.43, heading 176.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.34", "name": "Private yacht (Paleto Bay 1)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1168.92, 5987.69, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp12_1", "apa_yacht_grp12_1_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-1170.69, 5980.68, 5.43, 91.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 33 of the game table (S5 mp_prop_special_global_block: position -1170.69, 5980.68, 5.43, heading 91.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.35", "name": "Private yacht (Paleto Bay 2)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-770.385, 6568.263, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp12_2", "apa_yacht_grp12_2_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-777.487, 6566.91, 5.43, 26.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 34 of the game table (S5 mp_prop_special_global_block: position -777.487, 6566.91, 5.43, heading 26.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  },
+  {
+    "id": "yacht.private.36", "name": "Private yacht (Paleto Bay 3)", "family": "yacht", "group": "online",
+    "dlc": "mpapartment", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-377.713, 6952.94, 9.708], "entry": null, "archetype": "apa_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["apa_yacht_grp12_3", "apa_yacht_grp12_3_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-381.774, 6946.96, 5.43, 71.955], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 35 of the game table (S5 mp_prop_special_global_block: position -381.774, 6946.96, 5.43, heading 71.955). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought."
+  }
+]

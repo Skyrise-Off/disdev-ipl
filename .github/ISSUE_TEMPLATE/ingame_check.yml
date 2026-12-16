@@ -1,0 +1,21 @@
+name: In-game check
+description: Report the result of checking interiors in game with /ipldebug.
+labels: [in-game check]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Game build and platform
+      description: For example 3889 Legacy.
+    validations:
+      required: true
+  - type: textarea
+    id: ok
+    attributes:
+      label: Interiors checked and fine
+      description: One id per line.
+  - type: textarea
+    id: problems
+    attributes:
+      label: Interiors with a problem
+      description: Id, what is wrong (hole in the floor, empty or dark interior, wrong default style), what the /ipldebug panel shows.

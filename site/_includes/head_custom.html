@@ -1,0 +1,31 @@
+{%- assign i18n = site.data.i18n[page.lang] -%}
+<script>
+  /* Page language and saved theme, applied before the first paint (no flash). Dark is the default. Same key as DisDev Item Images (same site origin), so the choice is shared. No // comments: the theme puts the page on one line. */
+  document.documentElement.lang = "{{ page.lang | default: site.lang }}";
+  try {
+    if (localStorage.getItem("dd-theme") === "light") {
+      document.documentElement.classList.add("theme-light");
+      var css = document.querySelector('link[rel="stylesheet"][href*="just-the-docs-default"]');
+      if (css) css.href = css.href.replace(/just-the-docs-[a-z]+\.css/, "just-the-docs-dd-light.css");
+    }
+  } catch (e) {}
+window.GTADOCS_LANG = '{{ page.lang | default: site.lang }}';
+{%- if page.nav_url %}
+window.GTADOCS_NAV = '{{ page.nav_url | relative_url }}'; // page left out of the menu: its nearest listed ancestor is shown as current
+{%- endif %}
+window.GTADOCS = { lbClose: {{ i18n.lbClose | jsonify }}, lbPrev: {{ i18n.lbPrev | jsonify }}, lbNext: {{ i18n.lbNext | jsonify }}, lbOpen: {{ i18n.lbOpen | jsonify }}, lbImage: {{ i18n.lbImage | jsonify }} };
+</script>
+<script>
+  /* External links (other hostname) open in a new tab. Skips mailto/tel/javascript/# links and links that already set a target. No // comments: the page is one line. */
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var href = a.getAttribute("href");
+      if (a.hasAttribute("target") || /^(mailto:|tel:|javascript:|#)/i.test(href)) return;
+      if (a.hostname && a.hostname !== location.hostname) {
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+      }
+    });
+  });
+</script>
+<script src="{{ '/assets/js/gtadocs.js' | relative_url }}" defer></script>

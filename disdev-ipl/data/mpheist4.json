@@ -1,0 +1,234 @@
+[
+  {
+    "id": "cayoperico.mansion.mainland", "name": "Cayo Perico Heist mansion (Richman, mainland)", "family": "cayoperico", "group": "online",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [-1770.7361, 437.29193, 128.08682], "entry": [-1788.98, 455.5, 128.31, 0.0], "entryVerified": false, "archetype": null, "radius": 120, "default": true,
+    "ipls": { "base": ["h4_ch2_mansion_final"], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_cayoperico/base"], "verified": null,
+    "notes": "coords = S1 IPL centre."
+  },
+  {
+    "id": "cayoperico.island.main", "name": "Cayo Perico island", "family": "cayoperico", "group": "cayoperico",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [4840.571, -5174.425, 2.0], "entry": [4849.89, -5174.26, 2.44, 273.1], "entryVerified": false, "archetype": null, "radius": 2250, "default": false,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["cayoperico-island"],
+    "sources": ["S6:bob74_ipl PR #190 (dlc_cayoperico/island.lua)"], "verified": null,
+    "notes": "Loaded by SetIslandEnabled('HeistIsland', true) within 2250 m, not by IPL names. Minimap: SetUseIslandMap only near the island. Pause map: SetRadarAsExteriorThisFrame + SetRadarAsInteriorThisFrame(h4_fake_islandx, 4700.0, -5145.0, 0, 0) each frame while the map is open, plus a hidden blip at (5943.0, -6272.0) so the map can scroll there."
+  },
+  {
+    "id": "cayoperico.musiclocker.main", "name": "Music Locker (under the Diamond Casino)", "family": "cayoperico", "group": "online",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [1550.0, 250.0, -50.0], "entry": [1569.25, 248.98, -45.38, 0.0], "entryVerified": false, "archetype": "h4_dlc_int_02_h4", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "speakers": {
+        "default": "basic",
+        "values": {
+          "basic": { "sets": ["int01_ba_equipment_setup"] },
+          "upgrade": { "sets": ["int01_ba_equipment_setup", "int01_ba_equipment_upgrade"] }
+        }
+      },
+      "turntables": {
+        "default": "style01",
+        "values": {
+          "style01": { "sets": ["int01_ba_dj01"] },
+          "style02": { "sets": ["int01_ba_dj02"] },
+          "style03": { "sets": ["int01_ba_dj03"] },
+          "style04": { "sets": ["int01_ba_dj04"] },
+          "palmstraxx": { "sets": ["int01_ba_dj_palms_trax"] },
+          "keinemusik": { "sets": ["int01_ba_dj_keinemusik"] },
+          "moodymann": { "sets": ["int01_ba_dj_moodyman"] }
+        }
+      },
+      "droplets": {
+        "default": null,
+        "values": {
+          "style01": { "sets": ["dj_01_lights_01"] },
+          "style02": { "sets": ["dj_02_lights_01"] },
+          "style03": { "sets": ["dj_03_lights_01"] },
+          "style04": { "sets": ["dj_04_lights_01"] }
+        }
+      },
+      "neons": {
+        "default": null,
+        "values": {
+          "style01": { "sets": ["dj_01_lights_02"] },
+          "style02": { "sets": ["dj_02_lights_02"] },
+          "style03": { "sets": ["dj_03_lights_02"] },
+          "style04": { "sets": ["dj_04_lights_02"] }
+        }
+      },
+      "bands": {
+        "default": null,
+        "values": {
+          "style01": { "sets": ["dj_01_lights_03"] },
+          "style02": { "sets": ["dj_02_lights_03"] },
+          "style03": { "sets": ["dj_03_lights_03"] },
+          "style04": { "sets": ["dj_04_lights_03"] }
+        }
+      },
+      "lasers": {
+        "default": "style04",
+        "values": {
+          "style01": { "sets": ["dj_01_lights_04"] },
+          "style02": { "sets": ["dj_02_lights_04"] },
+          "style03": { "sets": ["dj_03_lights_04"] },
+          "style04": { "sets": ["dj_04_lights_04"] }
+        }
+      }
+    },
+    "tint": null,
+    "options": {
+      "security": { "sets": ["int01_ba_security_upgrade"], "default": true },
+      "podium": { "sets": ["int01_ba_style02_podium"], "default": true },
+      "bar": { "sets": ["int01_ba_bar_content"], "default": true },
+      "screen": { "sets": ["int01_ba_screen"], "default": true },
+      "lightsscreen": { "sets": ["int01_ba_lights_screen"], "default": false },
+      "poster_palmstraxx": { "sets": ["h4_clubposter_palmstraxx"], "default": true },
+      "poster_moodymann": { "sets": ["h4_clubposter_moodymann"], "default": true },
+      "poster_keinemusik": { "sets": ["h4_clubposter_keinemusik"], "default": true },
+      "djlighting": { "sets": ["EntitySet_DJ_Lighting"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_cayoperico/nightclub", "S5:am_mp_casino_nightclub"],
+    "verified": null,
+    "notes": "Which of int01_ba_screen / int01_ba_lights_screen is the front screen loaded by default in bob74: to check. EntitySet_DJ_Lighting: in the table of the DJ sets of am_mp_casino_nightclub (index 36); when the game turns it on is not traced, off by default."
+  },
+  {
+    "id": "cayoperico.submarine.kosatka", "name": "Kosatka submarine", "family": "cayoperico", "group": "online",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [1560.0, 400.0, -50.0], "entry": [1558.37, 384.95, -52.85, 0.0], "entryVerified": false, "archetype": "h4_int_sub_h4", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "room": { "default": "brig", "values": { "brig": { "sets": ["entity_set_brig"] }, "weapons": { "sets": ["entity_set_weapons"] } } },
+      "hatchlights": { "default": "off", "values": { "on": { "sets": ["entity_set_hatch_lights_on"] }, "off": { "sets": ["entity_set_hatch_lights_off"] } } }
+    },
+    "tint": null,
+    "options": {
+      "guide": { "sets": ["entity_set_guide"], "default": true },
+      "demolition": { "sets": ["entity_set_demolition"], "default": false },
+      "acetylene": { "sets": ["entity_set_acetylene"], "default": false },
+      "plasma": { "sets": ["entity_set_plasma"], "default": false },
+      "fingerprint": { "sets": ["entity_set_fingerprint"], "default": false },
+      "suppressors": { "sets": ["entity_set_suppressors"], "default": false },
+      "jammer": { "sets": ["entity_set_jammer"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_cayoperico/submarine"], "verified": null
+  },
+  {
+    "id": "yacht.cayo.01", "name": "Cayo Perico Heist yacht (1)", "family": "yacht", "group": "online",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [50.609, -3300.031, 9.712], "entry": null, "archetype": "h4_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["h4_islandx_yacht_01", "h4_islandx_yacht_01_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [52.618, -3293.087, 5.434, -90.0], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 37 of the game table (S5 mp_prop_special_global_block: position 52.618, -3293.087, 5.434, heading -90). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought. A mission yacht of the Cayo Perico Heist; that it takes the same superstructure as the private yachts is to check in game."
+  },
+  {
+    "id": "yacht.cayo.02", "name": "Cayo Perico Heist yacht (2)", "family": "yacht", "group": "online",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [-3544.145, 738.471, 9.712], "entry": null, "archetype": "h4_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["h4_islandx_yacht_02", "h4_islandx_yacht_02_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-3537.201, 736.462, 5.434, 180.0], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 38 of the game table (S5 mp_prop_special_global_block: position -3537.201, 736.462, 5.434, heading 180). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought. A mission yacht of the Cayo Perico Heist; that it takes the same superstructure as the private yachts is to check in game."
+  },
+  {
+    "id": "yacht.cayo.03", "name": "Cayo Perico Heist yacht (3)", "family": "yacht", "group": "online",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [-1754.492, 5331.93, 9.712], "entry": null, "archetype": "h4_mpapa_yacht", "radius": 200, "default": false,
+    "ipls": { "base": ["h4_islandx_yacht_03", "h4_islandx_yacht_03_int"], "byStyle": {} },
+    "styles": null,
+    "yacht": { "at": [-1748.002, 5328.746, 5.434, 170.0], "jacuzzi": true },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S5:freemode", "S5:mp_prop_special_global_block"],
+    "verified": null,
+    "notes": "Not in bob74. Yacht 39 of the game table (S5 mp_prop_special_global_block: position -1748.002, 5328.746, 5.434, heading 170). The game only loads the hull IPLs; freemode creates the superstructure as objects (choices built from \"yacht\", see Catalogue.yachtChoices). Colour index = purchase order of the colours (S5 net_tunable_check), to check in game. Flags not handled. Off by default: in the game a yacht is there only once bought. A mission yacht of the Cayo Perico Heist; that it takes the same superstructure as the private yachts is to check in game."
+  },
+  {
+    "id": "cayoperico.vault.main", "name": "Compound vault (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [5000.18, -5743.84, 13.84], "entry": null, "archetype": "h4_dlc_island_vault", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "loot": {
+        "default": null,
+        "values": {
+          "tequila": { "sets": ["tequila_set"] },
+          "necklace": { "sets": ["pearl_necklace_set"] },
+          "bonds": { "sets": ["bonds_set"] },
+          "diamond": { "sets": ["pink_diamond_set"] },
+          "files": { "sets": ["files_set"] },
+          "panther": { "sets": ["panther_set"] }
+        }
+      }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S9", "S5:fm_content_cargo"],
+    "verified": null,
+    "notes": "Not in bob74. Loaded with the island (cayoperico.island.main, SetIslandEnabled): no IPL of its own. The primary target of the heist in the vault, one at a time (mission content scripts, shared table, interior 22); none by default."
+  },
+  {
+    "id": "cayoperico.office.main", "name": "Compound office (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [5010.1, -5753.55, 27.84], "entry": null, "archetype": "h4_dlc_island_office", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Loaded with the island (cayoperico.island.main, SetIslandEnabled): no IPL of its own. Listing only: no entity set."
+  },
+  {
+    "id": "cayoperico.storage.north", "name": "Compound storage 1 (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [5027.08, -5736.02, 16.87], "entry": null, "archetype": "h4_dlc_island_store_2", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Loaded with the island (cayoperico.island.main, SetIslandEnabled): no IPL of its own. Listing only: no entity set."
+  },
+  {
+    "id": "cayoperico.storage.west", "name": "Compound storage 2 (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [5008.73, -5785.76, 16.83], "entry": null, "archetype": "h4_dlc_island_store_3", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Loaded with the island (cayoperico.island.main, SetIslandEnabled): no IPL of its own. Listing only: no entity set."
+  },
+  {
+    "id": "cayoperico.storage.east", "name": "Compound storage 3 (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [5082.24, -5755.85, 14.83], "entry": null, "archetype": "h4_dlc_island_store_1", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Loaded with the island (cayoperico.island.main, SetIslandEnabled): no IPL of its own. Listing only: no entity set."
+  },
+  {
+    "id": "cayoperico.hangar.airstrip", "name": "Airstrip hangar (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
+    "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
+    "coords": [4439.82, -4461.72, 4.7], "entry": null, "archetype": "h4_airstrip_hanger", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Loaded with the island (cayoperico.island.main, SetIslandEnabled): no IPL of its own. Listing only: no entity set."
+  }
+]

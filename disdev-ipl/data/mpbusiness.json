@@ -1,0 +1,91 @@
+[
+  {
+    "id": "highlife.apartment.1", "name": "High Life apartment 1 (Del Perro Heights)", "family": "highlife", "group": "online",
+    "dlc": "mpbusiness", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1462.281, -539.6276, 72.444], "entry": [-1452.48, -540.26, 74.04, 33.1], "entryVerified": false, "archetype": "hei_dlc_apart_high2_new", "radius": 40, "default": true,
+    "ipls": { "base": ["mpbusiness_int_placement_interior_v_mp_apt_h_01_milo_"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S6:bob74_ipl/dlc_high_life/apartment1"], "verified": null
+  },
+  {
+    "id": "highlife.apartment.2", "name": "High Life apartment 2 (Richards Majestic)", "family": "highlife", "group": "online",
+    "dlc": "mpbusiness", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-914.9026, -374.8731, 112.6748], "entry": [-907.13, -372.43, 109.44, 23.4], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["mpbusiness_int_placement_interior_v_mp_apt_h_01_milo__1"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_high_life/apartment2"], "verified": null,
+    "notes": "Building name deduced from the coords; to check."
+  },
+  {
+    "id": "highlife.apartment.3", "name": "High Life apartment 3 (Tinsel Towers)", "family": "highlife", "group": "online",
+    "dlc": "mpbusiness", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-609.5669, 51.28212, 96.60023], "entry": [-604.99, 51.2, 93.63, 169.5], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["mpbusiness_int_placement_interior_v_mp_apt_h_01_milo__2"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_high_life/apartment3"], "verified": null,
+    "notes": "Building name deduced from the coords; to check."
+  },
+  {
+    "id": "highlife.apartment.4", "name": "High Life apartment 4 (Eclipse Towers)", "family": "highlife", "group": "online",
+    "dlc": "mpbusiness", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-778.5061, 331.316, 210.3972], "entry": [-774.12, 331.18, 207.62, 356.3], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["mpbusiness_int_placement_interior_v_mp_apt_h_01_milo__3"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_high_life/apartment4"], "verified": null,
+    "notes": "Building name deduced from the coords; to check."
+  },
+  {
+    "id": "highlife.apartment.5", "name": "High Life apartment 5 (4 Integrity Way)", "family": "highlife", "group": "online",
+    "dlc": "mpbusiness", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-22.61353, -590.1432, 78.43091], "entry": [-31.04, -595.27, 80.03, 246.8], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["mpbusiness_int_placement_interior_v_mp_apt_h_01_milo__4"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_high_life/apartment5"], "verified": null,
+    "notes": "Building name deduced from the coords; to check."
+  },
+  {
+    "id": "highlife.apartment.6", "name": "High Life apartment 6 (underground copy)", "family": "highlife", "group": "online",
+    "dlc": "mpbusiness", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-609.5669, 51.28212, -183.9808], "entry": null, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["mpbusiness_int_placement_interior_v_mp_apt_h_01_milo__5"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "strip_a": { "sets": ["Apart_Hi_Strip_A"], "default": false }, "strip_b": { "sets": ["Apart_Hi_Strip_B"], "default": false }, "strip_c": { "sets": ["Apart_Hi_Strip_C"], "default": false },
+      "booze_a": { "sets": ["Apart_Hi_Booze_A"], "default": false }, "booze_b": { "sets": ["Apart_Hi_Booze_B"], "default": false }, "booze_c": { "sets": ["Apart_Hi_Booze_C"], "default": false },
+      "smoke_a": { "sets": ["Apart_Hi_Smokes_A"], "default": false }, "smoke_b": { "sets": ["Apart_Hi_Smokes_B"], "default": false }, "smoke_c": { "sets": ["Apart_Hi_Smokes_C"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S6:bob74_ipl/dlc_high_life/apartment6"], "verified": null,
+    "notes": "Same x/y as apartment 3 at z -183.98 (instance placed under the map). Role to check in game."
+  }
+]

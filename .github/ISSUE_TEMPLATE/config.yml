@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help and questions (Discord ticket)
+    url: https://discord.gg/DrSNm7w7tP
+    about: For help with your server, open a ticket on the DisDev Discord.
+  - name: Documentation
+    url: https://skyrise-off.github.io/disdev-ipl/
+    about: Installation, configuration, API and every interior.

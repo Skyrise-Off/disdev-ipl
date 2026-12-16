@@ -1,0 +1,210 @@
+[
+  {
+    "id": "casinoheist.arcade.main", "name": "Arcade", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2732.0, -380.0, -50.0], "entry": [2738.123, -381.553, -49.3715, 90.0], "archetype": "ch_dlc_arcade", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": { "default": "normal", "values": ["derelict", "normal"] },
+    "styleSets": {
+      "derelict": ["entity_set_arcade_set_derelict", "entity_set_arcade_set_derelict_carpet", "entity_set_arcade_set_derelict_clean_up"],
+      "normal": ["entity_set_constant_geometry"]
+    },
+    "variants": {
+      "ceiling": { "styles": ["normal"], "default": "flat", "values": { "flat": { "sets": ["entity_set_arcade_set_ceiling_flat"] }, "mirror": { "sets": ["entity_set_arcade_set_ceiling_mirror", "entity_set_arcade_set_ceiling_flat"] }, "beams": { "sets": ["entity_set_arcade_set_ceiling_beams"] } } },
+      "mural": { "styles": ["normal"], "default": "mural05", "values": { "mural01": { "sets": ["entity_set_mural_option_01"] }, "mural02": { "sets": ["entity_set_mural_option_02"] }, "mural03": { "sets": ["entity_set_mural_option_03"] }, "mural04": { "sets": ["entity_set_mural_option_04"] }, "mural05": { "sets": ["entity_set_mural_option_05"] }, "mural06": { "sets": ["entity_set_mural_option_06"] }, "mural07": { "sets": ["entity_set_mural_option_07"] }, "mural08": { "sets": ["entity_set_mural_option_08"] } } },
+      "floor": { "default": "floor01", "values": { "floor01": { "sets": ["entity_set_floor_option_01"] }, "floor02": { "sets": ["entity_set_floor_option_02"] }, "floor03": { "sets": ["entity_set_floor_option_03"] }, "floor04": { "sets": ["entity_set_floor_option_04"] }, "floor05": { "sets": ["entity_set_floor_option_05"] }, "floor06": { "sets": ["entity_set_floor_option_06"] }, "floor07": { "sets": ["entity_set_floor_option_07"] }, "floor08": { "sets": ["entity_set_floor_option_08"] } } },
+      "passage": { "default": "open", "values": { "closed": { "objects": ["ch_prop_arcade_fortune_door_01a@2727.911,-371.9659,-48.3982,0#Mainw_RM"] }, "open": { "objects": ["ch_prop_arcade_fortune_door_01a@2727.911,-371.9659,-48.3982,90#Mainw_RM"] } } },
+      "neon": { "styles": ["normal"], "default": null, "values": { "neon01": { "sets": ["entity_set_mural_neon_option_01"] }, "neon02": { "sets": ["entity_set_mural_neon_option_02"] }, "neon03": { "sets": ["entity_set_mural_neon_option_03"] }, "neon04": { "sets": ["entity_set_mural_neon_option_04"] }, "neon05": { "sets": ["entity_set_mural_neon_option_05"] }, "neon06": { "sets": ["entity_set_mural_neon_option_06"] }, "neon07": { "sets": ["entity_set_mural_neon_option_07"] }, "neon08": { "sets": ["entity_set_mural_neon_option_08"] } } }
+    },
+    "tint": null,
+    "options": {
+      "trophy_claw": { "sets": ["entity_set_arcade_set_trophy_claw"], "default": true, "styles": ["normal"] },
+      "trophy_love": { "sets": ["entity_set_arcade_set_trophy_love"], "default": false, "styles": ["normal"] },
+      "trophy_teller": { "sets": ["entity_set_arcade_set_trophy_teller"], "default": true, "styles": ["normal"] },
+      "trophy_gunner": { "sets": ["entity_set_arcade_set_trophy_gunner"], "default": true, "styles": ["normal"] },
+      "trophy_king": { "sets": ["entity_set_arcade_set_trophy_king"], "default": false, "styles": ["normal"] },
+      "trophy_racer": { "sets": ["entity_set_arcade_set_trophy_racer"], "default": false, "styles": ["normal"] },
+      "trophy_patriot": { "sets": ["entity_set_arcade_set_trophy_patriot"], "default": false, "styles": ["normal"] },
+      "trophy_monkey": { "sets": ["entity_set_arcade_set_trophy_monkey"], "default": false, "styles": ["normal"] },
+      "trophy_brawler": { "sets": ["entity_set_arcade_set_trophy_brawler"], "default": true, "styles": ["normal"] },
+      "trophy_retro": { "sets": ["entity_set_arcade_set_trophy_retro"], "default": false, "styles": ["normal"] },
+      "trophy_cabs": { "sets": ["entity_set_arcade_set_trophy_cabs"], "default": true, "styles": ["normal"] },
+      "trophy_strife": { "sets": ["entity_set_arcade_set_trophy_strife"], "default": false, "styles": ["normal"] },
+      "plushie_01": { "sets": ["entity_set_plushie_01"], "default": true, "styles": ["normal"] },
+      "plushie_02": { "sets": ["entity_set_plushie_02"], "default": false, "styles": ["normal"] },
+      "plushie_03": { "sets": ["entity_set_plushie_03"], "default": false, "styles": ["normal"] },
+      "plushie_04": { "sets": ["entity_set_plushie_04"], "default": false, "styles": ["normal"] },
+      "plushie_05": { "sets": ["entity_set_plushie_05"], "default": false, "styles": ["normal"] },
+      "plushie_06": { "sets": ["entity_set_plushie_06"], "default": false, "styles": ["normal"] },
+      "plushie_07": { "sets": ["entity_set_plushie_07"], "default": true, "styles": ["normal"] },
+      "plushie_08": { "sets": ["entity_set_plushie_08"], "default": true, "styles": ["normal"] },
+      "plushie_09": { "sets": ["entity_set_plushie_09"], "default": true, "styles": ["normal"] },
+      "bigscreen": { "sets": ["entity_set_big_screen"], "default": true, "styles": ["normal"] },
+      "screens": { "sets": ["entity_set_screens"], "default": true, "styles": ["normal"] },
+      "machine_space_monkey": { "objects": ["ch_prop_arcade_space_01a@2733.81,-375.1803,-50,-90"], "default": true, "styles": ["normal"] },
+      "machine_wizards_ruin": { "objects": ["ch_prop_arcade_wizard_01a@2733.81,-376.0827,-50,-90"], "default": true, "styles": ["normal"] },
+      "machine_invade_persuade": { "objects": ["ch_prop_arcade_invade_01a@2733.81,-376.9826,-50,-90"], "default": true, "styles": ["normal"] },
+      "machine_qub3d": { "objects": ["sum_prop_arcade_qub3d_01a@2733.81,-377.882,-50,-90"], "default": true, "styles": ["normal"] },
+      "machine_defender": { "objects": ["ch_prop_arcade_degenatron_01a@2733.891,-386.164,-50,-135"], "default": true, "styles": ["normal"] },
+      "machine_monkeys_paradise": { "objects": ["ch_prop_arcade_monkey_01a@2733.226,-386.83,-50,-135"], "default": true, "styles": ["normal"] },
+      "machine_penetrator": { "objects": ["ch_prop_arcade_penetrator_01a@2732.556,-387.504,-50,-135"], "default": true, "styles": ["normal"] },
+      "machine_race_car": { "objects": ["ch_prop_arcade_race_01a@2733.93,-382.9,-50,-90", "ch_prop_arcade_race_car_01a@2733.751,-382.233,-49.734,-90", "ch_prop_arcade_race_car_01b@2733.751,-383.567,-49.734,-90"], "default": true, "styles": ["normal"] },
+      "machine_race_truck": { "objects": ["ch_prop_arcade_race_01b@2738.078,-385.993,-49.41,-90", "ch_prop_arcade_race_truck_01a@2737.899,-385.326,-49.144,-90", "ch_prop_arcade_race_truck_01b@2737.899,-386.66,-49.144,-90"], "default": true, "styles": ["normal"] },
+      "machine_race_bike": { "objects": ["ch_prop_arcade_race_02a@2731.607,-391.659,-49.41,180", "ch_prop_arcade_race_bike_02a@2732.228,-391.595,-49.242,180~0", "ch_prop_arcade_race_bike_02a@2730.986,-391.595,-49.242,180~1"], "default": true, "styles": ["normal"] },
+      "machine_gunslingers": { "objects": ["ch_prop_arcade_gun_01a@2730.474,-377.572,-50,90", "ch_prop_arcade_wpngun_01a@2730.344,-378.07,-49.214,90,-75,0~0", "ch_prop_arcade_wpngun_01a@2730.344,-377.074,-49.214,90,-75,0~1", "ch_prop_arcade_gun_bird_01a@2730.474,-377.572,-50,90"], "default": true, "styles": ["normal"] },
+      "machine_street_crimes": { "objects": ["ch_prop_arcade_street_01a@2728.738,-384.72,-50,0", "ch_prop_arcade_street_01d@2729.638,-384.72,-50,0", "ch_prop_arcade_street_01c@2729.64,-383.07,-50,180", "ch_prop_arcade_street_01b@2728.738,-383.07,-50,180"], "default": true, "styles": ["normal"] },
+      "machine_love_professor": { "objects": ["ch_prop_arcade_love_01a@2730.479,-383.899,-50,90"], "default": true, "styles": ["normal"] },
+      "machine_claw": { "objects": ["ch_prop_arcade_claw_01a@2731.353,-371.671,-49.99,0", "ch_prop_arcade_claw_01a_r2@2731.063,-371.768,-48.267,0", "ch_prop_arcade_claw_01a_r1@2731.357,-371.771,-48.205,0", "ch_prop_arcade_claw_01a_c_d@2731.063,-371.768,-48.31,0", "ch_prop_arcade_claw_plush_01a@2731.373,-371.681,-48.98,0", "ch_prop_arcade_claw_plush_02a@2731.593,-371.711,-48.98,0", "ch_prop_arcade_claw_plush_03a@2731.643,-371.481,-48.98,0", "ch_prop_arcade_claw_plush_04a@2731.413,-371.471,-48.98,0", "ch_prop_arcade_claw_plush_05a@2731.113,-371.421,-48.97,0", "ch_prop_arcade_claw_plush_06a@2731.103,-371.121,-48.98,0", "ch_prop_princess_robo_plush_07a@2731.363,-371.121,-48.95,0", "ch_prop_shiny_wasabi_plush_08a@2731.653,-371.121,-48.965,0", "ch_prop_master_09a@2731.553,-371.301,-48.98,0", "ch_prop_arcade_claw_plush_04a@2731.293,-371.301,-48.98,0"], "default": true, "styles": ["normal"] },
+      "machine_fortune": { "objects": ["ch_prop_arcade_fortune_01a@2733.5,-371.671,-50,0"], "default": true, "styles": ["normal"] },
+      "machine_axe_of_fury": { "objects": ["sum_prop_arcade_strength_01a@2735.393,-371.401,-50,0"], "default": true, "styles": ["normal"] },
+      "office_laptop": { "objects": ["ch_prop_laptop_01a@2726.545,-376.4341,-47.6,0#Mainw_RM"], "default": true, "styles": ["normal"] },
+      "trophy_ripped": { "objects": ["sum_prop_sum_trophy_ripped_01a@2726.85,-376.332,-47.6,330#Mainw_RM"], "default": false, "styles": ["normal"] },
+      "trophy_qub3d": { "objects": ["sum_prop_sum_trophy_qub3d_01a@2726.14,-376.372,-47.6,30#Mainw_RM"], "default": false, "styles": ["normal"] },
+      "trophy_camhedz": { "objects": ["tr_prop_tr_trophy_camhedz_01a@2726.735,-375.982,-47.6,0#Mainw_RM"], "default": false, "styles": ["normal"] },
+      "xmas_tree": { "objects": ["xm_prop_x17_xmas_tree_int@2734.454,-387.5833,-49.1436,-21.1"], "default": false, "styles": ["normal"] }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": [],
+    "sources": ["S2", "S5:am_mp_arcade", "S5:am_mp_arc_cab_manager", "S6:bob74_ipl/dlc_casino/arcade"], "verified": null,
+    "notes": "S5 (am_mp_arcade): the hidden door to the basement (the fortune teller machine) is not part of the interior: the script creates ch_prop_arcade_fortune_door_01a at 2727.911, -371.9659, -48.3982, rotation 0 while hidden and 90 (open) once the owner has found it (owner data bit, set after the setup cutscene); frozen and forced in room Mainw_RM: variant passage (closed = 0, open = 90; open by default, like the basement in its setup style, so players can walk down; exports SetPassage). S5 (am_mp_arc_cab_manager): the cabinets are local objects of the cabinet manager, one per slot of the arcade (func_569: position and heading per slot, adjusted per cabinet type), model per type (func_497), extra props at an offset of the cabinet (func_91 guns and race seats, func_70 claw rails and plushies; the moving claw ch_prop_arcade_claw_01a_c is created hidden). machine_* options = one cabinet type each, in the slots a full arcade uses here: 3-6 Space Monkey, Wizard's Ruin, Invade and Persuade II, QUB3D; 10-12 the three Degenatron games; 7 Race and Chase cars, 13 trucks, 15 bikes, 31 the light gun cabinet (gunslinger_arcade: Badlands Revenge II and The Last Gunslingers); 17-20 Street Crimes; 21 Love Professor; 0-2 claw machine, fortune teller, Axe of Fury. Camhedz (type 16, wide) is left out: every wide slot is taken. Not placed: the basement drone and fingerprint training props (slots 35-40), the cabinet screens (render targets drawn by the minigame scripts), Wendy at the bar and the customers (am_mp_arcade_peds), the bar phone of Wendy. S5 (am_mp_arcade): office laptop func_8302, later trophies func_6779/6780 (Ripped, QUB3D, Camhedz: bits 12-14 of the owner), Christmas tree func_8075. coords = origin of the MLO, on the floor: a player put there stands under the floor and sees through the walls; entry = where freemode puts the player in the arcade (S5 freemode, property warp 17). S5 (am_mp_arcade, func_7337): the arcade not renovated yet shows the derelict sets only (constant_geometry is the renovated decor, never on together); ceiling, murals, neon art, screens, trophies and plushies are renovated decor, styles = normal only (func_7337 sets them only when the arcade is renovated); the floor is not (set whenever one is owned). Ceiling style 2 (mirror) also switches on ceiling_flat. Website value n of the mural, floor and neon pages = sets 04, 02, 05, 03, 08, 06, 07, 01 for n = 1..8 (0 = none)."
+  },
+  {
+    "id": "casinoheist.arcade.basement", "name": "Arcade basement (planning room)", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2710.0, -360.78, -56.0], "entry": [2723.993, -370.147, -55.3644, -133.5], "archetype": "ch_dlc_plan", "radius": 60, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": { "default": "setup", "values": ["presetup", "setup"] },
+    "styleSets": { "presetup": ["set_plan_pre_setup"], "setup": ["set_plan_setup", "set_plan_scribbles"] },
+    "variants": {
+      "wall": { "default": "wall", "values": { "garage": { "sets": ["set_plan_garage"] }, "wall": { "sets": ["set_plan_wall"] } } },
+      "bed": { "default": "bed", "values": { "bed": { "sets": ["set_plan_bed"] }, "nobed": { "sets": ["set_plan_no_bed"] } } }
+    },
+    "tint": null,
+    "options": {
+      "computer": { "sets": ["set_plan_computer"], "default": true },
+      "arcades": { "sets": ["set_plan_arcade_x4"], "default": false },
+      "plans": { "sets": ["set_plan_plans"], "default": true },
+      "casino": { "sets": ["set_plan_casino"], "default": false },
+      "keypad": { "sets": ["set_plan_keypad"], "default": false },
+      "vault": { "sets": ["set_plan_vault"], "default": false },
+      "mechanic": { "sets": ["set_plan_mechanic"], "default": true },
+      "hacker": { "sets": ["set_plan_hacker"], "default": false },
+      "weapons": { "sets": ["set_plan_weapons"], "default": false },
+      "vaultlaser": { "sets": ["set_plan_vault_laser"], "default": false },
+      "vaultdrill": { "sets": ["set_plan_vault_drill"], "default": false },
+      "electricdrill": { "sets": ["set_plan_electric_drill"], "default": false },
+      "explosives": { "sets": ["set_plan_plastic_explosives"], "default": false },
+      "hackingdevice": { "sets": ["set_plan_hacking_device"], "default": false },
+      "cockroaches": { "sets": ["set_plan_cockroaches"], "default": true },
+      "stealthoutfits": { "sets": ["set_plan_stealth_outfits"], "default": false },
+      "gruppesechsoutfits": { "sets": ["set_plan_gruppe_sechs_outfits"], "default": false },
+      "firemanhelmet": { "sets": ["set_plan_fireman_helmet"], "default": false },
+      "droneparts": { "sets": ["set_plan_drone_parts"], "default": false },
+      "vaultkeycard": { "sets": ["set_plan_vault_keycard_01a"], "default": false },
+      "swipecard_a": { "sets": ["set_plan_swipe_card_01a"], "default": false },
+      "swipecard_b": { "sets": ["set_plan_swipe_card_01b"], "default": false },
+      "vaultlaseralt": { "sets": ["set_plan_vault_laser_alt"], "default": false },
+      "vaultdrillalt": { "sets": ["set_plan_vault_drill_alt"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:am_mp_arcade", "S6:bob74_ipl/dlc_casino/arcade_basement"], "verified": null
+  },
+  {
+    "id": "casinoheist.vault.main", "name": "Diamond Casino vault", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2488.3, -267.4, -70.6], "entry": [2516.765, -238.056, -70.737, 0.0], "archetype": "ch_dlc_casino_vault", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "variants": {
+      "door": { "default": "closed", "values": { "closed": { "sets": ["Set_Vault_Door"] }, "broken": { "sets": ["Set_Vault_Door_Broken"] } } },
+      "loot": { "default": "cash1", "values": { "cash1": { "sets": ["Set_vault_cash_01"] }, "cash2": { "sets": ["Set_vault_cash_02"] }, "gold1": { "sets": ["Set_vault_gold_01"] }, "gold2": { "sets": ["Set_vault_gold_02"] }, "art1": { "sets": ["Set_vault_art_01"] }, "art2": { "sets": ["Set_vault_art_02"] }, "diamonds1": { "sets": ["Set_vault_diamonds_01"] }, "diamonds2": { "sets": ["Set_vault_diamonds_02"] } } }
+    },
+    "options": {
+      "dressing": { "sets": ["Set_Vault_Dressing"], "default": true },
+      "lockboxes": { "sets": ["set_vault_lock_boxes1"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "special": ["hideModel:ch_prop_ch_vault_wall_damage@2504.961,-240.3102,-70.07"],
+    "sources": ["S2", "S5:gb_casino_heist", "S5:fm_mission_controller", "S6:bob74_ipl/dlc_casino/casino"], "verified": null,
+    "notes": "Not in bob74 (only its coordinates in dlc_casino/casino.lua: vault and vault lobby). coords and archetype as the heist finale finds the vault (S5 fm_mission_controller: GET_INTERIOR_AT_COORDS_WITH_TYPE, ch_DLC_Casino_Vault); entry = bob74 vault point. S5 gb_casino_heist (scoping) shows Set_Vault_Door, set_vault_dressing and one loot set: cash, gold, art or diamonds, _01 or _02 (two layouts), never two at once. S5 fm_mission_controller: the closed door hides the damaged wall model ch_prop_ch_vault_wall_damage (CREATE_MODEL_HIDE, 25 m) and the cleanup switches Set_Vault_Door, Set_Vault_Door_Broken and set_vault_lock_boxes1 off. The hidden wall damage stays hidden with the broken door here (the engine hides a model for the whole place, not per value). Not added: Set_Spawn_Group1/2 (loot spawn points of the finale)."
+  },
+  {
+    "id": "casinoheist.casino.main", "name": "Diamond Casino (heist copy)", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2479.3, -273.9, -58.0], "entry": [2490.67, -280.4, -58.71, 0.0], "archetype": "ch_dlc_casino_heist", "radius": 120, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "barchairs": { "sets": ["Set_Casino_Bar_Chairs"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:fm_mission_controller", "S6:bob74_ipl/dlc_casino/casino"], "verified": null,
+    "notes": "Copy of the gaming floor used by the heist missions (bob74 dlc_casino/casino.lua names it 'Heist Version', entry = its point). coords and archetype from S5 fm_mission_controller (ch_DLC_Casino_Heist). S5: the finale switches Set_Casino_Bar_Chairs on or off by mission option."
+  },
+  {
+    "id": "casinoheist.back.main", "name": "Diamond Casino staff area", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2523.4, -270.0, -58.7], "entry": [2517.65, -263.4, -55.12, 10.3], "entryVerified": false, "archetype": "ch_dlc_casino_back", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "laundrydamage": { "sets": ["Casino_Back_Laundry_Damage"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:fm_mission_controller"], "verified": null,
+    "notes": "Not in bob74. coords and archetype from S5 fm_mission_controller (ch_DLC_Casino_Back). S5: the finale shows Casino_Back_Laundry_Damage when the crew came through the laundry (state after the break-in), and switches it off at cleanup."
+  },
+  {
+    "id": "casinoheist.tunnel.main", "name": "Diamond Casino tunnel", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2497.7, -312.8, -69.9], "entry": [2517.14, -327.1, -70.65, 85.0], "entryVerified": false, "archetype": "ch_dlc_tunnel", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "collapse": { "sets": ["set_tunnel_collapse"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:fm_mission_controller"], "verified": null,
+    "notes": "Not in bob74. coords and archetype from S5 fm_mission_controller (ch_DLC_Tunnel). S5: the finale always switches set_tunnel_collapse on when it loads the tunnel."
+  },
+  {
+    "id": "casinoheist.loading.main", "name": "Diamond Casino loading bay", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2554.0, -281.4, -64.7], "entry": [2536.276, -278.98, -64.722, 0.0], "archetype": "ch_dlc_casino_loading", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {},
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2", "S5:fm_mission_controller", "S6:bob74_ipl/dlc_casino/casino"], "verified": null,
+    "notes": "bob74 dlc_casino/casino.lua gives only its point ('Loading Bay Garage', entry). coords and archetype from S5 fm_mission_controller (ch_DLC_Casino_Loading). No entity set: listing and debug teleport only."
+  },
+  {
+    "id": "casinoheist.hotel.main", "name": "Diamond Casino hotel floor (heist)", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2504.39, -257.22, -40.12], "entry": null, "archetype": "ch_dlc_casino_hotel", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Back area of the Diamond Casino Heist (placement ch_int_placement_ch_interior_4_dlc_casino_hotel_milo_). Part of the map: listed for the teleports and the custom MLO check, nothing is requested. Listing only: no entity set."
+  },
+  {
+    "id": "casinoheist.utility.main", "name": "Diamond Casino utility rooms (heist)", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2519.88, -255.3, -25.11], "entry": null, "archetype": "ch_dlc_casino_utility", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Back area of the Diamond Casino Heist (placement ch_int_placement_ch_interior_7_dlc_casino_utility_milo_). Part of the map: listed for the teleports and the custom MLO check, nothing is requested. Listing only: no entity set."
+  },
+  {
+    "id": "casinoheist.shaft.main", "name": "Diamond Casino lift shaft (heist)", "family": "casinoheist", "group": "online",
+    "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
+    "coords": [2572.89, -253.44, -65.66], "entry": null, "archetype": "ch_dlc_casino_shaft", "radius": 80, "default": true,
+    "ipls": { "base": [], "byStyle": {} },
+    "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S2"],
+    "verified": null,
+    "notes": "Not in bob74. Back area of the Diamond Casino Heist (placement ch_int_placement_ch_interior_9_dlc_casino_shaft_milo_). Part of the map: listed for the teleports and the custom MLO check, nothing is requested. Listing only: no entity set."
+  }
+]

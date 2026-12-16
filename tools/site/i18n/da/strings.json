@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Sprog",
+    "search": "Søg i DisDev IPL",
+    "footer": "DisDev IPL er en gratis ressource og er ikke tilknyttet, godkendt, sponsoreret eller støttet af Rockstar Games eller Take-Two Interactive. Den indeholder ingen filer fra spillet. Grand Theft Auto, GTA V og relaterede navne og billeder er varemærker og/eller © Take-Two Interactive / Rockstar Games.",
+    "nav_footer": "Ikke tilknyttet Rockstar Games.",
+    "license": "Kode og dokumentation under <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">MIT-licensen</a>. Spillets navne (IPL'er, interiører, entity sets) er fakta om spillet og tilhører Rockstar Games; linkede billeder bliver på deres kildeside.",
+    "toLight": "Skift til lyst tema",
+    "toDark": "Skift til mørkt tema",
+    "top": "Tilbage til toppen",
+    "lbClose": "Luk",
+    "lbPrev": "Forrige",
+    "lbNext": "Næste",
+    "lbOpen": "Forstør billedet",
+    "lbImage": "Billede"
+  },
+  "titles": {
+    "home": "Forside",
+    "install": "Installation",
+    "config": "Konfiguration",
+    "command": "Konsolkommando",
+    "api": "API til udviklere",
+    "debug": "Fejlfindingsværktøj",
+    "catalogue": "Interiører",
+    "migrate": "Skift fra bob74_ipl",
+    "faq": "Ofte stillede spørgsmål",
+    "menu": "Menu i spillet"
+  },
+  "cards": {
+    "install": "To minutter: én mappe, én linje i server.cfg.",
+    "catalogue": "Hver interiør med id, koordinater, stilarter og entity sets.",
+    "api": "Server- og klient-exports, med et Lua-eksempel til hver.",
+    "migrate": "Hvilket disdev-ipl-id der erstatter hvert bob74_ipl-objekt.",
+    "menu": "Menuen /ipl: ændr ethvert sted i spillet, med billeder.",
+    "debug": "Kontroller steder i spillet: dump, indgangspunkt, teleport.",
+    "config": "Valgfrit: grupper af steder, stilarter og steder, der skal lades i fred.",
+    "command": "Ændr ethvert sted fra serverkonsollen."
+  },
+  "words": {
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "yes": "Ja",
+    "no": "Nej",
+    "none": "ingen",
+    "interiors": "interiører",
+    "interior": "interiør",
+    "families": "familier",
+    "languages": "sprog",
+    "license": "licens",
+    "picturesNote": "Billederne er linket fra GTA Wiki (dets tekster har CC BY-SA 3.0) og gemmes aldrig på dette websted. De tilhører Rockstar Games.",
+    "aiNote": "Illustrationerne på banneret og kortene er genereret med AI (ChatGPT): de er ikke Rockstars grafik.",
+    "menuCaption": "Menuen i en testgengivelse i browseren: spillets billeder findes kun i spillet, her er de pladsholdere."
+  },
+  "cat": {
+    "intro": "@@COUNT@@ interiører i @@FAMILIES@@ familier, læst fra ressourcens katalog (<code>disdev-ipl/data/*.json</code>). Navnene forbliver spillets engelske navne. Vælg en familie:",
+    "familyIntro": "DLC-pakke: @@PACKS@@. Laveste spilbuild: @@BUILD@@.",
+    "notTested": "Ikke testet i spillet endnu: entity sets stammer fra bob74_ipl og spillets scripts og kontrolleres i spillet før den første release.",
+    "id": "ID",
+    "group": "Gruppe",
+    "pack": "DLC-pakke",
+    "minBuild": "Laveste build",
+    "default": "Indlæses som standard",
+    "enhancedOnly": "Kun Enhanced",
+    "archetype": "Archetype",
+    "archetypeNull": "ikke registreret (ingen MLO-kontrol for denne interiør)",
+    "radius": "Radius",
+    "verified": "Kontrolleret i spillet",
+    "notVerified": "Ikke testet i spillet endnu",
+    "coords": "Koordinater",
+    "entry": "Indgangspunkt",
+    "entryNull": "ikke registreret endnu: denne vector4 bruger heading 0.0",
+    "ipls": "IPL'er",
+    "iplsBase": "Altid indlæst",
+    "iplsRemove": "Fjernes, mens den er aktiv",
+    "styles": "Stilarter",
+    "style": "Stil",
+    "defaultMark": "standard",
+    "sets": "Entity sets",
+    "tint": "Farvetone",
+    "tints": "Farvetonegrupper",
+    "tintRange": "værdi @@MIN@@ til @@MAX@@, standard @@DEFAULT@@",
+    "variants": "Varianter",
+    "variantGroup": "Gruppe",
+    "variantValues": "Værdier",
+    "variantNone": "Standard: ingen",
+    "options": "Indstillinger",
+    "option": "Indstilling",
+    "exclusive": "Samme sted som",
+    "signage": "Skilt",
+    "special": "Særlig adfærd",
+    "notes": "Noter",
+    "sources": "Kilder",
+    "pictures": "Billeder på GTA Wiki",
+    "example": "Eksempel",
+    "exampleServer": "server: samme valg for alle spillere, beholdes efter en genstart",
+    "exampleClient": "klient: placér dine egne objekter, når interiøren er klar",
+    "bob74": "bob74_ipl",
+    "bob74Default": "indlæses af bob74_ipl uden export (@@FILE@@)",
+    "bob74None": "findes ikke i bob74_ipl",
+    "entryCandidate": "kandidatpunkt fra spilfilerne, endnu ikke målt i spillet",
+    "objects": "Objekter",
+    "onlyStyles": "kun i",
+    "yacht": "Yachtens position",
+    "pictureCredit": "Billede: GTA Wiki, artiklen @@PAGE@@ (CC BY-SA 3.0)",
+    "allFamilies": "Alle familier"
+  },
+  "migrate": {
+    "cols": [
+      "bob74_ipl export",
+      "disdev-ipl id",
+      "Navn"
+    ],
+    "defaultTitle": "Indlæses af bob74_ipl ved start, uden et exportobjekt",
+    "newTitle": "Findes ikke i bob74_ipl"
+  },
+  "why": {
+    "title": "Hvorfor DisDev IPL i stedet for bob74_ipl",
+    "intro": "[bob74_ipl](https://github.com/Bob74/bob74_ipl) af Bob74 er FiveM's historiske IPL-loader og den reference, vi har studeret sted for sted. DisDev IPL beholder det, den gør, og tilføjer følgende. Tal talt i vores katalog og i bob74_ipl @@VERSION@@ (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "Sådan talte vi"
+    ],
+    "rows": {
+      "places": [
+        "Steder",
+        "Poster i vores katalog; for bob74_ipl dem, hvis kilder nævner en fil i bob74_ipl (åbne pull requests ikke talt med)."
+      ],
+      "sets": [
+        "Entity sets",
+        "Forskellige entity set-navne i vores katalog; for bob74_ipl dem, der også står i dens Lua-filer."
+      ],
+      "ipls": [
+        "IPL-navne",
+        "Forskellige IPL-navne i vores katalog; for bob74_ipl dem, der også står i dens Lua-filer."
+      ],
+      "yachts": [
+        "Yachter",
+        "Steder med \"yacht\" i deres id; for bob74_ipl dem, den indlæser."
+      ],
+      "states": [
+        "Verdenstilstande i historien",
+        "Steder <code>world.state.*</code> (korttilstande sat af historiens missioner); for bob74_ipl dem, den indlæser."
+      ]
+    },
+    "addsTitle": "Hvad DisDev IPL tilføjer",
+    "adds": [
+      "**Menu i spillet `/ipl`**: hvert sted med billeder fra spillet (galleri), et panel på stedet til at ændre det og koden til at kopiere ind i dit eget script.",
+      "**Indstillinger gemt af serveren**: det, du vælger i menuen, konsollen eller API'et, bevares efter en genstart uden at redigere nogen fil.",
+      "**Flere steder**: private yachter, Terrorbyte, Avenger, ubåd, silo og IAA fra Doomsday, komplekset på Cayo Perico, arena og værksted fra Arena War, de bageste områder af Diamond Casino-kuppet, arkademaskiner, verdenstilstande i historien.",
+      "**Spilkilder for hvert sted**: hver post nævner, hvor dens data kommer fra (spilfiler og scripts), og automatiske kontroller (katalogformat, steder, offlinetests) kører ved hver ændring.",
+      "**Muligheder kun i den rigtige stil**: en mulighed, som spillet kun har i nogle stilarter, tilbydes kun i dem.",
+      "**Teleport til et gulv**: det målte indgangspunkt, ellers et gulv fundet under stedet.",
+      "**Dokumenterede exports**: @@S@@ server- og @@C@@ klientexports, én form for alle steder, hver med signatur og eksempel på siden [Udvikler-API](api.md).",
+      "**Fejlfindingsværktøjer**: `/ipldebug` med `dump` (tilstanden for hvert sted omkring dig), `entry` (mål et indgangspunkt), `find` (nærmeste kortobjekt af en model) og `pictures`.",
+      "**Dokumentationssite på 14 sprog**; menu i spillet på engelsk og fransk."
+    ],
+    "migrateTitle": "Skift fra bob74_ipl på 2 minutter",
+    "migrate": "Fjern `ensure bob74_ipl` i `server.cfg`, og tilføj `ensure disdev-ipl`: hvert sted i den normale verden indlæses med sin standardstil, intet andet at gøre. Objekterne i bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) har ingen kopi med samme navn: hvert svarer til et katalog-id, og `SetStyle(id, choices)` erstatter dets stilkald. [Skiftesiden](migrate-from-bob74.md) giver id for hvert objekt."
+  },
+  "home": {
+    "installTitle": "Installer på 2 minutter",
+    "kindsTitle": "Gennemse efter type sted",
+    "kindsText": "Syv typer steder, fra grundspillet til den nyeste opdatering af GTA Online. Åbn en for at se dens familier, derefter hvert sted med id, stilarter og kode til at kopiere.",
+    "docsTitle": "Dokumentation",
+    "lead": "Alle interiører og kortstadier fra GTA V og GTA Online i én gratis FiveM-ressource. Tilføj den, så indlæses hver interiør i den normale verden med en ren standardstil. Ét server-API ændrer stilen på enhver interiør, og alle spillere ser det samme."
+  },
+  "categories": {
+    "base": {
+      "name": "Grundspil og historie",
+      "text": "Kortrettelser, butikker, hospitaler, historiens huse og North Yankton."
+    },
+    "homes": {
+      "name": "Boliger",
+      "text": "Lejligheder, High Life-lejligheder, penthouses, pælehuse og skjulesteder."
+    },
+    "yachts": {
+      "name": "Lystyachter",
+      "text": "Hver privat yacht i GTA Online, med dens stilarter og indretning."
+    },
+    "offices": {
+      "name": "Kontorer og bureauer",
+      "text": "Direktørkontorer, bureauer, lagre og stederne fra opdateringen Money Fronts."
+    },
+    "business": {
+      "name": "Kriminelle forretninger",
+      "text": "Klubhuse, garager, bunkere, hangarer, værksteder og laboratorier."
+    },
+    "heists": {
+      "name": "Røverier og baser",
+      "text": "Planlægningsrum til røverier, Doomsday-anlægget, kasinoets boks, Cayo Perico og Kortz Center."
+    },
+    "venues": {
+      "name": "Klubber, arena og kasino",
+      "text": "Natklubber, arenaen fra Arena War og Diamond Casino."
+    }
+  }
+}

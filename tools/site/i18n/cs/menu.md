@@ -1,0 +1,21 @@
+# Menu ve hře `/ipl`
+
+{: .warning }
+Ještě netestováno ve hře.
+
+Napiš ve hře `/ipl` a otevře se menu. Vypíše každé místo katalogu s obrázky ze hry a umožní ti ho změnit. Co zvolíš, platí pro všechny hráče a zůstane i po restartu (`Config.Persist`). Menu je v angličtině a francouzštině a řídí se jazykem hry.
+
+@@MENUSHOT@@
+
+{: .note }
+Kdo ho může používat: hráči s ACE `command.ipl`, stejným, který dává přístup k [příkazu konzole](console-command.md) v konzoli F8.
+
+## Co můžeš dělat
+
+- **Najít místo**: vlevo vyber rodinu nebo piš do vyhledávacího pole. Filtr „Modified“ vypíše místa, která se liší od nastavení v `config.lua`.
+- **Vidět před výběrem**: každý styl, varianta a volba ukáže obrázek z webu hry, pokud ho hra má.
+- **Změnit**: zapni nebo vypni místo, vyber styl, odstín, variantu nebo volbu, případně napiš jméno zobrazené na cedulích. Změna platí hned pro všechny hráče.
+- **Vrátit zpět**: „Undo“ po změně, „Reset“ pro jedno místo, „Reset all“ pro všechna místa.
+- **Upravit na místě**: když stojíš v místě, „Edit on the spot“ otevře malý panel na kraji obrazovky. Dál chodíš; klávesa F3 (změnitelná v nastavení kláves FiveM) přepíná mezi myší a hrou.
+- **Zkopírovat kód**: část „Code“ zapíše tvé volby jako řádky pro `config.lua`, jako serverový skript nebo jako natives pro klientský skript, připravené k vložení.
+- **Jít tam**: přenese tě na místo, jen pro adminy, kteří mohou používat [ladicí nástroj](debug-tool.md).

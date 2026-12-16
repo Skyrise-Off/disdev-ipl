@@ -1,0 +1,5 @@
+dist/
+*.log
+.vscode/
+.luarc.json
+node_modules/

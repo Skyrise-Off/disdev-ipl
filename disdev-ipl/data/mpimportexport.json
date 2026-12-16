@@ -1,0 +1,259 @@
+[
+  {
+    "id": "importexport.garage.arcadius.a", "name": "CEO garage level 1 (Arcadius)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-191.01332, -579.1428, 135.0], "entry": [-198.13, -580.68, 136.0, 282.8], "entryVerified": false, "archetype": "imp_impexp_int_01", "radius": 60, "default": true,
+    "ipls": { "base": ["imp_dt1_02_cargarage_a"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n1"] }, "style02": { "sets": ["numbering_style02_n1"] }, "style03": { "sets": ["numbering_style03_n1"] }, "style04": { "sets": ["numbering_style04_n1"] }, "style05": { "sets": ["numbering_style05_n1"] }, "style06": { "sets": ["numbering_style06_n1"] }, "style07": { "sets": ["numbering_style07_n1"] }, "style08": { "sets": ["numbering_style08_n1"] }, "style09": { "sets": ["numbering_style09_n1"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S6:bob74_ipl/dlc_import/garage1"], "verified": null
+  },
+  {
+    "id": "importexport.garage.arcadius.b", "name": "CEO garage level 2 (Arcadius)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-110.4726, -566.72107, 143.11343], "entry": null, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_dt1_02_cargarage_b"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n2"] }, "style02": { "sets": ["numbering_style02_n2"] }, "style03": { "sets": ["numbering_style03_n2"] }, "style04": { "sets": ["numbering_style04_n2"] }, "style05": { "sets": ["numbering_style05_n2"] }, "style06": { "sets": ["numbering_style06_n2"] }, "style07": { "sets": ["numbering_style07_n2"] }, "style08": { "sets": ["numbering_style08_n2"] }, "style09": { "sets": ["numbering_style09_n2"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage1"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.arcadius.c", "name": "CEO garage level 3 (Arcadius)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-138.38556, -636.9662, 143.11343], "entry": null, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_dt1_02_cargarage_c"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n3"] }, "style02": { "sets": ["numbering_style02_n3"] }, "style03": { "sets": ["numbering_style03_n3"] }, "style04": { "sets": ["numbering_style04_n3"] }, "style05": { "sets": ["numbering_style05_n3"] }, "style06": { "sets": ["numbering_style06_n3"] }, "style07": { "sets": ["numbering_style07_n3"] }, "style08": { "sets": ["numbering_style08_n3"] }, "style09": { "sets": ["numbering_style09_n3"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage1"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.arcadius.modshop", "name": "CEO vehicle workshop (Arcadius)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-146.41113, -595.3124, 169.00757], "entry": [-142.37, -591.26, 167.0, 130.7], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["imp_dt1_02_modgarage"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "floor": { "default": null, "values": { "vinyl01": { "sets": ["floor_vinyl_01"] }, "vinyl02": { "sets": ["floor_vinyl_02"] }, "vinyl03": { "sets": ["floor_vinyl_03"] }, "vinyl04": { "sets": ["floor_vinyl_04"] }, "vinyl05": { "sets": ["floor_vinyl_05"] }, "vinyl06": { "sets": ["floor_vinyl_06"] }, "vinyl07": { "sets": ["floor_vinyl_07"] }, "vinyl08": { "sets": ["floor_vinyl_08"] }, "vinyl09": { "sets": ["floor_vinyl_09"] }, "vinyl10": { "sets": ["floor_vinyl_10"] }, "vinyl11": { "sets": ["floor_vinyl_11"] }, "vinyl12": { "sets": ["floor_vinyl_12"] }, "vinyl13": { "sets": ["floor_vinyl_13"] }, "vinyl14": { "sets": ["floor_vinyl_14"] }, "vinyl15": { "sets": ["floor_vinyl_15"] }, "vinyl16": { "sets": ["floor_vinyl_16"] }, "vinyl17": { "sets": ["floor_vinyl_17"] }, "vinyl18": { "sets": ["floor_vinyl_18"] }, "vinyl19": { "sets": ["floor_vinyl_19"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage1"], "verified": null,
+    "notes": "Default floor of bob74 not recorded (null = plain floor); to check in game."
+  },
+  {
+    "id": "importexport.garage.mazebanktower.a", "name": "CEO garage level 1 (Maze Bank Tower)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-78.00099, -826.64026, 229.11343], "entry": [-70.29, -834.81, 227.35, 339.1], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["imp_dt1_11_cargarage_a"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n1"] }, "style02": { "sets": ["numbering_style02_n1"] }, "style03": { "sets": ["numbering_style03_n1"] }, "style04": { "sets": ["numbering_style04_n1"] }, "style05": { "sets": ["numbering_style05_n1"] }, "style06": { "sets": ["numbering_style06_n1"] }, "style07": { "sets": ["numbering_style07_n1"] }, "style08": { "sets": ["numbering_style08_n1"] }, "style09": { "sets": ["numbering_style09_n1"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage2"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.mazebanktower.b", "name": "CEO garage level 2 (Maze Bank Tower)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-66.30769, -818.5315, 229.11343], "entry": [-70.29, -834.81, 227.35, 339.1], "entryVerified": false, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_dt1_11_cargarage_b"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n2"] }, "style02": { "sets": ["numbering_style02_n2"] }, "style03": { "sets": ["numbering_style03_n2"] }, "style04": { "sets": ["numbering_style04_n2"] }, "style05": { "sets": ["numbering_style05_n2"] }, "style06": { "sets": ["numbering_style06_n2"] }, "style07": { "sets": ["numbering_style07_n2"] }, "style08": { "sets": ["numbering_style08_n2"] }, "style09": { "sets": ["numbering_style09_n2"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage2"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.mazebanktower.c", "name": "CEO garage level 3 (Maze Bank Tower)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-83.98693, -819.4719, 229.11343], "entry": [-91.33, -821.34, 222.0, 251.9], "entryVerified": false, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_dt1_11_cargarage_c"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n3"] }, "style02": { "sets": ["numbering_style02_n3"] }, "style03": { "sets": ["numbering_style03_n3"] }, "style04": { "sets": ["numbering_style04_n3"] }, "style05": { "sets": ["numbering_style05_n3"] }, "style06": { "sets": ["numbering_style06_n3"] }, "style07": { "sets": ["numbering_style07_n3"] }, "style08": { "sets": ["numbering_style08_n3"] }, "style09": { "sets": ["numbering_style09_n3"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage2"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.mazebanktower.modshop", "name": "CEO vehicle workshop (Maze Bank Tower)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-74.38489, -820.37646, 287.00757], "entry": [-72.77, -814.61, 285.0, 158.9], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["imp_dt1_11_modgarage"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "floor": { "default": null, "values": { "vinyl01": { "sets": ["floor_vinyl_01"] }, "vinyl02": { "sets": ["floor_vinyl_02"] }, "vinyl03": { "sets": ["floor_vinyl_03"] }, "vinyl04": { "sets": ["floor_vinyl_04"] }, "vinyl05": { "sets": ["floor_vinyl_05"] }, "vinyl06": { "sets": ["floor_vinyl_06"] }, "vinyl07": { "sets": ["floor_vinyl_07"] }, "vinyl08": { "sets": ["floor_vinyl_08"] }, "vinyl09": { "sets": ["floor_vinyl_09"] }, "vinyl10": { "sets": ["floor_vinyl_10"] }, "vinyl11": { "sets": ["floor_vinyl_11"] }, "vinyl12": { "sets": ["floor_vinyl_12"] }, "vinyl13": { "sets": ["floor_vinyl_13"] }, "vinyl14": { "sets": ["floor_vinyl_14"] }, "vinyl15": { "sets": ["floor_vinyl_15"] }, "vinyl16": { "sets": ["floor_vinyl_16"] }, "vinyl17": { "sets": ["floor_vinyl_17"] }, "vinyl18": { "sets": ["floor_vinyl_18"] }, "vinyl19": { "sets": ["floor_vinyl_19"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage2"], "verified": null
+  },
+  {
+    "id": "importexport.garage.lombank.a", "name": "CEO garage level 1 (Lombank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1577.9337, -573.66406, 93.613434], "entry": [-1575.78, -584.69, 91.85, 294.9], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["imp_sm_13_cargarage_a"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n1"] }, "style02": { "sets": ["numbering_style02_n1"] }, "style03": { "sets": ["numbering_style03_n1"] }, "style04": { "sets": ["numbering_style04_n1"] }, "style05": { "sets": ["numbering_style05_n1"] }, "style06": { "sets": ["numbering_style06_n1"] }, "style07": { "sets": ["numbering_style07_n1"] }, "style08": { "sets": ["numbering_style08_n1"] }, "style09": { "sets": ["numbering_style09_n1"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage3"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.lombank.b", "name": "CEO garage level 2 (Lombank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1575.1584, -565.224, 93.613434], "entry": [-1585.95, -561.92, 86.5, 218.2], "entryVerified": false, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_sm_13_cargarage_b"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n2"] }, "style02": { "sets": ["numbering_style02_n2"] }, "style03": { "sets": ["numbering_style03_n2"] }, "style04": { "sets": ["numbering_style04_n2"] }, "style05": { "sets": ["numbering_style05_n2"] }, "style06": { "sets": ["numbering_style06_n2"] }, "style07": { "sets": ["numbering_style07_n2"] }, "style08": { "sets": ["numbering_style08_n2"] }, "style09": { "sets": ["numbering_style09_n2"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage3"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.lombank.c", "name": "CEO garage level 3 (Lombank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1566.7358, -568.0123, 93.613434], "entry": [-1575.78, -584.69, 91.85, 294.9], "entryVerified": false, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_sm_13_cargarage_c"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n3"] }, "style02": { "sets": ["numbering_style02_n3"] }, "style03": { "sets": ["numbering_style03_n3"] }, "style04": { "sets": ["numbering_style04_n3"] }, "style05": { "sets": ["numbering_style05_n3"] }, "style06": { "sets": ["numbering_style06_n3"] }, "style07": { "sets": ["numbering_style07_n3"] }, "style08": { "sets": ["numbering_style08_n3"] }, "style09": { "sets": ["numbering_style09_n3"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage3"], "verified": null,
+    "notes": "coords = S1 IPL centre, not checked as a point inside the interior."
+  },
+  {
+    "id": "importexport.garage.lombank.modshop", "name": "CEO vehicle workshop (Lombank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1577.7246, -575.1251, 107.207565], "entry": null, "archetype": null, "radius": 40, "default": false,
+    "ipls": { "base": ["imp_sm_13_modgarage"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "floor": { "default": null, "values": { "vinyl01": { "sets": ["floor_vinyl_01"] }, "vinyl02": { "sets": ["floor_vinyl_02"] }, "vinyl03": { "sets": ["floor_vinyl_03"] }, "vinyl04": { "sets": ["floor_vinyl_04"] }, "vinyl05": { "sets": ["floor_vinyl_05"] }, "vinyl06": { "sets": ["floor_vinyl_06"] }, "vinyl07": { "sets": ["floor_vinyl_07"] }, "vinyl08": { "sets": ["floor_vinyl_08"] }, "vinyl09": { "sets": ["floor_vinyl_09"] }, "vinyl10": { "sets": ["floor_vinyl_10"] }, "vinyl11": { "sets": ["floor_vinyl_11"] }, "vinyl12": { "sets": ["floor_vinyl_12"] }, "vinyl13": { "sets": ["floor_vinyl_13"] }, "vinyl14": { "sets": ["floor_vinyl_14"] }, "vinyl15": { "sets": ["floor_vinyl_15"] }, "vinyl16": { "sets": ["floor_vinyl_16"] }, "vinyl17": { "sets": ["floor_vinyl_17"] }, "vinyl18": { "sets": ["floor_vinyl_18"] }, "vinyl19": { "sets": ["floor_vinyl_19"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": ["executive.office.lombank"], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage3"], "verified": null,
+    "notes": "Off by default: overlaps the Lombank West office (bob74 comment)."
+  },
+  {
+    "id": "importexport.garage.mazebankwest.a", "name": "CEO garage level 1 (Maze Bank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1381.6782, -478.8723, 64.21344], "entry": [-1370.84, -481.24, 59.78, 353.3], "entryVerified": false, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_sm_15_cargarage_a"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n1"] }, "style02": { "sets": ["numbering_style02_n1"] }, "style03": { "sets": ["numbering_style03_n1"] }, "style04": { "sets": ["numbering_style04_n1"] }, "style05": { "sets": ["numbering_style05_n1"] }, "style06": { "sets": ["numbering_style06_n1"] }, "style07": { "sets": ["numbering_style07_n1"] }, "style08": { "sets": ["numbering_style08_n1"] }, "style09": { "sets": ["numbering_style09_n1"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": ["executive.office.mazebankwest"], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage4"], "verified": null,
+    "notes": "Off by default: overlaps the Maze Bank West office (bob74 comment)."
+  },
+  {
+    "id": "importexport.garage.mazebankwest.b", "name": "CEO garage level 2 (Maze Bank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1381.6986, -478.8895, 56.213436], "entry": [-1370.84, -481.24, 54.44, 353.3], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "ipls": { "base": ["imp_sm_15_cargarage_b"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n2"] }, "style02": { "sets": ["numbering_style02_n2"] }, "style03": { "sets": ["numbering_style03_n2"] }, "style04": { "sets": ["numbering_style04_n2"] }, "style05": { "sets": ["numbering_style05_n2"] }, "style06": { "sets": ["numbering_style06_n2"] }, "style07": { "sets": ["numbering_style07_n2"] }, "style08": { "sets": ["numbering_style08_n2"] }, "style09": { "sets": ["numbering_style09_n2"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage4"], "verified": null,
+    "notes": "bob74 loads level 2 here because levels 1 and 3 overlap the office."
+  },
+  {
+    "id": "importexport.garage.mazebankwest.c", "name": "CEO garage level 3 (Maze Bank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1381.844, -474.25143, 64.21344], "entry": null, "archetype": null, "radius": 60, "default": false,
+    "ipls": { "base": ["imp_sm_15_cargarage_c"], "byStyle": {} },
+    "styles": { "default": "concrete", "values": ["concrete", "plain", "marble", "wooden"] },
+    "styleSets": { "concrete": ["garage_decor_01"], "plain": ["garage_decor_02"], "marble": ["garage_decor_03"], "wooden": ["garage_decor_04"] },
+    "variants": {
+      "numbering": { "default": "style01", "values": { "style01": { "sets": ["numbering_style01_n3"] }, "style02": { "sets": ["numbering_style02_n3"] }, "style03": { "sets": ["numbering_style03_n3"] }, "style04": { "sets": ["numbering_style04_n3"] }, "style05": { "sets": ["numbering_style05_n3"] }, "style06": { "sets": ["numbering_style06_n3"] }, "style07": { "sets": ["numbering_style07_n3"] }, "style08": { "sets": ["numbering_style08_n3"] }, "style09": { "sets": ["numbering_style09_n3"] } } },
+      "lighting": { "default": "option01", "values": { "option01": { "sets": ["lighting_option01"] }, "option02": { "sets": ["lighting_option02"] }, "option03": { "sets": ["lighting_option03"] }, "option04": { "sets": ["lighting_option04"] }, "option05": { "sets": ["lighting_option05"] }, "option06": { "sets": ["lighting_option06"] }, "option07": { "sets": ["lighting_option07"] }, "option08": { "sets": ["lighting_option08"] }, "option09": { "sets": ["lighting_option09"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": ["executive.office.mazebankwest"], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage4"], "verified": null,
+    "notes": "Off by default: overlaps the Maze Bank West office (bob74 comment)."
+  },
+  {
+    "id": "importexport.garage.mazebankwest.modshop", "name": "CEO vehicle workshop (Maze Bank West)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [-1390.2234, -474.82117, 80.207565], "entry": [-1388.75, -480.9, 78.2, 8.4], "entryVerified": false, "archetype": null, "radius": 40, "default": true,
+    "ipls": { "base": ["imp_sm_15_modgarage"], "byStyle": {} },
+    "styles": null,
+    "variants": {
+      "floor": { "default": null, "values": { "vinyl01": { "sets": ["floor_vinyl_01"] }, "vinyl02": { "sets": ["floor_vinyl_02"] }, "vinyl03": { "sets": ["floor_vinyl_03"] }, "vinyl04": { "sets": ["floor_vinyl_04"] }, "vinyl05": { "sets": ["floor_vinyl_05"] }, "vinyl06": { "sets": ["floor_vinyl_06"] }, "vinyl07": { "sets": ["floor_vinyl_07"] }, "vinyl08": { "sets": ["floor_vinyl_08"] }, "vinyl09": { "sets": ["floor_vinyl_09"] }, "vinyl10": { "sets": ["floor_vinyl_10"] }, "vinyl11": { "sets": ["floor_vinyl_11"] }, "vinyl12": { "sets": ["floor_vinyl_12"] }, "vinyl13": { "sets": ["floor_vinyl_13"] }, "vinyl14": { "sets": ["floor_vinyl_14"] }, "vinyl15": { "sets": ["floor_vinyl_15"] }, "vinyl16": { "sets": ["floor_vinyl_16"] }, "vinyl17": { "sets": ["floor_vinyl_17"] }, "vinyl18": { "sets": ["floor_vinyl_18"] }, "vinyl19": { "sets": ["floor_vinyl_19"] } } }
+    },
+    "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/garage4"], "verified": null
+  },
+  {
+    "id": "importexport.warehouse.upper", "name": "Vehicle warehouse (upper floor)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [994.5925, -3002.594, -39.64699], "entry": [978.25, -3002.0, -39.65, 90.2], "entryVerified": false, "archetype": "imp_impexp_intwaremed", "radius": 80, "default": true,
+    "ipls": { "base": ["imp_impexp_interior_placement_interior_1_impexp_intwaremed_milo_"], "byStyle": {} },
+    "styles": { "default": "branded", "values": ["basic", "branded", "urban"] },
+    "styleSets": { "basic": ["basic_style_set"], "branded": ["branded_style_set"], "urban": ["urban_style_set"] },
+    "tint": null,
+    "options": {
+      "floorhatch": { "sets": ["car_floor_hatch"], "default": true },
+      "doorblocker": { "sets": ["door_blocker"], "default": false }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S2", "S6:bob74_ipl/dlc_import/vehicle_warehouse"], "verified": null
+  },
+  {
+    "id": "importexport.warehouse.lower", "name": "Vehicle warehouse (lower floor)", "family": "importexport", "group": "online",
+    "dlc": "mpimportexport", "minBuild": 1604, "enhancedOnly": false,
+    "coords": [969.5376, -3000.411, -48.64689], "entry": [946.57, -2999.03, -47.65, 269.9], "entryVerified": false, "archetype": "imp_impexp_int_02", "radius": 80, "default": true,
+    "ipls": { "base": ["imp_impexp_interior_placement_interior_3_impexp_int_02_milo_"], "byStyle": {} },
+    "styles": null, "tint": null,
+    "options": {
+      "pump_01": { "sets": ["pump_01"], "default": true }, "pump_02": { "sets": ["pump_02"], "default": true }, "pump_03": { "sets": ["pump_03"], "default": true }, "pump_04": { "sets": ["pump_04"], "default": true },
+      "pump_05": { "sets": ["pump_05"], "default": true }, "pump_06": { "sets": ["pump_06"], "default": true }, "pump_07": { "sets": ["pump_07"], "default": true }, "pump_08": { "sets": ["pump_08"], "default": true }
+    },
+    "timecycles": [], "exclusiveWith": [], "signage": null,
+    "sources": ["S1", "S6:bob74_ipl/dlc_import/vehicle_warehouse"], "verified": null
+  }
+]

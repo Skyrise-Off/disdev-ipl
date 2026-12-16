@@ -1,0 +1,199 @@
+{
+  "ui": {
+    "language": "Jazyk",
+    "search": "Hledat v DisDev IPL",
+    "footer": "DisDev IPL je bezplatný resource, který není spojen s Rockstar Games ani Take-Two Interactive, není jimi schválen, sponzorován ani podporován. Neobsahuje žádný soubor hry. Grand Theft Auto, GTA V a související názvy a obrázky jsou ochranné známky a/nebo © Take-Two Interactive / Rockstar Games.",
+    "nav_footer": "Bez spojení s Rockstar Games.",
+    "license": "Kód a dokumentace pod licencí <a href=\"https://github.com/Skyrise-Off/disdev-ipl/blob/main/LICENSE\">MIT License</a>. Názvy ze hry (IPL, interiéry, entity sety) jsou fakta ze hry a patří Rockstar Games; odkazované obrázky zůstávají na svých zdrojových webech.",
+    "toLight": "Přepnout na světlý motiv",
+    "toDark": "Přepnout na tmavý motiv",
+    "top": "Zpět nahoru",
+    "lbClose": "Zavřít",
+    "lbPrev": "Předchozí",
+    "lbNext": "Další",
+    "lbOpen": "Zvětšit obrázek",
+    "lbImage": "Obrázek"
+  },
+  "titles": {
+    "home": "Úvod",
+    "install": "Instalace",
+    "config": "Konfigurace",
+    "command": "Příkaz konzole",
+    "api": "API pro vývojáře",
+    "debug": "Ladicí nástroj",
+    "catalogue": "Interiéry",
+    "migrate": "Přechod z bob74_ipl",
+    "faq": "FAQ",
+    "menu": "Menu ve hře"
+  },
+  "cards": {
+    "install": "Dvě minuty: jedna složka, jeden řádek v server.cfg.",
+    "catalogue": "Každý interiér s id, souřadnicemi, styly a entity sety.",
+    "api": "Exporty serveru a klienta, ke každému příklad v Lua.",
+    "migrate": "Které id z disdev-ipl nahrazuje každý objekt z bob74_ipl.",
+    "menu": "Menu /ipl: měň libovolné místo ve hře, s obrázky.",
+    "debug": "Kontrola míst ve hře: výpis, vstupní bod, teleport.",
+    "config": "Volitelné: skupiny míst, styly a místa, kterých se nedotknout.",
+    "command": "Měň libovolné místo z konzole serveru."
+  },
+  "words": {
+    "copy": "Kopírovat",
+    "copied": "Zkopírováno",
+    "yes": "Ano",
+    "no": "Ne",
+    "none": "žádné",
+    "interiors": "interiérů",
+    "interior": "interiér",
+    "families": "rodin",
+    "languages": "jazyků",
+    "license": "licence",
+    "picturesNote": "Obrázky jsou odkazovány z GTA Wiki (její texty jsou pod CC BY-SA 3.0) a nikdy se neukládají na tento web. Patří společnosti Rockstar Games.",
+    "aiNote": "Ilustrace banneru a karet byly vytvořeny pomocí AI (ChatGPT): nejsou to grafiky Rockstaru.",
+    "menuCaption": "Menu v testovacím vykreslení v prohlížeči: obrázky ze hry existují jen ve hře, tady jsou zástupné."
+  },
+  "cat": {
+    "intro": "@@COUNT@@ interiérů v @@FAMILIES@@ rodinách, načtených z katalogu resourcu (<code>disdev-ipl/data/*.json</code>). Názvy zůstávají anglické, jak jsou ve hře. Vyber rodinu:",
+    "familyIntro": "Balíček DLC: @@PACKS@@. Minimální build hry: @@BUILD@@.",
+    "notTested": "Ještě netestováno ve hře: entity sety pocházejí z bob74_ipl a skriptů hry a před prvním vydáním se ve hře ověří.",
+    "id": "ID",
+    "group": "Skupina",
+    "pack": "Balíček DLC",
+    "minBuild": "Minimální build",
+    "default": "Načteno ve výchozím stavu",
+    "enhancedOnly": "Jen Enhanced",
+    "archetype": "Archetyp",
+    "archetypeNull": "nezaznamenáno (pro tento interiér není kontrola MLO)",
+    "radius": "Poloměr",
+    "verified": "Ověřeno ve hře",
+    "notVerified": "Ještě netestováno ve hře",
+    "coords": "Souřadnice",
+    "entry": "Bod vstupu",
+    "entryNull": "zatím nezaznamenáno: tento vector4 používá heading 0.0",
+    "ipls": "IPL",
+    "iplsBase": "Vždy načteno",
+    "iplsRemove": "Odstraněno, když je aktivní",
+    "styles": "Styly",
+    "style": "Styl",
+    "defaultMark": "výchozí",
+    "sets": "Entity sety",
+    "tint": "Odstín",
+    "tints": "Skupiny odstínů",
+    "tintRange": "hodnota @@MIN@@ až @@MAX@@, výchozí @@DEFAULT@@",
+    "variants": "Varianty",
+    "variantGroup": "Skupina",
+    "variantValues": "Hodnoty",
+    "variantNone": "Výchozí: žádná",
+    "options": "Volby",
+    "option": "Volba",
+    "exclusive": "Stejné místo jako",
+    "signage": "Nápis",
+    "special": "Zvláštní chování",
+    "notes": "Poznámky",
+    "sources": "Zdroje",
+    "pictures": "Obrázky na GTA Wiki",
+    "example": "Příklad",
+    "exampleServer": "server: stejné volby pro každého hráče, uchované po restartu",
+    "exampleClient": "klient: umísti vlastní objekty, až bude interiér připraven",
+    "bob74": "bob74_ipl",
+    "bob74Default": "načítá bob74_ipl bez exportu (@@FILE@@)",
+    "bob74None": "není v bob74_ipl",
+    "entryCandidate": "kandidátní bod ze souborů hry, zatím nezměřený ve hře",
+    "objects": "Objekty",
+    "onlyStyles": "jen ve",
+    "yacht": "Poloha jachty",
+    "pictureCredit": "Obrázek: GTA Wiki, článek @@PAGE@@ (CC BY-SA 3.0)",
+    "allFamilies": "Všechny rodiny"
+  },
+  "migrate": {
+    "cols": [
+      "export bob74_ipl",
+      "id disdev-ipl",
+      "Název"
+    ],
+    "defaultTitle": "Načítá bob74_ipl při startu, bez exportovaného objektu",
+    "newTitle": "Není v bob74_ipl"
+  },
+  "why": {
+    "title": "Proč DisDev IPL místo bob74_ipl",
+    "intro": "[bob74_ipl](https://github.com/Bob74/bob74_ipl) od Bob74 je historický loader IPL pro FiveM a reference, kterou jsme prostudovali místo po místě. DisDev IPL zachovává to, co dělá, a přidává následující. Čísla spočítaná v našem katalogu a v bob74_ipl @@VERSION@@ (@@DATE@@).",
+    "cols": [
+      "",
+      "bob74_ipl",
+      "DisDev IPL",
+      "Jak jsme počítali"
+    ],
+    "rows": {
+      "places": [
+        "Místa",
+        "Položky našeho katalogu; u bob74_ipl ty, jejichž zdroje uvádějí soubor bob74_ipl (otevřené pull requesty nepočítány)."
+      ],
+      "sets": [
+        "Entity sety",
+        "Různé názvy entity setů našeho katalogu; u bob74_ipl ty, které jsou zapsané i v jeho souborech Lua."
+      ],
+      "ipls": [
+        "Názvy IPL",
+        "Různé názvy IPL našeho katalogu; u bob74_ipl ty, které jsou zapsané i v jeho souborech Lua."
+      ],
+      "yachts": [
+        "Jachty",
+        "Místa se slovem „yacht“ v id; u bob74_ipl ta, která načítá."
+      ],
+      "states": [
+        "Stavy světa z příběhu",
+        "Místa <code>world.state.*</code> (stavy mapy nastavené příběhovými misemi); u bob74_ipl ta, která načítá."
+      ]
+    },
+    "addsTitle": "Co DisDev IPL přidává",
+    "adds": [
+      "**Menu ve hře `/ipl`**: každé místo s obrázky ze hry (galerie), panel na místě pro úpravy a kód ke zkopírování do vlastního skriptu.",
+      "**Nastavení ukládá server**: co zvolíš v menu, konzoli nebo API, zůstane i po restartu, bez úpravy souborů.",
+      "**Více míst**: soukromé jachty, Terrorbyte, Avenger, ponorka, silo a IAA z Doomsday, sídlo na Cayo Perico, aréna a dílna Arena War, zázemí loupeže v Diamond Casinu, automaty v herně, stavy světa z příběhu.",
+      "**Zdroje ze hry u každého místa**: každá položka uvádí, odkud jsou její data (soubory a skripty hry), a automatické kontroly (formát katalogu, místa, offline testy) běží při každé změně.",
+      "**Možnosti jen ve správném stylu**: možnost, kterou hra má jen v některých stylech, se nabízí jen v nich.",
+      "**Teleport na podlahu**: změřený vstupní bod, jinak podlaha nalezená pod místem.",
+      "**Zdokumentované exporty**: @@S@@ serverových a @@C@@ klientských exportů, jedna podoba pro všechna místa, každý s podpisem a příkladem na stránce [API pro vývojáře](api.md).",
+      "**Ladicí nástroje**: `/ipldebug` s `dump` (stav každého místa kolem tebe), `entry` (změření vstupního bodu), `find` (nejbližší objekt mapy daného modelu) a `pictures`.",
+      "**Web s dokumentací ve 14 jazycích**; menu ve hře v angličtině a francouzštině."
+    ],
+    "migrateTitle": "Přechod z bob74_ipl za 2 minuty",
+    "migrate": "V `server.cfg` odstraň `ensure bob74_ipl` a přidej `ensure disdev-ipl`: každé místo běžného světa se načte s výchozím stylem, nic dalšího není třeba. Objekty bob74_ipl (`exports.bob74_ipl:GetXxxObject()`) nemají kopii se stejným názvem: každý odpovídá id z katalogu a `SetStyle(id, choices)` nahrazuje jeho volání stylu. [Stránka přechodu](migrate-from-bob74.md) uvádí id každého objektu."
+  },
+  "home": {
+    "installTitle": "Instalace za 2 minuty",
+    "kindsTitle": "Procházet podle druhu místa",
+    "kindsText": "Sedm druhů míst, od základní hry po nejnovější aktualizaci GTA Online. Otevři jeden a uvidíš jeho rodiny, pak každé místo s id, styly a kódem ke zkopírování.",
+    "docsTitle": "Dokumentace",
+    "lead": "Každý interiér a každý stav mapy z GTA V a GTA Online v jednom bezplatném resourcu pro FiveM. Přidej ho a každý interiér běžného světa se načte s čistým výchozím stylem. Jedno API serveru změní styl libovolného interiéru a každý hráč vidí totéž."
+  },
+  "categories": {
+    "base": {
+      "name": "Základní hra a příběh",
+      "text": "Opravy mapy, obchody, nemocnice, domy příběhového režimu a North Yankton."
+    },
+    "homes": {
+      "name": "Bydlení",
+      "text": "Byty, byty High Life, penthousy, domy na kůlech a úkryty."
+    },
+    "yachts": {
+      "name": "Jachty",
+      "text": "Každá soukromá jachta z GTA Online s jejími styly a vybavením."
+    },
+    "offices": {
+      "name": "Kanceláře a agentury",
+      "text": "Kanceláře CEO, agentury, sklady a místa z aktualizace Money Fronts."
+    },
+    "business": {
+      "name": "Zločinecké podniky",
+      "text": "Kluby motorkářů, garáže, bunkry, hangáry, dílny a laboratoře."
+    },
+    "heists": {
+      "name": "Loupeže a základny",
+      "text": "Plánovací místnosti loupeží, zařízení Doomsday, trezor kasina, Cayo Perico a Kortz Center."
+    },
+    "venues": {
+      "name": "Kluby, aréna a kasino",
+      "text": "Noční kluby, aréna z Arena War a Diamond Casino."
+    }
+  }
+}

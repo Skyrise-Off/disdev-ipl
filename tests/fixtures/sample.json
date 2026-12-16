@@ -1,0 +1,316 @@
+{
+  "_comment": "SAMPLE data for the offline logic tests only, in the format of docs/catalogue-format.md. Not the catalogue: entity set names starting with sample_ are made up. The real catalogue lives in disdev-ipl/data/.",
+  "signage": {
+    "sample_sign": {
+      "renderTarget": "sample_rt",
+      "model": "sample_rt_model",
+      "scaleform": "SAMPLE_MOVIE",
+      "method": "SET_TEXT",
+      "params": [
+        "$text",
+        0,
+        1.5,
+        true
+      ]
+    }
+  },
+  "interiors": [
+    {
+      "id": "executive.office.arcadius",
+      "name": "Arcadius Business Center office (sample)",
+      "family": "executive",
+      "dlc": "mpexecutive",
+      "minBuild": 1604,
+      "enhancedOnly": false,
+      "coords": [
+        -139.54,
+        -629.08,
+        167.82
+      ],
+      "entry": [
+        -141.39,
+        -618.46,
+        168.82,
+        340
+      ],
+      "archetype": [
+        "ex_int_office_02b_dlc",
+        "ex_int_office_01a_dlc"
+      ],
+      "radius": 60,
+      "default": true,
+      "ipls": {
+        "base": [],
+        "byStyle": {
+          "warm": [
+            "ex_dt1_02_office_01a"
+          ],
+          "rich": [
+            "ex_dt1_02_office_02b"
+          ]
+        }
+      },
+      "styles": {
+        "default": "rich",
+        "values": [
+          "warm",
+          "rich"
+        ]
+      },
+      "tint": null,
+      "options": {
+        "cash": {
+          "sets": [
+            "sample_cash"
+          ],
+          "default": false
+        },
+        "booze": {
+          "sets": [
+            "sample_booze"
+          ],
+          "default": true
+        }
+      },
+      "timecycles": [],
+      "exclusiveWith": [],
+      "signage": "sample_sign",
+      "sources": [
+        "sample"
+      ],
+      "verified": null,
+      "group": "online"
+    },
+    {
+      "id": "world.hospital.pillbox",
+      "name": "Pillbox Hill hospital (sample)",
+      "family": "world",
+      "dlc": "patchday27ng",
+      "minBuild": 1,
+      "coords": [
+        311.25,
+        -592.42,
+        42.33
+      ],
+      "archetype": "v_hospital",
+      "radius": 80,
+      "default": true,
+      "ipls": {
+        "base": [
+          "rc12b_default",
+          "rc12b_hospitalinterior"
+        ],
+        "remove": [
+          "sample_fountain"
+        ]
+      },
+      "styles": null,
+      "options": {},
+      "exclusiveWith": [
+        "world.hospital.pillbox_destroyed"
+      ],
+      "sources": [
+        "sample"
+      ],
+      "group": "world"
+    },
+    {
+      "id": "world.hospital.pillbox_destroyed",
+      "name": "Pillbox Hill hospital, destroyed (sample)",
+      "family": "world",
+      "dlc": "patchday27ng",
+      "minBuild": 1,
+      "coords": [
+        311.25,
+        -592.42,
+        42.33
+      ],
+      "radius": 80,
+      "default": false,
+      "ipls": {
+        "base": [
+          "rc12b_destroyed"
+        ]
+      },
+      "exclusiveWith": [
+        "world.hospital.pillbox"
+      ],
+      "sources": [
+        "sample"
+      ],
+      "group": "world"
+    },
+    {
+      "id": "gunrunning.bunker.interior",
+      "name": "Bunker (sample)",
+      "family": "gunrunning",
+      "dlc": "mpgunrunning",
+      "minBuild": 1604,
+      "coords": [
+        938.31,
+        -3196.11,
+        -100
+      ],
+      "archetype": "gr_grdlc_int_02",
+      "radius": 120,
+      "default": true,
+      "ipls": {
+        "base": []
+      },
+      "styles": {
+        "default": "a",
+        "values": [
+          "a",
+          "b"
+        ]
+      },
+      "styleSets": {
+        "a": [
+          "sample_style_a"
+        ],
+        "b": [
+          "sample_style_b"
+        ]
+      },
+      "tint": {
+        "sets": [
+          "sample_style_a",
+          "sample_style_b"
+        ],
+        "default": 1,
+        "max": 9
+      },
+      "options": {
+        "security": {
+          "sets": [
+            "sample_security"
+          ],
+          "default": false
+        }
+      },
+      "timecycles": [
+        {
+          "room": "sample_room",
+          "timecycle": "sample_tc",
+          "style": "b"
+        }
+      ],
+      "sources": [
+        "sample"
+      ],
+      "group": "online",
+      "tints": {
+        "floor": {
+          "sets": [
+            "sample_floor"
+          ],
+          "default": 0,
+          "max": 3
+        }
+      },
+      "variants": {
+        "lights": {
+          "default": "on",
+          "values": {
+            "on": {
+              "sets": [
+                "sample_lights_on"
+              ]
+            },
+            "off": {
+              "sets": []
+            }
+          }
+        },
+        "sign": {
+          "default": null,
+          "values": {
+            "neon": {
+              "sets": [
+                "sample_neon"
+              ],
+              "ipls": [
+                "sample_neon_ipl"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "kortz.vault.main",
+      "name": "Kortz Center vault (sample)",
+      "family": "kortz",
+      "dlc": "mp2026_01",
+      "minBuild": 3889,
+      "coords": [
+        -2300,
+        300,
+        170
+      ],
+      "radius": 50,
+      "default": true,
+      "ipls": {
+        "base": [
+          "sample_kortz_ipl"
+        ]
+      },
+      "sources": [
+        "sample"
+      ],
+      "group": "online"
+    },
+    {
+      "id": "enhanced.garage.sample",
+      "name": "Enhanced only garage (sample)",
+      "family": "enhanced",
+      "dlc": "mpg9ec",
+      "minBuild": 3889,
+      "enhancedOnly": true,
+      "coords": [
+        100,
+        100,
+        30
+      ],
+      "radius": 40,
+      "default": true,
+      "ipls": {
+        "base": [
+          "sample_g9ec_ipl"
+        ]
+      },
+      "sources": [
+        "sample"
+      ],
+      "group": "online"
+    },
+    {
+      "id": "northyankton.map.prologue",
+      "name": "North Yankton (sample)",
+      "family": "northyankton",
+      "group": "northyankton",
+      "dlc": "basegame",
+      "minBuild": 1,
+      "coords": [
+        3217.7,
+        -4834.8,
+        111.8
+      ],
+      "entry": null,
+      "archetype": null,
+      "radius": 600,
+      "default": false,
+      "ipls": {
+        "base": [
+          "sample_prologue01"
+        ]
+      },
+      "special": [
+        "northyankton"
+      ],
+      "sources": [
+        "sample"
+      ]
+    }
+  ]
+}

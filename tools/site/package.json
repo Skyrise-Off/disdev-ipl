@@ -1,0 +1,11 @@
+{
+  "name": "disdev-ipl-site",
+  "private": true,
+  "type": "commonjs",
+  "description": "Build tools of the disdev-ipl documentation site (no dependencies). The site itself is built by GitHub Pages (Jekyll).",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.js && node check-links.js && node check-i18n.js",
+    "check": "node check-links.js && node check-i18n.js && node check-generated.js"
+  }
+}
