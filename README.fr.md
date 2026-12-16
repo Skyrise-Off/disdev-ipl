@@ -23,7 +23,7 @@
 
 **Tous les intérieurs et états de carte de GTA V et GTA Online dans une ressource FiveM gratuite, synchronisée par le serveur.**
 
-[Documentation](https://skyrise-off.github.io/disdev-ipl/fr/) · [Installer](#installer) · [Dans vos scripts](#dans-vos-scripts) · [Pourquoi DisDev IPL](#pourquoi-disdev-ipl-plutôt-que-bob74_ipl) · [Limites connues](#limites-connues) · [English](README.md)
+[Documentation](https://skyrise-off.github.io/disdev-ipl/fr/) · [Installer](#installer) · [Dans vos scripts](#dans-vos-scripts) · [Pourquoi DisDev IPL](#pourquoi-disdev-ipl-plutôt-que-bob74_ipl) · [Limites connues](#limites-connues) · [Discord](https://discord.gg/DrSNm7w7tP) · [Patreon](https://www.patreon.com/disdevoff) · [English](README.md)
 
 </div>
 
@@ -147,7 +147,8 @@ Le [site de documentation](https://skyrise-off.github.io/disdev-ipl/fr/) existe 
 - Intérieur manquant ou faux, bug : ouvrez une [issue](https://github.com/Skyrise-Off/disdev-ipl/issues/new/choose). Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 - Aide pour votre serveur : [Discord DisDev](https://discord.gg/DrSNm7w7tP) (ouvrez un ticket).
 - Sécurité : [SECURITY.md](SECURITY.md).
-- Soutenir les ressources gratuites : [Patreon](https://www.patreon.com/disdevoff).
+
+Si DisDev IPL vous est utile, une étoile aide les autres à le trouver. Vous pouvez aussi soutenir notre travail gratuit sur [Patreon](https://www.patreon.com/disdevoff) : c’est facultatif, et la ressource reste gratuite pour tous.
 
 ## Licence
 
