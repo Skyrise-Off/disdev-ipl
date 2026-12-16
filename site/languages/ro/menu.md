@@ -1,5 +1,6 @@
 ---
 title: "Meniu în joc"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/ro/menu.html"
 lang: "ro"

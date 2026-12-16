@@ -1,5 +1,6 @@
 ---
 title: "Inicio"
+icon: "home"
 nav_order: 1
 permalink: "/es/"
 cards_kinds:

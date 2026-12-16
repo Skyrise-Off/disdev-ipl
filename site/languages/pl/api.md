@@ -1,5 +1,6 @@
 ---
 title: "API dla deweloperów"
+icon: "code"
 nav_order: 6
 permalink: "/pl/api.html"
 lang: "pl"

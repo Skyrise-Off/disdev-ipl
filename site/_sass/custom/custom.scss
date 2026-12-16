@@ -342,6 +342,7 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .dd-hero .btn-outline:hover { background: rgba(255, 255, 255, 0.18); }
 .dd-hero-stats { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 4px 0 0; padding: 0; list-style: none; }
 .dd-hero-stats li { margin: 0; padding: 0; font-size: 0.8rem; color: #d9d0f5; }
+.main-content .dd-hero-stats > li::before { content: none; } // the theme draws a dot before each item
 .dd-hero-stats b { display: block; font-size: 1.35rem; line-height: 1.2; color: #fff; }
 .dd-lead { max-width: 46rem; }
 .dd-section-title { margin: 2rem 0 0.25rem; }

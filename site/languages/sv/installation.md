@@ -1,5 +1,6 @@
 ---
 title: "Installation"
+icon: "package"
 nav_order: 2
 permalink: "/sv/installation.html"
 lang: "sv"

@@ -1,5 +1,6 @@
 ---
 title: "Home"
+icon: "home"
 nav_order: 1
 permalink: "/nl/"
 cards_kinds:

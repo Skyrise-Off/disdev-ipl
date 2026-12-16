@@ -1,5 +1,6 @@
 ---
 title: "Installazione"
+icon: "package"
 nav_order: 2
 permalink: "/it/installation.html"
 lang: "it"

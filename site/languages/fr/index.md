@@ -1,5 +1,6 @@
 ---
 title: "Accueil"
+icon: "home"
 nav_order: 1
 permalink: "/fr/"
 cards_kinds:

@@ -1,5 +1,6 @@
 ---
 title: "Menu i spillet"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/da/menu.html"
 lang: "da"

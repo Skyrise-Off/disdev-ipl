@@ -1,5 +1,6 @@
 ---
 title: "Yapılandırma"
+icon: "tool"
 nav_order: 4
 permalink: "/tr/configuration.html"
 lang: "tr"

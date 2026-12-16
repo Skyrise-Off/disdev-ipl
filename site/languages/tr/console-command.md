@@ -1,5 +1,6 @@
 ---
 title: "Konsol komutu"
+icon: "list-details"
 nav_order: 5
 permalink: "/tr/console-command.html"
 lang: "tr"

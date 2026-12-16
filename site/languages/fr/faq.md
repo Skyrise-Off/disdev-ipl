@@ -1,5 +1,6 @@
 ---
 title: "FAQ"
+icon: "book"
 nav_order: 10
 permalink: "/fr/faq.html"
 lang: "fr"

@@ -1,5 +1,6 @@
 ---
 title: "Installation"
+icon: "package"
 nav_order: 2
 lang: "en"
 generated: true

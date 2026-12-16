@@ -1,5 +1,6 @@
 ---
 title: "Comandă de consolă"
+icon: "list-details"
 nav_order: 5
 permalink: "/ro/console-command.html"
 lang: "ro"

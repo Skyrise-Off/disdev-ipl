@@ -1,5 +1,6 @@
 ---
 title: "Příkaz konzole"
+icon: "list-details"
 nav_order: 5
 permalink: "/cs/console-command.html"
 lang: "cs"

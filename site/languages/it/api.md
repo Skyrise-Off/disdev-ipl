@@ -1,5 +1,6 @@
 ---
 title: "API per sviluppatori"
+icon: "code"
 nav_order: 6
 permalink: "/it/api.html"
 lang: "it"

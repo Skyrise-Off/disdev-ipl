@@ -1,5 +1,6 @@
 ---
 title: "Interiors"
+icon: "building-store"
 nav_order: 8
 has_children: true
 has_toc: false

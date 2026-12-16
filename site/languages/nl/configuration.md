@@ -1,5 +1,6 @@
 ---
 title: "Configuratie"
+icon: "tool"
 nav_order: 4
 permalink: "/nl/configuration.html"
 lang: "nl"

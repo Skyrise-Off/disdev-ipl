@@ -1,5 +1,6 @@
 ---
 title: "Menu in de game"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/nl/menu.html"
 lang: "nl"

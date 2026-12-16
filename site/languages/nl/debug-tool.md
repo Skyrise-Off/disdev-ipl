@@ -1,5 +1,6 @@
 ---
 title: "Debugtool"
+icon: "target"
 nav_order: 7
 permalink: "/nl/debug-tool.html"
 lang: "nl"

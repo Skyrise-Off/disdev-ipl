@@ -1,5 +1,6 @@
 ---
 title: "Acasă"
+icon: "home"
 nav_order: 1
 permalink: "/ro/"
 cards_kinds:

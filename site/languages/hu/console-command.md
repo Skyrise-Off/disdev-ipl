@@ -1,5 +1,6 @@
 ---
 title: "Konzolparancs"
+icon: "list-details"
 nav_order: 5
 permalink: "/hu/console-command.html"
 lang: "hu"

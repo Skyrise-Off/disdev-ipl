@@ -1,5 +1,6 @@
 ---
 title: "Meny i spelet"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/sv/menu.html"
 lang: "sv"

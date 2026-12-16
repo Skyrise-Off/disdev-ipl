@@ -1,5 +1,6 @@
 ---
 title: "Console command"
+icon: "list-details"
 nav_order: 5
 lang: "en"
 generated: true

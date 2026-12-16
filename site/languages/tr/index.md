@@ -1,5 +1,6 @@
 ---
 title: "Ana sayfa"
+icon: "home"
 nav_order: 1
 permalink: "/tr/"
 cards_kinds:

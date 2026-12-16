@@ -1,5 +1,6 @@
 ---
 title: "Přechod z bob74_ipl"
+icon: "truck-delivery"
 nav_order: 9
 permalink: "/cs/migrate-from-bob74.html"
 lang: "cs"

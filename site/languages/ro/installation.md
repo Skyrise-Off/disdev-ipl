@@ -1,5 +1,6 @@
 ---
 title: "Instalare"
+icon: "package"
 nav_order: 2
 permalink: "/ro/installation.html"
 lang: "ro"

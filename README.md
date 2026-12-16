@@ -1,7 +1,10 @@
 <div align="center">
 
+<img src="site/assets/images/cards/places.webp" alt="DisDev IPL: every GTA V and GTA Online interior for FiveM" width="100%">
+
 # DisDev IPL
 
+[![Interiors](https://img.shields.io/badge/interiors-270-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-ipl/interiors/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-7C3AED?style=for-the-badge)](LICENSE)
 [![Standalone](https://img.shields.io/badge/framework-standalone-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-ipl/)
 [![Documentation](https://img.shields.io/badge/docs-14%20languages-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-ipl/)
@@ -13,6 +16,10 @@
 [![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl)
 [![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/commits/main)
 [![Open issues](https://img.shields.io/github/issues/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/issues)
+[![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/forks)
+[![Repository size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl)
+[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-ipl?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-ipl/graphs/contributors)
+[![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-ipl.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/disdev-ipl/)
 
 **Every GTA V and GTA Online interior and map state in one free FiveM resource, synced by the server.**
 

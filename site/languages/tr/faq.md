@@ -1,5 +1,6 @@
 ---
 title: "SSS"
+icon: "book"
 nav_order: 10
 permalink: "/tr/faq.html"
 lang: "tr"

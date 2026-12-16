@@ -1,5 +1,6 @@
 ---
 title: "Játékon belüli menü"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/hu/menu.html"
 lang: "hu"

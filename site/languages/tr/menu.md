@@ -1,5 +1,6 @@
 ---
 title: "Oyun içi menü"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/tr/menu.html"
 lang: "tr"

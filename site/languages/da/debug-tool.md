@@ -1,5 +1,6 @@
 ---
 title: "Fejlfindingsværktøj"
+icon: "target"
 nav_order: 7
 permalink: "/da/debug-tool.html"
 lang: "da"

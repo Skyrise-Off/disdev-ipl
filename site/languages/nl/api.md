@@ -1,5 +1,6 @@
 ---
 title: "Developer-API"
+icon: "code"
 nav_order: 6
 permalink: "/nl/api.html"
 lang: "nl"

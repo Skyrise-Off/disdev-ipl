@@ -1,5 +1,6 @@
 ---
 title: "Perguntas frequentes"
+icon: "book"
 nav_order: 10
 permalink: "/pt-br/faq.html"
 lang: "pt-br"

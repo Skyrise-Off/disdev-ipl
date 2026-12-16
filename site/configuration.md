@@ -1,5 +1,6 @@
 ---
 title: "Configuration"
+icon: "tool"
 nav_order: 4
 lang: "en"
 generated: true

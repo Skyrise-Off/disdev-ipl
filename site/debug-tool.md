@@ -1,5 +1,6 @@
 ---
 title: "Debug tool"
+icon: "target"
 nav_order: 7
 lang: "en"
 generated: true

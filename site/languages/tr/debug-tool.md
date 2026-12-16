@@ -1,5 +1,6 @@
 ---
 title: "Hata ayıklama aracı"
+icon: "target"
 nav_order: 7
 permalink: "/tr/debug-tool.html"
 lang: "tr"

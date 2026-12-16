@@ -1,5 +1,6 @@
 ---
 title: "Kurulum"
+icon: "package"
 nav_order: 2
 permalink: "/tr/installation.html"
 lang: "tr"

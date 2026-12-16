@@ -1,5 +1,6 @@
 ---
 title: "Konsolkommando"
+icon: "list-details"
 nav_order: 5
 permalink: "/sv/console-command.html"
 lang: "sv"

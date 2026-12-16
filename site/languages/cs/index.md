@@ -1,5 +1,6 @@
 ---
 title: "Úvod"
+icon: "home"
 nav_order: 1
 permalink: "/cs/"
 cards_kinds:

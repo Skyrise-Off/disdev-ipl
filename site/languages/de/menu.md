@@ -1,5 +1,6 @@
 ---
 title: "Menü im Spiel"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/de/menu.html"
 lang: "de"

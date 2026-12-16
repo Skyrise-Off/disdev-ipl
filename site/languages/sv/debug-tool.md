@@ -1,5 +1,6 @@
 ---
 title: "Felsökningsverktyg"
+icon: "target"
 nav_order: 7
 permalink: "/sv/debug-tool.html"
 lang: "sv"

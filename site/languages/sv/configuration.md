@@ -1,5 +1,6 @@
 ---
 title: "Konfiguration"
+icon: "tool"
 nav_order: 4
 permalink: "/sv/configuration.html"
 lang: "sv"

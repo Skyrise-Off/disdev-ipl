@@ -1,5 +1,6 @@
 ---
 title: "Instalace"
+icon: "package"
 nav_order: 2
 permalink: "/cs/installation.html"
 lang: "cs"

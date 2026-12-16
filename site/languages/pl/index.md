@@ -1,5 +1,6 @@
 ---
 title: "Strona główna"
+icon: "home"
 nav_order: 1
 permalink: "/pl/"
 cards_kinds:

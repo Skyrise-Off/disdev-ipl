@@ -1,5 +1,6 @@
 ---
 title: "Komenda konsoli"
+icon: "list-details"
 nav_order: 5
 permalink: "/pl/console-command.html"
 lang: "pl"

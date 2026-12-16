@@ -1,5 +1,6 @@
 ---
 title: "Instrument de depanare"
+icon: "target"
 nav_order: 7
 permalink: "/ro/debug-tool.html"
 lang: "ro"

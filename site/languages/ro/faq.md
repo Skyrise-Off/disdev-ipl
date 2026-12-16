@@ -1,5 +1,6 @@
 ---
 title: "Întrebări frecvente"
+icon: "book"
 nav_order: 10
 permalink: "/ro/faq.html"
 lang: "ro"

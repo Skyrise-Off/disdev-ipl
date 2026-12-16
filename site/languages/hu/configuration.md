@@ -1,5 +1,6 @@
 ---
 title: "Beállítás"
+icon: "tool"
 nav_order: 4
 permalink: "/hu/configuration.html"
 lang: "hu"

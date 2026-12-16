@@ -1,5 +1,6 @@
 ---
 title: "Ladicí nástroj"
+icon: "target"
 nav_order: 7
 permalink: "/cs/debug-tool.html"
 lang: "cs"

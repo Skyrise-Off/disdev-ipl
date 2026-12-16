@@ -1,5 +1,6 @@
 ---
 title: "Migrate from bob74_ipl"
+icon: "truck-delivery"
 nav_order: 9
 lang: "en"
 generated: true

@@ -1,5 +1,6 @@
 ---
 title: "Áttérés a bob74_ipl-ről"
+icon: "truck-delivery"
 nav_order: 9
 permalink: "/hu/migrate-from-bob74.html"
 lang: "hu"

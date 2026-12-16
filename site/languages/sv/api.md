@@ -1,5 +1,6 @@
 ---
 title: "API för utvecklare"
+icon: "code"
 nav_order: 6
 permalink: "/sv/api.html"
 lang: "sv"

@@ -1,5 +1,6 @@
 ---
 title: "Telepítés"
+icon: "package"
 nav_order: 2
 permalink: "/hu/installation.html"
 lang: "hu"

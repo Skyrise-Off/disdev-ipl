@@ -141,6 +141,12 @@ const PAGES = [
   ['faq', 'faq.md'],
 ];
 
+// Icon of each page in the side menu (names of site/assets/images/icons.svg).
+const NAV_ICONS = {
+  home: 'home', install: 'package', menu: 'layout-grid', config: 'tool', command: 'list-details',
+  api: 'code', debug: 'target', migrate: 'truck-delivery', faq: 'book',
+};
+
 module.exports = function buildPages(lang, s) {
   const { T, S, md, nav } = s;
   const vars = {
@@ -152,7 +158,7 @@ module.exports = function buildPages(lang, s) {
     DOCS: `## ${S.home.docsTitle}\n\n{% include cards.html items=page.cards %}`,
   };
   for (const [key, rel] of PAGES) {
-    const front = { title: T[key], nav_order: nav[key] };
+    const front = { title: T[key], icon: NAV_ICONS[key], nav_order: nav[key] };
     if (key === 'home') {
       front.permalink = link(lang, '/');
       front.cards_kinds = kindCards(lang, s);

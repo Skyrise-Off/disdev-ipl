@@ -1,5 +1,6 @@
 ---
 title: "Developer API"
+icon: "code"
 nav_order: 6
 lang: "en"
 generated: true

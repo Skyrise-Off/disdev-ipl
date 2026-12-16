@@ -1,5 +1,6 @@
 ---
 title: "Főoldal"
+icon: "home"
 nav_order: 1
 permalink: "/hu/"
 cards_kinds:

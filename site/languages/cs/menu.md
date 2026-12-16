@@ -1,5 +1,6 @@
 ---
 title: "Menu ve hře"
+icon: "layout-grid"
 nav_order: 3
 permalink: "/cs/menu.html"
 lang: "cs"

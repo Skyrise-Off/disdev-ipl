@@ -1,5 +1,6 @@
 ---
 title: "In-game menu"
+icon: "layout-grid"
 nav_order: 3
 lang: "en"
 generated: true

@@ -1,5 +1,6 @@
 ---
 title: "Byt från bob74_ipl"
+icon: "truck-delivery"
 nav_order: 9
 permalink: "/sv/migrate-from-bob74.html"
 lang: "sv"

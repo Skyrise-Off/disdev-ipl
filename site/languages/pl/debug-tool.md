@@ -1,5 +1,6 @@
 ---
 title: "Narzędzie debugowania"
+icon: "target"
 nav_order: 7
 permalink: "/pl/debug-tool.html"
 lang: "pl"

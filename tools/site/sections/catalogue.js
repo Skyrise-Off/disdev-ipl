@@ -209,7 +209,7 @@ function section(e, s) {
 module.exports = function buildCatalogue(lang, s) {
   const { T, C, W, S, nav } = s;
   // Index: one section per kind of place, with the cards of its families (the cards come from front matter keys cards_<kind>).
-  const front = { title: T.catalogue, nav_order: nav.catalogue, has_children: true, has_toc: false };
+  const front = { title: T.catalogue, icon: 'building-store', nav_order: nav.catalogue, has_children: true, has_toc: false };
   const sections = CATEGORIES.map(c => {
     const list = c.families.map(id => FAMILIES.find(f => f.id === id));
     front['cards_' + c.id] = familyCards(list, lang, link, W);

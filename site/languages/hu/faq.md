@@ -1,5 +1,6 @@
 ---
 title: "GYIK"
+icon: "book"
 nav_order: 10
 permalink: "/hu/faq.html"
 lang: "hu"

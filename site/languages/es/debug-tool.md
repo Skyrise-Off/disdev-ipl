@@ -1,5 +1,6 @@
 ---
 title: "Herramienta de depuración"
+icon: "target"
 nav_order: 7
 permalink: "/es/debug-tool.html"
 lang: "es"

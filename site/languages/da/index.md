@@ -1,5 +1,6 @@
 ---
 title: "Forside"
+icon: "home"
 nav_order: 1
 permalink: "/da/"
 cards_kinds:

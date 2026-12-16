@@ -1,5 +1,6 @@
 ---
 title: "Hibakereső eszköz"
+icon: "target"
 nav_order: 7
 permalink: "/hu/debug-tool.html"
 lang: "hu"

@@ -1,5 +1,6 @@
 ---
 title: "Configuração"
+icon: "tool"
 nav_order: 4
 permalink: "/pt-br/configuration.html"
 lang: "pt-br"

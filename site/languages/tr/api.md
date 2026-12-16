@@ -1,5 +1,6 @@
 ---
 title: "Geliştirici API'si"
+icon: "code"
 nav_order: 6
 permalink: "/tr/api.html"
 lang: "tr"

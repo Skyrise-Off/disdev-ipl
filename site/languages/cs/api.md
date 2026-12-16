@@ -1,5 +1,6 @@
 ---
 title: "API pro vývojáře"
+icon: "code"
 nav_order: 6
 permalink: "/cs/api.html"
 lang: "cs"
