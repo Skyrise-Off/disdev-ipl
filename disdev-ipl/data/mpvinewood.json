@@ -18,7 +18,7 @@
   {
     "id": "casino.garage.main", "name": "Diamond Casino garage and car park", "family": "casino", "group": "online",
     "dlc": "mpvinewood", "minBuild": 2060, "enhancedOnly": false,
-    "coords": [1100.0, 220.0, -50.0], "entry": null, "archetype": null, "radius": 120, "default": true,
+    "coords": [1100.0, 220.0, -50.0], "entry": null, "archetype": null, "radius": 120, "default": true, "roomStays": true,
     "ipls": { "base": ["vw_casino_garage", "vw_casino_carpark"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S1", "S6:bob74_ipl/dlc_casino/casino"], "verified": null

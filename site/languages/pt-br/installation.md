@@ -11,7 +11,7 @@ generated: true
 # Instalação
 
 {: .warning }
-Ainda não testado no jogo. Estes passos descrevem a versão 1.0.0, que ainda não foi lançada.
+O menu e lugares de várias famílias foram verificados no jogo, não todos os 270.
 
 ## Requisitos
 

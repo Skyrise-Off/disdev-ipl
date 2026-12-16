@@ -21,7 +21,7 @@
     "id": "bounties.office.bail", "name": "Bail office", "family": "bounties", "group": "online",
     "dlc": "mp2024_01", "minBuild": 3258, "enhancedOnly": false,
     "coords": [565.886, -2688.761, -50.0], "entry": [568.63, -2703.12, -47.98, 0.0], "entryVerified": false, "archetype": "m24_1_dlc_int_bounty", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m24_1_int_placement_m24_1_interior_dlc_int_bounty_milo_"], "byStyle": {} },
     "styles": { "default": "teak", "values": ["vintage", "patterns", "teak"] },
     "styleSets": { "vintage": ["set_style_01"], "patterns": ["set_style_02"], "teak": ["set_style_03"] },
     "variants": {

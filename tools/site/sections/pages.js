@@ -26,7 +26,7 @@ function namesOf(e) {
   if (e.tint) add(sets, e.tint.sets);
   for (const t of Object.values(e.tints || {})) add(sets, t.sets);
   const i = e.ipls || {};
-  add(ipls, i.base); add(ipls, i.remove);
+  add(ipls, i.base); add(ipls, i.remove); add(ipls, i.room);
   for (const l of Object.values(i.byStyle || {})) add(ipls, l);
   return { sets, ipls };
 }

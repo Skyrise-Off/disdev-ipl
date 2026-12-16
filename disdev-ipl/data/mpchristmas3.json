@@ -12,7 +12,7 @@
     "id": "drugwars.freakshop.main", "name": "Freakshop", "family": "drugwars", "group": "online",
     "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
     "coords": [570.9713, -420.0727, -70.0], "entry": [574.46, -422.73, -69.65, 91.3], "entryVerified": false, "archetype": "xm3_dlc_int_03_xm3", "radius": 80, "default": true,
-    "ipls": { "base": ["xm3_warehouse", "xm3_warehouse_grnd"], "byStyle": {} },
+    "ipls": { "base": ["xm3_warehouse", "xm3_warehouse_grnd"], "room": ["xm3_int_placement_xm3_interior_2_dlc_int_03_xm3_milo_"], "byStyle": {} },
     "styles": null,
     "variants": {
       "rollerdoor": {
@@ -52,7 +52,7 @@
     "id": "drugwars.garage.main", "name": "Eclipse Blvd garage", "family": "drugwars", "group": "online",
     "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
     "coords": [519.2477, -2618.788, -50.0], "entry": [519.88, -2637.43, -49.0, 356.6], "entryVerified": false, "archetype": "xm3_dlc_int_02_xm3", "radius": 80, "default": true,
-    "ipls": { "base": ["xm3_garage_fix"], "byStyle": {} },
+    "ipls": { "base": ["xm3_garage_fix"], "room": ["xm3_int_placement_xm3_interior_1_dlc_int_02_xm3_milo_"], "byStyle": {} },
     "styles": { "default": "shell1", "values": ["shell1", "shell2", "shell3"] },
     "styleSets": { "shell1": ["entity_set_shell_01"], "shell2": ["entity_set_shell_02"], "shell3": ["entity_set_shell_03"] },
     "variants": {
@@ -69,7 +69,7 @@
     "id": "drugwars.acidlab.main", "name": "Acid lab", "family": "drugwars", "group": "online",
     "dlc": "mpchristmas3", "minBuild": 2802, "enhancedOnly": false,
     "coords": [483.4252, -2625.071, -50.0], "entry": [482.35, -2623.84, -49.06, 180.1], "entryVerified": false, "archetype": "xm3_dlc_int_01_xm3", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["xm3_int_placement_xm3_interior_0_dlc_int_01_xm3_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "options": {
       "product_01": { "sets": ["set_product_01"], "default": true }, "product_02": { "sets": ["set_product_02"], "default": true }, "product_03": { "sets": ["set_product_03"], "default": true },

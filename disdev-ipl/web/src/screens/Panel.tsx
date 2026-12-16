@@ -7,6 +7,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import { Banner, Button, Icon, IconButton, Spinner, Switch } from '../ui';
 import { useT } from '../lib/locale';
 import { familyName, interiorName, reasonText } from '../lib/labels';
+import { hasActions, switchNote } from '../lib/switchNote';
 import { SCREEN_MARGIN, useDraggable } from '../lib/position';
 import type { Shown } from '../lib/pictureChoices';
 import { Controls } from './Controls';
@@ -140,6 +141,8 @@ export function Panel({
   const name = detail ? interiorName(t, detail) : (places.find((p) => p.id === shownId)?.name ?? t('title'));
   const ro = !!detail && !detail.available;
   const locked = !!detail && (ro || !!detail.mlo);
+  const note = detail && !locked ? switchNote(t, detail) : '';
+  const usable = !locked && (!detail || hasActions(detail));
 
   return (
     <>
@@ -215,14 +218,17 @@ export function Panel({
                     <StateChips it={detail} />
                   </div>
                 ) : (
-                  <div className="ipl-dock__switch">
-                    <span>{t('enabled_label')}</span>
-                    <Switch on={detail.enabled} label={t('enabled_label')} hideLabel onChange={actions.enable} />
-                  </div>
+                  detail.switchable && (
+                    <div className="ipl-dock__switch">
+                      <span>{t('enabled_label')}</span>
+                      <Switch on={detail.enabled} label={t('enabled_label')} hideLabel onChange={actions.enable} />
+                    </div>
+                  )
                 )}
                 {ro && <Banner tone="warning">{reasonText(t, detail)}</Banner>}
                 {!ro && detail.mlo && <Banner tone="warning">{t('reason_mlo_panel')}</Banner>}
-                {!locked && (
+                {note && <Banner>{note}</Banner>}
+                {usable && (
                   <>
                     <Controls detail={detail} signError={signError} actions={actions} pics={pics} more={more} onMore={() => setMore((v) => !v)} compact />
                     <PanelGallery key={`gallery:${detail.id}`} detail={detail} />
@@ -234,7 +240,7 @@ export function Panel({
           </div>
 
           {/* kept (greyed) while a place loads: the panel keeps its height */}
-          {!locked && places.length > 0 && (
+          {usable && places.length > 0 && (
             <footer className="ipl-dock__foot" inert={!cursor}>
               <Button variant="secondary" icon="arrow-counter-clockwise" disabled={!detail?.modified} onClick={actions.reset}>
                 {t('reset')}

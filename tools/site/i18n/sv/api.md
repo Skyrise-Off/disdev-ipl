@@ -57,7 +57,7 @@ ok, reason, detail = exports['disdev-ipl']:SetEnabled(id, state, opts)
 enabled, reason = exports['disdev-ipl']:IsEnabled(id)
 ```
 
-Laddar (`true`) eller laddar ur (`false`) en interiör för alla spelare. Interiörer som delar samma plats (`exclusiveWith`) laddar ur varandra. `IsEnabled` är `true` bara om interiören är aktiverad och tillgänglig på den här builden.
+Laddar (`true`) eller laddar ur (`false`) en interiör för alla spelare. Interiörer som delar samma plats (`exclusiveWith`) laddar ur varandra. `IsEnabled` är `true` bara om interiören är aktiverad och tillgänglig på den här builden. Rum som spelet alltid har på kartan har ingen brytare (`switchable` är `false` i `GetInterior`): `SetEnabled(id, false)` svarar `not_switchable`.
 
 ```lua
 exports['disdev-ipl']:SetEnabled('world.event.ufo', true)
@@ -87,7 +87,7 @@ exports['disdev-ipl']:SetPlayerView(guest, 'apartment.penthouse.eclipse1', nil)
 list = exports['disdev-ipl']:ListInteriors(filter)
 ```
 
-`filter` är valfritt: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Varje post: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled`.
+`filter` är valfritt: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Varje post: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled, switchable`.
 
 ```lua
 for _, interior in ipairs(exports['disdev-ipl']:ListInteriors({ available = true })) do
@@ -114,7 +114,7 @@ exports['disdev-ipl']:SetPassage(true)
 interior, reason = exports['disdev-ipl']:GetInterior(id)
 ```
 
-Hela katalogposten och dess tillstånd: fälten i `ListInteriors` plus `coords` (vector3), `entry` (vector4 eller nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `exclusiveWith`, `verified` och `choices` (gällande val).
+Hela katalogposten och dess tillstånd: fälten i `ListInteriors` plus `coords` (vector3), `entry` (vector4 eller nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `partOf`, `keptBy`, `exclusiveWith`, `verified` och `choices` (gällande val).
 
 ```lua
 local office = exports['disdev-ipl']:GetInterior('executive.office.arcadius')
@@ -130,6 +130,7 @@ print(office.coords, table.concat(office.styles.values, ', '))
 | `needs_build` | Interiören kräver en nyare spelbuild; `detail` är den builden. |
 | `enhanced_only` | Interiören finns bara i GTA V Enhanced. |
 | `disabled` | Interiören finns i `Config.Disabled`. |
+| `not_switchable` | Platsen är alltid en del av kartan, inget skulle ändras; `detail` är id för platsen den hör till, om det finns en (ett rum på ön Cayo Perico). |
 | `invalid_player` | `SetPlayerView` fick en spelare som inte är ansluten. |
 | `too_many_views` | För många vyer för den här spelaren. |
 | `not_ready` | För många anrop väntar medan disdev-ipl startar. |

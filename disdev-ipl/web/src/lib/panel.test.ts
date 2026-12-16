@@ -99,7 +99,7 @@ describe('pictures that follow the choices', () => {
     available: true,
     enabled: true,
     modified: false,
-    default: true,
+    default: true, switchable: true, roomStays: false,
     styles: { default: 'a', values: ['a', 'b'] },
     tint: null,
     tints: [],

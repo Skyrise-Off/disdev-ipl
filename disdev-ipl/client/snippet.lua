@@ -391,7 +391,7 @@ local function buildNatives(entry, effective, enabled, byId, name)
     out[#out + 1] = '-- Stop any other IPL loader first.'
     if enabled == false then
         out[#out + 1] = '-- This place is switched off: its IPLs are removed.'
-        calls(out, '', 'RemoveIpl', '', sortedSet(Choices.allIpls(entry)))
+        calls(out, '', 'RemoveIpl', '', sortedSet(Choices.ownIpls(entry)))
         return out
     end
     addMissing(out, entry, effective)
@@ -435,6 +435,9 @@ function Snippet.build(entry, format, choices, opts)
     local enabled = opts.enabled
     if enabled ~= nil and enabled == (entry.default == true) then
         enabled = nil -- same as the factory value
+    end
+    if not Choices.switchable(entry) then
+        enabled = nil -- no switch: nothing to write about it
     end
     if not diff and enabled == nil then
         return Snippet.FACTORY, true

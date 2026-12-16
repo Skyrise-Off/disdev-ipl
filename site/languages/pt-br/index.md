@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Ainda não testado no jogo. A versão 1.0.0 não foi lançada: o catálogo e o código passam nos testes offline, e a verificação no jogo vem antes da primeira versão.
+O menu e lugares de várias famílias foram verificados no jogo, não todos os 270.
 
 - **270 interiores** em 31 famílias, do jogo base até The Kortz Center Heist (build 3889 do jogo).
 - **Independente**: funciona com ESX, QBCore, Qbox, qualquer outro framework ou nenhum. Sem banco de dados, sem dependências.
@@ -122,7 +122,7 @@ Detalhes: [Instalação](installation.md).
 |---|---:|---:|---|
 | **Lugares** | 172 | **270** (+98) | Entradas do nosso catálogo; para o bob74_ipl, as que citam um arquivo do bob74_ipl nas fontes (pull requests abertos não contados). |
 | **Entity sets** | 870 | **1292** (+422) | Nomes distintos de entity sets do nosso catálogo; para o bob74_ipl, os que também aparecem nos arquivos Lua dele. |
-| **Nomes de IPL** | 369 | **629** (+260) | Nomes distintos de IPL do nosso catálogo; para o bob74_ipl, os que também aparecem nos arquivos Lua dele. |
+| **Nomes de IPL** | 363 | **679** (+316) | Nomes distintos de IPL do nosso catálogo; para o bob74_ipl, os que também aparecem nos arquivos Lua dele. |
 | **Iates** | 2 | **44** (+42) | Lugares com "yacht" no id; para o bob74_ipl, os que ele carrega. |
 | **Estados do mundo da história** | 0 | **12** (+12) | Lugares <code>world.state.*</code> (estados do mapa definidos pelas missões da história); para o bob74_ipl, os que ele carrega. |
 

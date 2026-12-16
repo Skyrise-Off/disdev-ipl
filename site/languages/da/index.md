@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Ikke testet i spillet endnu. Version 1.0.0 er ikke udgivet: kataloget og koden består testene offline, kontrollen i spillet sker før den første release.
+Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle 270.
 
 - **270 interiører** i 31 familier, fra basisspillet til The Kortz Center Heist (spilbuild 3889).
 - **Selvstændig**: virker med ESX, QBCore, Qbox, ethvert andet framework eller ingen. Ingen database, ingen afhængighed.
@@ -122,7 +122,7 @@ Detaljer: [Installation](installation.md).
 |---|---:|---:|---|
 | **Steder** | 172 | **270** (+98) | Poster i vores katalog; for bob74_ipl dem, hvis kilder nævner en fil i bob74_ipl (åbne pull requests ikke talt med). |
 | **Entity sets** | 870 | **1292** (+422) | Forskellige entity set-navne i vores katalog; for bob74_ipl dem, der også står i dens Lua-filer. |
-| **IPL-navne** | 369 | **629** (+260) | Forskellige IPL-navne i vores katalog; for bob74_ipl dem, der også står i dens Lua-filer. |
+| **IPL-navne** | 363 | **679** (+316) | Forskellige IPL-navne i vores katalog; for bob74_ipl dem, der også står i dens Lua-filer. |
 | **Yachter** | 2 | **44** (+42) | Steder med "yacht" i deres id; for bob74_ipl dem, den indlæser. |
 | **Verdenstilstande i historien** | 0 | **12** (+12) | Steder <code>world.state.*</code> (korttilstande sat af historiens missioner); for bob74_ipl dem, den indlæser. |
 

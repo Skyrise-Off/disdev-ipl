@@ -212,6 +212,11 @@
   .ipl-dock.is-looking .ipl-dock__foot {
     opacity: var(--dd-opacity-dim);
   }
+  /* a place without a switch starts with a folded part: the line of the title bar is enough */
+  .ipl-dock__body > .ipl-more:first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
   .ipl-dock__switch {
     display: flex;
     align-items: center;

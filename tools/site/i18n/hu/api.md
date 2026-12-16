@@ -57,7 +57,7 @@ ok, reason, detail = exports['disdev-ipl']:SetEnabled(id, state, opts)
 enabled, reason = exports['disdev-ipl']:IsEnabled(id)
 ```
 
-Betölt (`true`) vagy eltávolít (`false`) egy belső teret minden játékosnak. Az ugyanazon a helyen osztozó belső terek (`exclusiveWith`) kiváltják egymást. Az `IsEnabled` csak akkor `true`, ha a belső tér engedélyezett és elérhető ezen a buildon.
+Betölt (`true`) vagy eltávolít (`false`) egy belső teret minden játékosnak. Az ugyanazon a helyen osztozó belső terek (`exclusiveWith`) kiváltják egymást. Az `IsEnabled` csak akkor `true`, ha a belső tér engedélyezett és elérhető ezen a buildon. Azoknak a helyiségeknek, amelyek a játékban mindig a térképen vannak, nincs kapcsolójuk (a `GetInterior` válaszában a `switchable` értéke `false`): a `SetEnabled(id, false)` válasza `not_switchable`.
 
 ```lua
 exports['disdev-ipl']:SetEnabled('world.event.ufo', true)
@@ -87,7 +87,7 @@ exports['disdev-ipl']:SetPlayerView(guest, 'apartment.penthouse.eclipse1', nil)
 list = exports['disdev-ipl']:ListInteriors(filter)
 ```
 
-A `filter` opcionális: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Minden elem: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled`.
+A `filter` opcionális: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Minden elem: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled, switchable`.
 
 ```lua
 for _, interior in ipairs(exports['disdev-ipl']:ListInteriors({ available = true })) do
@@ -114,7 +114,7 @@ exports['disdev-ipl']:SetPassage(true)
 interior, reason = exports['disdev-ipl']:GetInterior(id)
 ```
 
-A teljes katalógusbejegyzés és az állapota: a `ListInteriors` mezői, plusz `coords` (vector3), `entry` (vector4 vagy nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `exclusiveWith`, `verified` és `choices` (tényleges választások).
+A teljes katalógusbejegyzés és az állapota: a `ListInteriors` mezői, plusz `coords` (vector3), `entry` (vector4 vagy nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `partOf`, `keptBy`, `exclusiveWith`, `verified` és `choices` (tényleges választások).
 
 ```lua
 local office = exports['disdev-ipl']:GetInterior('executive.office.arcadius')
@@ -130,6 +130,7 @@ print(office.coords, table.concat(office.styles.values, ', '))
 | `needs_build` | A belső térhez újabb játék build kell; a `detail` ez a build. |
 | `enhanced_only` | A belső tér csak a GTA V Enhanced-en létezik. |
 | `disabled` | A belső tér a `Config.Disabled` listában van. |
+| `not_switchable` | A hely mindig a térkép része, semmi sem változna; a `detail` annak a helynek az azonosítója, amelyhez tartozik, ha van ilyen (a Cayo Perico-sziget egyik helyisége). |
 | `invalid_player` | A `SetPlayerView` olyan játékost kapott, aki nincs csatlakozva. |
 | `too_many_views` | Túl sok nézet ehhez a játékoshoz. |
 | `not_ready` | Túl sok hívás vár, miközben a disdev-ipl indul. |

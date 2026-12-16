@@ -11,7 +11,7 @@ generated: true
 # Kurulum
 
 {: .warning }
-Henüz oyunda test edilmedi. Bu adımlar, henüz yayınlanmamış 1.0.0 sürümünü anlatır.
+Menü ve birkaç aileden yerler oyunda kontrol edildi, 270 yerin hepsi değil.
 
 ## Gereksinimler
 

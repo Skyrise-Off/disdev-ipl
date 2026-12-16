@@ -3,7 +3,7 @@
     "id": "casinoheist.arcade.main", "name": "Arcade", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2732.0, -380.0, -50.0], "entry": [2738.123, -381.553, -49.3715, 90.0], "archetype": "ch_dlc_arcade", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_1_dlc_arcade_milo_"], "byStyle": {} },
     "styles": { "default": "normal", "values": ["derelict", "normal"] },
     "styleSets": {
       "derelict": ["entity_set_arcade_set_derelict", "entity_set_arcade_set_derelict_carpet", "entity_set_arcade_set_derelict_clean_up"],
@@ -72,7 +72,7 @@
     "id": "casinoheist.arcade.basement", "name": "Arcade basement (planning room)", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2710.0, -360.78, -56.0], "entry": [2723.993, -370.147, -55.3644, -133.5], "archetype": "ch_dlc_plan", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_2_dlc_plan_milo_"], "byStyle": {} },
     "styles": { "default": "setup", "values": ["presetup", "setup"] },
     "styleSets": { "presetup": ["set_plan_pre_setup"], "setup": ["set_plan_setup", "set_plan_scribbles"] },
     "variants": {
@@ -113,7 +113,7 @@
     "id": "casinoheist.vault.main", "name": "Diamond Casino vault", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2488.3, -267.4, -70.6], "entry": [2516.765, -238.056, -70.737, 0.0], "archetype": "ch_dlc_casino_vault", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_6_dlc_casino_vault_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "variants": {
       "door": { "default": "closed", "values": { "closed": { "sets": ["Set_Vault_Door"] }, "broken": { "sets": ["Set_Vault_Door_Broken"] } } },
@@ -132,7 +132,7 @@
     "id": "casinoheist.casino.main", "name": "Diamond Casino (heist copy)", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2479.3, -273.9, -58.0], "entry": [2490.67, -280.4, -58.71, 0.0], "archetype": "ch_dlc_casino_heist", "radius": 120, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_0_dlc_casino_heist_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "options": {
       "barchairs": { "sets": ["Set_Casino_Bar_Chairs"], "default": true }
@@ -145,7 +145,7 @@
     "id": "casinoheist.back.main", "name": "Diamond Casino staff area", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2523.4, -270.0, -58.7], "entry": [2517.65, -263.4, -55.12, 10.3], "entryVerified": false, "archetype": "ch_dlc_casino_back", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_3_dlc_casino_back_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "options": {
       "laundrydamage": { "sets": ["Casino_Back_Laundry_Damage"], "default": false }
@@ -158,7 +158,7 @@
     "id": "casinoheist.tunnel.main", "name": "Diamond Casino tunnel", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2497.7, -312.8, -69.9], "entry": [2517.14, -327.1, -70.65, 85.0], "entryVerified": false, "archetype": "ch_dlc_tunnel", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_8_dlc_tunnel_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "options": {
       "collapse": { "sets": ["set_tunnel_collapse"], "default": true }
@@ -171,7 +171,7 @@
     "id": "casinoheist.loading.main", "name": "Diamond Casino loading bay", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2554.0, -281.4, -64.7], "entry": [2536.276, -278.98, -64.722, 0.0], "archetype": "ch_dlc_casino_loading", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_5_dlc_casino_loading_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {},
     "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2", "S5:fm_mission_controller", "S6:bob74_ipl/dlc_casino/casino"], "verified": null,
@@ -181,7 +181,7 @@
     "id": "casinoheist.hotel.main", "name": "Diamond Casino hotel floor (heist)", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2504.39, -257.22, -40.12], "entry": null, "archetype": "ch_dlc_casino_hotel", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_4_dlc_casino_hotel_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
     "verified": null,
@@ -191,7 +191,7 @@
     "id": "casinoheist.utility.main", "name": "Diamond Casino utility rooms (heist)", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2519.88, -255.3, -25.11], "entry": null, "archetype": "ch_dlc_casino_utility", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_7_dlc_casino_utility_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
     "verified": null,
@@ -201,7 +201,7 @@
     "id": "casinoheist.shaft.main", "name": "Diamond Casino lift shaft (heist)", "family": "casinoheist", "group": "online",
     "dlc": "mpheist3", "minBuild": 2060, "enhancedOnly": false,
     "coords": [2572.89, -253.44, -65.66], "entry": null, "archetype": "ch_dlc_casino_shaft", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["ch_int_placement_ch_interior_9_dlc_casino_shaft_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
     "verified": null,

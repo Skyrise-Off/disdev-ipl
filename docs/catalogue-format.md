@@ -65,6 +65,7 @@ Example: `world.hospital.pillbox` loads `rc12b_hospitalinterior` with the normal
 | `default` | boolean | Active out of the box. Mission and event states (destroyed, cutscene) start off. |
 | `ipls.base` / `ipls.byStyle` | lists of IPL names | Always requested / requested for one style. |
 | `ipls.remove` | list of IPL names | Removed while the entry is active, given back when it is not. |
+| `ipls.room` | list of IPL names | File that places the room, loaded by the game itself. Never requested at start; removed when an admin switches the place off, given back when it is on again (see "Switch"). |
 | `styles` | `{ default, values }` | One style active at a time, made of `ipls.byStyle[style]` and `styleSets[style]`. |
 | `styleSets` | `{ "<style>": ["set", ...] }` | Entity sets of each style. An empty list is allowed. |
 | `tint` | `{ sets, default, max, min }` or `null` | Main colour group (`SetInteriorEntitySetColor`). `min` (optional, 0 when absent) = lowest index the game uses. |
@@ -78,7 +79,26 @@ Example: `world.hospital.pillbox` loads `rc12b_hospitalinterior` with the normal
 | `exclusiveWith` | list of ids | Entries that use the same place; enabling one disables the others. Must be mutual. |
 | `signage` | sign name or `null` | Name drawn on a render target (organisation, club). |
 | `special` | list of tags | Behaviours that need code (see below). |
+| `roomStays`, `partOf` | boolean, id | Optional: what was measured about switching the place off (see "Switch"). |
 | `sources`, `verified`, `notes` | | Where the data comes from, the build it was checked on in game, free notes. Ignored by the resource. Codes: S1 IPL dump, S2 MLO dump, S4/S5 decompiled game scripts, S6 bob74_ipl, S7 GTA Wiki, S8 the in-game purchase website (Maze Bank Foreclosures, Dynasty 8 Executive, arenawar.tv...) whose choices the styles, tints and options mirror, S9 the entity sets declared in the `.ytyp` files (PlayVFreeroam dump, MIT), S10 the full list of IPL names (triaxfin/gta5ipls, names only), S11 teleport points of other tools (storm37000/online_interiors, MenyooSP: coordinates only, facts), S12 decompiled scripts of the Enhanced version. |
+
+## Switch
+
+Many rooms are placed by a file the game loads by itself: `ipls.room` names it, so that switching the place off takes the
+room away. Some rooms have no such file that works. `Choices.switchable` decides, from the entry alone, whether switching
+the place off changes anything. It does when the place has an IPL (`base`, `byStyle`, `room`, `remove`, or the one of a
+choice), a special tag, or factory decor (entity sets outside the ones of its style, which hold its walls, or objects).
+Otherwise it has no switch in the menu, `SetEnabled` answers `not_switchable`, and its options keep their own switches.
+
+- `roomStays: true`: the room is still a valid, ready interior once the IPLs of the place are removed. The menu says it when the
+  place is off. Worked out for a room without any IPL.
+- `partOf: "<id>"`: the room exists only while that other place is on.
+
+To find the file of a room: an IPL of the game dumps that holds its archetype at its position, for which `IsIplActive` is
+true at start, and whose `RemoveIpl` makes `IsValidInterior` false.
+
+The places concerned are listed in `tests/fixtures/switches.json`: the Lua tests compare it with the catalogue, the site
+and the browser preview of the menu read it. Update it when a test says so.
 
 ## Special tags
 

@@ -12,7 +12,7 @@
     "id": "mercenaries.club.main", "name": "Avenger operations club (Mercenaries)", "family": "mercenaries", "group": "online",
     "dlc": "mp2023_01", "minBuild": 2944, "enhancedOnly": false,
     "coords": [1202.407, -3251.251, -50.0], "entry": [1185.84, -3252.18, -49.0, 0.0], "entryVerified": false, "archetype": "m23_1_dlc_int_02_m23_1", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m23_1_int_placement_m23_1_interior_1_dlc_int_02_m23_1_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "options": {
       "noplus": { "sets": ["entity_set_no_plus"], "default": true },

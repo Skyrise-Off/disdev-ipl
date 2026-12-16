@@ -1,7 +1,7 @@
 @@HERO@@
 
 {: .warning }
-Henüz oyunda test edilmedi. 1.0.0 sürümü yayınlanmadı: katalog ve kod çevrimdışı testlerden geçiyor, oyun içi kontrol ilk sürümden önce yapılacak.
+Menü ve birkaç aileden yerler oyunda kontrol edildi, 270 yerin hepsi değil.
 
 - **@@COUNT@@ interior**, @@FAMILIES@@ ailede; temel oyundan The Kortz Center Heist'e kadar (oyun build'i 3889).
 - **Bağımsız**: ESX, QBCore, Qbox, başka herhangi bir framework ile ya da framework olmadan çalışır. Veritabanı yok, bağımlılık yok.

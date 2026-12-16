@@ -183,6 +183,10 @@ function Menu.onChanged(ids)
     end
     for _, id in ipairs(ids) do
         Menu.queued[id] = Menu.actor
+        -- the places whose row depends on this one: told to everyone, its author included
+        for _, other in ipairs(DisDevIpl.Catalogue.related(id)) do
+            Menu.queued[other] = Menu.queued[other] or 0
+        end
     end
     if not Menu.flushPlanned then
         Menu.flushPlanned = true

@@ -31,6 +31,15 @@ const familyCards = (list, lang, link, W) => list.map(f => {
 });
 const credit = (pic, C) => fill(C.pictureCredit, { PAGE: `<a href="${wikiPage(pic.page)}" target="_blank" rel="noopener">${esc(pic.page)}</a>` });
 
+// ---------- switch ----------
+// places that are always part of the map: the list the Lua tests compare with Choices.switchable
+const FIXED = new Set(require('../../../tests/fixtures/switches.json').fixed);
+function switchFact(e, C, W) {
+  if (!FIXED.has(e.id)) return W.yes;
+  const why = e.partOf ? fill(C.partOfPlace, { ID: code(e.partOf) }) : esc(C.alwaysOnMap);
+  return `${W.no} <span class="muted">(${why})</span>`;
+}
+
 // ---------- Lua example of an interior ----------
 const luaStr = v => `'${String(v).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 function example(e, C) {
@@ -47,6 +56,7 @@ function example(e, C) {
   if (op) parts.push(`options = { ${op[0]} = ${!op[1].default} }`);
   const lines = [`-- ${C.exampleServer}`];
   if (parts.length) lines.push(`exports['disdev-ipl']:SetStyle(${luaStr(e.id)}, { ${parts.join(', ')} })`);
+  else if (FIXED.has(e.id)) lines.push(`local interior = exports['disdev-ipl']:GetInterior(${luaStr(e.id)})`);
   else lines.push(`exports['disdev-ipl']:SetEnabled(${luaStr(e.id)}, ${!e.default})`);
   if (hasSets(e)) lines.push('', `-- ${C.exampleClient}`, `exports['disdev-ipl']:OnReady(${luaStr(e.id)}, function(interior)`, 'end)');
   return '```lua\n' + lines.join('\n') + '\n```';
@@ -157,6 +167,7 @@ function section(e, s) {
     fact(C.pack, pack),
     fact(C.minBuild, code(e.minBuild)),
     fact(C.default, e.default ? W.yes : W.no),
+    fact(C.switchOff, switchFact(e, C, W)),
     e.enhancedOnly ? fact(C.enhancedOnly, W.yes) : '',
     fact(C.coords, copyCode(v3, W)),
     fact(C.entry, copyCode(v4, W) + (!e.entry ? `<br><span class="muted">${esc(C.entryNull)}</span>` : e.entryVerified === false ? `<br><span class="muted">${esc(C.entryCandidate)}</span>` : '')),
@@ -170,6 +181,7 @@ function section(e, s) {
   const ipls = e.ipls || {};
   const iplLines = [];
   if ((ipls.base || []).length) iplLines.push(`- ${C.iplsBase}: ${codes(ipls.base)}`);
+  if ((ipls.room || []).length) iplLines.push(`- ${C.iplsRoom}: ${codes(ipls.room)}`);
   if ((ipls.remove || []).length) iplLines.push(`- ${C.iplsRemove}: ${codes(ipls.remove)}`);
   const extra = [];
   if ((e.exclusiveWith || []).length) extra.push(`- ${C.exclusive}: ${e.exclusiveWith.map(x => (byId[x] ? `[${code(x)}](${interiorLink(byId[x], '')})` : code(x))).join(', ')}`);
@@ -210,7 +222,7 @@ module.exports = function buildCatalogue(lang, s) {
 ${fill(C.intro, { COUNT: interiors.length, FAMILIES: FAMILIES.length })}
 
 {: .note }
-${C.notTested}
+${fill(C.notTested, { COUNT: interiors.length })}
 
 ${sections.join('\n\n')}
 

@@ -36,12 +36,15 @@ All notable changes of disdev-ipl. Format: [Keep a Changelog](https://keepachang
 - Entity sets taken from the game scripts: Arena War themes, layouts, lighting, crowd and pit pieces; Arena workshop trophies, trinkets, RC Bandito and Christmas decorations; Freakshop story progress; Simeon's shop window; Music Locker DJ lighting.
 - World states of the story missions (`building_controller`), off by default, before or after: Sandy Shores trailer park, stilt house, oil field tanker, Cypress Flats wall, Vespucci scaffolding, crashed cargo plane, plane crash trench, Paleto Bay house and gas station, Vespucci crime scene, Humane Labs grill, golf flags, O'Neil ranch and Josh's house burnt.
 - Candidate entry points from sources for 124 places (`entryVerified: false`): the teleport keeps one only when a floor with room is right under it, else it looks for a floor at the place. `/ipldebug entry` prints the line of a measured point.
-
 - Documentation site in 14 languages (GitHub Pages, same look as DisDev GTA Docs and DisDev Item Images): home banner, places by kind with pictures linked from the GTA Wiki, a page per family with a card per place (id, DLC, minimum build, styles, variants, options, entry point, code to copy, sources), the in-game menu page, and a translation check (`tools/site/check-i18n.js`).
+- No switch on the 15 places where turning it off would change nothing (rooms nothing takes off the map, or that come with another place): the menu shows their options only, or one sentence when there is nothing to set. `SetEnabled` and `ipl disable` answer `not_switchable`; `GetInterior` and `ListInteriors` give `switchable`. When a place is off, the menu says if its room stays on the map or which other place keeps a part of it loaded.
 
 ### Fixed
 
 - Seven biker clubhouse and business placement IPL names end with `_` as in the game; the Agents of Sabotage additions IPL is `m24_2_hanger_additions`; a Money Fronts IPL that does not exist is gone.
 - Pillbox Hill: the hospital interior IPL is the normal state in the game and is no longer loaded with the destroyed one.
+- Switching off a room the game loads by itself (stilt houses, highlife apartments, banks, casino heist rooms, warehouses, recent DLC rooms...) takes the room away: its placement IPL was missing from the catalogue (`ipls.room`). Six highlife apartment IPLs that never load are gone.
+- A place switched off by an admin also loses the IPLs the game loaded by itself, and a player who comes later finds its room without its decor (it only worked for the players who were there).
+- CEO offices and their garages and vehicle workshops are found by type: the decor of the Maze Bank West office went to the workshop above it.
 
 [1.0.0]: https://github.com/Skyrise-Off/disdev-ipl/releases/tag/v1.0.0

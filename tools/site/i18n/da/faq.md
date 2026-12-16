@@ -6,7 +6,7 @@ Ja. disdev-ipl kalder intet framework og intet inventory. Det virker ens med eth
 
 ## Er det testet i spillet?
 
-Ikke endnu. Kataloget og koden består testene offline; hver interiør kontrolleres i spillet før den første release, og hver interiørside viser derefter den build, den blev kontrolleret på.
+Delvist. Menuen og steder fra flere familier er kontrolleret i spillet, ikke hvert sted. Kataloget og koden består også testene offline. Når en interiør er kontrolleret enkeltvis, viser dens side den build.
 
 ## Kan jeg beholde bob74_ipl?
 

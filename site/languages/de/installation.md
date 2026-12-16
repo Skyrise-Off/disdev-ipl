@@ -11,7 +11,7 @@ generated: true
 # Installation
 
 {: .warning }
-Noch nicht im Spiel getestet. Diese Schritte beschreiben Version 1.0.0, die noch nicht veröffentlicht ist.
+Das Menü und Orte aus mehreren Familien wurden im Spiel geprüft, nicht alle 270.
 
 ## Voraussetzungen
 

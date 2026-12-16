@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Not tested in game yet. Version 1.0.0 is not released: the catalogue and the code pass the offline tests, the in-game check comes before the first release.
+The menu and places of several families were checked in game, not all 270.
 
 - **270 interiors** in 31 families, from the base game to The Kortz Center Heist (game build 3889).
 - **Standalone**: works with ESX, QBCore, Qbox, any other framework or none. No database, no dependency.
@@ -122,7 +122,7 @@ Details: [Installation](installation.md).
 |---|---:|---:|---|
 | **Places** | 172 | **270** (+98) | Entries of our catalogue; for bob74_ipl, those whose sources name a bob74_ipl file (open pull requests not counted). |
 | **Entity sets** | 870 | **1292** (+422) | Distinct entity set names of our catalogue; for bob74_ipl, those also written in its Lua files. |
-| **IPL names** | 369 | **629** (+260) | Distinct IPL names of our catalogue; for bob74_ipl, those also written in its Lua files. |
+| **IPL names** | 363 | **679** (+316) | Distinct IPL names of our catalogue; for bob74_ipl, those also written in its Lua files. |
 | **Yachts** | 2 | **44** (+42) | Places with "yacht" in their id; for bob74_ipl, those it loads. |
 | **Story world states** | 0 | **12** (+12) | Places <code>world.state.*</code> (map states set by the story missions); for bob74_ipl, those it loads. |
 

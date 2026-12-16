@@ -22,6 +22,7 @@ local REASONS = {
     needs_build = '"%s" needs a newer game build',
     enhanced_only = '"%s" exists only on GTA V Enhanced',
     disabled = '"%s" is in Config.Disabled',
+    not_switchable = '"%s" is always part of the map: there is nothing to switch on or off',
 }
 
 ---Text of a refusal.
@@ -32,6 +33,9 @@ function Commands.reasonText(id, reason, detail)
     end
     if reason == 'needs_build' then
         return ('"%s" needs game build %s (sv_enforceGameBuild %s+)'):format(id, tostring(detail), tostring(detail))
+    end
+    if reason == 'not_switchable' and detail then
+        return ('"%s" comes with "%s": switch that one on or off'):format(tostring(id), tostring(detail))
     end
     return (REASONS[reason] or ('"%s": ' .. tostring(reason))):format(tostring(id))
 end

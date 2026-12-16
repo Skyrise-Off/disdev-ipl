@@ -4,7 +4,7 @@
  * Released under the MIT License. See LICENSE.
  */
 
-// One place to change when the in-game check is done and 1.0.0 is released: removes every "Not tested in game yet"
+// One place to change when 1.0.0 is released: removes every "Checked in game in part"
 // release notice (the two README banners, the text of the release in dist/, and the notice at the top of the home,
 // installation and menu pages of the site, in every language) and writes the release date in the CHANGELOG. The
 // per-place line "Not tested in game yet" of the interior pages comes from `verified: null` in the catalogue and is

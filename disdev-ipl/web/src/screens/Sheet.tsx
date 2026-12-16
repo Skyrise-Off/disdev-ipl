@@ -7,6 +7,7 @@ import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Banner, Button, Spinner, Switch } from '../ui';
 import { useT } from '../lib/locale';
 import { familyName, interiorName, reasonText } from '../lib/labels';
+import { hasActions, switchNote } from '../lib/switchNote';
 import { pictureDots, styleShown, type Shown } from '../lib/pictureChoices';
 import { GamePicture } from './Picture';
 import { GalleryArrows, GalleryDots, galleryKeyDown } from './Gallery';
@@ -54,6 +55,8 @@ export const Sheet = memo(function Sheet({
   const name = interiorName(t, detail);
   const choices = detail.choices;
   const ro = !detail.available;
+  const note = ro || detail.mlo ? '' : switchNote(t, detail);
+  const usable = !ro && hasActions(detail);
 
   const hoverTimer = useRef(0);
   // a new interior: preview, last clicked choice and folded parts start again (the picture box is keyed by id)
@@ -127,21 +130,24 @@ export const Sheet = memo(function Sheet({
           {ro ? (
             <StateChips it={detail} />
           ) : (
-            <Switch
-              on={detail.enabled}
-              label={t('enabled_label')}
-              onChange={(on) => {
-                pics.picked(null);
-                actions.enable(on);
-              }}
-            />
+            detail.switchable && (
+              <Switch
+                on={detail.enabled}
+                label={t('enabled_label')}
+                onChange={(on) => {
+                  pics.picked(null);
+                  actions.enable(on);
+                }}
+              />
+            )
           )}
         </header>
 
         {ro && <Banner tone="warning">{reasonText(t, detail)}</Banner>}
         {!ro && detail.mlo && <Banner tone="warning">{t('reason_mlo')}</Banner>}
+        {note && <Banner>{note}</Banner>}
 
-        {!ro && (
+        {usable && (
           <>
             <Controls detail={detail} signError={signError} actions={actions} pics={pics} more={more} onMore={() => setMore((v) => !v)} />
             <CodeSection key={detail.id} detail={detail} />
@@ -149,9 +155,9 @@ export const Sheet = memo(function Sheet({
         )}
       </div>
 
-      {(!ro || here) && (
+      {(usable || here || (!ro && detail.canTeleport)) && (
         <footer className="ipl-sheet__foot">
-          {!ro && (
+          {usable && (
             <Button variant="secondary" icon="arrow-counter-clockwise" disabled={!detail.modified} onClick={actions.reset}>
               {t('reset')}
             </Button>

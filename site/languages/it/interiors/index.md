@@ -176,7 +176,7 @@ generated: true
 270 interni in 31 famiglie, letti dal catalogo della risorsa (<code>disdev-ipl/data/*.json</code>). I nomi restano quelli inglesi del gioco. Scegli una famiglia:
 
 {: .note }
-Non ancora testato in gioco: gli entity set provengono da bob74_ipl e dagli script del gioco, e vengono verificati in gioco prima della prima versione.
+Il menu e luoghi di diverse famiglie sono stati verificati in gioco, non tutti i {COUNT}. Gli entity set provengono da bob74_ipl e dagli script del gioco.
 
 <h2 id="base">Gioco base e storia <span class="dd-count">62</span></h2>
 

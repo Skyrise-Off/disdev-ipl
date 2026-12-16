@@ -16,7 +16,7 @@ Evet. disdev-ipl hiçbir framework'ü ve envanteri çağırmaz. Herhangi bir fra
 
 ## Oyunda test edildi mi?
 
-Henüz değil. Katalog ve kod çevrimdışı testlerden geçiyor; her interior ilk sürümden önce oyunda kontrol edilir ve her interior sayfası o zaman hangi build'de kontrol edildiğini gösterecek.
+Kısmen. Menü ve birkaç aileden yerler oyunda kontrol edildi, ancak her yer değil. Katalog ve kod çevrimdışı testlerden de geçiyor. Bir interior tek tek kontrol edildiyse sayfası build'i gösterir.
 
 ## bob74_ipl'yi tutabilir miyim?
 

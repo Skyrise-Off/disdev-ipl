@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Henüz oyunda test edilmedi. 1.0.0 sürümü yayınlanmadı: katalog ve kod çevrimdışı testlerden geçiyor, oyun içi kontrol ilk sürümden önce yapılacak.
+Menü ve birkaç aileden yerler oyunda kontrol edildi, 270 yerin hepsi değil.
 
 - **270 interior**, 31 ailede; temel oyundan The Kortz Center Heist'e kadar (oyun build'i 3889).
 - **Bağımsız**: ESX, QBCore, Qbox, başka herhangi bir framework ile ya da framework olmadan çalışır. Veritabanı yok, bağımlılık yok.
@@ -122,7 +122,7 @@ Bob74'ün [bob74_ipl](https://github.com/Bob74/bob74_ipl) projesi FiveM'in tarih
 |---|---:|---:|---|
 | **Mekânlar** | 172 | **270** (+98) | Kataloğumuzdaki girişler; bob74_ipl için kaynakları bir bob74_ipl dosyasını gösterenler (açık pull request'ler sayılmadı). |
 | **Entity set'ler** | 870 | **1292** (+422) | Kataloğumuzdaki farklı entity set adları; bob74_ipl için Lua dosyalarında da yazılı olanlar. |
-| **IPL adları** | 369 | **629** (+260) | Kataloğumuzdaki farklı IPL adları; bob74_ipl için Lua dosyalarında da yazılı olanlar. |
+| **IPL adları** | 363 | **679** (+316) | Kataloğumuzdaki farklı IPL adları; bob74_ipl için Lua dosyalarında da yazılı olanlar. |
 | **Yatlar** | 2 | **44** (+42) | Kimliğinde "yacht" geçen mekânlar; bob74_ipl için onun yükledikleri. |
 | **Hikâye dünya durumları** | 0 | **12** (+12) | <code>world.state.*</code> mekânları (hikâye görevlerinin belirlediği harita durumları); bob74_ipl için onun yükledikleri. |
 

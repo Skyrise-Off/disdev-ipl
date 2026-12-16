@@ -16,6 +16,7 @@ const KEYS: Record<string, string> = {
   undo_expired: 'err_undo_expired',
   undo_changed: 'err_undo_changed',
   not_here: 'err_not_here',
+  not_switchable: 'err_not_switchable',
   needs_build: 'reason_needs_build',
   enhanced_only: 'reason_enhanced_only',
   disabled: 'reason_disabled',

@@ -2,7 +2,7 @@
   {
     "id": "executive.office.arcadius", "name": "CEO office (Arcadius Business Center)", "family": "executive", "group": "online",
     "dlc": "mpexecutive", "minBuild": 1604, "enhancedOnly": false,
-    "coords": [-141.1987, -620.913, 168.8205], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "coords": [-141.1987, -620.913, 168.8205], "entry": null, "archetype": ["ex_int_office_01a_dlc", "ex_int_office_01b_dlc", "ex_int_office_01c_dlc", "ex_int_office_02a_dlc", "ex_int_office_02b_dlc", "ex_int_office_02c_dlc", "ex_int_office_03a_dlc", "ex_int_office_03b_dlc", "ex_int_office_03c_dlc"], "radius": 60, "default": true,
     "ipls": { "base": [], "byStyle": { "warm": ["ex_dt1_02_office_01a"], "classical": ["ex_dt1_02_office_01b"], "vintage": ["ex_dt1_02_office_01c"], "contrast": ["ex_dt1_02_office_02a"], "rich": ["ex_dt1_02_office_02b"], "cool": ["ex_dt1_02_office_02c"], "ice": ["ex_dt1_02_office_03a"], "conservative": ["ex_dt1_02_office_03b"], "polished": ["ex_dt1_02_office_03c"] } },
     "styles": { "default": "polished", "values": ["warm", "classical", "vintage", "contrast", "rich", "cool", "ice", "conservative", "polished"] },
     "tint": null,
@@ -29,7 +29,7 @@
   {
     "id": "executive.office.mazebanktower", "name": "CEO office (Maze Bank Tower)", "family": "executive", "group": "online",
     "dlc": "mpexecutive", "minBuild": 1604, "enhancedOnly": false,
-    "coords": [-75.8466, -826.9893, 243.3859], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "coords": [-75.8466, -826.9893, 243.3859], "entry": null, "archetype": ["ex_int_office_01a_dlc", "ex_int_office_01b_dlc", "ex_int_office_01c_dlc", "ex_int_office_02a_dlc", "ex_int_office_02b_dlc", "ex_int_office_02c_dlc", "ex_int_office_03a_dlc", "ex_int_office_03b_dlc", "ex_int_office_03c_dlc"], "radius": 60, "default": true,
     "ipls": { "base": [], "byStyle": { "warm": ["ex_dt1_11_office_01a"], "classical": ["ex_dt1_11_office_01b"], "vintage": ["ex_dt1_11_office_01c"], "contrast": ["ex_dt1_11_office_02a"], "rich": ["ex_dt1_11_office_02b"], "cool": ["ex_dt1_11_office_02c"], "ice": ["ex_dt1_11_office_03a"], "conservative": ["ex_dt1_11_office_03b"], "polished": ["ex_dt1_11_office_03c"] } },
     "styles": { "default": "warm", "values": ["warm", "classical", "vintage", "contrast", "rich", "cool", "ice", "conservative", "polished"] },
     "tint": null,
@@ -55,7 +55,7 @@
   {
     "id": "executive.office.lombank", "name": "CEO office (Lombank West)", "family": "executive", "group": "online",
     "dlc": "mpexecutive", "minBuild": 1604, "enhancedOnly": false,
-    "coords": [-1579.756, -565.0661, 108.523], "entry": [-1579.3, -564.77, 107.7, 302.0], "entryVerified": false, "archetype": null, "radius": 60, "default": true,
+    "coords": [-1579.756, -565.0661, 108.523], "entry": [-1579.3, -564.77, 107.7, 302.0], "entryVerified": false, "archetype": ["ex_int_office_01a_dlc", "ex_int_office_01b_dlc", "ex_int_office_01c_dlc", "ex_int_office_02a_dlc", "ex_int_office_02b_dlc", "ex_int_office_02c_dlc", "ex_int_office_03a_dlc", "ex_int_office_03b_dlc", "ex_int_office_03c_dlc"], "radius": 60, "default": true,
     "ipls": { "base": [], "byStyle": { "warm": ["ex_sm_13_office_01a"], "classical": ["ex_sm_13_office_01b"], "vintage": ["ex_sm_13_office_01c"], "contrast": ["ex_sm_13_office_02a"], "rich": ["ex_sm_13_office_02b"], "cool": ["ex_sm_13_office_02c"], "ice": ["ex_sm_13_office_03a"], "conservative": ["ex_sm_13_office_03b"], "polished": ["ex_sm_13_office_03c"] } },
     "styles": { "default": "conservative", "values": ["warm", "classical", "vintage", "contrast", "rich", "cool", "ice", "conservative", "polished"] },
     "tint": null,
@@ -81,7 +81,7 @@
   {
     "id": "executive.office.mazebankwest", "name": "CEO office (Maze Bank West)", "family": "executive", "group": "online",
     "dlc": "mpexecutive", "minBuild": 1604, "enhancedOnly": false,
-    "coords": [-1392.667, -480.4736, 72.04217], "entry": null, "archetype": null, "radius": 60, "default": true,
+    "coords": [-1392.667, -480.4736, 72.04217], "entry": null, "archetype": ["ex_int_office_01a_dlc", "ex_int_office_01b_dlc", "ex_int_office_01c_dlc", "ex_int_office_02a_dlc", "ex_int_office_02b_dlc", "ex_int_office_02c_dlc", "ex_int_office_03a_dlc", "ex_int_office_03b_dlc", "ex_int_office_03c_dlc"], "radius": 60, "default": true,
     "ipls": { "base": [], "byStyle": { "warm": ["ex_sm_15_office_01a"], "classical": ["ex_sm_15_office_01b"], "vintage": ["ex_sm_15_office_01c"], "contrast": ["ex_sm_15_office_02a"], "rich": ["ex_sm_15_office_02b"], "cool": ["ex_sm_15_office_02c"], "ice": ["ex_sm_15_office_03a"], "conservative": ["ex_sm_15_office_03b"], "polished": ["ex_sm_15_office_03c"] } },
     "styles": { "default": "cool", "values": ["warm", "classical", "vintage", "contrast", "rich", "cool", "ice", "conservative", "polished"] },
     "tint": null,
@@ -108,7 +108,7 @@
     "id": "executive.warehouse.small", "name": "Special cargo warehouse (small)", "family": "executive", "group": "online",
     "dlc": "mpexecutive", "minBuild": 1604, "enhancedOnly": false,
     "coords": [1095.0, -3100.0, -40.0], "entry": [1094.99, -3101.78, -39.0, 0.0], "entryVerified": false, "archetype": "ex_int_warehouse_s_dlc", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null, "options": {},
+    "ipls": { "base": [], "room": ["ex_exec_warehouse_placement_interior_1_int_warehouse_s_dlc_milo_"], "byStyle": {} }, "styles": null, "tint": null, "options": {},
     "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Not in bob74. Listed for the site and the conflict check; entity sets (crate levels) to extract from S5."
@@ -117,7 +117,7 @@
     "id": "executive.warehouse.medium", "name": "Special cargo warehouse (medium)", "family": "executive", "group": "online",
     "dlc": "mpexecutive", "minBuild": 1604, "enhancedOnly": false,
     "coords": [1060.0, -3100.0, -40.0], "entry": [1056.49, -3105.72, -39.0, 0.0], "entryVerified": false, "archetype": "ex_int_warehouse_m_dlc", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null, "options": {},
+    "ipls": { "base": [], "room": ["ex_exec_warehouse_placement_interior_0_int_warehouse_m_dlc_milo_"], "byStyle": {} }, "styles": null, "tint": null, "options": {},
     "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Not in bob74. Entity sets to extract from S5."
@@ -126,7 +126,7 @@
     "id": "executive.warehouse.large", "name": "Special cargo warehouse (large)", "family": "executive", "group": "online",
     "dlc": "mpexecutive", "minBuild": 1604, "enhancedOnly": false,
     "coords": [1010.0, -3100.0, -40.0], "entry": [1007.13, -3102.08, -39.0, 0.0], "entryVerified": false, "archetype": "ex_int_warehouse_l_dlc", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} }, "styles": null, "tint": null, "options": {},
+    "ipls": { "base": [], "room": ["ex_exec_warehouse_placement_interior_2_int_warehouse_l_dlc_milo_"], "byStyle": {} }, "styles": null, "tint": null, "options": {},
     "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Not in bob74. Entity sets to extract from S5."

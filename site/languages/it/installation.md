@@ -11,7 +11,7 @@ generated: true
 # Installazione
 
 {: .warning }
-Non ancora testato in gioco. Questi passaggi descrivono la versione 1.0.0, che non è ancora stata rilasciata.
+Il menu e luoghi di diverse famiglie sono stati verificati in gioco, non tutti i 270.
 
 ## Requisiti
 

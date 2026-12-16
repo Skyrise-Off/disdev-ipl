@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Netestat încă în joc. Versiunea 1.0.0 nu este lansată: catalogul și codul trec testele offline, verificarea în joc se face înainte de prima versiune.
+Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele 270.
 
 - **270 interioare** în 31 familii, de la jocul de bază până la The Kortz Center Heist (build 3889 al jocului).
 - **Independent**: funcționează cu ESX, QBCore, Qbox, orice alt framework sau fără niciunul. Fără bază de date, fără dependențe.
@@ -122,7 +122,7 @@ Detalii: [Instalare](installation.md).
 |---|---:|---:|---|
 | **Locuri** | 172 | **270** (+98) | Intrările catalogului nostru; pentru bob74_ipl, cele ale căror surse citează un fișier bob74_ipl (pull request-urile deschise nu sunt numărate). |
 | **Entity seturi** | 870 | **1292** (+422) | Nume distincte de entity seturi din catalogul nostru; pentru bob74_ipl, cele scrise și în fișierele sale Lua. |
-| **Nume de IPL** | 369 | **629** (+260) | Nume distincte de IPL din catalogul nostru; pentru bob74_ipl, cele scrise și în fișierele sale Lua. |
+| **Nume de IPL** | 363 | **679** (+316) | Nume distincte de IPL din catalogul nostru; pentru bob74_ipl, cele scrise și în fișierele sale Lua. |
 | **Iahturi** | 2 | **44** (+42) | Locuri cu „yacht” în id; pentru bob74_ipl, cele pe care le încarcă. |
 | **Stări ale lumii din poveste** | 0 | **12** (+12) | Locuri <code>world.state.*</code> (stări ale hărții puse de misiunile poveștii); pentru bob74_ipl, cele pe care le încarcă. |
 

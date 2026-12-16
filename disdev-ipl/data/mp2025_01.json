@@ -23,7 +23,7 @@
     "id": "moneyfronts.office.main", "name": "Money Fronts office (Higgins Helitours / Smoke on the Water)", "family": "moneyfronts", "group": "online",
     "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
     "coords": [-1160.493, -1538.932, -50.0], "entry": [-1164.21, -1541.17, -49.0, 0.0], "entryVerified": false, "archetype": "m25_1_int_tycoon_smoke_heli", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m25_1_int_placement_interior_int_tycoon_smoke_heli_milo_"], "byStyle": {} },
     "styles": { "default": "heli", "values": ["heli", "smoke"] },
     "styleSets": { "heli": ["set_heli", "set_heli_tint"], "smoke": ["set_smoke", "set_smoke_tint"] },
     "tint": null,
@@ -53,7 +53,7 @@
     "id": "moneyfronts.studio.low", "name": "Money Fronts studio (low, unmanaged by bob74)", "family": "moneyfronts", "group": "online",
     "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
     "coords": [-24.58899, -73.79967, -75.0], "entry": null, "archetype": "m25_1_int_tycoon_studio_lo", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m25_1_int_placement_interior_int_tycoon_studio_lo_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Listed for the site and the conflict check; role and entity sets to extract from S5."
@@ -62,7 +62,7 @@
     "id": "moneyfronts.studio.mid", "name": "Money Fronts studio (mid, unmanaged by bob74)", "family": "moneyfronts", "group": "online",
     "dlc": "mp2025_01", "minBuild": 3570, "enhancedOnly": false,
     "coords": [60.36966, -80.918205, -75.0], "entry": null, "archetype": "m25_1_int_tycoon_studio_mid", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m25_1_int_placement_interior_int_tycoon_studio_mid_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Listed for the site and the conflict check; role and entity sets to extract from S5."

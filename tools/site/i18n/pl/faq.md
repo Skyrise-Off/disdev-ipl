@@ -6,7 +6,7 @@ Tak. disdev-ipl nie wywołuje żadnego frameworka ani inwentarza. Działa tak sa
 
 ## Czy był testowany w grze?
 
-Jeszcze nie. Katalog i kod przechodzą testy offline; każde wnętrze zostanie sprawdzone w grze przed pierwszym wydaniem, a strona każdego wnętrza pokaże wtedy build, na którym je sprawdzono.
+Częściowo. Menu i miejsca z kilku rodzin sprawdzono w grze, ale nie każde miejsce. Katalog i kod przechodzą też testy offline. Jeśli wnętrze sprawdzono osobno, jego strona pokazuje build.
 
 ## Czy mogę zostawić bob74_ipl?
 

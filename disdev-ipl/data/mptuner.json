@@ -3,7 +3,7 @@
     "id": "tuner.autoshop.main", "name": "Auto shop", "family": "tuner", "group": "online",
     "dlc": "mptuner", "minBuild": 2372, "enhancedOnly": false,
     "coords": [-1350.0, 160.0, -100.0], "entry": [-1357.85, 165.96, -99.03, 184.9], "entryVerified": false, "archetype": "tr_tuner_mod_garage", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["tr_int_placement_tr_interior_0_tuner_mod_garage_milo_"], "byStyle": {} },
     "styles": { "default": "style9", "values": ["style1", "style2", "style3", "style4", "style5", "style6", "style7", "style8", "style9"] },
     "styleSets": {
       "style1": ["entity_set_style_1"], "style2": ["entity_set_style_2"], "style3": ["entity_set_style_3"],
@@ -47,7 +47,7 @@
     "id": "tuner.carmeet.main", "name": "LS Car Meet", "family": "tuner", "group": "online",
     "dlc": "mptuner", "minBuild": 2372, "enhancedOnly": false,
     "coords": [-2000.0, 1113.211, -25.36243], "entry": null, "archetype": "tr_tuner_car_meet", "radius": 150, "default": true,
-    "ipls": { "base": ["tr_tuner_meetup", "tr_tuner_race_line"], "byStyle": {} },
+    "ipls": { "base": ["tr_tuner_meetup", "tr_tuner_race_line"], "room": ["tr_int_placement_tr_interior_1_tuner_car_meet_milo_"], "byStyle": {} },
     "styles": null,
     "variants": {
       "meetlights": { "default": "normal", "values": { "normal": { "sets": ["entity_set_meet_lights"] }, "cheap": { "sets": ["entity_set_meet_lights_cheap"] } } },
@@ -67,7 +67,7 @@
     "id": "tuner.methlab.main", "name": "Tuners meth lab", "family": "tuner", "group": "online",
     "dlc": "mptuner", "minBuild": 2372, "enhancedOnly": false,
     "coords": [981.9999, -143.0, -50.0], "entry": null, "archetype": "tr_tuner_methlab_1", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["tr_int_placement_tr_interior_2_tuner_methlab_1_milo_"], "byStyle": {} },
     "styles": null,
     "tint": { "sets": ["tintable_walls"], "default": 3, "max": 3 },
     "options": { "walls": { "sets": ["tintable_walls"], "default": true } },

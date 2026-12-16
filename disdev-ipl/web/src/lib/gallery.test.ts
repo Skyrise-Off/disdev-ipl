@@ -19,7 +19,7 @@ const office = (style: string | undefined, extra: Partial<InteriorDetail['pictur
     available: true,
     enabled: true,
     modified: false,
-    default: true,
+    default: true, switchable: true, roomStays: false,
     styles: { default: 'rich', values: ['rich', 'cool'] },
     tint: null,
     tints: [],

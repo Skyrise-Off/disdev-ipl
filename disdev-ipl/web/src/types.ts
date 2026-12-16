@@ -23,8 +23,16 @@ export interface InteriorSummary {
   /** changed by the menu, the console or the API (stronger than config.lua) */
   modified: boolean;
   style?: string | null;
+  /** places still on that keep an IPL of this one loaded; absent when it shares none */
+  keptBy?: PlaceRef[];
   /** main game picture "dict/texture" (added by the client), or absent */
   picture?: string | null;
+}
+
+/** Another place named in a sentence. */
+export interface PlaceRef {
+  id: string;
+  name: string;
 }
 
 export interface FamilyInfo {
@@ -135,6 +143,12 @@ export interface Pictures {
 export interface InteriorDetail extends InteriorSummary {
   /** active out of the box */
   default: boolean;
+  /** false = switching it off would change nothing: no switch */
+  switchable: boolean;
+  /** the room itself stays on the map once switched off */
+  roomStays: boolean;
+  /** place it comes with (a room of the island), without a switch of its own */
+  partOf?: PlaceRef | null;
   styles?: { default: string; values: string[] } | null;
   tint?: { min?: number; max: number; default: number } | null;
   tints: TintGroup[];

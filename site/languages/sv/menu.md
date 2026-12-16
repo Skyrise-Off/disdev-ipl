@@ -11,7 +11,7 @@ generated: true
 # Meny i spelet `/ipl`
 
 {: .warning }
-Inte testad i spelet ännu.
+Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270.
 
 Skriv `/ipl` i spelet för att öppna menyn. Den listar varje plats i katalogen med bilder från spelet och låter dig ändra den. Det du väljer gäller för alla spelare och finns kvar efter en omstart (`Config.Persist`). Menyn finns på engelska och franska och följer spelets språk.
 
@@ -25,6 +25,7 @@ Vem som kan använda den: spelare med ACE `command.ipl`, samma som öppnar [kons
 - **Hitta en plats**: välj en familj till vänster eller skriv i sökrutan. Filtret “Modified” listar platserna som skiljer sig från sin inställning i `config.lua`.
 - **Se innan du väljer**: varje stil, variant och alternativ visar en bild från spelets webbplats när spelet har en.
 - **Ändra den**: slå på eller av en plats, välj en stil, en nyans, en variant eller ett alternativ, eller skriv namnet som visas på en skylt. Ändringen gäller direkt för alla spelare.
+- **Ingen brytare på vissa platser**: spelet har alltid dessa rum på kartan, så menyn visar bara deras alternativ. När ett rum finns kvar efter att platsen stängts av, eller när en annan plats håller en del av det laddat, säger menyn det.
 - **Ångra**: “Undo” efter en ändring, “Reset” för en plats, “Reset all” för alla platser.
 - **Redigera på plats**: när du står i en plats öppnar “Edit on the spot” en liten panel vid sidan av skärmen. Du fortsätter gå; tangenten F3 (kan ändras i FiveM:s tangentinställningar) växlar mellan musen och spelet.
 - **Kopiera koden**: delen “Code” skriver dina val som rader för `config.lua`, som serverskript eller som natives för ett klientskript, redo att klistra in.

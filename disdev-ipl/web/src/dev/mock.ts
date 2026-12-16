@@ -115,8 +115,12 @@ async function answer<T>(name: string, payload: unknown): Promise<T> {
       return server.get(id) as T;
     case 'apply':
       return server.apply(id, body.patch as Patch) as T;
-    case 'setEnabled':
-      return server.enable(id, body.on === true) as T;
+    case 'setEnabled': {
+      const reply = server.enable(id, body.on === true);
+      const items = reply.ok ? server.related(id) : [];
+      if (items.length) window.setTimeout(() => post('changed', { items, revision: ++revision }), 150);
+      return reply as T;
+    }
     case 'reset':
       return server.reset(id) as T;
     case 'resetAll':

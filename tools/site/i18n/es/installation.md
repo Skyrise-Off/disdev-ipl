@@ -1,7 +1,7 @@
 # Instalación
 
 {: .warning }
-Aún no probado en el juego. Estos pasos describen la versión 1.0.0, que todavía no se ha publicado.
+El menú y lugares de varias familias se han comprobado en el juego, no los 270.
 
 ## Requisitos
 

@@ -16,7 +16,8 @@
 --     arcade: the fortune teller machine that hides the stairs to the basement, closed (false) or open (true), the
 --     same for every player (shortcut of SetStyle(ARCADE, { variants = { passage = 'open' | 'closed' } })).
 -- Reasons: unknown_interior, invalid_choice, needs_build (detail = build), enhanced_only, disabled, invalid_player,
--- too_many_views. Local server event 'disdev-ipl:ready' when the state is ready (after each start of the resource).
+-- too_many_views, not_switchable (SetEnabled on a place that is always part of the map; detail = id of the place it
+-- follows, or nil). Local server event 'disdev-ipl:ready' when the state is ready (after each start of the resource).
 
 DisDevIpl = DisDevIpl or {}
 local Api = DisDevIpl.Api or {}
@@ -51,6 +52,8 @@ local function report(name, id, ok, reason, detail)
             text = clip(detail, 200)
         elseif reason == 'needs_build' then
             text = ('"%s" needs game build %s (sv_enforceGameBuild)'):format(clip(id), clip(detail))
+        elseif reason == 'not_switchable' then
+            text = DisDevIpl.Commands.reasonText(clip(id), reason, detail)
         else
             text = ('"%s": %s'):format(clip(id), clip(reason))
         end
@@ -125,6 +128,7 @@ function Api.GetInterior(id)
     d.exclusiveWith = copy(entry.exclusiveWith)
     d.signage = entry.signage ~= nil
     d.verified = entry.verified
+    d.keptBy = S().keptBy(entry)
     d.choices = S().effective(entry)
     return d
 end

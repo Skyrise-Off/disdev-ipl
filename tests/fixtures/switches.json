@@ -1,0 +1,40 @@
+{
+  "fixed": [
+    "cayoperico.hangar.airstrip",
+    "cayoperico.office.main",
+    "cayoperico.storage.east",
+    "cayoperico.storage.north",
+    "cayoperico.storage.west",
+    "cayoperico.vault.main",
+    "gtao.apartment.lowend",
+    "gtao.apartment.midrange",
+    "kortz.interior.loadingbay",
+    "kortz.interior.sewers",
+    "mansions.garage.richman",
+    "mansions.garage.tongva",
+    "mansions.garage.vinewood",
+    "story.factory.lester",
+    "story.garage.michael"
+  ],
+  "roomStays": [
+    "casino.garage.main",
+    "chopshop.world.lifeguard",
+    "kortz.interior.basement",
+    "kortz.interior.exhibition",
+    "kortz.interior.workshop",
+    "mercenaries.lab.main",
+    "story.apartment.floyd",
+    "story.house.michael",
+    "world.ammunation.chumash",
+    "world.ammunation.cypressrange",
+    "world.ammunation.hawick",
+    "world.ammunation.lamesa",
+    "world.ammunation.littleseoul",
+    "world.ammunation.morningwood",
+    "world.ammunation.paleto",
+    "world.ammunation.pillboxrange",
+    "world.ammunation.route68",
+    "world.ammunation.sandyshores",
+    "world.ammunation.tataviam"
+  ]
+}

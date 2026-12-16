@@ -57,7 +57,7 @@ ok, reason, detail = exports['disdev-ipl']:SetEnabled(id, state, opts)
 enabled, reason = exports['disdev-ipl']:IsEnabled(id)
 ```
 
-Načte (`true`) nebo uvolní (`false`) interiér pro každého hráče. Interiéry, které sdílejí stejné místo (`exclusiveWith`), se navzájem uvolňují. `IsEnabled` je `true` jen tehdy, když je interiér zapnutý a na tomto buildu dostupný.
+Načte (`true`) nebo uvolní (`false`) interiér pro každého hráče. Interiéry, které sdílejí stejné místo (`exclusiveWith`), se navzájem uvolňují. `IsEnabled` je `true` jen tehdy, když je interiér zapnutý a na tomto buildu dostupný. Místnosti, které hra vždy má na mapě, nemají přepínač (`switchable` je v `GetInterior` `false`): `SetEnabled(id, false)` vrátí `not_switchable`.
 
 ```lua
 exports['disdev-ipl']:SetEnabled('world.event.ufo', true)
@@ -87,7 +87,7 @@ exports['disdev-ipl']:SetPlayerView(guest, 'apartment.penthouse.eclipse1', nil)
 list = exports['disdev-ipl']:ListInteriors(filter)
 ```
 
-`filter` je nepovinný: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Každá položka: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled`.
+`filter` je nepovinný: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Každá položka: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled, switchable`.
 
 ```lua
 for _, interior in ipairs(exports['disdev-ipl']:ListInteriors({ available = true })) do
@@ -114,7 +114,7 @@ exports['disdev-ipl']:SetPassage(true)
 interior, reason = exports['disdev-ipl']:GetInterior(id)
 ```
 
-Celý záznam katalogu a jeho stav: pole z `ListInteriors` plus `coords` (vector3), `entry` (vector4 nebo nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `exclusiveWith`, `verified` a `choices` (platné volby).
+Celý záznam katalogu a jeho stav: pole z `ListInteriors` plus `coords` (vector3), `entry` (vector4 nebo nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `partOf`, `keptBy`, `exclusiveWith`, `verified` a `choices` (platné volby).
 
 ```lua
 local office = exports['disdev-ipl']:GetInterior('executive.office.arcadius')
@@ -130,6 +130,7 @@ print(office.coords, table.concat(office.styles.values, ', '))
 | `needs_build` | Interiér potřebuje novější build hry; `detail` je tento build. |
 | `enhanced_only` | Interiér existuje jen v GTA V Enhanced. |
 | `disabled` | Interiér je v `Config.Disabled`. |
+| `not_switchable` | Místo je vždy součástí mapy, nic by se nezměnilo; `detail` je id místa, ke kterému patří, pokud nějaké je (místnost ostrova Cayo Perico). |
 | `invalid_player` | `SetPlayerView` dostal hráče, který není připojen. |
 | `too_many_views` | Příliš mnoho pohledů pro tohoto hráče. |
 | `not_ready` | Příliš mnoho volání čeká, zatímco disdev-ipl startuje. |

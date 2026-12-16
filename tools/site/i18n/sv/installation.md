@@ -1,7 +1,7 @@
 # Installation
 
 {: .warning }
-Inte testad i spelet ännu. Stegen beskriver version 1.0.0, som inte är släppt ännu.
+Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270.
 
 ## Krav
 

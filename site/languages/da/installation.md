@@ -11,7 +11,7 @@ generated: true
 # Installation
 
 {: .warning }
-Ikke testet i spillet endnu. Trinnene beskriver version 1.0.0, som endnu ikke er udgivet.
+Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle 270.
 
 ## Krav
 

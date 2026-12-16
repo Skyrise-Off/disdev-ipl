@@ -16,7 +16,7 @@ Igen. A disdev-ipl nem hív meg semmilyen frameworköt és inventoryt. Bármelyi
 
 ## Tesztelték játékban?
 
-Még nem. A katalógus és a kód átmegy az offline teszteken; minden belső teret az első kiadás előtt játékban ellenőrzünk, és ezután minden belsőtér-oldal megmutatja, melyik buildon ellenőrizték.
+Részben. A menüt és több család helyeit ellenőriztük játékban, de nem minden helyet. A katalógus és a kód az offline teszteken is átmegy. Ha egy belső teret külön ellenőriztünk, az oldala mutatja a buildet.
 
 ## Megtarthatom a bob74_ipl-t?
 

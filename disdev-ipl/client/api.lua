@@ -192,7 +192,7 @@ end
 
 ---Short description (same fields as the server, availability checked against this client's game).
 local function summary(entry)
-    local d = DisDevIpl.Describe.summary(entry, DisDevIpl.Apply.isActive(entry), DisDevIpl.Build.check(entry))
+    local d = DisDevIpl.Describe.summary(entry, DisDevIpl.Apply.isPresent(entry), DisDevIpl.Build.check(entry))
     d.conflict = DisDevIpl.Apply.conflicts[entry.id] == true
     return d
 end

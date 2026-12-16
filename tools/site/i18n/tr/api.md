@@ -57,7 +57,7 @@ ok, reason, detail = exports['disdev-ipl']:SetEnabled(id, state, opts)
 enabled, reason = exports['disdev-ipl']:IsEnabled(id)
 ```
 
-Bir interior'ı her oyuncu için yükler (`true`) veya kaldırır (`false`). Aynı yeri paylaşan interior'lar (`exclusiveWith`) birbirini kaldırır. `IsEnabled` yalnızca interior etkinse ve bu build'de kullanılabilirse `true` olur.
+Bir interior'ı her oyuncu için yükler (`true`) veya kaldırır (`false`). Aynı yeri paylaşan interior'lar (`exclusiveWith`) birbirini kaldırır. `IsEnabled` yalnızca interior etkinse ve bu build'de kullanılabilirse `true` olur. Oyunun haritada her zaman bulundurduğu odaların anahtarı yoktur (`GetInterior` içinde `switchable` değeri `false`): `SetEnabled(id, false)`, `not_switchable` yanıtını verir.
 
 ```lua
 exports['disdev-ipl']:SetEnabled('world.event.ufo', true)
@@ -87,7 +87,7 @@ exports['disdev-ipl']:SetPlayerView(guest, 'apartment.penthouse.eclipse1', nil)
 list = exports['disdev-ipl']:ListInteriors(filter)
 ```
 
-`filter` isteğe bağlıdır: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Her öğe: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled`.
+`filter` isteğe bağlıdır: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Her öğe: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled, switchable`.
 
 ```lua
 for _, interior in ipairs(exports['disdev-ipl']:ListInteriors({ available = true })) do
@@ -114,7 +114,7 @@ exports['disdev-ipl']:SetPassage(true)
 interior, reason = exports['disdev-ipl']:GetInterior(id)
 ```
 
-Katalogdaki tam kayıt ve durumu: `ListInteriors` alanları ile ek olarak `coords` (vector3), `entry` (vector4 veya nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `exclusiveWith`, `verified` ve `choices` (geçerli seçimler).
+Katalogdaki tam kayıt ve durumu: `ListInteriors` alanları ile ek olarak `coords` (vector3), `entry` (vector4 veya nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `partOf`, `keptBy`, `exclusiveWith`, `verified` ve `choices` (geçerli seçimler).
 
 ```lua
 local office = exports['disdev-ipl']:GetInterior('executive.office.arcadius')
@@ -130,6 +130,7 @@ print(office.coords, table.concat(office.styles.values, ', '))
 | `needs_build` | Interior daha yeni bir oyun build'i gerektiriyor; `detail` bu build'dir. |
 | `enhanced_only` | Interior yalnızca GTA V Enhanced'da var. |
 | `disabled` | Interior `Config.Disabled` içinde. |
+| `not_switchable` | Yer her zaman haritanın parçasıdır, hiçbir şey değişmezdi; `detail`, varsa bağlı olduğu yerin id'sidir (Cayo Perico adasının bir odası). |
 | `invalid_player` | `SetPlayerView`, bağlı olmayan bir oyuncu aldı. |
 | `too_many_views` | Bu oyuncu için çok fazla görünüm. |
 | `not_ready` | disdev-ipl başlarken bekleyen çağrı çok fazla. |

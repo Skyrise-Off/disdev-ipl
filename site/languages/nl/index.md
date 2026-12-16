@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Nog niet getest in de game. Versie 1.0.0 is niet uitgebracht: de catalogus en de code slagen voor de offline tests, de controle in de game volgt vóór de eerste release.
+Het menu en plekken uit meerdere families zijn in de game gecontroleerd, niet alle 270.
 
 - **270 interiors** in 31 families, van de basisgame tot The Kortz Center Heist (game-build 3889).
 - **Standalone**: werkt met ESX, QBCore, Qbox, elk ander framework of zonder. Geen database, geen dependency.
@@ -122,7 +122,7 @@ Details: [Installatie](installation.md).
 |---|---:|---:|---|
 | **Plekken** | 172 | **270** (+98) | Items van onze catalogus; voor bob74_ipl de items waarvan de bronnen een bestand van bob74_ipl noemen (open pull requests niet meegeteld). |
 | **Entity sets** | 870 | **1292** (+422) | Verschillende entity-setnamen van onze catalogus; voor bob74_ipl de namen die ook in zijn Lua-bestanden staan. |
-| **IPL-namen** | 369 | **629** (+260) | Verschillende IPL-namen van onze catalogus; voor bob74_ipl de namen die ook in zijn Lua-bestanden staan. |
+| **IPL-namen** | 363 | **679** (+316) | Verschillende IPL-namen van onze catalogus; voor bob74_ipl de namen die ook in zijn Lua-bestanden staan. |
 | **Jachten** | 2 | **44** (+42) | Plekken met "yacht" in hun id; voor bob74_ipl de plekken die het laadt. |
 | **Wereldstaten van het verhaal** | 0 | **12** (+12) | Plekken <code>world.state.*</code> (kaartstaten van de verhaalmissies); voor bob74_ipl de plekken die het laadt. |
 

@@ -21,7 +21,7 @@
     "id": "chopshop.garage.cartel", "name": "Cartel garage", "family": "chopshop", "group": "online",
     "dlc": "mp2023_02", "minBuild": 3095, "enhancedOnly": false,
     "coords": [1220.133, -2277.844, -50.0], "entry": [1222.7, -2268.11, -48.81, 0.0], "entryVerified": false, "archetype": "m23_2_int_warehouse", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m23_2_int_placement_m23_2_interior_3_int_warehouse_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "options": { "contents": { "sets": ["mp2023_02_dlc_int_6_cb"], "default": true } },
     "timecycles": [], "exclusiveWith": [], "signage": null,
@@ -30,7 +30,7 @@
   {
     "id": "chopshop.world.lifeguard", "name": "Lifeguard station access (Vespucci Beach)", "family": "chopshop", "group": "world",
     "dlc": "mp2023_02", "minBuild": 3095, "enhancedOnly": false,
-    "coords": [-1488.153, -1021.166, 5.0], "entry": null, "archetype": null, "radius": 40, "default": true,
+    "coords": [-1488.153, -1021.166, 5.0], "entry": null, "archetype": null, "radius": 40, "default": true, "roomStays": true,
     "ipls": { "base": ["m23_2_lifeguard_access"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S1", "S6:bob74_ipl/dlc_chopshop/lifeguard"], "verified": null
@@ -39,7 +39,7 @@
     "id": "chopshop.salvage.main", "name": "Salvage yard", "family": "chopshop", "group": "online",
     "dlc": "mp2023_02", "minBuild": 3095, "enhancedOnly": false,
     "coords": [1077.276, -2274.876, -50.0], "entry": [1098.95, -2265.72, -44.49, 0.0], "entryVerified": false, "archetype": "m23_2_dlc_int_salvage", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m23_2_int_placement_m23_2_interior_2_dlc_int_salvage_milo_"], "byStyle": {} },
     "styles": { "default": "upgrade", "values": ["basic", "upgrade"] },
     "styleSets": { "basic": ["set_mechanic_basic", "set_safe_basic"], "upgrade": ["set_mechanic_upgrade", "set_safe_upgrade"] },
     "variants": {
@@ -58,7 +58,7 @@
     "id": "chopshop.interior.casinobase", "name": "Chop Shop interior (casino base, unmanaged by bob74)", "family": "chopshop", "group": "online",
     "dlc": "mp2023_02", "minBuild": 3095, "enhancedOnly": false,
     "coords": [858.0, -2275.0, -50.0], "entry": [862.52, -2272.81, -49.0, 0.0], "entryVerified": false, "archetype": "m23_2_dlc_int_casinobase", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m23_2_int_placement_m23_2_interior_0_dlc_int_casinobase_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Listed for the site and the conflict check; role and entity sets to extract from S5."
@@ -67,7 +67,7 @@
     "id": "chopshop.interior.counterfeit", "name": "Chop Shop interior (counterfeit, unmanaged by bob74)", "family": "chopshop", "group": "online",
     "dlc": "mp2023_02", "minBuild": 3095, "enhancedOnly": false,
     "coords": [930.0, -2270.0, -50.0], "entry": null, "archetype": "m23_2_int_counterfeit", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m23_2_int_placement_m23_2_interior_1_int_counterfeit_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Listed for the site and the conflict check; role and entity sets to extract from S5."
@@ -76,7 +76,7 @@
     "id": "chopshop.interior.warehouse2", "name": "Chop Shop interior (warehouse 2, unmanaged by bob74)", "family": "chopshop", "group": "online",
     "dlc": "mp2023_02", "minBuild": 3095, "enhancedOnly": false,
     "coords": [1000.0, -2200.0, -50.0], "entry": [1001.24, -2228.91, -49.0, 0.0], "entryVerified": false, "archetype": "m23_2_dlc_int_warehouse2", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m23_2_int_placement_m23_2_interior_7_dlc_int_warehouse2_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Listed for the site and the conflict check; role and entity sets to extract from S5."

@@ -1,7 +1,7 @@
 # Telepítés
 
 {: .warning }
-Játékban még nem tesztelve. A lépések az 1.0.0 verziót írják le, amely még nem jelent meg.
+A menüt és több család helyeit ellenőriztük játékban, de nem mind a 270 helyet.
 
 ## Követelmények
 

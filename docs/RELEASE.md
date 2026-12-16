@@ -22,8 +22,7 @@ hand: the in-game menu page (`disdev-ipl/web/build`) is **git-ignored**, so a zi
 
 ## Release status of 1.0.0 (change here, once)
 
-Until the first in-game check is done, the release is marked "Not tested in game yet" and "unreleased". When the check
-is done and the release is ready, run **one command** with the release date:
+Until 1.0.0 is published, its pages are marked "Checked in game in part" and "unreleased". When the release is ready, run **one command** with the release date:
 
 ```bash
 node tools/release-status.mjs 2026-MM-DD     # add --dry-run to only list the files
@@ -36,6 +35,5 @@ It removes the notice from `README.md`, `README.fr.md` and the text of the relea
 removes the notice at the top of the home, installation and menu pages of the site in the 14 languages
 (`tools/site/i18n/<lang>/`), and writes the date in the CHANGELOG. The line "Not tested in game yet" of each interior
 page comes from `verified` in the catalogue and is changed place by place, only for what was really checked.
-The "Known limits" section of the READMEs also holds a marked "Not tested in game yet" line (removed by the same
-command) and a "Performance is not measured" line: reword that one by hand once the resource monitor figures are
+The "Known limits" section of the READMEs keeps saying that not every place was checked in game. It also holds a "Performance is not measured" line: reword that one by hand once the resource monitor figures are
 measured in game.

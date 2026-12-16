@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Játékban még nem tesztelve. Az 1.0.0 verzió még nem jelent meg: a katalógus és a kód átmegy az offline teszteken, a játékbeli ellenőrzés az első kiadás előtt történik.
+A menüt és több család helyeit ellenőriztük játékban, de nem mind a 270 helyet.
 
 - **270 belső tér** 31 családban, az alapjátéktól a The Kortz Center Heist-ig (játék build 3889).
 - **Önálló**: működik ESX-szel, QBCore-ral, Qbox-szal, bármely más frameworkkel vagy anélkül. Nincs adatbázis, nincs függőség.
@@ -122,7 +122,7 @@ A [bob74_ipl](https://github.com/Bob74/bob74_ipl) Bob74 munkája, a FiveM tört�
 |---|---:|---:|---|
 | **Helyszínek** | 172 | **270** (+98) | A katalógusunk bejegyzései; a bob74_ipl esetén azok, amelyek forrásai egy bob74_ipl fájlt neveznek meg (nyitott pull requestek nélkül). |
 | **Entity setek** | 870 | **1292** (+422) | A katalógusunk különböző entity set nevei; a bob74_ipl esetén azok, amelyek a Lua fájljaiban is szerepelnek. |
-| **IPL nevek** | 369 | **629** (+260) | A katalógusunk különböző IPL nevei; a bob74_ipl esetén azok, amelyek a Lua fájljaiban is szerepelnek. |
+| **IPL nevek** | 363 | **679** (+316) | A katalógusunk különböző IPL nevei; a bob74_ipl esetén azok, amelyek a Lua fájljaiban is szerepelnek. |
 | **Jachtok** | 2 | **44** (+42) | Helyszínek, amelyek azonosítójában szerepel a „yacht”; a bob74_ipl esetén azok, amelyeket betölt. |
 | **A történet világállapotai** | 0 | **12** (+12) | <code>world.state.*</code> helyszínek (a történet küldetései által beállított térképállapotok); a bob74_ipl esetén azok, amelyeket betölt. |
 

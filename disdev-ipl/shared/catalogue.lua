@@ -105,6 +105,8 @@ Catalogue.signage = Catalogue.signage or {}
 Catalogue.gameArchetypes = Catalogue.gameArchetypes or {}
 Catalogue.iplBuild = Catalogue.iplBuild or {}
 Catalogue.errors = Catalogue.errors or {}
+Catalogue.shared = Catalogue.shared or {} -- [id] = { id, ... }: places that use an IPL of this one too
+Catalogue.parts = Catalogue.parts or {} -- [id] = { id, ... }: places that come with this one (partOf)
 
 -- Loading at start is cut in slices with a Wait(0) between them, so that no server tick and no client frame carries
 -- it all (it took 150-210 ms in one server tick with 270 places). One unit = one place (about 0.1 ms).
@@ -192,17 +194,66 @@ local function link(new, entry)
         end
     end
     entry.exclusiveWith = kept
+    if entry.partOf and (not new.byId[entry.partOf] or entry.partOf == entry.id) then
+        new.errors[#new.errors + 1] = ('%s: partOf "%s" unknown'):format(entry.id, entry.partOf)
+        entry.partOf = nil
+    end
     entry.archetypeHashes = {}
     for _, name in ipairs(entry.archetypes) do
         local hash = Catalogue.hash(name)
         entry.archetypeHashes[hash] = true
         new.gameArchetypes[hash] = true
     end
-    for name in pairs(DisDevIpl.Choices.allIpls(entry)) do
+    for name in pairs(DisDevIpl.Choices.ownIpls(entry)) do
         if not new.iplBuild[name] or new.iplBuild[name] < entry.minBuild then
             new.iplBuild[name] = entry.minBuild
         end
     end
+end
+
+---Adds `value` once to the list `map[key]`.
+local function addTo(map, key, value)
+    local list = map[key] or {}
+    map[key] = list
+    for _, known in ipairs(list) do
+        if known == value then
+            return
+        end
+    end
+    list[#list + 1] = value
+end
+
+---Fills `shared` and `parts`: the places that depend on each other. Reads the places in the order of their ids.
+local function relate(new)
+    local users = {} -- [ipl] = ids
+    for _, entry in ipairs(new.list) do
+        if entry.partOf then
+            addTo(new.parts, entry.partOf, entry.id)
+        end
+        for name in pairs(DisDevIpl.Choices.ownIpls(entry)) do
+            for _, other in ipairs(users[name] or {}) do
+                addTo(new.shared, entry.id, other)
+                addTo(new.shared, other, entry.id)
+            end
+            addTo(users, name, entry.id)
+        end
+    end
+    for _, ids in pairs(new.shared) do
+        table.sort(ids)
+    end
+end
+
+---Places whose state, as shown by the menu, also depends on this one.
+---@param id string
+---@return string[]
+function Catalogue.related(id)
+    local out = {}
+    for _, map in ipairs({ Catalogue.shared, Catalogue.parts }) do
+        for _, other in ipairs(map[id] or {}) do
+            out[#out + 1] = other
+        end
+    end
+    return out
 end
 
 ---Puts raw file contents into the catalogue. Bad entries are left out and listed in `Catalogue.errors`.
@@ -218,6 +269,8 @@ function Catalogue.build(files, sliced)
         iplBuild = {}, -- [ipl] = game build it needs
         errors = {},
         gameArchetypes = {}, -- [hash] = true: every MLO of the game the catalogue knows
+        shared = {},
+        parts = {},
     }
     for _, file in ipairs(files) do
         addFile(new, file, step)
@@ -229,6 +282,7 @@ function Catalogue.build(files, sliced)
     table.sort(new.list, function(a, b)
         return a.id < b.id
     end)
+    relate(new)
     for field, value in pairs(new) do
         Catalogue[field] = value
     end

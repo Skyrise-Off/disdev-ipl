@@ -13,7 +13,7 @@ DisDevIpl.Apply = Apply
 Apply.BAG_KEY = 'disdev-ipl'
 Apply.VIEW_KEY = 'disdev-ipl:view'
 
-Apply.global = Apply.global or { i = {}, e = {}, x = {}, s = true } -- GlobalState['disdev-ipl']
+Apply.global = Apply.global or { i = {}, e = {}, o = {}, x = {}, s = true } -- GlobalState['disdev-ipl']
 Apply.view = Apply.view or {} -- own view (SetPlayerView)
 Apply.previews = Apply.previews or {} -- [id] = layer (Preview)
 Apply.loadedIpls = Apply.loadedIpls or {} -- [ipl] = true when requested by this resource
@@ -78,11 +78,12 @@ end
 ---Reads a state bag value; every part is checked, anything invalid is left out.
 local function readGlobal(value)
     if type(value) ~= 'table' then
-        return { i = {}, e = {}, x = {}, s = true }
+        return { i = {}, e = {}, o = {}, x = {}, s = true }
     end
     return {
         i = validLayers(value.i),
         e = validFlags(value.e),
+        o = validFlags(value.o),
         x = validFlags(value.x),
         s = value.s ~= false,
     }
@@ -107,6 +108,29 @@ function Apply.isActive(entry)
     return entry.default
 end
 
+---Was the place switched off by an admin (not only off out of the box or with its group)? What the game itself shows
+---of it is then taken away too.
+---@param entry table
+---@return boolean
+function Apply.isSwitchedOff(entry)
+    local g = Apply.global
+    return g.o[entry.id] == true
+        and not g.x[entry.id]
+        and not Apply.conflicts[entry.id]
+        and DisDevIpl.Build.check(entry) == true
+end
+
+---Is the place there for the player (export IsEnabled of the client)? A room of the base map always is.
+---@param entry table
+---@return boolean
+function Apply.isPresent(entry)
+    if Ch().switchable(entry) or Apply.global.x[entry.id] or Apply.conflicts[entry.id] then
+        return Apply.isActive(entry)
+    end
+    local parent = entry.partOf and C().byId[entry.partOf]
+    return DisDevIpl.Build.check(entry) == true and (not parent or Apply.isActive(parent))
+end
+
 ---Effective choices on this client: global state < own view < preview.
 ---@param entry table
 ---@return table
@@ -122,20 +146,35 @@ local function addNames(set, names)
     end
 end
 
+---Adds to `removed` what goes away with a place switched off: `true`, or 'room' for a file the game loads by itself.
+local function addSwitchedOff(removed, entry)
+    for name in pairs(Ch().allIpls(entry)) do
+        removed[name] = removed[name] or true
+    end
+    for _, name in ipairs(entry.ipls.room) do
+        removed[name] = removed[name] or 'room'
+    end
+end
+
 ---IPLs wanted and IPLs to remove (exclusive states of an active interior), for the whole catalogue.
 ---Pure (no native): tested offline.
 ---@return table<string, boolean> wanted
 ---@return table<string, boolean> forbidden IPLs of the exclusive states of an active interior
----@return table<string, boolean> removed IPLs an active interior removes (ipls.remove)
+---@return table<string, boolean|string> removed IPLs to remove: `ipls.remove` of the active interiors, IPLs of those an admin
+---switched off ('room' = loaded by the game itself, given back later)
+---@return table<string, boolean> held rooms of the active interiors: never requested, never removed
 function Apply.iplPlan()
-    local wanted, forbidden, removed = {}, {}, {}
+    local wanted, forbidden, removed, held = {}, {}, {}, {}
     for _, entry in ipairs(C().list) do
-        -- a place without any IPL (the yachts: objects only) has nothing to plan
-        local hasIpls = next(Ch().allIpls(entry)) or #entry.ipls.remove > 0 or #entry.exclusiveWith > 0
+        -- a place without any IPL (a room of the base map) has nothing to plan
+        local hasIpls = next(Ch().ownIpls(entry)) or #entry.ipls.remove > 0 or #entry.exclusiveWith > 0
         if hasIpls and Apply.isActive(entry) then
             addNames(wanted, Ch().planIpls(entry, Apply.effective(entry)))
             for _, name in ipairs(entry.ipls.remove) do
                 removed[name] = true
+            end
+            for _, name in ipairs(entry.ipls.room) do
+                held[name] = true
             end
             -- IPLs of the styles and variant values not chosen: never two decors at once, even when another
             -- resource requested one of them (kept when another active place wants it, see below)
@@ -146,20 +185,25 @@ function Apply.iplPlan()
                     addNames(forbidden, Ch().allIpls(other))
                 end
             end
+        elseif hasIpls and Apply.isSwitchedOff(entry) then
+            addSwitchedOff(removed, entry)
         end
     end
     for name in pairs(wanted) do
         forbidden[name] = nil
         removed[name] = nil
     end
-    return wanted, forbidden, removed
+    for name in pairs(held) do
+        removed[name] = nil
+    end
+    return wanted, forbidden, removed, held
 end
 
 ---Requests and removes IPLs so the world matches the state. Only touches what this resource loaded, the
 ---exclusive states of an active interior and the IPLs an active interior removes (given back when it is not).
 ---@param pace? fun() called after each new request (the start spreads its hundreds of requests over many frames)
 function Apply.syncIpls(pace)
-    local wanted, forbidden, removed = Apply.iplPlan()
+    local wanted, forbidden, removed, held = Apply.iplPlan()
     for name in pairs(wanted) do
         if not Apply.loadedIpls[name] then
             RequestIpl(name)
@@ -169,10 +213,12 @@ function Apply.syncIpls(pace)
             end
         end
     end
+    local dropped = {} -- ours: never given back by the last loop, even if the game still reports them as active
     for name in pairs(Apply.loadedIpls) do
-        if not wanted[name] then
+        if not wanted[name] and not held[name] then
             RemoveIpl(name)
             Apply.loadedIpls[name] = nil
+            dropped[name] = true
         end
     end
     for name in pairs(forbidden) do
@@ -180,8 +226,8 @@ function Apply.syncIpls(pace)
             RemoveIpl(name)
         end
     end
-    for name in pairs(removed) do
-        if IsIplActive(name) then
+    for name, kind in pairs(removed) do
+        if kind == 'room' or (not dropped[name] and IsIplActive(name)) then
             RemoveIpl(name)
             Apply.removedIpls[name] = true
         end
@@ -193,6 +239,31 @@ function Apply.syncIpls(pace)
         end
     end
     DisDevIpl.Specials.syncWorld(Apply.isActive)
+end
+
+---Is the room of a place switched off still there: nothing takes it away, or another active place keeps its file?
+---@param entry table
+---@return boolean
+function Apply.roomLeft(entry)
+    if not Ch().needsInterior(entry) or Ch().roomStays(entry) then
+        return Ch().needsInterior(entry)
+    end
+    for _, name in ipairs(entry.ipls.room) do
+        if not Apply.removedIpls[name] and IsIplActive(name) then
+            return true
+        end
+    end
+    return false
+end
+
+---The player comes near a place switched off: its room is taken away again if the game loaded it since.
+---@param entry table
+function Apply.dropRoom(entry)
+    for _, name in ipairs(entry.ipls.room) do
+        if Apply.removedIpls[name] and IsIplActive(name) then
+            RemoveIpl(name)
+        end
+    end
 end
 
 ---Resource stop: ends the local previews. The IPLs loaded and removed for the state stay as they are, so that a
@@ -375,19 +446,22 @@ function Apply.interior(entry, interior, force)
     return effective, changed
 end
 
----Switches off the chosen decor of an interior the player is near (entry switched off while he is there), at once.
----The sets of the style in place are kept: some interiors (the arcade) have their walls and floors in the sets of
----their style, and switching every set off left the player seeing through the walls.
+---Switches off the decor of an interior the player is near and that was switched off, at once. The sets of the style
+---in place are kept, or put on for a player who never had them: some interiors (the arcade) have their walls and
+---floors in the sets of their style, and without them the player sees through the walls.
 ---@param entry table
 ---@param interior integer
 function Apply.clear(entry, interior)
     local applied = Apply.applied[entry.id]
     local style = applied and applied.choices and applied.choices.style or Apply.effective(entry).style
-    local keep = {}
-    for _, set in ipairs(style and entry.styleSets[style] or {}) do
-        keep[set] = true
-    end
+    local keep = Ch().keptSets(entry, style)
     local changed = false
+    for set in pairs(keep) do
+        if not IsInteriorEntitySetActive(interior, set) then
+            ActivateInteriorEntitySet(interior, set)
+            changed = true
+        end
+    end
     for set in pairs(Ch().allSets(entry)) do
         if not keep[set] and IsInteriorEntitySetActive(interior, set) then
             DeactivateInteriorEntitySet(interior, set)

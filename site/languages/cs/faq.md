@@ -16,7 +16,7 @@ Ano. disdev-ipl nevolá žádný framework ani inventář. Funguje stejně s jak
 
 ## Bylo to testováno ve hře?
 
-Zatím ne. Katalog a kód projdou offline testy; každý interiér se před prvním vydáním ověří ve hře a stránka každého interiéru pak ukáže build, na kterém byl ověřen.
+Zčásti. Menu a místa z několika rodin byly ověřeny ve hře, ne každé místo. Katalog a kód procházejí také offline testy. Pokud byl interiér ověřen jednotlivě, jeho stránka ukazuje build.
 
 ## Můžu si nechat bob74_ipl?
 

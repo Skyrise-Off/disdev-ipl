@@ -11,7 +11,7 @@ generated: true
 # Instalace
 
 {: .warning }
-Ještě netestováno ve hře. Tyto kroky popisují verzi 1.0.0, která zatím není vydána.
+Menu a místa z několika rodin byly ověřeny ve hře, ne všech 270.
 
 ## Požadavky
 

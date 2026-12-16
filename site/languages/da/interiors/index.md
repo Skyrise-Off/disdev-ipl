@@ -176,7 +176,7 @@ generated: true
 270 interiører i 31 familier, læst fra ressourcens katalog (<code>disdev-ipl/data/*.json</code>). Navnene forbliver spillets engelske navne. Vælg en familie:
 
 {: .note }
-Ikke testet i spillet endnu: entity sets stammer fra bob74_ipl og spillets scripts og kontrolleres i spillet før den første release.
+Menuen og steder fra flere familier er kontrolleret i spillet, ikke alle {COUNT}. Entity sets stammer fra bob74_ipl og spillets scripts.
 
 <h2 id="base">Grundspil og historie <span class="dd-count">62</span></h2>
 

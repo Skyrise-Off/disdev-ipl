@@ -22,7 +22,7 @@
     "id": "cayoperico.musiclocker.main", "name": "Music Locker (under the Diamond Casino)", "family": "cayoperico", "group": "online",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
     "coords": [1550.0, 250.0, -50.0], "entry": [1569.25, 248.98, -45.38, 0.0], "entryVerified": false, "archetype": "h4_dlc_int_02_h4", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["h4_int_placement_h4_interior_1_dlc_int_02_h4_milo_"], "byStyle": {} },
     "styles": null,
     "variants": {
       "speakers": {
@@ -102,7 +102,7 @@
     "id": "cayoperico.submarine.kosatka", "name": "Kosatka submarine", "family": "cayoperico", "group": "online",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
     "coords": [1560.0, 400.0, -50.0], "entry": [1558.37, 384.95, -52.85, 0.0], "entryVerified": false, "archetype": "h4_int_sub_h4", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["h4_int_placement_h4_interior_0_int_sub_h4_milo_"], "byStyle": {} },
     "styles": null,
     "variants": {
       "room": { "default": "brig", "values": { "brig": { "sets": ["entity_set_brig"] }, "weapons": { "sets": ["entity_set_weapons"] } } },
@@ -160,7 +160,7 @@
   {
     "id": "cayoperico.vault.main", "name": "Compound vault (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
-    "coords": [5000.18, -5743.84, 13.84], "entry": null, "archetype": "h4_dlc_island_vault", "radius": 60, "default": true,
+    "coords": [5000.18, -5743.84, 13.84], "entry": null, "archetype": "h4_dlc_island_vault", "radius": 60, "default": true, "partOf": "cayoperico.island.main",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null,
     "variants": {
@@ -184,7 +184,7 @@
   {
     "id": "cayoperico.office.main", "name": "Compound office (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
-    "coords": [5010.1, -5753.55, 27.84], "entry": null, "archetype": "h4_dlc_island_office", "radius": 60, "default": true,
+    "coords": [5010.1, -5753.55, 27.84], "entry": null, "archetype": "h4_dlc_island_office", "radius": 60, "default": true, "partOf": "cayoperico.island.main",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
@@ -194,7 +194,7 @@
   {
     "id": "cayoperico.storage.north", "name": "Compound storage 1 (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
-    "coords": [5027.08, -5736.02, 16.87], "entry": null, "archetype": "h4_dlc_island_store_2", "radius": 60, "default": true,
+    "coords": [5027.08, -5736.02, 16.87], "entry": null, "archetype": "h4_dlc_island_store_2", "radius": 60, "default": true, "partOf": "cayoperico.island.main",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
@@ -204,7 +204,7 @@
   {
     "id": "cayoperico.storage.west", "name": "Compound storage 2 (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
-    "coords": [5008.73, -5785.76, 16.83], "entry": null, "archetype": "h4_dlc_island_store_3", "radius": 60, "default": true,
+    "coords": [5008.73, -5785.76, 16.83], "entry": null, "archetype": "h4_dlc_island_store_3", "radius": 60, "default": true, "partOf": "cayoperico.island.main",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
@@ -214,7 +214,7 @@
   {
     "id": "cayoperico.storage.east", "name": "Compound storage 3 (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
-    "coords": [5082.24, -5755.85, 14.83], "entry": null, "archetype": "h4_dlc_island_store_1", "radius": 60, "default": true,
+    "coords": [5082.24, -5755.85, 14.83], "entry": null, "archetype": "h4_dlc_island_store_1", "radius": 60, "default": true, "partOf": "cayoperico.island.main",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
@@ -224,7 +224,7 @@
   {
     "id": "cayoperico.hangar.airstrip", "name": "Airstrip hangar (Cayo Perico)", "family": "cayoperico", "group": "cayoperico",
     "dlc": "mpheist4", "minBuild": 2189, "enhancedOnly": false,
-    "coords": [4439.82, -4461.72, 4.7], "entry": null, "archetype": "h4_airstrip_hanger", "radius": 60, "default": true,
+    "coords": [4439.82, -4461.72, 4.7], "entry": null, "archetype": "h4_airstrip_hanger", "radius": 60, "default": true, "partOf": "cayoperico.island.main",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],

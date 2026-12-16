@@ -29,6 +29,7 @@ function Describe.summary(entry, enabled, ok, reason, build)
         reason = reason,
         needBuild = build,
         enabled = enabled,
+        switchable = DisDevIpl.Choices.switchable(entry),
     }
 end
 
@@ -50,6 +51,7 @@ function Describe.addDetails(d, entry)
     d.tints = copy(entry.tints)
     d.variants = copy(entry.variants)
     d.options = copy(entry.options)
+    d.partOf = entry.partOf
     return d
 end
 

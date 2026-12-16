@@ -67,7 +67,7 @@ ok, reason, detail = exports['disdev-ipl']:SetEnabled(id, state, opts)
 enabled, reason = exports['disdev-ipl']:IsEnabled(id)
 ```
 
-Încarcă (`true`) sau descarcă (`false`) un interior pentru toți jucătorii. Interioarele care împart același loc (`exclusiveWith`) se descarcă reciproc. `IsEnabled` este `true` doar dacă interiorul este activat și disponibil pe acest build.
+Încarcă (`true`) sau descarcă (`false`) un interior pentru toți jucătorii. Interioarele care împart același loc (`exclusiveWith`) se descarcă reciproc. `IsEnabled` este `true` doar dacă interiorul este activat și disponibil pe acest build. Încăperile pe care jocul le are mereu pe hartă nu au comutator (`switchable` este `false` în `GetInterior`): `SetEnabled(id, false)` răspunde `not_switchable`.
 
 ```lua
 exports['disdev-ipl']:SetEnabled('world.event.ufo', true)
@@ -97,7 +97,7 @@ exports['disdev-ipl']:SetPlayerView(guest, 'apartment.penthouse.eclipse1', nil)
 list = exports['disdev-ipl']:ListInteriors(filter)
 ```
 
-`filter` este opțional: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Fiecare element: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled`.
+`filter` este opțional: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Fiecare element: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled, switchable`.
 
 ```lua
 for _, interior in ipairs(exports['disdev-ipl']:ListInteriors({ available = true })) do
@@ -124,7 +124,7 @@ exports['disdev-ipl']:SetPassage(true)
 interior, reason = exports['disdev-ipl']:GetInterior(id)
 ```
 
-Intrarea completă din catalog și starea ei: câmpurile din `ListInteriors` plus `coords` (vector3), `entry` (vector4 sau nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `exclusiveWith`, `verified` și `choices` (alegerile efective).
+Intrarea completă din catalog și starea ei: câmpurile din `ListInteriors` plus `coords` (vector3), `entry` (vector4 sau nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `partOf`, `keptBy`, `exclusiveWith`, `verified` și `choices` (alegerile efective).
 
 ```lua
 local office = exports['disdev-ipl']:GetInterior('executive.office.arcadius')
@@ -140,6 +140,7 @@ print(office.coords, table.concat(office.styles.values, ', '))
 | `needs_build` | Interiorul are nevoie de un build de joc mai nou; `detail` este acel build. |
 | `enhanced_only` | Interiorul există doar pe GTA V Enhanced. |
 | `disabled` | Interiorul este în `Config.Disabled`. |
+| `not_switchable` | Locul face mereu parte din hartă, nimic nu s-ar schimba; `detail` este id-ul locului de care ține, dacă există (o încăpere de pe insula Cayo Perico). |
 | `invalid_player` | `SetPlayerView` a primit un jucător care nu este conectat. |
 | `too_many_views` | Prea multe vederi pentru acest jucător. |
 | `not_ready` | Prea multe apeluri în așteptare cât timp pornește disdev-ipl. |

@@ -10,7 +10,7 @@ generated: true
 # Installation
 
 {: .warning }
-Not tested in game yet. These steps describe version 1.0.0, which is not released yet.
+The menu and places of several families were checked in game, not all 270.
 
 ## Requirements
 

@@ -21,6 +21,7 @@ Watcher.near = Watcher.near or {} -- [id] = entry, inside the radius on the last
 Watcher.ready = Watcher.ready or {} -- [id] = interior handle once applied
 Watcher.dirty = Watcher.dirty or {} -- [id] = true: the choices changed, apply again
 Watcher.callbacks = Watcher.callbacks or {} -- [id] = { cb, ... } (OnReady)
+Watcher.off = Watcher.off or {} -- [id] = 'waiting' | 'done': decor of a place switched off, near the player
 Watcher.entered = Watcher.entered or {} -- [id] = game timer when the player came near
 Watcher.pinned = Watcher.pinned or {} -- [id] = { interior, at } pinned here while it was not ready
 Watcher.READY_WAIT_MS = 1500 -- longest wait for IsInteriorReady once pinned, then the place is applied anyway
@@ -50,7 +51,8 @@ end
 ---@param all? boolean
 function Watcher.releasePins(all)
     for id, p in pairs(Watcher.pinned) do
-        if (all or not Watcher.near[id]) and not DisDevIpl.Apply.isPlayerIn(p.interior) then
+        local used = Watcher.near[id] or Watcher.off[id] == 'waiting'
+        if (all or not used) and not DisDevIpl.Apply.isPlayerIn(p.interior) then
             UnpinInterior(p.interior)
             Watcher.pinned[id] = nil
         end
@@ -185,35 +187,96 @@ local function applyInterior(entry, interior)
     end
 end
 
----Tries to apply one interior the player is in. Returns false while the game is still loading it.
+---Interior of an entry once its entity sets can be written, or nil while the game is still loading it.
 ---@param entry table
----@return boolean done
-local function tryApply(entry)
+---@return integer|nil interior
+---@return boolean|nil conflict a custom MLO is there
+local function loadedInterior(entry)
     local Apply = DisDevIpl.Apply
-    if not DisDevIpl.Choices.needsInterior(entry) then
-        applyMapOnly(entry)
-        return true
-    end
     local interior = Apply.handleOf(entry)
     if interior == 0 or not IsValidInterior(interior) then
-        return false
+        return nil
     end
     if not IsInteriorReady(interior) then
         -- pinned, then a short wait; never ready after it = applied anyway (sets on, then RefreshInterior)
         if GetGameTimer() - Watcher.pin(entry.id, interior) < Watcher.READY_WAIT_MS then
-            return false
+            return nil
         end
     end
     if not Apply.isOurs(entry, interior) then
-        if Apply.isGameInterior(interior) then
-            -- another interior of the game answers here (its own is not streamed yet): not a custom MLO, wait
-            return false
-        end
-        Apply.markConflict(entry)
+        -- another interior of the game answers here (its own is not streamed yet): not a custom MLO, wait
+        return nil, not Apply.isGameInterior(interior)
+    end
+    return interior
+end
+
+---Tries to apply one interior the player is in. Returns false while the game is still loading it.
+---@param entry table
+---@return boolean done
+local function tryApply(entry)
+    if not DisDevIpl.Choices.needsInterior(entry) then
+        applyMapOnly(entry)
         return true
+    end
+    local interior, conflict = loadedInterior(entry)
+    if conflict then
+        DisDevIpl.Apply.markConflict(entry)
+        return true
+    elseif not interior then
+        return false
     end
     applyInterior(entry, interior)
     return true
+end
+
+---Place switched off by an admin whose room stays on the map: a player who comes later finds it without its decor,
+---like those who were there. Returns false while the game is still loading it.
+---@param entry table
+---@return boolean done
+local function tryClear(entry)
+    local id = entry.id
+    if Watcher.off[id] == 'done' or not DisDevIpl.Apply.isSwitchedOff(entry) then
+        return true
+    end
+    if not Watcher.off[id] then
+        DisDevIpl.Apply.dropRoom(entry)
+    end
+    if not DisDevIpl.Apply.roomLeft(entry) then
+        Watcher.off[id] = 'done'
+        return true
+    end
+    Watcher.off[id] = 'waiting'
+    local interior, conflict = loadedInterior(entry)
+    if interior then
+        DisDevIpl.Apply.clear(entry, interior)
+    end
+    if interior or conflict then
+        Watcher.off[id] = 'done'
+        return true
+    end
+    return false
+end
+
+---Forgets the places the player left: near and on (Watcher.near), or near and switched off (Watcher.off).
+---@param found table<string, table>
+local function leave(found)
+    local isActive = DisDevIpl.Apply.isActive
+    for id, entry in pairs(Watcher.near) do
+        if not found[id] or not isActive(entry) then
+            local handle = Watcher.ready[id]
+            if found[id] and handle and handle ~= 0 and IsValidInterior(handle) then
+                DisDevIpl.Apply.clear(entry, handle) -- switched off while the player is there
+                Watcher.off[id] = 'done'
+            end
+            onExit(entry)
+            Watcher.near[id] = nil
+        end
+    end
+    for id in pairs(Watcher.off) do
+        if not found[id] or isActive(found[id]) then
+            Watcher.off[id] = nil
+        end
+    end
 end
 
 ---One tick of the watcher. Returns the time to wait before the next one.
@@ -223,28 +286,26 @@ function Watcher.tick()
     local found = Watcher.inside(pos.x, pos.y, pos.z)
     local sleep = Watcher.IDLE_MS
     DisDevIpl.Specials.tick(pos, DisDevIpl.Apply.isActive)
-    for id, entry in pairs(Watcher.near) do
-        if not found[id] or not DisDevIpl.Apply.isActive(entry) then
-            local handle = Watcher.ready[id]
-            if found[id] and handle and handle ~= 0 and IsValidInterior(handle) then
-                DisDevIpl.Apply.clear(entry, handle) -- switched off while the player is there
-            end
-            onExit(entry)
-            Watcher.near[id] = nil
-        end
-    end
+    leave(found)
     local now = GetGameTimer()
     for id, entry in pairs(found) do
+        local done = true
         if DisDevIpl.Apply.isActive(entry) then
             if not Watcher.near[id] then
                 Watcher.near[id] = entry
                 Watcher.entered[id] = now
             end
             if Watcher.ready[id] == nil or Watcher.dirty[id] then
-                if not tryApply(entry) and now - (Watcher.entered[id] or now) < Watcher.LOADING_TIMEOUT_MS then
-                    sleep = Watcher.LOADING_MS
-                end
+                done = tryApply(entry)
             end
+        else
+            if not Watcher.off[id] then
+                Watcher.entered[id] = now
+            end
+            done = tryClear(entry)
+        end
+        if not done and now - (Watcher.entered[id] or now) < Watcher.LOADING_TIMEOUT_MS then
+            sleep = Watcher.LOADING_MS
         end
     end
     if next(Watcher.pinned) then
@@ -285,6 +346,6 @@ function Watcher.stop()
     for _, entry in pairs(Watcher.near) do
         onExit(entry)
     end
-    Watcher.near = {}
+    Watcher.near, Watcher.off = {}, {}
     Watcher.releasePins(true)
 end

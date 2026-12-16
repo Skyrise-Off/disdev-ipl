@@ -40,7 +40,7 @@
     "id": "mansions.basement.vinewood", "name": "Vinewood Residence basement", "family": "mansions", "group": "online",
     "dlc": "mp2025_02", "minBuild": 3751, "enhancedOnly": false,
     "coords": [547.4955, 734.136, 190.5045], "entry": null, "archetype": "m25_2_int_mansion_2", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": ["m25_2_ch2_04_mansion_interior_b"], "room": ["m25_2_ch2_04_mansion_interior_b"], "byStyle": {} },
     "styles": null,
     "variants": {
       "vault": { "default": "open", "values": { "open": { "sets": ["set_vault_door_open"] }, "closed": { "sets": ["set_vault_door_closed"] } } },
@@ -88,7 +88,7 @@
     "id": "mansions.basement.richman", "name": "Richman Villa basement", "family": "mansions", "group": "online",
     "dlc": "mp2025_02", "minBuild": 3751, "enhancedOnly": false,
     "coords": [-1649.63, 480.9779, 117.3645], "entry": null, "archetype": "m25_2_int_mansion_2", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": ["m25_2_ch1_06e_mansion_interior_c"], "room": ["m25_2_ch1_06e_mansion_interior_c"], "byStyle": {} },
     "styles": null,
     "variants": {
       "vault": { "default": "open", "values": { "open": { "sets": ["set_vault_door_open"] }, "closed": { "sets": ["set_vault_door_closed"] } } },
@@ -136,7 +136,7 @@
     "id": "mansions.basement.tongva", "name": "Tongva Estate basement", "family": "mansions", "group": "online",
     "dlc": "mp2025_02", "minBuild": 3751, "enhancedOnly": false,
     "coords": [-2587.496, 1893.193, 155.5183], "entry": null, "archetype": "m25_2_int_mansion_2", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": ["m25_2_ch1_09_mansion_interior_b"], "room": ["m25_2_ch1_09_mansion_interior_b"], "byStyle": {} },
     "styles": null,
     "variants": {
       "vault": { "default": "open", "values": { "open": { "sets": ["set_vault_door_open"] }, "closed": { "sets": ["set_vault_door_closed"] } } },
@@ -155,7 +155,7 @@
   {
     "id": "mansions.garage.vinewood", "name": "Vinewood Residence garage", "family": "mansions", "group": "online",
     "dlc": "mp2025_02", "minBuild": 3751, "enhancedOnly": false,
-    "coords": [554.22, 767.0, 190.24], "entry": null, "archetype": "m25_2_int_mansion_garage", "radius": 60, "default": true,
+    "coords": [554.22, 767.0, 190.24], "entry": null, "archetype": "m25_2_int_mansion_garage", "radius": 60, "default": true, "partOf": "mansions.villa.vinewood",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
@@ -165,7 +165,7 @@
   {
     "id": "mansions.garage.richman", "name": "Richman Villa garage", "family": "mansions", "group": "online",
     "dlc": "mp2025_02", "minBuild": 3751, "enhancedOnly": false,
-    "coords": [-1678.04, 498.81, 117.1], "entry": null, "archetype": "m25_2_int_mansion_garage", "radius": 60, "default": true,
+    "coords": [-1678.04, 498.81, 117.1], "entry": null, "archetype": "m25_2_int_mansion_garage", "radius": 60, "default": true, "partOf": "mansions.villa.richman",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],
@@ -175,7 +175,7 @@
   {
     "id": "mansions.garage.tongva", "name": "Tongva Estate garage", "family": "mansions", "group": "online",
     "dlc": "mp2025_02", "minBuild": 3751, "enhancedOnly": false,
-    "coords": [-2564.21, 1917.33, 155.25], "entry": null, "archetype": "m25_2_int_mansion_garage", "radius": 60, "default": true,
+    "coords": [-2564.21, 1917.33, 155.25], "entry": null, "archetype": "m25_2_int_mansion_garage", "radius": 60, "default": true, "partOf": "mansions.villa.tongva",
     "ipls": { "base": [], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"],

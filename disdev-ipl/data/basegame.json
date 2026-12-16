@@ -493,7 +493,7 @@
     "archetype": "v_franklinshouse",
     "radius": 80,
     "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["apa_ch2_05c_interior_v_franklinshouse_milo_"], "byStyle": {} },
     "styles": { "default": "settled", "values": ["empty", "unpacking", "settled", "showhome"] },
     "styleSets": {
       "empty": [],
@@ -531,7 +531,7 @@
     "archetype": "v_franklins",
     "radius": 60,
     "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["lr_sc1_11_interior_v_franklins_milo_"], "byStyle": {} },
     "styles": { "default": "empty", "values": ["empty", "franklinstuff", "franklinleft"] },
     "styleSets": {
       "empty": [],
@@ -650,7 +650,7 @@
     "archetype": "v_strip3",
     "radius": 60,
     "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["lr_sc1_04_interior_v_strip3_milo_"], "byStyle": {} },
     "styles": null,
     "tint": null,
     "options": {

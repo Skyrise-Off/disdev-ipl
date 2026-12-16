@@ -390,6 +390,21 @@ function Choices.allIpls(entry)
     end)
 end
 
+---Every IPL that goes away with the place: the ones it loads and the one of its room, loaded by the game
+---(`ipls.room`). Shared table: read only.
+---@param entry table
+---@return table<string, boolean>
+function Choices.ownIpls(entry)
+    return fact(entry, 'ownIpls', function()
+        local set = {}
+        addAll(set, entry.ipls.room)
+        for name in pairs(Choices.allIpls(entry)) do
+            set[name] = true
+        end
+        return set
+    end)
+end
+
 -- Entity sets switched by a style, an option or a variant (a tint set outside of them is always on)
 local function managedSets(entry)
     return fact(entry, 'managedSets', function()
@@ -588,6 +603,54 @@ function Choices.setDelta(entry, plan, isActive)
     table.sort(activate)
     table.sort(deactivate)
     return activate, deactivate
+end
+
+---Sets of the style kept when a place is switched off: some interiors (the arcade) have their walls in them.
+---@param entry table
+---@param style string|nil
+---@return table<string, boolean>
+function Choices.keptSets(entry, style)
+    local keep = {}
+    addAll(keep, style and entry.styleSets[style])
+    return keep
+end
+
+---Does the factory decor hold something that goes away once the place is switched off?
+local function hasFactoryDecor(entry)
+    local effective = Choices.defaults(entry)
+    local keep = Choices.keptSets(entry, effective.style)
+    for set in pairs(Choices.plan(entry, effective).sets) do
+        if not keep[set] then
+            return true
+        end
+    end
+    return #Choices.objects(entry, effective) > 0
+end
+
+---Does switching the place off change anything for a player? False for the rooms of the base map with no IPL and no
+---decor of their own: nothing known takes them away. One source for the menu, the exports and the console: never a list of exceptions.
+---@param entry table
+---@return boolean
+function Choices.switchable(entry)
+    return fact(entry, 'switchable', function()
+        return next(Choices.ownIpls(entry)) ~= nil
+            or #entry.ipls.remove > 0
+            or #entry.special > 0
+            or hasFactoryDecor(entry)
+    end)
+end
+
+---Does the room itself stay on the map once the place is switched off (only its decor or its outside goes away)?
+---Measured in game for the places with IPLs (`roomStays` in the catalogue), certain for those without any.
+---@param entry table
+---@return boolean
+function Choices.roomStays(entry)
+    return fact(entry, 'roomStays', function()
+        if entry.roomStays ~= nil then
+            return entry.roomStays
+        end
+        return Choices.needsInterior(entry) and next(Choices.ownIpls(entry)) == nil
+    end)
 end
 
 ---Does the interior need the interior search (entity set, tint, timecycle, sign or special behaviour)?

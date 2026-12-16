@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Ještě netestováno ve hře. Verze 1.0.0 není vydána: katalog a kód projdou offline testy, kontrola ve hře přijde před prvním vydáním.
+Menu a místa z několika rodin byly ověřeny ve hře, ne všech 270.
 
 - **270 interiérů** v 31 rodinách, od základní hry po The Kortz Center Heist (build hry 3889).
 - **Samostatný**: funguje s ESX, QBCore, Qbox, jiným frameworkem i bez něj. Bez databáze, bez závislostí.
@@ -122,7 +122,7 @@ Podrobnosti: [Instalace](installation.md).
 |---|---:|---:|---|
 | **Místa** | 172 | **270** (+98) | Položky našeho katalogu; u bob74_ipl ty, jejichž zdroje uvádějí soubor bob74_ipl (otevřené pull requesty nepočítány). |
 | **Entity sety** | 870 | **1292** (+422) | Různé názvy entity setů našeho katalogu; u bob74_ipl ty, které jsou zapsané i v jeho souborech Lua. |
-| **Názvy IPL** | 369 | **629** (+260) | Různé názvy IPL našeho katalogu; u bob74_ipl ty, které jsou zapsané i v jeho souborech Lua. |
+| **Názvy IPL** | 363 | **679** (+316) | Různé názvy IPL našeho katalogu; u bob74_ipl ty, které jsou zapsané i v jeho souborech Lua. |
 | **Jachty** | 2 | **44** (+42) | Místa se slovem „yacht“ v id; u bob74_ipl ta, která načítá. |
 | **Stavy světa z příběhu** | 0 | **12** (+12) | Místa <code>world.state.*</code> (stavy mapy nastavené příběhovými misemi); u bob74_ipl ta, která načítá. |
 

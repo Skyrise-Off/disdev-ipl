@@ -44,6 +44,7 @@ end
 dofile(root .. '/tests/data.lua')(t)
 dofile(root .. '/tests/logic.lua')(t)
 dofile(root .. '/tests/menu.lua')(t)
+dofile(root .. '/tests/switch.lua')(t)
 
 write(('%d passed, %d failed\n'):format(passed, failed))
 os.exit(failed == 0 and 0 or 1)

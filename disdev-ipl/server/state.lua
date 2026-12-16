@@ -7,6 +7,7 @@
 --       r = revision,
 --       i = { [id] = compact choices },  -- Config.Interiors under the console / API choices, defaults left out
 --       e = { [id] = true|false },       -- enabled state when it differs from the catalogue `default`
+--       o = { [id] = true },             -- switched off by an admin: its IPLs go away even if the game loaded them
 --       x = { [id] = true },             -- Config.Disabled: never touched by the clients
 --       s = true|false,                  -- Config.Signage
 --   }
@@ -81,14 +82,64 @@ function State.defaultEnabled(entry)
     return entry.default and State.groups[entry.group] == true
 end
 
+---Can the place be switched on and off? Not when nothing would change (Choices.switchable).
+---@param entry table
+---@return boolean
+function State.switchable(entry)
+    return Ch().switchable(entry)
+end
+
+---Is the place on for everyone? One that cannot be switched off always is, or follows the place it is part of.
 ---@param entry table
 ---@return boolean
 function State.isEnabled(entry)
+    if not State.switchable(entry) then
+        local parent = entry.partOf and C().byId[entry.partOf]
+        return not parent or State.isEnabled(parent)
+    end
     local set = State.enabled[entry.id]
     if set ~= nil then
         return set
     end
     return State.defaultEnabled(entry)
+end
+
+---Is the decor of the place applied by the clients? A place that cannot be switched off: when its group is on, or as
+---soon as choices are set for it.
+---@param entry table
+---@return boolean
+function State.applied(entry)
+    if State.switchable(entry) then
+        return State.isEnabled(entry)
+    end
+    return State.defaultEnabled(entry) or State.config[entry.id] ~= nil or State.global[entry.id] ~= nil
+end
+
+---Other places that are on and want an IPL of this one: while it is off, they keep that part loaded.
+---@param entry table
+---@return string[]|nil ids nil when the place shares no IPL with another one
+function State.keptBy(entry)
+    local shared = C().shared[entry.id]
+    if not shared then
+        return nil
+    end
+    local out = {}
+    for _, id in ipairs(State.isEnabled(entry) and {} or shared) do
+        local other = C().byId[id]
+        if State.usable(other) and State.isEnabled(other) then
+            local wanted = Ch().planIpls(other, State.effective(other))
+            for _, name in ipairs(other.ipls.room) do
+                wanted[name] = true
+            end
+            for name in pairs(Ch().ownIpls(entry)) do
+                if wanted[name] then
+                    out[#out + 1] = id
+                    break
+                end
+            end
+        end
+    end
+    return out
 end
 
 ---Global layer of an interior: Config.Interiors under the console / API choices.
@@ -101,18 +152,22 @@ end
 ---Writes GlobalState now. Use State.publish() everywhere else (grouped writes).
 function State.write()
     State.revision = State.revision + 1
-    local i, e = {}, {}
+    local i, e, o = {}, {}, {}
     for _, entry in ipairs(C().list) do
         local id = entry.id
         if State.config[id] or State.global[id] then
             i[id] = Ch().compact(entry, State.globalLayer(id))
         end
-        local on = State.isEnabled(entry)
+        local on = State.applied(entry)
         if on ~= entry.default then
             e[id] = on
         end
+        if State.enabled[id] == false then
+            o[id] = true
+        end
     end
-    GlobalState[State.BAG_KEY] = { r = State.revision, i = i, e = e, x = State.untouched, s = Config.Signage ~= false }
+    GlobalState[State.BAG_KEY] =
+        { r = State.revision, i = i, e = e, o = o, x = State.untouched, s = Config.Signage ~= false }
 end
 
 ---Writes pending changes, then waits PUBLISH_MS before the next write (calls made meanwhile are grouped).
@@ -260,6 +315,12 @@ function State.setEnabled(id, on, persist)
     local entry, reason, detail = writable(id)
     if not entry then
         return false, reason, detail
+    end
+    if not State.switchable(entry) then
+        if State.isEnabled(entry) == on then
+            return true -- already so, and nothing to keep
+        end
+        return false, 'not_switchable', entry.partOf
     end
     if State.enabled[id] == on then
         return true -- same value: nothing to write or publish
@@ -459,6 +520,10 @@ local function readSaved()
             elseif rec.c then
                 U().log('saved choices of "%s" are no longer valid: removed', id)
                 rec.c = nil
+                DisDevIpl.Persist.save(id, rec)
+            end
+            if rec.e ~= nil and not State.switchable(entry) then
+                rec.e = nil -- saved before the place was known to have no switch
                 DisDevIpl.Persist.save(id, rec)
             end
             State.enabled[id] = rec.e

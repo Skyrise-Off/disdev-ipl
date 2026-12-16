@@ -6,7 +6,7 @@ Ja. disdev-ipl roept geen framework en geen inventory aan. Het werkt met elk fra
 
 ## Is het getest in de game?
 
-Nog niet. De catalogus en de code slagen voor de offline tests; elke interior wordt vóór de eerste release in de game gecontroleerd, en elke interior-pagina toont dan de build waarop hij is gecontroleerd.
+Deels. Het menu en plekken uit meerdere families zijn in de game gecontroleerd, niet elke plek. De catalogus en de code slagen ook voor de offline tests. Is een interior apart gecontroleerd, dan toont zijn pagina de build.
 
 ## Kan ik bob74_ipl houden?
 

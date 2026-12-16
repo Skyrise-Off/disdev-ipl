@@ -87,7 +87,7 @@ generated: true
 </div>
 
 {: .warning }
-Inte testad i spelet ännu. Version 1.0.0 är inte släppt: katalogen och koden klarar testerna offline, kontrollen i spelet görs före första releasen.
+Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270.
 
 - **270 interiörer** i 31 familjer, från basspelet till The Kortz Center Heist (spelbuild 3889).
 - **Fristående**: fungerar med ESX, QBCore, Qbox, vilket annat ramverk som helst eller inget. Ingen databas, inget beroende.
@@ -122,7 +122,7 @@ Detaljer: [Installation](installation.md).
 |---|---:|---:|---|
 | **Platser** | 172 | **270** (+98) | Poster i vår katalog; för bob74_ipl de vars källor nämner en fil i bob74_ipl (öppna pull requests räknas inte). |
 | **Entity sets** | 870 | **1292** (+422) | Olika entity set-namn i vår katalog; för bob74_ipl de som också står i dess Lua-filer. |
-| **IPL-namn** | 369 | **629** (+260) | Olika IPL-namn i vår katalog; för bob74_ipl de som också står i dess Lua-filer. |
+| **IPL-namn** | 363 | **679** (+316) | Olika IPL-namn i vår katalog; för bob74_ipl de som också står i dess Lua-filer. |
 | **Yachter** | 2 | **44** (+42) | Platser med "yacht" i sitt id; för bob74_ipl de som den laddar. |
 | **Världslägen i berättelsen** | 0 | **12** (+12) | Platser <code>world.state.*</code> (kartlägen som berättelsens uppdrag sätter); för bob74_ipl de som den laddar. |
 

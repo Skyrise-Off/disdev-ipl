@@ -1,7 +1,7 @@
 @@HERO@@
 
 {: .warning }
-Ještě netestováno ve hře. Verze 1.0.0 není vydána: katalog a kód projdou offline testy, kontrola ve hře přijde před prvním vydáním.
+Menu a místa z několika rodin byly ověřeny ve hře, ne všech 270.
 
 - **@@COUNT@@ interiérů** v @@FAMILIES@@ rodinách, od základní hry po The Kortz Center Heist (build hry 3889).
 - **Samostatný**: funguje s ESX, QBCore, Qbox, jiným frameworkem i bez něj. Bez databáze, bez závislostí.

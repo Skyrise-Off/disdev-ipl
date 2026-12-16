@@ -10,6 +10,8 @@ import en from '../../../locales/en.json';
 import fr from '../../../locales/fr.json';
 import previews from '../../../data/previews.json';
 import index from '../../../data/index.json';
+// places without a switch and rooms that stay: the list the Lua tests compare with Choices.switchable
+import switches from '../../../../tests/fixtures/switches.json';
 
 interface Tint {
   default: number;
@@ -31,6 +33,7 @@ interface Entry {
   variants?: Record<string, { default: string | null; values: Record<string, unknown> }>;
   options?: Record<string, { default?: boolean; sets?: string[] }>;
   signage?: string | null;
+  partOf?: string;
   coords?: number[];
   ipls?: { base?: string[]; byStyle?: Record<string, string[]> };
   exclusiveWith?: string[];
@@ -104,6 +107,12 @@ export interface MockOptions {
   build?: number;
 }
 
+const FIXED = new Set(switches.fixed);
+const ROOM_STAYS = new Set(switches.roomStays);
+
+/** IPL names of a place (base and styles), to find the places that share one. */
+const iplsOf = (e: Entry) => [...(e.ipls?.base ?? []), ...Object.values(e.ipls?.byStyle ?? {}).flat()];
+
 export class MockServer {
   entries: Entry[];
   byId: Map<string, Entry>;
@@ -164,6 +173,19 @@ export class MockServer {
     return { ok: true, reason: null, build: null };
   }
 
+  enabled(e: Entry): boolean {
+    if (!FIXED.has(e.id)) return this.state.get(e.id)!.enabled;
+    const parent = e.partOf ? this.byId.get(e.partOf) : undefined;
+    return !parent || this.enabled(parent);
+  }
+
+  keptBy(e: Entry) {
+    const mine = new Set(iplsOf(e));
+    const sharing = this.entries.filter((o) => o.id !== e.id && iplsOf(o).some((n) => mine.has(n)));
+    if (!sharing.length) return undefined;
+    return this.enabled(e) ? [] : sharing.filter((o) => this.enabled(o)).map((o) => ({ id: o.id, name: o.name }));
+  }
+
   modified(e: Entry): boolean {
     const s = this.state.get(e.id)!;
     return s.enabled !== e.default || !same(s.choices, defaults(e));
@@ -180,9 +202,10 @@ export class MockServer {
       available: u.ok,
       reason: u.reason,
       needBuild: u.build,
-      enabled: u.ok && s.enabled,
+      enabled: u.ok && this.enabled(e),
       modified: this.modified(e),
       style: s.choices.style ?? null,
+      keptBy: this.keptBy(e),
       picture: this.pictures[e.id]?.main ?? null,
     };
   }
@@ -228,6 +251,9 @@ export class MockServer {
     const detail: InteriorDetail = {
       ...this.summary(e),
       default: e.default,
+      switchable: !FIXED.has(e.id),
+      roomStays: ROOM_STAYS.has(e.id),
+      partOf: e.partOf ? { id: e.partOf, name: this.byId.get(e.partOf)!.name } : null,
       styles: e.styles ? clone(e.styles) : null,
       tint: e.tint ? { min: e.tint.min, max: e.tint.max, default: e.tint.default } : null,
       tints: keys(e.tints).map((name) => ({ name, ...e.tints![name] })),
@@ -297,6 +323,7 @@ export class MockServer {
     if (!this.hit()) return this.refuse('too_fast');
     const e = this.byId.get(id);
     if (!e) return this.refuse('unknown_interior');
+    if (FIXED.has(id)) return this.refuse('not_switchable');
     const ids = [id, ...(on ? (e.exclusiveWith ?? []) : [])].filter((x) => this.byId.has(x));
     const items = ids.map((x) => ({ id: x, before: this.snap(x) }));
     this.state.get(id)!.enabled = on;
@@ -402,6 +429,14 @@ export class MockServer {
   }
 
   /** A change made by another admin: the message `changed` the page receives. */
+  /** rows that depend on `id`: same IPL, or come with it (Catalogue.related) */
+  related(id: string) {
+    const mine = new Set(iplsOf(this.byId.get(id)!));
+    return this.entries
+      .filter((o) => o.id !== id && (o.partOf === id || iplsOf(o).some((n) => mine.has(n))))
+      .map((o) => ({ id: o.id, summary: this.summary(o) }));
+  }
+
   otherAdmin(id: string, patch: Patch) {
     const e = this.byId.get(id);
     if (!e) return null;

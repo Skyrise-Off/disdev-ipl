@@ -1,7 +1,7 @@
 @@HERO@@
 
 {: .warning }
-Inte testad i spelet ännu. Version 1.0.0 är inte släppt: katalogen och koden klarar testerna offline, kontrollen i spelet görs före första releasen.
+Menyn och platser från flera familjer har kontrollerats i spelet, inte alla 270.
 
 - **@@COUNT@@ interiörer** i @@FAMILIES@@ familjer, från basspelet till The Kortz Center Heist (spelbuild 3889).
 - **Fristående**: fungerar med ESX, QBCore, Qbox, vilket annat ramverk som helst eller inget. Ingen databas, inget beroende.

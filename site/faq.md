@@ -15,7 +15,7 @@ Yes. disdev-ipl calls no framework and no inventory. It works the same with any 
 
 ## Has it been tested in game?
 
-Not yet. The catalogue and the code pass the offline tests; every interior is checked in game before the first release, and each interior page will then show the build it was checked on.
+In part. The menu and places of several families were checked in game, not every place. The catalogue and the code also pass the offline tests. When an interior was checked one by one, its page shows the build.
 
 ## Can I keep bob74_ipl?
 

@@ -1,7 +1,7 @@
 # Installatie
 
 {: .warning }
-Nog niet getest in de game. Deze stappen beschrijven versie 1.0.0, die nog niet is uitgebracht.
+Het menu en plekken uit meerdere families zijn in de game gecontroleerd, niet alle 270.
 
 ## Vereisten
 

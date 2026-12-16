@@ -16,7 +16,7 @@ Da. disdev-ipl nu apelează niciun framework și niciun inventar. Funcționează
 
 ## A fost testat în joc?
 
-Încă nu. Catalogul și codul trec testele offline; fiecare interior este verificat în joc înainte de prima versiune, iar pagina fiecărui interior va arăta atunci build-ul pe care a fost verificat.
+Parțial. Meniul și locuri din mai multe familii au fost verificate în joc, nu fiecare loc. Catalogul și codul trec și testele offline. Când un interior a fost verificat separat, pagina lui arată build-ul.
 
 ## Pot păstra bob74_ipl?
 

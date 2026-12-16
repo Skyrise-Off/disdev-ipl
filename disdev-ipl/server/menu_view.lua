@@ -27,11 +27,21 @@ function Menu.canTeleport(src)
     return D.enabled() and IsPlayerAceAllowed(tostring(src), D.ACE) and true or false
 end
 
+---Id and English name of places, as the page expects them.
+local function named(ids)
+    local out = {}
+    for i, id in ipairs(ids) do
+        out[i] = { id = id, name = DisDevIpl.Catalogue.byId[id].name }
+    end
+    return out
+end
+
 ---Row of the list for one interior (docs/NUI.md 4.1). `picture` is added by the client.
 ---@param entry table
 ---@return table
 function Menu.summary(entry)
     local ok, reason, build = S().usable(entry)
+    local keptBy = S().keptBy(entry)
     return {
         id = entry.id,
         name = entry.name,
@@ -43,6 +53,7 @@ function Menu.summary(entry)
         enabled = ok and S().isEnabled(entry) or false,
         modified = S().modified(entry.id),
         style = S().style(entry),
+        keptBy = keptBy and named(keptBy) or nil,
     }
 end
 
@@ -205,6 +216,9 @@ function Menu.detail(entry, src)
     local d = Menu.summary(entry)
     local styles, tint = entry.styles, entry.tint
     d.default = S().defaultEnabled(entry) == true
+    d.switchable = S().switchable(entry)
+    d.roomStays = DisDevIpl.Choices.roomStays(entry)
+    d.partOf = entry.partOf and named({ entry.partOf })[1] or nil
     d.styles = styles and { default = styles.default, values = U().copy(styles.values) } or nil
     d.tint = tint and { min = tint.min, max = tint.max, default = tint.default } or nil
     d.tints = tintsOf(entry)

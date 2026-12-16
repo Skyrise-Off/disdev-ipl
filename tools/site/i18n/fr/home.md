@@ -1,7 +1,7 @@
 @@HERO@@
 
 {: .warning }
-Pas encore testé en jeu. La version 1.0.0 n'est pas publiée : le catalogue et le code passent les tests hors ligne, la vérification en jeu a lieu avant la première version.
+Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270.
 
 - **@@COUNT@@ intérieurs** dans @@FAMILIES@@ familles, du jeu de base à The Kortz Center Heist (build du jeu 3889).
 - **Autonome** : fonctionne avec ESX, QBCore, Qbox, n'importe quel autre framework ou aucun. Pas de base de données, pas de dépendance.

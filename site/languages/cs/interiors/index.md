@@ -176,7 +176,7 @@ generated: true
 270 interiérů v 31 rodinách, načtených z katalogu resourcu (<code>disdev-ipl/data/*.json</code>). Názvy zůstávají anglické, jak jsou ve hře. Vyber rodinu:
 
 {: .note }
-Ještě netestováno ve hře: entity sety pocházejí z bob74_ipl a skriptů hry a před prvním vydáním se ve hře ověří.
+Menu a místa z několika rodin byly ověřeny ve hře, ne všech {COUNT}. Entity sety pocházejí z bob74_ipl a skriptů hry.
 
 <h2 id="base">Základní hra a příběh <span class="dd-count">62</span></h2>
 

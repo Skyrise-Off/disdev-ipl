@@ -21,7 +21,7 @@
 </div>
 
 <!-- release-status:start -->
-> **Pas encore testé en jeu.** La version 1.0.0 n'est pas sortie : le catalogue et le code passent les tests hors jeu ; chaque intérieur est vérifié en jeu avant la première version.
+> **Vérifié en jeu en partie.** Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270. La version 1.0.0 n'est pas encore sortie ; le catalogue et le code passent les tests hors jeu.
 <!-- release-status:end -->
 
 > **Sans lien avec Rockstar Games ni Take-Two Interactive, qui ne la soutiennent pas.** Cette ressource ne livre aucun fichier du jeu : chaque IPL, intérieur et entity set est chargé par son nom depuis le jeu du joueur.
@@ -52,7 +52,7 @@
 |---|---:|---:|---|
 | **Lieux** | 172 | **270** (+98) | Entrées de notre catalogue ; pour bob74_ipl, celles dont les sources citent un fichier de bob74_ipl (pull requests ouvertes non comptées). |
 | **Entity sets** | 870 | **1292** (+422) | Noms d'entity sets distincts de notre catalogue ; pour bob74_ipl, ceux qui sont aussi écrits dans ses fichiers Lua. |
-| **Noms d'IPL** | 369 | **629** (+260) | Noms d'IPL distincts de notre catalogue ; pour bob74_ipl, ceux qui sont aussi écrits dans ses fichiers Lua. |
+| **Noms d'IPL** | 363 | **679** (+316) | Noms d'IPL distincts de notre catalogue ; pour bob74_ipl, ceux qui sont aussi écrits dans ses fichiers Lua. |
 | **Yachts** | 2 | **44** (+42) | Lieux dont l'id contient « yacht » ; pour bob74_ipl, ceux qu'il charge. |
 | **États du monde de l'histoire** | 0 | **12** (+12) | Lieux `world.state.*` (états de la carte posés par les missions de l'histoire) ; pour bob74_ipl, ceux qu'il charge. |
 
@@ -107,9 +107,8 @@ Chaque export avec sa signature et un exemple : [API développeur](https://skyri
 
 Liste honnête pour la version 1.0.0 :
 
-<!-- release-status:start -->
-- **Pas encore testé en jeu.** Le catalogue et le code passent seulement les tests hors jeu. La première vérification en jeu a lieu avant la première version.
-<!-- release-status:end -->
+- **Tous les lieux n'ont pas été vérifiés en jeu.** Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270 ; le catalogue et le code passent les tests hors jeu. La page de chaque lieu dit s'il a été vérifié.
+- **15 lieux n'ont pas d'interrupteur** : rien ne retire ces pièces de la carte, ou elles vont avec un autre lieu (l'île de Cayo Perico, une villa). Le menu garde leurs options.
 - **Performances non mesurées.** La ressource est conçue pour ne rien faire au repos, mais aucun chiffre du resmon n'est annoncé : aucun n'a encore été mesuré en jeu.
 - **19 défauts connus de la carte du jeu ne sont pas corrigés** (trous dans les collisions, objets absents, portes fermées de la carte d'origine). Ils sont listés avec leur emplacement dans [docs/known-map-defects.md](docs/known-map-defects.md) (en anglais). DisDev IPL ne livre aucun fichier de carte, de collision ou de modèle ; la plupart demandent un éditeur 3D. Toute aide est bienvenue.
 - **139 des 270 lieux n'ont pas de point d'arrivée** (`entry` est vide dans le catalogue). Pour eux, la téléportation du menu et de `/ipldebug` cherche un sol sous les coordonnées du lieu ; sans sol, le joueur reste où il était et en est informé. Pour 124 autres lieux, le point d'arrivée est un candidat lu dans les fichiers du jeu, gardé seulement si un sol avec de la place est juste en dessous ; 7 autres viennent des scripts du jeu. Aucun n'est encore mesuré en jeu. Mesurer un point en jeu tient en une commande (`/ipldebug entry`).

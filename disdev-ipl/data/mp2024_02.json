@@ -12,7 +12,7 @@
     "id": "sabotage.factory.main", "name": "Garment factory (hacker basement)", "family": "sabotage", "group": "online",
     "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
     "coords": [752.31, -997.24, -47.0], "entry": [745.8, -993.12, -46.38, 0.0], "entryVerified": false, "archetype": "m24_2_int_hacker_basement", "radius": 80, "default": true,
-    "ipls": { "base": ["m24_2_garment_factory"], "byStyle": {} },
+    "ipls": { "base": ["m24_2_garment_factory"], "room": ["m24_2_int_placement_interior_int_hacker_basement_milo_"], "byStyle": {} },
     "styles": null, "tint": null,
     "options": {
       "trophy_egg": { "sets": ["set_pent_rob_egg"], "default": false },
@@ -39,7 +39,7 @@
     "id": "sabotage.office.main", "name": "Agents of Sabotage office", "family": "sabotage", "group": "online",
     "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
     "coords": [2149.71, 4787.76, -47.0], "entry": [2153.5, 4788.41, -45.9, 0.0], "entryVerified": false, "archetype": "m24_2_int_office_gen", "radius": 60, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m24_2_int_placement_interior_int_office_gen_milo_"], "byStyle": {} },
     "styles": null,
     "tint": null,
     "options": {
@@ -71,7 +71,7 @@
     "id": "sabotage.garage.hacker", "name": "Hacker garage (unmanaged by bob74)", "family": "sabotage", "group": "online",
     "dlc": "mp2024_02", "minBuild": 3407, "enhancedOnly": false,
     "coords": [750.9006, -990.05505, -67.75383], "entry": [744.47, -1005.1, -63.75, 0.0], "entryVerified": false, "archetype": "m24_2_int_hacker_garage", "radius": 80, "default": true,
-    "ipls": { "base": [], "byStyle": {} },
+    "ipls": { "base": [], "room": ["m24_2_int_placement_interior_int_hacker_garage_milo_"], "byStyle": {} },
     "styles": null, "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S2"], "verified": null,
     "notes": "Under the garment factory. Entity sets to extract from S5."

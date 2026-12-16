@@ -21,7 +21,7 @@
 </div>
 
 <!-- release-status:start -->
-> **Not tested in game yet.** Version 1.0.0 is not released: the catalogue and the code pass the offline tests; every interior is checked in game before the first release.
+> **Checked in game in part.** The menu and places of several families were checked in game, not all 270. Version 1.0.0 is not released yet; the catalogue and the code pass the offline tests.
 <!-- release-status:end -->
 
 > **Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.** This resource ships no file of the game: every IPL, interior and entity set is loaded by name from the player's own game.
@@ -52,7 +52,7 @@
 |---|---:|---:|---|
 | **Places** | 172 | **270** (+98) | Entries of our catalogue; for bob74_ipl, those whose sources name a bob74_ipl file (open pull requests not counted). |
 | **Entity sets** | 870 | **1292** (+422) | Distinct entity set names of our catalogue; for bob74_ipl, those also written in its Lua files. |
-| **IPL names** | 369 | **629** (+260) | Distinct IPL names of our catalogue; for bob74_ipl, those also written in its Lua files. |
+| **IPL names** | 363 | **679** (+316) | Distinct IPL names of our catalogue; for bob74_ipl, those also written in its Lua files. |
 | **Yachts** | 2 | **44** (+42) | Places with "yacht" in their id; for bob74_ipl, those it loads. |
 | **Story world states** | 0 | **12** (+12) | Places `world.state.*` (map states set by the story missions); for bob74_ipl, those it loads. |
 
@@ -107,9 +107,8 @@ Every export with its signature and an example: [Developer API](https://skyrise-
 
 Honest list for version 1.0.0:
 
-<!-- release-status:start -->
-- **Not tested in game yet.** The catalogue and the code pass the offline tests only. The first in-game check comes before the first release.
-<!-- release-status:end -->
+- **Not every place was checked in game.** The menu and places of several families were checked in game, not all 270; the catalogue and the code pass the offline tests. The page of each place says when it was checked.
+- **15 places have no switch**: nothing takes these rooms off the map, or they come with another place (the Cayo Perico island, a villa). The menu keeps their options.
 - **Performance is not measured.** The resource is built to do nothing at rest, but no resource monitor figure is announced: none has been measured in game yet.
 - **19 known defects of the game map are not fixed** (holes in the collision, missing props, closed doors of the original map). They are listed with their place in [docs/known-map-defects.md](docs/known-map-defects.md). DisDev IPL ships no map, collision or model file; most of them need a 3D editor. Help is welcome.
 - **139 of the 270 places have no arrival point** (`entry` is empty in the catalogue). For these, the teleport of the menu and of `/ipldebug` looks for a floor under the coordinates of the place; if it finds none, the player stays where he was and is told. For 124 other places the arrival point is a candidate read from the game files, kept only when a floor with room is right under it; 7 more come from the game scripts. None of them is measured in game yet. Measuring one in game takes one command (`/ipldebug entry`).

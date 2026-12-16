@@ -1,7 +1,7 @@
 # Instalare
 
 {: .warning }
-Netestat încă în joc. Acești pași descriu versiunea 1.0.0, care nu este încă lansată.
+Meniul și locuri din mai multe familii au fost verificate în joc, nu toate cele 270.
 
 ## Cerințe
 

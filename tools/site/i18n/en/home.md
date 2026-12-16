@@ -1,7 +1,7 @@
 @@HERO@@
 
 {: .warning }
-Not tested in game yet. Version 1.0.0 is not released: the catalogue and the code pass the offline tests, the in-game check comes before the first release.
+The menu and places of several families were checked in game, not all 270.
 
 - **@@COUNT@@ interiors** in @@FAMILIES@@ families, from the base game to The Kortz Center Heist (game build 3889).
 - **Standalone**: works with ESX, QBCore, Qbox, any other framework or none. No database, no dependency.

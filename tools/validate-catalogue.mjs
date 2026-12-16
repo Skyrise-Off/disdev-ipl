@@ -98,6 +98,7 @@ const KNOWN_KEYS = new Set([
   'id', 'name', 'family', 'group', 'dlc', 'minBuild', 'enhancedOnly', 'coords', 'entry', 'entryVerified', 'archetype',
   'radius', 'default', 'ipls', 'styles', 'styleSets', 'variants', 'tint', 'tints', 'options',
   'timecycles', 'exclusiveWith', 'signage', 'special', 'sources', 'verified', 'notes', 'yacht',
+  'roomStays', 'partOf',
 ]);
 const REQUIRED_KEYS = [
   'id', 'name', 'family', 'group', 'dlc', 'minBuild', 'enhancedOnly', 'coords', 'entry', 'archetype',
@@ -312,7 +313,8 @@ for (const { file, entry: e } of all) {
       for (const r of remove) if (base.some((b) => b.toLowerCase() === r.toLowerCase())) err(where, `"${r}" is both requested and removed`);
       iplNames.push(...remove);
     }
-    for (const k of Object.keys(e.ipls)) if (!['base', 'byStyle', 'remove'].includes(k)) warn(where, `unknown ipls field "${k}"`);
+    if ('room' in e.ipls) iplNames.push(...checkStringList(where, e.ipls.room, 'ipls.room'));
+    for (const k of Object.keys(e.ipls)) if (!['base', 'byStyle', 'remove', 'room'].includes(k)) warn(where, `unknown ipls field "${k}"`);
   }
 
   // styles
@@ -433,6 +435,8 @@ for (const { file, entry: e } of all) {
   }
   if (!Array.isArray(e.sources) || e.sources.length === 0 || !e.sources.every(isStr)) err(where, 'sources must be a non-empty array of strings');
   if (e.verified !== null && !(isStr(e.verified) && /^\d+-(legacy|enhanced)$/.test(e.verified))) err(where, 'verified must be null or "<build>-legacy|enhanced"');
+  if (e.roomStays !== undefined && typeof e.roomStays !== 'boolean') err(where, 'roomStays must be true or false');
+  if (e.partOf !== undefined && !isStr(e.partOf)) err(where, 'partOf must be the id of another place');
   if (e.notes !== undefined && !isStr(e.notes)) err(where, 'notes must be a non-empty string');
 
   // the entry must do something

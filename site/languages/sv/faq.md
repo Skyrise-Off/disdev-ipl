@@ -16,7 +16,7 @@ Ja. disdev-ipl anropar inget ramverk och inget inventory. Det fungerar likadant 
 
 ## Har det testats i spelet?
 
-Inte ännu. Katalogen och koden klarar testerna offline; varje interiör kontrolleras i spelet före första releasen, och varje interiörsida visar sedan vilken build den kontrollerades på.
+Delvis. Menyn och platser från flera familjer har kontrollerats i spelet, inte varje plats. Katalogen och koden klarar också testerna offline. När en interiör har kontrollerats för sig visar dess sida vilken build.
 
 ## Kan jag behålla bob74_ipl?
 

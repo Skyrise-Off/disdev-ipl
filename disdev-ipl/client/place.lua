@@ -73,7 +73,7 @@ function Place.at(pos, handle)
         if keep then
             candidates[#candidates + 1] = {
                 entry = entry,
-                active = Apply.isActive(entry),
+                active = Apply.isPresent(entry),
                 available = available(entry),
             }
         end

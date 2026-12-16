@@ -16,7 +16,7 @@ Oui. disdev-ipl n'appelle ni framework ni inventaire. Il fonctionne pareil avec 
 
 ## A-t-il été testé en jeu ?
 
-Pas encore. Le catalogue et le code passent les tests hors ligne ; chaque intérieur est vérifié en jeu avant la première version, et chaque page d'intérieur indiquera alors le build sur lequel il a été vérifié.
+En partie. Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas tous les lieux. Le catalogue et le code passent aussi les tests hors ligne. Quand un intérieur a été vérifié un par un, sa page indique le build.
 
 ## Puis-je garder bob74_ipl ?
 

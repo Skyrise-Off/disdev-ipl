@@ -176,7 +176,7 @@ generated: true
 270 belső tér 31 családban, az erőforrás katalógusából olvasva (<code>disdev-ipl/data/*.json</code>). A nevek a játék angol nevei maradnak. Válassz egy családot:
 
 {: .note }
-Játékban még nem tesztelve: az entity setek a bob74_ipl-ből és a játék scriptjeiből származnak, és az első kiadás előtt játékban ellenőrizzük őket.
+A menüt és több család helyeit ellenőriztük játékban, de nem mind a {COUNT} helyet. Az entity setek a bob74_ipl-ből és a játék scriptjeiből származnak.
 
 <h2 id="base">Alapjáték és történet <span class="dd-count">62</span></h2>
 

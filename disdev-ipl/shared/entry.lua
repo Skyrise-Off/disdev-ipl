@@ -85,6 +85,8 @@ local function readIpls(e, raw)
         byStyle = {},
         -- removed while the interior is active, given back when it is not (FIB fountain, Zancudo gates)
         remove = names(ipls.remove, 'ipls.remove'),
+        -- file that places the room, loaded by the game itself: never requested, taken away when an admin switches off
+        room = names(ipls.room, 'ipls.room'),
     }
     for style, list in pairs(optional(ipls.byStyle) or {}) do
         e.ipls.byStyle[style] = DisDevIpl.Parse.names(list, 'ipls.byStyle.' .. tostring(style))
@@ -246,6 +248,19 @@ local function readTimecycles(e, raw)
     end
 end
 
+---What was measured in game about switching the place off (docs/catalogue-format.md, "Switch").
+local function readSwitch(e, raw)
+    if type(raw.roomStays) == 'boolean' then
+        e.roomStays = raw.roomStays
+    elseif optional(raw.roomStays) then
+        error('roomStays must be true or false', 0)
+    end
+    e.partOf = optional(raw.partOf)
+    if e.partOf ~= nil and type(e.partOf) ~= 'string' then
+        error('partOf must be the id of another interior', 0)
+    end
+end
+
 local function readExtras(e, raw)
     e.exclusiveWith = names(raw.exclusiveWith, 'exclusiveWith')
     e.signage = optional(raw.signage)
@@ -259,6 +274,7 @@ local function readExtras(e, raw)
             error(('special[%d] must be one line of text'):format(i), 0)
         end
     end
+    readSwitch(e, raw)
     e.verified = type(raw.verified) == 'string' and raw.verified or nil
     e.sources = type(raw.sources) == 'table' and raw.sources or {}
 end

@@ -16,7 +16,7 @@ Sí. disdev-ipl no llama a ningún framework ni inventario. Funciona igual con c
 
 ## ¿Se ha probado en el juego?
 
-Todavía no. El catálogo y el código pasan las pruebas offline; cada interior se comprueba en el juego antes de la primera versión, y entonces la página de cada interior mostrará la build con la que se comprobó.
+En parte. El menú y lugares de varias familias se han comprobado en el juego, no todos los lugares. El catálogo y el código también pasan las pruebas offline. Cuando un interior se ha comprobado individualmente, su página muestra la build.
 
 ## ¿Puedo mantener bob74_ipl?
 

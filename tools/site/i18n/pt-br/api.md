@@ -57,7 +57,7 @@ ok, reason, detail = exports['disdev-ipl']:SetEnabled(id, state, opts)
 enabled, reason = exports['disdev-ipl']:IsEnabled(id)
 ```
 
-Carrega (`true`) ou descarrega (`false`) um interior para todos os jogadores. Os interiores que dividem o mesmo lugar (`exclusiveWith`) se descarregam mutuamente. `IsEnabled` é `true` somente se o interior estiver ativado e disponível nesta build.
+Carrega (`true`) ou descarrega (`false`) um interior para todos os jogadores. Os interiores que dividem o mesmo lugar (`exclusiveWith`) se descarregam mutuamente. `IsEnabled` é `true` somente se o interior estiver ativado e disponível nesta build. As salas que o jogo sempre tem no mapa não têm interruptor (`switchable` é `false` em `GetInterior`): `SetEnabled(id, false)` responde `not_switchable`.
 
 ```lua
 exports['disdev-ipl']:SetEnabled('world.event.ufo', true)
@@ -87,7 +87,7 @@ exports['disdev-ipl']:SetPlayerView(guest, 'apartment.penthouse.eclipse1', nil)
 list = exports['disdev-ipl']:ListInteriors(filter)
 ```
 
-`filter` é opcional: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Cada item: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled`.
+`filter` é opcional: `{ family = 'executive', dlc = 'mpexecutive', available = true }`. Cada item: `id, name, family, dlc, group, minBuild, enhancedOnly, available, reason, needBuild, enabled, switchable`.
 
 ```lua
 for _, interior in ipairs(exports['disdev-ipl']:ListInteriors({ available = true })) do
@@ -114,7 +114,7 @@ exports['disdev-ipl']:SetPassage(true)
 interior, reason = exports['disdev-ipl']:GetInterior(id)
 ```
 
-A entrada completa do catálogo e seu estado: os campos de `ListInteriors` mais `coords` (vector3), `entry` (vector4 ou nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `exclusiveWith`, `verified` e `choices` (escolhas efetivas).
+A entrada completa do catálogo e seu estado: os campos de `ListInteriors` mais `coords` (vector3), `entry` (vector4 ou nil), `archetype`, `radius`, `ipls`, `styles`, `styleSets`, `tint`, `tints`, `variants`, `options`, `partOf`, `keptBy`, `exclusiveWith`, `verified` e `choices` (escolhas efetivas).
 
 ```lua
 local office = exports['disdev-ipl']:GetInterior('executive.office.arcadius')
@@ -130,6 +130,7 @@ print(office.coords, table.concat(office.styles.values, ', '))
 | `needs_build` | O interior precisa de uma build do jogo mais recente; `detail` é essa build. |
 | `enhanced_only` | O interior existe somente no GTA V Enhanced. |
 | `disabled` | O interior está em `Config.Disabled`. |
+| `not_switchable` | O lugar sempre faz parte do mapa, nada mudaria; `detail` é o id do lugar com o qual ele vem, se houver (uma sala da ilha de Cayo Perico). |
 | `invalid_player` | `SetPlayerView` recebeu um jogador que não está conectado. |
 | `too_many_views` | Visões demais para este jogador. |
 | `not_ready` | Chamadas demais em espera enquanto o disdev-ipl inicia. |

@@ -150,6 +150,8 @@ Empty Lua tables are sent as `[]`: read every map (`choices.tints`, `choices.opt
   "enabled": true,
   "modified": false,                    // changed by the menu, the console or a resource (filter "Modified")
   "style": "warm",                      // effective style, null when the interior has none
+  "keptBy": [ { "id": "...", "name": "..." } ], // places still on that keep an IPL of this one loaded while it is off
+                                        // ([] = none; absent = this place shares no IPL with another one)
   "picture": "dict/texture"             // main game picture, null = neutral card (added by the client)
 }
 ```
@@ -161,6 +163,9 @@ Summary fields, plus:
 ```jsonc
 {
   "default": true,                      // enabled when nobody changed it
+  "switchable": true,                   // false = switching it off would change nothing: no « Actif » switch (4.4)
+  "roomStays": false,                   // true = the room stays on the map once the place is off
+  "partOf": null,                       // { id, name } of the place it comes with (rooms of the Cayo Perico island)
   "styles": { "default": "warm", "values": ["warm", "rich"] },        // null = no style section
   "tint": { "min": 0, "max": 9, "default": 0 },                       // null = no tint section
   "tints": [ { "name": "walls", "min": 0, "max": 9, "default": 0 } ], // secondary tints (More options)
@@ -208,6 +213,23 @@ Summary fields, plus:
 }
 ```
 
+### 4.4 Switch
+
+`switchable` is worked out from the catalogue by `Choices.switchable` (`docs/catalogue-format.md`, "Switch"), the same for
+the menu, the exports and the console. The page never holds a list of places. One sentence at most, under the header of
+the sheet and at the top of the panel (`web/src/lib/switchNote.ts`):
+
+| Case | Shown |
+|---|---|
+| no switch, nothing to set | `switch_always`; no code, no reset |
+| no switch, comes with another place that is off (or nothing to set) | `switch_part_of` with its name |
+| no switch, settings | the settings only, no sentence |
+| off, `keptBy` not empty | `switch_kept_by` with the names |
+| off, `roomStays` | `switch_room_stays` |
+
+A place without a switch is always `enabled` (or follows `partOf`), so the list and the counters are right, and only its
+choices can make it `modified`. A change also sends `changed` for the places that share an IPL with it or come with it.
+
 ## 5. Refusal codes
 
 | `reason` | Text (key of `strings`) |
@@ -222,6 +244,7 @@ Summary fields, plus:
 | `needs_build` | `reason_needs_build` with `detail` = build |
 | `enhanced_only` | `reason_enhanced_only` |
 | `disabled` | `reason_disabled` |
+| `not_switchable` | `err_not_switchable` |
 | `unknown_interior`, `not_open`, `not_ready`, `too_large`, `error` | `err_generic` |
 
 ## 6. Texts
@@ -299,7 +322,7 @@ Copy to the clipboard is done by the page (hidden `textarea` + `document.execCom
 - Code section (detail and panel, folded by default): segmented `config` / `script` / `natives` (last choice in
   `localStorage` `disdev-ipl:code`), ask `snippet` again after each state change of the place only while unfolded.
   « Copier » sits in the header of the section. Panel: styles as compact rows, the active one brought into view when a
-  place opens; MLO or unavailable place: no « Actif » switch and no footer.
+  place opens; MLO or unavailable place: no « Actif » switch and no footer. Place without a switch: 4.4.
 
 ### 7.5 Pictures that follow the choices
 
