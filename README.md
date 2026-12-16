@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="site/assets/images/cards/places.webp" alt="DisDev IPL: every GTA V and GTA Online interior for FiveM" width="100%">
+<img src=".github/assets/cover.webp" alt="DisDev IPL: every GTA V and GTA Online interior for FiveM" width="100%">
 
 # DisDev IPL
 
