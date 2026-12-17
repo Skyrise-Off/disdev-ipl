@@ -7,6 +7,7 @@
 **Every GTA V and GTA Online interior and map state in one free FiveM resource, synced by the server.**
 
 [![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-ipl?style=for-the-badge&color=7C3AED&label=release)](https://github.com/Skyrise-Off/disdev-ipl/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Skyrise-Off/disdev-ipl/total?style=for-the-badge&color=7C3AED&label=downloads)](https://github.com/Skyrise-Off/disdev-ipl/releases)
 [![License](https://img.shields.io/badge/license-MIT-7C3AED?style=for-the-badge)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)

@@ -7,6 +7,7 @@
 **Tous les intérieurs et états de carte de GTA V et GTA Online dans une ressource FiveM gratuite, synchronisée par le serveur.**
 
 [![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-ipl?style=for-the-badge&color=7C3AED&label=release)](https://github.com/Skyrise-Off/disdev-ipl/releases/latest)
+[![Téléchargements](https://img.shields.io/github/downloads/Skyrise-Off/disdev-ipl/total?style=for-the-badge&color=7C3AED&label=t%C3%A9l%C3%A9chargements)](https://github.com/Skyrise-Off/disdev-ipl/releases)
 [![Licence](https://img.shields.io/badge/licence-MIT-7C3AED?style=for-the-badge)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-nous%20rejoindre-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-soutenir-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
