@@ -12,8 +12,11 @@ import { GamePicture } from './Picture';
 
 /** How the controls tell the screen about pictures (big picture of the detail, larger thumbnail of the panel). */
 export interface PictureHooks {
-  /** the pointer rests on a choice (null = it left); anchor = the element under the pointer */
-  hover: (shown: Shown | null, anchor?: HTMLElement | null) => void;
+  /**
+   * the pointer rests on a choice (null = it left); anchor = the element under the pointer. A choice without a
+   * picture is told by shown = null with an anchor, or with `choice` = true (no anchor known)
+   */
+  hover: (shown: Shown | null, anchor?: HTMLElement | null, choice?: boolean) => void;
   /** a control was clicked: its picture (null = a control without one) */
   picked: (shown: Shown | null) => void;
 }

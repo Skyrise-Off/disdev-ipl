@@ -27,7 +27,7 @@ cards_places:
   - title: "O’Neil ranch"
     url: "/hu/places/oneil-ranch.html"
     text: "Base game"
-    image: "/assets/images/places/world.farm.oneil/1-card.webp"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/5/5e/O%27NeilHouse-GTAV.png/revision/latest/scale-to-width-down/480"
   - title: "FIB building lobby"
     url: "/hu/places/fib-building-lobby.html"
     text: "Base game"

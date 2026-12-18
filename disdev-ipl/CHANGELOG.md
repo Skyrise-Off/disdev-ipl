@@ -2,6 +2,14 @@
 
 All notable changes of disdev-ipl. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- In-game photos of the places in the /ipl menu, the same ones as the site: on each list card, as the big picture of the detail, on the style cards (one photo per style when it exists) and in the "Photos" of the panel. Caption "In-game screenshot".
+- Every picture of the menu shows the choice on screen: with a style chosen, the big picture and its arrows show only photos of that style (no arrows when there is one photo); hovering a choice without a picture says "No picture of this option yet" instead of showing something else; the general pictures of the game website (often other places) only show for a place with nothing to choose.
+- Two sizes per photo: a sharp one (1024x576) loaded only for the big picture on screen, a small one for the cards. About 30 MB for 1037 photos; nothing is loaded or run while the menu is closed.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

@@ -12,6 +12,7 @@ import { pictureDots, styleShown, type Shown } from '../lib/pictureChoices';
 import { GamePicture } from './Picture';
 import { GalleryArrows, GalleryDots, galleryKeyDown } from './Gallery';
 import { galleryItems, useGallery } from '../lib/gallery';
+import { currentPictures, photoCover, pictureCaption } from '../lib/photos';
 import { CodeSection } from './Code';
 import { Controls } from './Controls';
 import { ModifiedDot, StateChips, subtitle } from './Catalogue';
@@ -20,6 +21,9 @@ import type { InteriorDetail, Patch } from '../types';
 
 /** a picture follows the pointer only once it rests on a choice (no picture request per card crossed) */
 export const HOVER_MS = 120;
+
+/** the pointer rests on a choice that has no picture: the big picture says so (never a picture of something else) */
+const NO_PICTURE: Shown = { ref: '', label: '' };
 
 export interface SheetActions {
   apply: (patch: Patch) => void;
@@ -70,19 +74,23 @@ export const Sheet = memo(function Sheet({
 
   const pics = useMemo<PictureHooks>(
     () => ({
-      hover: (shown) => {
+      hover: (shown, anchor, choice) => {
         window.clearTimeout(hoverTimer.current);
-        hoverTimer.current = window.setTimeout(() => setPreview(shown), HOVER_MS);
+        const next = shown ?? (anchor || choice ? NO_PICTURE : null);
+        hoverTimer.current = window.setTimeout(() => setPreview(next), HOVER_MS);
       },
       picked: (shown) => setClicked(shown),
     }),
     [],
   );
 
-  // big picture: hovered choice -> last clicked choice -> active style -> main picture -> neutral card
+  // big picture: hovered choice -> last clicked choice -> active style -> first picture of the choices on screen ->
+  // neutral card. A hovered choice without a picture shows the neutral card (docs/NUI.md 7.8).
   const active = detail.styles ? styleShown(t, detail, choices.style ?? detail.styles.default) : null;
-  const main = detail.pictures?.main ?? detail.picture ?? null;
-  const candidates = [preview, clicked, active, main ? { ref: main, label: '' } : null].filter((c): c is Shown => !!c);
+  const main = currentPictures(detail)[0] ?? null;
+  const candidates =
+    preview === NO_PICTURE ? [] : [preview, clicked, active, main ? { ref: main, label: '' } : null].filter((c): c is Shown => !!c);
+  const anyPicture = !!(photoCover(detail.id) || detail.picture || detail.pictures?.main);
   const caption = candidates.find((c) => c.ref === shownRef)?.label;
   // gallery: pictures of the current choices, main picture, pictures of the active style, other pictures (7.7)
   const gallery = useMemo(() => galleryItems(detail, pictureDots(t, detail)), [detail, t]);
@@ -105,10 +113,10 @@ export const Sheet = memo(function Sheet({
             family={detail.family}
             size="hero"
             title={name}
-            noPictureText={t('picture_none')}
+            noPictureText={anyPicture ? t('picture_none_option') : t('picture_none')}
             onShown={onShown}
           />
-          <figcaption className={`ipl-hero__caption${shownRef ? '' : ' is-hidden'}`}>{caption ? t('picture_game_of', caption) : t('picture_game')}</figcaption>
+          <figcaption className={`ipl-hero__caption${shownRef ? '' : ' is-hidden'}`}>{pictureCaption(t, shownRef, caption)}</figcaption>
           <GalleryArrows count={g.items.length} waiting={g.waiting} onMove={g.move} />
         </div>
         <GalleryDots items={g.items} index={g.index} reserve={gallery.length >= 2} onPick={g.pick} />

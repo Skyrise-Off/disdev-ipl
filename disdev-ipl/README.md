@@ -26,4 +26,4 @@ If a player can trigger one of your calls (a button, a menu), limit it on your s
 
 Full documentation, every interior with its styles and coordinates: https://github.com/Skyrise-Off/disdev-ipl
 
-MIT License, by DisDev (https://discord.gg/DrSNm7w7tP).
+MIT License, by DisDev (https://discord.gg/DrSNm7w7tP). The in-game photos of the menu (`web/build/photos`) are screenshots of the game by DisDev, game content © Rockstar Games / Take-Two Interactive: they are not under the MIT License.

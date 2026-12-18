@@ -35,7 +35,7 @@ export function GamePicture({
 }) {
   const box = useRef<HTMLDivElement>(null);
   const seen = useSeen(box, lazy);
-  const { url, ref } = usePictureRef(refs, { active: !lazy || seen, keepStale: size === 'hero' || size === 'peek' });
+  const { url, ref } = usePictureRef(refs, { active: !lazy || seen, keepStale: size === 'hero' || size === 'peek', big: size === 'hero' || size === 'peek' });
   const shown = typeof url === 'string';
   const known = url !== undefined;
   useEffect(() => {

@@ -29,6 +29,8 @@ The menu page is built with Vite into `disdev-ipl/web/build` (shipped in the rel
 - [Phosphor Icons](https://github.com/phosphor-icons/core) (`@phosphor-icons/core` 2.x), MIT License, Copyright (c) 2023 Phosphor Icons. The paths of the icons used are copied into the page at build time (`web/scripts/gen-glyphs.mjs`).
 - [React and React DOM](https://github.com/react/react) 19.x (with its dependency `scheduler`), MIT License, Copyright (c) Meta Platforms, Inc. and affiliates.
 
+The in-game photos of the places (`disdev-ipl/web/public/photos`, copied into `web/build/photos`; the same photos as the site in `site/assets/images/places`) are screenshots of Grand Theft Auto V made by DisDev. They show game content © Rockstar Games / Take-Two Interactive and are **not under the MIT License**: they ship with disdev-ipl to illustrate its menu and site only.
+
 ### MIT License (Phosphor Icons, React, React DOM, scheduler)
 
 ```

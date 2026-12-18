@@ -27,7 +27,7 @@ cards_places:
   - title: "Ferme des O’Neil"
     url: "/fr/places/oneil-ranch.html"
     text: "Jeu de base"
-    image: "/assets/images/places/world.farm.oneil/1-card.webp"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/5/5e/O%27NeilHouse-GTAV.png/revision/latest/scale-to-width-down/480"
   - title: "Hall de l’immeuble du FIB"
     url: "/fr/places/fib-building-lobby.html"
     text: "Jeu de base"

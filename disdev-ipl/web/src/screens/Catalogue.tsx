@@ -7,6 +7,7 @@ import { memo, useEffect, useMemo, useRef } from 'react';
 import { Button, Icon } from '../ui';
 import { useT } from '../lib/locale';
 import { familyName, fold, interiorName, reasonText } from '../lib/labels';
+import { photoCover } from '../lib/photos';
 import { familyIcon } from '../families';
 import { GamePicture } from './Picture';
 import type { FamilyInfo, InteriorSummary } from '../types';
@@ -130,7 +131,7 @@ const Row = memo(function Row({ it, selected, flash, onSelect }: { it: InteriorS
         aria-current={selected ? 'true' : undefined}
         onClick={() => onSelect(it.id)}
       >
-        <GamePicture refs={[it.picture]} family={it.family} size="thumb" lazy />
+        <GamePicture refs={[photoCover(it.id), it.picture]} family={it.family} size="thumb" lazy />
         <span className="ipl-row__text">
           <span className="ipl-row__name">
             {it.modified && <ModifiedDot />}

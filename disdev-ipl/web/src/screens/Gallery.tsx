@@ -9,6 +9,7 @@ import { Icon, Spinner } from '../ui';
 import { useT } from '../lib/locale';
 import { GALLERY_DOTS_MAX, galleryItems, useGallery } from '../lib/gallery';
 import { pictureDots, type Shown } from '../lib/pictureChoices';
+import { pictureCaption } from '../lib/photos';
 import { GamePicture } from './Picture';
 import type { InteriorDetail } from '../types';
 
@@ -104,7 +105,7 @@ export function PanelGallery({ detail }: { detail: InteriorDetail }) {
   useEffect(() => {
     if (!headRef) return;
     let on = true;
-    void loadPicture(headRef).then((url) => {
+    void loadPicture(headRef, true).then((url) => {
       if (on && !url) drop(headRef);
     });
     return () => {
@@ -112,7 +113,7 @@ export function PanelGallery({ detail }: { detail: InteriorDetail }) {
     };
   }, [headRef, drop]);
   if (all.length === 0) return null;
-  const caption = head?.label ? t('picture_game_of', head.label) : t('picture_game');
+  const caption = pictureCaption(t, head?.ref, head?.label);
   return (
     <div className={`ipl-more ipl-gallery-fold${open ? ' is-open' : ''}`}>
       <button type="button" className="ipl-more__toggle" aria-expanded={open} onClick={() => setOpen((v) => !v)}>

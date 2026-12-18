@@ -19,7 +19,8 @@ disdev_kind('library')
 ui_page('web/build/index.html')
 
 -- Catalogue of the interiors, read by both sides (LoadResourceFile); previews.json = names of the game pictures (client);
--- locales = texts of the menu (client)
+-- locales = texts of the menu (client); web/build/photos = in-game photos of the menu (WebP, sharp 1024x576 +
+-- small 384x216 for the cards, about 30 MB, loaded by the page only when shown)
 files({
     'data/*.json',
     'locales/*.json',

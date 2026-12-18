@@ -6,31 +6,21 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { loadPicture } from './pictures';
 import type { Shown } from './pictureChoices';
-import { asList, asMap, type InteriorDetail } from '../types';
+import { currentPictures } from './photos';
+import type { InteriorDetail } from '../types';
 
-// Gallery of a place (docs/NUI.md 7.7): the pictures of the current choices, the main picture, the pictures of the
-// active style (styleGallery), then the other pictures of the place (gallery), each once. A picture the game does not
-// have is dropped from the list as soon as it is known: never a dot, an arrow stop or a card for a missing picture.
+// Gallery of a place (docs/NUI.md 7.7, 7.8): only pictures of the choices on screen (lib/photos.ts, currentPictures):
+// the photos of the active style, else its game pictures. A picture the game does not have is dropped from the list
+// as soon as it is known: never a dot, an arrow stop or a card for a missing picture.
 
 /** Above this number of pictures the dots become a « 3 / 12 » counter (a row of dots stays readable). */
 export const GALLERY_DOTS_MAX = 9;
 
-/** Ordered pictures of the gallery. `dots` = pictures of the current choices (pictureDots), first. */
+/** Ordered pictures of the gallery. `dots` = pictures of the current choices (pictureDots): the style one gives its caption to the whole gallery. */
 export function galleryItems(d: InteriorDetail, dots: Shown[]): Shown[] {
-  const out: Shown[] = [];
-  const seen = new Set<string>();
-  const add = (ref: string | null | undefined, label: string) => {
-    if (typeof ref === 'string' && ref !== '' && !seen.has(ref)) {
-      seen.add(ref);
-      out.push({ ref, label });
-    }
-  };
-  for (const s of dots) add(s.ref, s.label);
-  add(d.pictures?.main ?? d.picture, '');
-  const style = d.styles ? (d.choices.style ?? d.styles.default) : null;
-  if (style) for (const ref of asList(asMap(d.pictures?.styleGallery)[style])) add(ref, '');
-  for (const ref of asList(d.pictures?.gallery)) add(ref, '');
-  return out;
+  const refs = [...new Set(currentPictures(d))];
+  const label = d.styles ? (dots.find((s) => refs.includes(s.ref))?.label ?? '') : '';
+  return refs.map((ref) => ({ ref, label }));
 }
 
 /** Index of the next picture from `from` in `dir`, skipping the missing ones (-1 when none is left). */
@@ -77,7 +67,7 @@ export function useGallery(all: Shown[], shownRef: string | null, select: (s: Sh
       const tryAt = async (i: number, left: number): Promise<void> => {
         if (i < 0 || left <= 0) return;
         const s = all[i];
-        const url = await loadPicture(s.ref);
+        const url = await loadPicture(s.ref, true);
         if (token !== live.current) return;
         if (url) {
           setWaiting(false);
@@ -120,7 +110,7 @@ export function useGallery(all: Shown[], shownRef: string | null, select: (s: Sh
     if (next < 0) return;
     const ref = all[next].ref;
     let on = true;
-    void loadPicture(ref).then((url) => {
+    void loadPicture(ref, true).then((url) => {
       if (on && !url) drop(ref);
     });
     return () => {

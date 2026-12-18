@@ -145,7 +145,7 @@ export function MoreOptions({
                           thumbOf={withThumbs ? (v) => <OptThumb shown={shownOf(v)} family={detail.family} /> : undefined}
                         />
                       ) : (
-                        <Segmented label={label} options={opts} value={current} onChange={pick} onHover={(v) => pics.hover(shownOf(v))} />
+                        <Segmented label={label} options={opts} value={current} onChange={pick} onHover={(v) => pics.hover(v === null ? null : shownOf(v), null, v !== null)} />
                       )}
                     </div>
                   );

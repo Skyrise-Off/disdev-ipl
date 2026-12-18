@@ -377,3 +377,38 @@ No new message and no new callback: every picture is asked with `picture` (3.3).
 - Missing picture (`{ ok: false }`): dropped from the gallery as soon as it is known (no dot, no arrow stop), the
   arrow goes on to the next one in the same direction. A gallery left with fewer than 2 pictures keeps the height of
   its dot row (the page under it never moves).
+
+### 7.8 In-game photos of the places, pictures that match the choices
+
+Screenshots made in game by DisDev, the same ones as the site (review verdicts OK, redone or acceptable; a place
+whose photos do not show it has none). `tools/menu-photos.mjs` resizes them into `web/public/photos/<id>/` (Vite
+copies them into `web/build/photos`, covered by `files 'web/build/**/*'`) and writes the list
+`web/src/photos.generated.ts` (`a` = angles taken with the default choices, `s` = style value -> photo of that style):
+
+- `<n>.webp`: sharp, 1024x576 WebP q62, for the big picture of the detail (694 px wide at 1080p, 925 at 1440p) and
+  of the panel; loaded only when it is the picture on screen (plus the next one of the gallery once it is shown).
+- `<n>-s.webp`: small, 384x216 WebP q50, only for the cover (list card) and the style photos (style cards).
+- 254 places, 1037 photos, 1573 files, 29.9 MB (28.5 MiB).
+
+No new message, no new callback, no change on the Lua side: a photo is a picture reference `"photo:<id>/<n>"`
+(`web/src/lib/photos.ts`) that the page reads from its own files (only a listed photo gets a URL; never sent to
+`picture`). **Rule: every picture shows the choice on screen** (never a photo of another style or of another place):
+
+- List card: the cover (first angle), else `summary.picture`, else the neutral card.
+- Style card: the photo of that style; the default style without its own photo = the cover; else the game picture of
+  the style; else no thumbnail.
+- Gallery (big picture and arrows, `currentPictures`): the photos of the active style only (the angles for the
+  default style, the one photo of another style: then no arrow and no dot). Without a photo: the game pictures of the
+  active style (`styles[v]` + `styleGallery[v]`; the game `main` only for the default style). A place without styles:
+  its angles, else the game `main`; the general game pictures (`gallery`, which often show other places) only for a
+  place that has nothing to choose. The pictures of the other choices (variants, options, tints) are no longer in the
+  gallery: they show on their thumbnails and in the big picture while their choice is hovered or clicked (7.5).
+- Hovering a choice that has no picture: neutral card with the name of the place and `strings.picture_none_option`
+  (« Pas encore de photo de cette option »), never the picture of something else. Same card for an active style
+  without any picture.
+- Caption of the big picture: `strings.picture_photo` (« Capture en jeu ») or `strings.picture_photo_of` with the
+  label of the style, for a photo; `picture_game` / `picture_game_of` for a game picture.
+- No picture at all: neutral card with `strings.picture_none` (« Pas de photo pour ce lieu »).
+- The menu closed loads nothing (no timer, no request).
+
+New texts: `picture_photo`, `picture_photo_of`, `picture_none_option`. Changed: `picture_none` (no longer says « in the game »).

@@ -5,12 +5,14 @@
  */
 import { useEffect, useState } from 'react';
 import { fetchNui } from './nui';
+import { isPhoto, photoUrl } from './photos';
 import type { PictureReply } from '../types';
 
 // Game pictures: the Lua loads the texture dictionary of a known "dict/texture" reference and answers its
 // https://nui-img/ URL. One request per reference and per opening (a failure is remembered: no retry on each hover).
 // The picture is decoded before it is shown: a texture missing on this build becomes "no picture", never a broken
 // image.
+// In-game photos ("photo:<id>/<n>", lib/photos.ts) are files of the page: decoded the same way, never asked to the Lua.
 const REF = /^[A-Za-z0-9_]+\/[A-Za-z0-9_]+$/;
 let cache = new Map<string, Promise<string | null>>();
 
@@ -28,13 +30,18 @@ function decode(url: string): Promise<string | null> {
   });
 }
 
-export function loadPicture(ref: string): Promise<string | null> {
-  let p = cache.get(ref);
+/** `big` = the sharp file of a photo (big picture); game pictures have one size. */
+export function loadPicture(ref: string, big = false): Promise<string | null> {
+  const key = big && isPhoto(ref) ? `${ref}#big` : ref;
+  let p = cache.get(key);
   if (!p) {
-    p = REF.test(ref)
-      ? fetchNui<PictureReply>('picture', { ref }).then((r) => (r?.ok && r.url ? decode(r.url) : null))
-      : Promise.resolve(null);
-    cache.set(ref, p);
+    const photo = isPhoto(ref) ? photoUrl(ref, big) : null;
+    p = photo
+      ? decode(photo)
+      : REF.test(ref)
+        ? fetchNui<PictureReply>('picture', { ref }).then((r) => (r?.ok && r.url ? decode(r.url) : null))
+        : Promise.resolve(null);
+    cache.set(key, p);
   }
   return p;
 }
@@ -47,7 +54,7 @@ export function loadPicture(ref: string): Promise<string | null> {
  */
 export function usePictureRef(
   refs: (string | null | undefined)[],
-  { active = true, keepStale = false }: { active?: boolean; keepStale?: boolean } = {},
+  { active = true, keepStale = false, big = false }: { active?: boolean; keepStale?: boolean; big?: boolean } = {},
 ): { url: string | null | undefined; ref: string | null } {
   const key = refs.filter(Boolean).join('|');
   const [state, setState] = useState<{ key: string; url: string | null | undefined; ref: string | null }>({ key: '', url: undefined, ref: null });
@@ -57,7 +64,7 @@ export function usePictureRef(
     const list = key ? key.split('|') : [];
     (async () => {
       for (const ref of list) {
-        const url = await loadPicture(ref);
+        const url = await loadPicture(ref, big);
         if (url) return { url, ref };
       }
       return { url: null, ref: null };
@@ -67,7 +74,7 @@ export function usePictureRef(
     return () => {
       live = false;
     };
-  }, [key, active]);
+  }, [key, active, big]);
   if (state.key === key || keepStale) return { url: state.url, ref: state.ref };
   return { url: undefined, ref: null };
 }
@@ -75,7 +82,7 @@ export function usePictureRef(
 /** URL only (see usePictureRef). */
 export function usePicture(
   refs: (string | null | undefined)[],
-  options: { active?: boolean; keepStale?: boolean } = {},
+  options: { active?: boolean; keepStale?: boolean; big?: boolean } = {},
 ): string | null | undefined {
   return usePictureRef(refs, options).url;
 }

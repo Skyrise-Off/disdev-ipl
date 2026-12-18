@@ -12,7 +12,7 @@ import type { InteriorDetail } from '../types';
 const t = makeTranslator({ section_style: 'Style', picture_label: '%s : %s' });
 const office = (style: string | undefined, extra: Partial<InteriorDetail['pictures'] & object> = {}) =>
   ({
-    id: 'executive.office.arcadius',
+    id: 'test.office.nophoto', // no in-game photo: the game pictures only (photos: photos.test.ts)
     name: 'Office',
     family: 'executive',
     dlc: 'mpexecutive',
@@ -39,23 +39,22 @@ const office = (style: string | undefined, extra: Partial<InteriorDetail['pictur
   }) as InteriorDetail;
 
 describe('gallery of a place', () => {
-  it('current choices, main picture, active style, then the others, each once', () => {
+  it('only the pictures of the active style, each once (never the general pictures of the place)', () => {
     const d = office(undefined);
-    expect(galleryItems(d, pictureDots(t, d)).map((s) => s.ref)).toEqual(['X/rich_1', 'D/listing', 'X/rich_bed', 'X/rich_vault', 'D/outside']);
+    expect(galleryItems(d, pictureDots(t, d)).map((s) => s.ref)).toEqual(['X/rich_1', 'X/rich_bed', 'X/rich_vault']);
   });
   it('follows the chosen style', () => {
     const d = office('cool');
-    expect(galleryItems(d, pictureDots(t, d)).map((s) => s.ref)).toEqual(['X/cool_1', 'D/listing', 'X/cool_bed', 'D/outside', 'X/rich_1']);
+    expect(galleryItems(d, pictureDots(t, d)).map((s) => s.ref)).toEqual(['X/cool_1', 'X/cool_bed']);
   });
-  it('keeps the caption of a choice, none for the other pictures', () => {
+  it('every picture of the gallery has the caption of the style', () => {
     const d = office('cool');
-    const items = galleryItems(d, pictureDots(t, d));
-    expect(items[0].label).toBe('Style : Cool');
-    expect(items[1].label).toBe('');
+    expect(galleryItems(d, pictureDots(t, d)).map((s) => s.label)).toEqual(['Style : Cool', 'Style : Cool']);
   });
-  it('reads an empty Lua table sent as []', () => {
-    const d = office(undefined, { gallery: [], styleGallery: [] });
+  it('reads an empty Lua table sent as []; the default style without a picture falls back to the main picture', () => {
+    const d = office(undefined, { styles: [] as never, gallery: [], styleGallery: [] });
     expect(galleryItems(d, []).map((s) => s.ref)).toEqual(['D/listing']);
+    expect(galleryItems({ ...d, choices: { style: 'cool' } }, []).map((s) => s.ref)).toEqual([]);
   });
   it('a place without pictures has no gallery', () => {
     const d = { ...office(undefined), pictures: null, picture: null } as InteriorDetail;

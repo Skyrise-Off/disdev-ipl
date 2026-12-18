@@ -5,6 +5,7 @@
  */
 import type { Translator } from './locale';
 import { valueLabel } from './labels';
+import { stylePhoto } from './photos';
 import { asMap, type InteriorDetail, type OptionSeries } from '../types';
 
 // Pictures that follow the choices (docs/NUI.md 7.5). A choice with a game picture is shown as { ref, label }: the
@@ -19,7 +20,7 @@ export interface Shown {
 export const MAX_DOTS = 6;
 
 export function styleShown(t: Translator, d: InteriorDetail, value: string): Shown | null {
-  const ref = asMap(d.pictures?.styles)[value];
+  const ref = stylePhoto(d, value) ?? asMap(d.pictures?.styles)[value];
   return ref ? { ref, label: t('picture_label', t('section_style'), valueLabel(t, value, d.id)) } : null;
 }
 
