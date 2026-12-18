@@ -13,7 +13,7 @@ generated: true
 
 # Ammu-Nation (La Mesa)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.ammunation.lamesa/1-full.webp' | relative_url }}" alt="Ammu-Nation (La Mesa), oyundan ekran görüntüsü" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.ammunation.lamesa/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.ammunation.lamesa/2-card.webp' | relative_url }}" alt="Ammu-Nation (La Mesa), görünüm 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/world.ammunation.lamesa/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.ammunation.lamesa/3-card.webp' | relative_url }}" alt="Ammu-Nation (La Mesa), görünüm 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>DisDev tarafından alınan oyun ekran görüntüleri. Oyun içeriği © Rockstar Games / Take-Two Interactive. Bu görseller MIT lisansı kapsamında değildir.</figcaption></figure>
 
 <p class="dd-place-sentence">&quot;Base game&quot; güncellemesinin parçası (Base game world).</p>
 

@@ -13,7 +13,7 @@ generated: true
 
 # Del Perro pier Ferris wheel (finale)
 
-<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Del_Perro_Pier" target="_blank" rel="noopener" title="Del Perro Pier (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/DelPerroPier-GTAV-SatelliteView.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Kép: GTA Wiki, Del Perro Pier cikk (CC BY-SA 3.0)</figcaption></figure>
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.event.ferriswheel/1-full.webp' | relative_url }}" alt="Del Perro pier Ferris wheel (finale), képernyőkép a játékból" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.event.ferriswheel/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.event.ferriswheel/2-card.webp' | relative_url }}" alt="Del Perro pier Ferris wheel (finale), nézet 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/world.event.ferriswheel/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.event.ferriswheel/3-card.webp' | relative_url }}" alt="Del Perro pier Ferris wheel (finale), nézet 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>A DisDev játékképei. A játék tartalma © Rockstar Games / Take-Two Interactive. Ezekre a képekre nem vonatkozik az MIT-licenc.</figcaption></figure>
 
 <p class="dd-place-sentence">A(z) „Base game” része (Base game world).</p>
 

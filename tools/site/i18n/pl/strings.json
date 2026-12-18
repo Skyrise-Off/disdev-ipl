@@ -240,6 +240,9 @@
     "smallTitle": "Miejsca bez ustawień",
     "smallIntro": "Te miejsca mają tylko przełącznik włączenia lub nie mają go wcale. Każde ma swoje współrzędne i linię do skopiowania.",
     "hubText": "Siedem rodzajów miejsc. Wybierz jeden, a potem miejsce po nazwie.",
-    "photoCredit": "Zrzuty ekranu z gry wykonane przez DisDev. Zawartość gry © Rockstar Games / Take-Two Interactive. Te obrazy nie podlegają licencji MIT."
+    "photoCredit": "Zrzuty ekranu z gry wykonane przez DisDev. Zawartość gry © Rockstar Games / Take-Two Interactive. Te obrazy nie podlegają licencji MIT.",
+    "photoAlt": "@@PLACE@@, zrzut ekranu z gry",
+    "photoAltStyle": "@@PLACE@@, styl @@STYLE@@, zrzut ekranu z gry",
+    "photoAltAngle": "@@PLACE@@, widok @@N@@"
   }
 }

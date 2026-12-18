@@ -13,7 +13,7 @@ generated: true
 
 # Vehicle warehouse (The Criminal Enterprises)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/enterprises.warehouse.vehicles/1-full.webp' | relative_url }}" alt="Vehicle warehouse (The Criminal Enterprises), skærmbillede fra spillet" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/enterprises.warehouse.vehicles/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/enterprises.warehouse.vehicles/2-card.webp' | relative_url }}" alt="Vehicle warehouse (The Criminal Enterprises), visning 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/enterprises.warehouse.vehicles/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/enterprises.warehouse.vehicles/3-card.webp' | relative_url }}" alt="Vehicle warehouse (The Criminal Enterprises), visning 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Skærmbilleder fra spillet af DisDev. Spilindhold © Rockstar Games / Take-Two Interactive. Disse billeder er ikke under MIT-licensen.</figcaption></figure>
 
 <p class="dd-place-sentence">Del af »The Criminal Enterprises« (The Criminal Enterprises).</p>
 

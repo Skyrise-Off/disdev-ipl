@@ -240,6 +240,9 @@
     "smallTitle": "Steder uden indstillinger",
     "smallIntro": "Disse steder har kun en til/fra-kontakt, eller ingen. Hvert sted har sine koordinater og sin linje til at kopiere.",
     "hubText": "Syv slags steder. Vælg en, og find så stedet med dets navn.",
-    "photoCredit": "Skærmbilleder fra spillet af DisDev. Spilindhold © Rockstar Games / Take-Two Interactive. Disse billeder er ikke under MIT-licensen."
+    "photoCredit": "Skærmbilleder fra spillet af DisDev. Spilindhold © Rockstar Games / Take-Two Interactive. Disse billeder er ikke under MIT-licensen.",
+    "photoAlt": "@@PLACE@@, skærmbillede fra spillet",
+    "photoAltStyle": "@@PLACE@@, stil @@STYLE@@, skærmbillede fra spillet",
+    "photoAltAngle": "@@PLACE@@, visning @@N@@"
   }
 }

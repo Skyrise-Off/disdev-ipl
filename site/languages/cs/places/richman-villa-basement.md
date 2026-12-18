@@ -13,7 +13,7 @@ generated: true
 
 # Richman Villa basement
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/mansions.basement.richman/1-full.webp' | relative_url }}" alt="Richman Villa basement, snímek obrazovky ze hry" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/mansions.basement.richman/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/mansions.basement.richman/2-card.webp' | relative_url }}" alt="Richman Villa basement, pohled 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/mansions.basement.richman/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/mansions.basement.richman/3-card.webp' | relative_url }}" alt="Richman Villa basement, pohled 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Součást „A Safehouse in the Hills“ (A Safehouse in the Hills).</p>
 

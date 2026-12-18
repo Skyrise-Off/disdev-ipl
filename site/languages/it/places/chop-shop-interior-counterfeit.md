@@ -13,7 +13,7 @@ generated: true
 
 # Chop Shop interior (counterfeit)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/chopshop.interior.counterfeit/1-full.webp' | relative_url }}" alt="Chop Shop interior (counterfeit), schermata presa nel gioco" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/chopshop.interior.counterfeit/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/chopshop.interior.counterfeit/2-card.webp' | relative_url }}" alt="Chop Shop interior (counterfeit), vista 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/chopshop.interior.counterfeit/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/chopshop.interior.counterfeit/3-card.webp' | relative_url }}" alt="Chop Shop interior (counterfeit), vista 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Schermate del gioco di DisDev. Contenuti del gioco © Rockstar Games / Take-Two Interactive. Queste immagini non sono sotto licenza MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Parte di «The Chop Shop» (The Chop Shop).</p>
 

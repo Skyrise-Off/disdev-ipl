@@ -13,7 +13,7 @@ generated: true
 
 # Garment factory (hacker basement)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/sabotage.factory.main/1-full.webp' | relative_url }}" alt="Garment factory (hacker basement), snímek obrazovky ze hry" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/sabotage.factory.main/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/sabotage.factory.main/2-card.webp' | relative_url }}" alt="Garment factory (hacker basement), pohled 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/sabotage.factory.main/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/sabotage.factory.main/3-card.webp' | relative_url }}" alt="Garment factory (hacker basement), pohled 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Součást „Agents of Sabotage“ (Agents of Sabotage).</p>
 

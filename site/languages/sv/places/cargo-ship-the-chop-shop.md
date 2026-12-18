@@ -13,7 +13,7 @@ generated: true
 
 # Cargo ship (The Chop Shop)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/chopshop.ship.cargo/1-full.webp' | relative_url }}" alt="Cargo ship (The Chop Shop), skärmdump från spelet" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/chopshop.ship.cargo/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/chopshop.ship.cargo/2-card.webp' | relative_url }}" alt="Cargo ship (The Chop Shop), vy 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/chopshop.ship.cargo/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/chopshop.ship.cargo/3-card.webp' | relative_url }}" alt="Cargo ship (The Chop Shop), vy 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Skärmdumpar från spelet av DisDev. Spelinnehåll © Rockstar Games / Take-Two Interactive. Dessa bilder omfattas inte av MIT-licensen.</figcaption></figure>
 
 <p class="dd-place-sentence">Del av ”The Chop Shop” (The Chop Shop).</p>
 

@@ -13,7 +13,7 @@ generated: true
 
 # Lifeinvader lobby
 
-<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Lifeinvader_Office" target="_blank" rel="noopener" title="Lifeinvader Office (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/LifeinvaderOffice-GTAV.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Bild: GTA Wiki, artikeln Lifeinvader Office (CC BY-SA 3.0)</figcaption></figure>
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.fix.lifeinvader/1-full.webp' | relative_url }}" alt="Lifeinvader lobby, skärmdump från spelet" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.fix.lifeinvader/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.lifeinvader/2-card.webp' | relative_url }}" alt="Lifeinvader lobby, vy 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/world.fix.lifeinvader/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.lifeinvader/3-card.webp' | relative_url }}" alt="Lifeinvader lobby, vy 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Skärmdumpar från spelet av DisDev. Spelinnehåll © Rockstar Games / Take-Two Interactive. Dessa bilder omfattas inte av MIT-licensen.</figcaption></figure>
 
 <p class="dd-place-sentence">Del av ”Base game” (Base game world).</p>
 

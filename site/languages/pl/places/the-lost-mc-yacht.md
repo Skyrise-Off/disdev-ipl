@@ -13,7 +13,7 @@ generated: true
 
 # The Lost MC yacht
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/summer.yacht.lost/1-full.webp' | relative_url }}" alt="The Lost MC yacht, zrzut ekranu z gry" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/summer.yacht.lost/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/summer.yacht.lost/2-card.webp' | relative_url }}" alt="The Lost MC yacht, widok 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/summer.yacht.lost/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/summer.yacht.lost/3-card.webp' | relative_url }}" alt="The Lost MC yacht, widok 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Zrzuty ekranu z gry wykonane przez DisDev. Zawartość gry © Rockstar Games / Take-Two Interactive. Te obrazy nie podlegają licencji MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Część „Los Santos Summer Special” (Los Santos Summer Special).</p>
 

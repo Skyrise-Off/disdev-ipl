@@ -13,7 +13,7 @@ generated: true
 
 # Hall de l’immeuble du FIB
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.fix.fiblobby/1-full.webp' | relative_url }}" alt="Hall de l’immeuble du FIB, capture prise dans le jeu" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.fix.fiblobby/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.fiblobby/2-card.webp' | relative_url }}" alt="Hall de l’immeuble du FIB, vue 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/world.fix.fiblobby/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.fiblobby/3-card.webp' | relative_url }}" alt="Hall de l’immeuble du FIB, vue 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Captures du jeu par DisDev. Contenu du jeu © Rockstar Games / Take-Two Interactive. Ces images ne sont pas sous licence MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Fait partie de « Jeu de base » (Monde de base).</p>
 

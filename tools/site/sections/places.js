@@ -43,7 +43,7 @@ function changes(e, ctx) {
     const photos = photosOf(e.id);
     const cardFor = v => photos.styles[v] || (v === e.styles.default && photos.angles[0]) || null; // the default style shows the first angle
     if (e.styles.values.some(cardFor)) {
-      const cards = e.styles.values.map(v => { const ph = cardFor(v); const isDef = !ctx.varies && v === e.styles.default; return `<div class="dd-style-card">${ph ? `<img src="{{ '${ph.card}' | relative_url }}" alt="" width="480" height="270" loading="lazy" decoding="async">` : `<span class="dd-style-none">${familyGlyph(e.family)}</span>`}<span class="dd-style-foot"><span>${esc(L(v))}${isDef ? tag(C) : ''}</span>${copyBtn(line(e, frag.style(v)), W)}</span></div>`; });
+      const cards = e.styles.values.map(v => { const ph = cardFor(v); const isDef = !ctx.varies && v === e.styles.default; return `<div class="dd-style-card">${ph ? `<img src="{{ '${ph.card}' | relative_url }}" alt="${esc(fill(ctx.pl.photoAltStyle, { PLACE: P.nameOf(lang, e), STYLE: L(v) }))}" width="640" height="360" loading="lazy" decoding="async">` : `<span class="dd-style-none">${familyGlyph(e.family)}</span>`}<span class="dd-style-foot"><span>${esc(L(v))}${isDef ? tag(C) : ''}</span>${copyBtn(line(e, frag.style(v)), W)}</span></div>`; });
       out.push(`### ${C.style}\n\n<div class="dd-style-cards">${cards.join('')}</div>`);
     } else out.push(`### ${C.style}\n\n${values(e.styles.values.map(v => valueItem(L(v), !ctx.varies && v === e.styles.default, line(e, frag.style(v)), W, C)))}`);
   }
@@ -170,8 +170,8 @@ function head(u, ctx) {
   const pic = placePicture(e.id);
   let media = '';
   if (shots.length) {
-    const hero = `<img class="dd-hero-photo" src="{{ '${shots[0].full}' | relative_url }}" alt="" width="1280" height="720" fetchpriority="high" decoding="async">`;
-    const more = shots.slice(1).map(s => `<a href="{{ '${s.full}' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '${s.card}' | relative_url }}" alt="" width="480" height="270" loading="lazy" decoding="async"></a>`).join('');
+    const hero = `<img class="dd-hero-photo" src="{{ '${shots[0].full}' | relative_url }}" alt="${esc(fill(pl.photoAlt, { PLACE: P.unitTitle(lang, u) }))}" width="1280" height="720" fetchpriority="high" decoding="async">`;
+    const more = shots.slice(1).map((s, i) => `<a href="{{ '${s.full}' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '${s.card}' | relative_url }}" alt="${esc(fill(pl.photoAltAngle, { PLACE: P.unitTitle(lang, u), N: String(i + 2) }))}" width="640" height="360" loading="lazy" decoding="async"></a>`).join('');
     media = `<figure class="dd-place-photos">${hero}${more ? `<div class="dd-place-angles">${more}</div>` : ''}<figcaption>${esc(pl.photoCredit)}</figcaption></figure>`;
   } else if (pic) {
     media = `<figure class="dd-place-photos"><a href="${wikiPage(pic.page)}" target="_blank" rel="noopener" title="${esc(pic.page)} (GTA Wiki)"><img class="dd-hero-photo" src="${wikiImg(pic.file, 960)}" alt="" width="960" height="540" decoding="async"></a><figcaption>${fill(C.pictureCredit, { PAGE: esc(pic.page) })}</figcaption></figure>`;

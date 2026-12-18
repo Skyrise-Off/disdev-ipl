@@ -13,7 +13,7 @@ generated: true
 
 # Agency vehicle workshop
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/contract.garage.main/1-full.webp' | relative_url }}" alt="Agency vehicle workshop, oyundan ekran görüntüsü" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/contract.garage.main/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/contract.garage.main/2-card.webp' | relative_url }}" alt="Agency vehicle workshop, görünüm 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/contract.garage.main/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/contract.garage.main/3-card.webp' | relative_url }}" alt="Agency vehicle workshop, görünüm 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>DisDev tarafından alınan oyun ekran görüntüleri. Oyun içeriği © Rockstar Games / Take-Two Interactive. Bu görseller MIT lisansı kapsamında değildir.</figcaption></figure>
 
 <p class="dd-place-sentence">&quot;The Contract&quot; güncellemesinin parçası (The Contract).</p>
 

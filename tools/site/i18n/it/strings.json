@@ -240,6 +240,9 @@
     "smallTitle": "Luoghi senza impostazioni",
     "smallIntro": "Questi luoghi hanno solo un interruttore di accensione, o nessuno. Ognuno ha le sue coordinate e la sua riga da copiare.",
     "hubText": "Sette tipi di luoghi. Scegline uno, poi il luogo dal suo nome.",
-    "photoCredit": "Schermate del gioco di DisDev. Contenuti del gioco © Rockstar Games / Take-Two Interactive. Queste immagini non sono sotto licenza MIT."
+    "photoCredit": "Schermate del gioco di DisDev. Contenuti del gioco © Rockstar Games / Take-Two Interactive. Queste immagini non sono sotto licenza MIT.",
+    "photoAlt": "@@PLACE@@, schermata presa nel gioco",
+    "photoAltStyle": "@@PLACE@@, stile @@STYLE@@, schermata presa nel gioco",
+    "photoAltAngle": "@@PLACE@@, vista @@N@@"
   }
 }

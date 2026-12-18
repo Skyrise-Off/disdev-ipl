@@ -13,7 +13,7 @@ generated: true
 
 # Mission Row police station
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/heist.police.missionrow/1-full.webp' | relative_url }}" alt="Mission Row police station, Bildschirmfoto aus dem Spiel" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/heist.police.missionrow/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/heist.police.missionrow/2-card.webp' | relative_url }}" alt="Mission Row police station, Ansicht 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/heist.police.missionrow/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/heist.police.missionrow/3-card.webp' | relative_url }}" alt="Mission Row police station, Ansicht 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Spiel-Screenshots von DisDev. Spielinhalte © Rockstar Games / Take-Two Interactive. Diese Bilder stehen nicht unter der MIT-Lizenz.</figcaption></figure>
 
 <p class="dd-place-sentence">Teil von „Heists“ (Heists).</p>
 

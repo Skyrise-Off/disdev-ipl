@@ -13,7 +13,7 @@ generated: true
 
 # Kosatka submarine
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/cayoperico.submarine.kosatka/1-full.webp' | relative_url }}" alt="Kosatka submarine, snímek obrazovky ze hry" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/cayoperico.submarine.kosatka/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/cayoperico.submarine.kosatka/2-card.webp' | relative_url }}" alt="Kosatka submarine, pohled 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/cayoperico.submarine.kosatka/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/cayoperico.submarine.kosatka/3-card.webp' | relative_url }}" alt="Kosatka submarine, pohled 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Součást „The Cayo Perico Heist“ (Cayo Perico).</p>
 

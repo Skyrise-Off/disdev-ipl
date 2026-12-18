@@ -12,7 +12,7 @@ generated: true
 
 # Cluckin’ Bell factory (Paleto Bay)
 
-<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Clucking_Bell_Farms" target="_blank" rel="noopener" title="Clucking Bell Farms (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/CluckingBellFarms-GTAOe-Exterior.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Picture: GTA Wiki, article Clucking Bell Farms (CC BY-SA 3.0)</figcaption></figure>
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.fix.cluckinbell/1-full.webp' | relative_url }}" alt="Cluckin’ Bell factory (Paleto Bay), screenshot taken in the game" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.fix.cluckinbell/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.cluckinbell/2-card.webp' | relative_url }}" alt="Cluckin’ Bell factory (Paleto Bay), view 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/world.fix.cluckinbell/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.cluckinbell/3-card.webp' | relative_url }}" alt="Cluckin’ Bell factory (Paleto Bay), view 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Game screenshots by DisDev. Game content © Rockstar Games / Take-Two Interactive. These pictures are not under the MIT License.</figcaption></figure>
 
 <p class="dd-place-sentence">Part of &quot;Base game&quot; (Base game world).</p>
 

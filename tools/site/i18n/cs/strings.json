@@ -240,6 +240,9 @@
     "smallTitle": "Místa bez nastavení",
     "smallIntro": "Tato místa mají jen vypínač, nebo žádný. Každé má své souřadnice a svůj řádek ke zkopírování.",
     "hubText": "Sedm druhů míst. Vyberte jeden a potom místo podle názvu.",
-    "photoCredit": "Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT."
+    "photoCredit": "Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT.",
+    "photoAlt": "@@PLACE@@, snímek obrazovky ze hry",
+    "photoAltStyle": "@@PLACE@@, styl @@STYLE@@, snímek obrazovky ze hry",
+    "photoAltAngle": "@@PLACE@@, pohled @@N@@"
   }
 }

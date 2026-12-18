@@ -240,6 +240,9 @@
     "smallTitle": "Lieux sans réglage",
     "smallIntro": "Ces lieux n'ont qu'un interrupteur, ou aucun. Chacun a ses coordonnées et sa ligne à copier.",
     "hubText": "Sept sortes de lieux. Choisissez-en une, puis le lieu par son nom.",
-    "photoCredit": "Captures du jeu par DisDev. Contenu du jeu © Rockstar Games / Take-Two Interactive. Ces images ne sont pas sous licence MIT."
+    "photoCredit": "Captures du jeu par DisDev. Contenu du jeu © Rockstar Games / Take-Two Interactive. Ces images ne sont pas sous licence MIT.",
+    "photoAlt": "@@PLACE@@, capture prise dans le jeu",
+    "photoAltStyle": "@@PLACE@@, style @@STYLE@@, capture prise dans le jeu",
+    "photoAltAngle": "@@PLACE@@, vue @@N@@"
   }
 }

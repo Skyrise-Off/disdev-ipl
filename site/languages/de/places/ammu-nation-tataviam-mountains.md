@@ -13,7 +13,7 @@ generated: true
 
 # Ammu-Nation (Tataviam Mountains)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.ammunation.tataviam/1-full.webp' | relative_url }}" alt="Ammu-Nation (Tataviam Mountains), Bildschirmfoto aus dem Spiel" width="1280" height="720" fetchpriority="high" decoding="async"><figcaption>Spiel-Screenshots von DisDev. Spielinhalte © Rockstar Games / Take-Two Interactive. Diese Bilder stehen nicht unter der MIT-Lizenz.</figcaption></figure>
 
 <p class="dd-place-sentence">Teil von „Base game“ (Base game world).</p>
 

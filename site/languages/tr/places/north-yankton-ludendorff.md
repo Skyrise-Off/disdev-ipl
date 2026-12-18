@@ -13,7 +13,7 @@ generated: true
 
 # North Yankton (Ludendorff)
 
-<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/State_of_North_Yankton" target="_blank" rel="noopener" title="State of North Yankton (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Görsel: GTA Wiki, State of North Yankton maddesi (CC BY-SA 3.0)</figcaption></figure>
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/northyankton.map.prologue/1-full.webp' | relative_url }}" alt="North Yankton (Ludendorff), oyundan ekran görüntüsü" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/northyankton.map.prologue/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/northyankton.map.prologue/2-card.webp' | relative_url }}" alt="North Yankton (Ludendorff), görünüm 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/northyankton.map.prologue/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/northyankton.map.prologue/3-card.webp' | relative_url }}" alt="North Yankton (Ludendorff), görünüm 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>DisDev tarafından alınan oyun ekran görüntüleri. Oyun içeriği © Rockstar Games / Take-Two Interactive. Bu görseller MIT lisansı kapsamında değildir.</figcaption></figure>
 
 <p class="dd-place-sentence">&quot;Base game&quot; güncellemesinin parçası (North Yankton).</p>
 

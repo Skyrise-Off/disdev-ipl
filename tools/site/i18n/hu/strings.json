@@ -240,6 +240,9 @@
     "smallTitle": "Beállítás nélküli helyek",
     "smallIntro": "Ezeknek a helyeknek csak be/ki kapcsolójuk van, vagy az sem. Mindegyiknek megvan a saját koordinátája és másolható sora.",
     "hubText": "Hétféle hely. Válassz egyet, majd a helyet a nevével.",
-    "photoCredit": "A DisDev játékképei. A játék tartalma © Rockstar Games / Take-Two Interactive. Ezekre a képekre nem vonatkozik az MIT-licenc."
+    "photoCredit": "A DisDev játékképei. A játék tartalma © Rockstar Games / Take-Two Interactive. Ezekre a képekre nem vonatkozik az MIT-licenc.",
+    "photoAlt": "@@PLACE@@, képernyőkép a játékból",
+    "photoAltStyle": "@@PLACE@@, @@STYLE@@ stílus, képernyőkép a játékból",
+    "photoAltAngle": "@@PLACE@@, nézet @@N@@"
   }
 }

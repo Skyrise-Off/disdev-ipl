@@ -240,6 +240,9 @@
     "smallTitle": "Plekken zonder instellingen",
     "smallIntro": "Deze plekken hebben alleen een aan/uit-schakelaar, of geen. Elke plek heeft zijn coördinaten en zijn regel om te kopiëren.",
     "hubText": "Zeven soorten plekken. Kies er een en dan de plek met zijn naam.",
-    "photoCredit": "Schermafbeeldingen van het spel door DisDev. Spelinhoud © Rockstar Games / Take-Two Interactive. Deze afbeeldingen vallen niet onder de MIT-licentie."
+    "photoCredit": "Schermafbeeldingen van het spel door DisDev. Spelinhoud © Rockstar Games / Take-Two Interactive. Deze afbeeldingen vallen niet onder de MIT-licentie.",
+    "photoAlt": "@@PLACE@@, schermafbeelding uit het spel",
+    "photoAltStyle": "@@PLACE@@, stijl @@STYLE@@, schermafbeelding uit het spel",
+    "photoAltAngle": "@@PLACE@@, beeld @@N@@"
   }
 }

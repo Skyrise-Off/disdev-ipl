@@ -13,7 +13,7 @@ generated: true
 
 # Club-house du Lost MC (East Vinewood)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/biker.clubhouse.lost/1-full.webp' | relative_url }}" alt="Club-house du Lost MC (East Vinewood), capture prise dans le jeu" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/biker.clubhouse.lost/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/biker.clubhouse.lost/2-card.webp' | relative_url }}" alt="Club-house du Lost MC (East Vinewood), vue 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/biker.clubhouse.lost/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/biker.clubhouse.lost/3-card.webp' | relative_url }}" alt="Club-house du Lost MC (East Vinewood), vue 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Captures du jeu par DisDev. Contenu du jeu © Rockstar Games / Take-Two Interactive. Ces images ne sont pas sous licence MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Fait partie de « Bikers » (Bikers).</p>
 

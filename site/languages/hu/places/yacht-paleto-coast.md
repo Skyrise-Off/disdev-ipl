@@ -13,7 +13,7 @@ generated: true
 
 # Yacht (Paleto coast)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/gunrunning.yacht.main/1-full.webp' | relative_url }}" alt="Yacht (Paleto coast), képernyőkép a játékból" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/gunrunning.yacht.main/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/gunrunning.yacht.main/2-card.webp' | relative_url }}" alt="Yacht (Paleto coast), nézet 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/gunrunning.yacht.main/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/gunrunning.yacht.main/3-card.webp' | relative_url }}" alt="Yacht (Paleto coast), nézet 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>A DisDev játékképei. A játék tartalma © Rockstar Games / Take-Two Interactive. Ezekre a képekre nem vonatkozik az MIT-licenc.</figcaption></figure>
 
 <p class="dd-place-sentence">A(z) „Gunrunning” része (Bunkers).</p>
 

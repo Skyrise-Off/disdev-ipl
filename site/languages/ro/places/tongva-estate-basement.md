@@ -13,7 +13,7 @@ generated: true
 
 # Tongva Estate basement
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/mansions.basement.tongva/1-full.webp' | relative_url }}" alt="Tongva Estate basement, captură de ecran din joc" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/mansions.basement.tongva/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/mansions.basement.tongva/2-card.webp' | relative_url }}" alt="Tongva Estate basement, vedere 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/mansions.basement.tongva/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/mansions.basement.tongva/3-card.webp' | relative_url }}" alt="Tongva Estate basement, vedere 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Capturi din joc realizate de DisDev. Conținutul jocului © Rockstar Games / Take-Two Interactive. Aceste imagini nu sunt sub licența MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Face parte din „A Safehouse in the Hills” (A Safehouse in the Hills).</p>
 

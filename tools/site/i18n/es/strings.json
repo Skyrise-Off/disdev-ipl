@@ -240,6 +240,9 @@
     "smallTitle": "Lugares sin ajustes",
     "smallIntro": "Estos lugares solo tienen un interruptor de encendido y apagado, o ninguno. Cada uno tiene sus coordenadas y su línea para copiar.",
     "hubText": "Siete tipos de lugares. Elige uno y luego el lugar por su nombre.",
-    "photoCredit": "Capturas del juego por DisDev. Contenido del juego © Rockstar Games / Take-Two Interactive. Estas imágenes no están bajo la licencia MIT."
+    "photoCredit": "Capturas del juego por DisDev. Contenido del juego © Rockstar Games / Take-Two Interactive. Estas imágenes no están bajo la licencia MIT.",
+    "photoAlt": "@@PLACE@@, captura tomada en el juego",
+    "photoAltStyle": "@@PLACE@@, estilo @@STYLE@@, captura tomada en el juego",
+    "photoAltAngle": "@@PLACE@@, vista @@N@@"
   }
 }

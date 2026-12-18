@@ -240,6 +240,9 @@
     "smallTitle": "Places with nothing to adjust",
     "smallIntro": "These places only have an on/off switch, or none. Each one has its coordinates and its line to copy.",
     "hubText": "Seven kinds of places. Pick one, then the place by its name.",
-    "photoCredit": "Game screenshots by DisDev. Game content © Rockstar Games / Take-Two Interactive. These pictures are not under the MIT License."
+    "photoCredit": "Game screenshots by DisDev. Game content © Rockstar Games / Take-Two Interactive. These pictures are not under the MIT License.",
+    "photoAlt": "@@PLACE@@, screenshot taken in the game",
+    "photoAltStyle": "@@PLACE@@, @@STYLE@@ style, screenshot taken in the game",
+    "photoAltAngle": "@@PLACE@@, view @@N@@"
   }
 }

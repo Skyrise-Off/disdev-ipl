@@ -13,7 +13,7 @@ generated: true
 
 # Max Renda shop (before the refit)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.fix.maxrenda/1-full.webp' | relative_url }}" alt="Max Renda shop (before the refit), captură de ecran din joc" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.fix.maxrenda/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.maxrenda/2-card.webp' | relative_url }}" alt="Max Renda shop (before the refit), vedere 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/world.fix.maxrenda/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.fix.maxrenda/3-card.webp' | relative_url }}" alt="Max Renda shop (before the refit), vedere 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Capturi din joc realizate de DisDev. Conținutul jocului © Rockstar Games / Take-Two Interactive. Aceste imagini nu sunt sub licența MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Face parte din „Base game” (Base game world).</p>
 

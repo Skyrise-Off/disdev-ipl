@@ -13,7 +13,7 @@ generated: true
 
 # Grande roue du ponton de Del Perro (finale)
 
-<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Del_Perro_Pier" target="_blank" rel="noopener" title="Del Perro Pier (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/DelPerroPier-GTAV-SatelliteView.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Image : GTA Wiki, article Del Perro Pier (CC BY-SA 3.0)</figcaption></figure>
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.event.ferriswheel/1-full.webp' | relative_url }}" alt="Grande roue du ponton de Del Perro (finale), capture prise dans le jeu" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.event.ferriswheel/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.event.ferriswheel/2-card.webp' | relative_url }}" alt="Grande roue du ponton de Del Perro (finale), vue 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/world.event.ferriswheel/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.event.ferriswheel/3-card.webp' | relative_url }}" alt="Grande roue du ponton de Del Perro (finale), vue 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Captures du jeu par DisDev. Contenu du jeu © Rockstar Games / Take-Two Interactive. Ces images ne sont pas sous licence MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Fait partie de « Jeu de base » (Monde de base).</p>
 

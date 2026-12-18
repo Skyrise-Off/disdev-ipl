@@ -13,7 +13,7 @@ generated: true
 
 # 2862 Hillcrest Avenue
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/apartment.stilts.hillcrest2862/1-full.webp' | relative_url }}" alt="2862 Hillcrest Avenue, captura tomada en el juego" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/apartment.stilts.hillcrest2862/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/apartment.stilts.hillcrest2862/2-card.webp' | relative_url }}" alt="2862 Hillcrest Avenue, vista 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/apartment.stilts.hillcrest2862/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/apartment.stilts.hillcrest2862/3-card.webp' | relative_url }}" alt="2862 Hillcrest Avenue, vista 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Capturas del juego por DisDev. Contenido del juego © Rockstar Games / Take-Two Interactive. Estas imágenes no están bajo la licencia MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Forma parte de «Executives and Other Criminals» (Penthouses and stilt houses).</p>
 

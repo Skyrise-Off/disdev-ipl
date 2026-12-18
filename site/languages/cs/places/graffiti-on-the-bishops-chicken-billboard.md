@@ -13,7 +13,7 @@ generated: true
 
 # Graffiti on the Bishop’s Chicken billboard
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.event.graffiti.bishops/1-full.webp' | relative_url }}" alt="Graffiti on the Bishop’s Chicken billboard, snímek obrazovky ze hry" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.event.graffiti.bishops/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.event.graffiti.bishops/2-card.webp' | relative_url }}" alt="Graffiti on the Bishop’s Chicken billboard, pohled 2" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Součást „Base game“ (Base game world).</p>
 

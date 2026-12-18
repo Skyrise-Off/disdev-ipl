@@ -240,6 +240,9 @@
     "smallTitle": "Ayarı olmayan mekânlar",
     "smallIntro": "Bu mekânların yalnızca bir aç/kapat anahtarı vardır veya hiç yoktur. Her birinin koordinatları ve kopyalanacak satırı vardır.",
     "hubText": "Yedi tür mekân. Birini seçin, sonra mekânı adıyla bulun.",
-    "photoCredit": "DisDev tarafından alınan oyun ekran görüntüleri. Oyun içeriği © Rockstar Games / Take-Two Interactive. Bu görseller MIT lisansı kapsamında değildir."
+    "photoCredit": "DisDev tarafından alınan oyun ekran görüntüleri. Oyun içeriği © Rockstar Games / Take-Two Interactive. Bu görseller MIT lisansı kapsamında değildir.",
+    "photoAlt": "@@PLACE@@, oyundan ekran görüntüsü",
+    "photoAltStyle": "@@PLACE@@, @@STYLE@@ stili, oyundan ekran görüntüsü",
+    "photoAltAngle": "@@PLACE@@, görünüm @@N@@"
   }
 }

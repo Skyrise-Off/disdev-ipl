@@ -240,6 +240,9 @@
     "smallTitle": "Orte ohne Einstellungen",
     "smallIntro": "Diese Orte haben nur einen Ein-/Aus-Schalter oder gar keinen. Jeder hat seine Koordinaten und seine Zeile zum Kopieren.",
     "hubText": "Sieben Arten von Orten. Wählen Sie eine aus und dann den Ort mit seinem Namen.",
-    "photoCredit": "Spiel-Screenshots von DisDev. Spielinhalte © Rockstar Games / Take-Two Interactive. Diese Bilder stehen nicht unter der MIT-Lizenz."
+    "photoCredit": "Spiel-Screenshots von DisDev. Spielinhalte © Rockstar Games / Take-Two Interactive. Diese Bilder stehen nicht unter der MIT-Lizenz.",
+    "photoAlt": "@@PLACE@@, Bildschirmfoto aus dem Spiel",
+    "photoAltStyle": "@@PLACE@@, Stil @@STYLE@@, Bildschirmfoto aus dem Spiel",
+    "photoAltAngle": "@@PLACE@@, Ansicht @@N@@"
   }
 }

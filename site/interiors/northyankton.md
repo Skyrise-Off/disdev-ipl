@@ -7,7 +7,7 @@ cards_places:
   - title: "North Yankton (Ludendorff)"
     url: "/places/north-yankton-ludendorff.html"
     text: "Base game"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/places/northyankton.map.prologue/1-card.webp"
 nav_url: "/interiors/northyankton.html"
 old_anchors: "{\"northyankton-map-prologue\":\"/places/north-yankton-ludendorff.html\"}"
 lang: "en"

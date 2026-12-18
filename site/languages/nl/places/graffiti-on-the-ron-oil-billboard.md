@@ -13,7 +13,7 @@ generated: true
 
 # Graffiti on the RON oil billboard
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.event.graffiti.ronoil/1-full.webp' | relative_url }}" alt="Graffiti on the RON oil billboard, schermafbeelding uit het spel" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.event.graffiti.ronoil/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.event.graffiti.ronoil/2-card.webp' | relative_url }}" alt="Graffiti on the RON oil billboard, beeld 2" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Schermafbeeldingen van het spel door DisDev. Spelinhoud © Rockstar Games / Take-Two Interactive. Deze afbeeldingen vallen niet onder de MIT-licentie.</figcaption></figure>
 
 <p class="dd-place-sentence">Onderdeel van &quot;Base game&quot; (Base game world).</p>
 

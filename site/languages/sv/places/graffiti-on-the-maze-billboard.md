@@ -13,7 +13,7 @@ generated: true
 
 # Graffiti on the Maze billboard
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/world.event.graffiti.maze/1-full.webp' | relative_url }}" alt="Graffiti on the Maze billboard, skärmdump från spelet" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/world.event.graffiti.maze/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/world.event.graffiti.maze/2-card.webp' | relative_url }}" alt="Graffiti on the Maze billboard, vy 2" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Skärmdumpar från spelet av DisDev. Spelinnehåll © Rockstar Games / Take-Two Interactive. Dessa bilder omfattas inte av MIT-licensen.</figcaption></figure>
 
 <p class="dd-place-sentence">Del av ”Base game” (Base game world).</p>
 

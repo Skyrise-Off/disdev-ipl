@@ -13,7 +13,7 @@ generated: true
 
 # Chop Shop interior (warehouse 2)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/chopshop.interior.warehouse2/1-full.webp' | relative_url }}" alt="Chop Shop interior (warehouse 2), snímek obrazovky ze hry" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/chopshop.interior.warehouse2/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/chopshop.interior.warehouse2/2-card.webp' | relative_url }}" alt="Chop Shop interior (warehouse 2), pohled 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/chopshop.interior.warehouse2/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/chopshop.interior.warehouse2/3-card.webp' | relative_url }}" alt="Chop Shop interior (warehouse 2), pohled 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Snímky obrazovky ze hry od DisDev. Obsah hry © Rockstar Games / Take-Two Interactive. Tyto obrázky nejsou pod licencí MIT.</figcaption></figure>
 
 <p class="dd-place-sentence">Součást „The Chop Shop“ (The Chop Shop).</p>
 

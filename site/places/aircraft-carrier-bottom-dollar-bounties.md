@@ -12,7 +12,7 @@ generated: true
 
 # Aircraft carrier (Bottom Dollar Bounties)
 
-
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/bounties.carrier.main/1-full.webp' | relative_url }}" alt="Aircraft carrier (Bottom Dollar Bounties), screenshot taken in the game" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/bounties.carrier.main/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/bounties.carrier.main/2-card.webp' | relative_url }}" alt="Aircraft carrier (Bottom Dollar Bounties), view 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/bounties.carrier.main/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/bounties.carrier.main/3-card.webp' | relative_url }}" alt="Aircraft carrier (Bottom Dollar Bounties), view 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Game screenshots by DisDev. Game content © Rockstar Games / Take-Two Interactive. These pictures are not under the MIT License.</figcaption></figure>
 
 <p class="dd-place-sentence">Part of &quot;Bottom Dollar Bounties&quot; (Bottom Dollar Bounties).</p>
 

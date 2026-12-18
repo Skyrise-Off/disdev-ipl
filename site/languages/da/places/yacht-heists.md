@@ -13,7 +13,7 @@ generated: true
 
 # Yacht (Heists)
 
-<figure class="dd-place-photos"><a href="https://gta.fandom.com/wiki/Dignity" target="_blank" rel="noopener" title="Dignity (GTA Wiki)"><img class="dd-hero-photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1d/Dignity-GTAV-front.jpg/revision/latest/scale-to-width-down/960" alt="" width="960" height="540" decoding="async"></a><figcaption>Billede: GTA Wiki, artiklen Dignity (CC BY-SA 3.0)</figcaption></figure>
+<figure class="dd-place-photos"><img class="dd-hero-photo" src="{{ '/assets/images/places/heist.yacht.main/1-full.webp' | relative_url }}" alt="Yacht (Heists), skærmbillede fra spillet" width="1280" height="720" fetchpriority="high" decoding="async"><div class="dd-place-angles"><a href="{{ '/assets/images/places/heist.yacht.main/2-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/heist.yacht.main/2-card.webp' | relative_url }}" alt="Yacht (Heists), visning 2" width="640" height="360" loading="lazy" decoding="async"></a><a href="{{ '/assets/images/places/heist.yacht.main/3-full.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/places/heist.yacht.main/3-card.webp' | relative_url }}" alt="Yacht (Heists), visning 3" width="640" height="360" loading="lazy" decoding="async"></a></div><figcaption>Skærmbilleder fra spillet af DisDev. Spilindhold © Rockstar Games / Take-Two Interactive. Disse billeder er ikke under MIT-licensen.</figcaption></figure>
 
 <p class="dd-place-sentence">Del af »Heists« (Heists).</p>
 

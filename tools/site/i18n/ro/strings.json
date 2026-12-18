@@ -240,6 +240,9 @@
     "smallTitle": "Locuri fără setări",
     "smallIntro": "Aceste locuri au doar un comutator de pornire/oprire, sau niciunul. Fiecare are coordonatele și linia sa de copiat.",
     "hubText": "Șapte feluri de locuri. Alege unul, apoi locul după nume.",
-    "photoCredit": "Capturi din joc realizate de DisDev. Conținutul jocului © Rockstar Games / Take-Two Interactive. Aceste imagini nu sunt sub licența MIT."
+    "photoCredit": "Capturi din joc realizate de DisDev. Conținutul jocului © Rockstar Games / Take-Two Interactive. Aceste imagini nu sunt sub licența MIT.",
+    "photoAlt": "@@PLACE@@, captură de ecran din joc",
+    "photoAltStyle": "@@PLACE@@, stilul @@STYLE@@, captură de ecran din joc",
+    "photoAltAngle": "@@PLACE@@, vedere @@N@@"
   }
 }
