@@ -312,7 +312,7 @@ return function(t)
         eq(DisDevIpl.Build.number, 1604)
         Stubs.env('server', { files = Stubs.sampleFiles(), build = 3889 })
         Stubs.runThreads()
-        check(Stubs.logged('1.0.0 ready: 6 interiors on build 3889 (Legacy), 1 skipped, 0 conflicts.'), Stubs.w.logs[1])
+        check(Stubs.logged('1.1.0 ready: 6 interiors on build 3889 (Legacy), 1 skipped, 0 conflicts.'), Stubs.w.logs[1])
     end)
 
     test('build: client detects Enhanced from the probe model', function()

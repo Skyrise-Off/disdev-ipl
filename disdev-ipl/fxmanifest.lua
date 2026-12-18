@@ -9,7 +9,7 @@ lua54('yes')
 name('disdev-ipl')
 author('DisDev')
 description('Every GTA V and GTA Online interior and map state, synced by the server (standalone)')
-version('1.0.0')
+version('1.1.0')
 repository('https://github.com/Skyrise-Off/disdev-ipl')
 
 -- Free MIT library of the DisDev studio: never escrowed, no framework, no dependency.

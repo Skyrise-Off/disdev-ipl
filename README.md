@@ -97,7 +97,7 @@ Every export with its signature and an example: [Developer API](https://skyrise-
 
 ## Known limits
 
-Honest list for version 1.0.0:
+Honest list for version 1.1.0:
 
 - **Not every place was checked in game.** The menu and places of several families were checked in game, not all 270; the catalogue and the code pass the offline tests. The page of each place says when it was checked.
 - **15 places have no switch**: nothing takes these rooms off the map, or they come with another place (the Cayo Perico island, a villa). The menu keeps their options.

@@ -9,7 +9,7 @@ local Util = DisDevIpl.Util or {}
 DisDevIpl.Util = Util
 
 Util.PREFIX = '[disdev-ipl]'
-Util.VERSION = '1.0.0'
+Util.VERSION = '1.1.0'
 
 ---Prints one console line with the resource prefix.
 ---@param fmt string

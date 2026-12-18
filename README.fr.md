@@ -97,7 +97,7 @@ Chaque export avec sa signature et un exemple : [API développeur](https://skyri
 
 ## Limites connues
 
-Liste honnête pour la version 1.0.0 :
+Liste honnête pour la version 1.1.0 :
 
 - **Tous les lieux n'ont pas été vérifiés en jeu.** Le menu et des lieux de plusieurs familles ont été vérifiés en jeu, pas les 270 ; le catalogue et le code passent les tests hors jeu. La page de chaque lieu dit s'il a été vérifié.
 - **15 lieux n'ont pas d'interrupteur** : rien ne retire ces pièces de la carte, ou elles vont avec un autre lieu (l'île de Cayo Perico, une villa). Le menu garde leurs options.

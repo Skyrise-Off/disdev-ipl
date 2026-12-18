@@ -54,6 +54,10 @@ for (const p of pages) {
   for (const [, raw] of text.matchAll(/\bhref="([^"]+)"/g)) {
     const href = raw.replace(/^\{\{ '([^']+)' \| relative_url \}\}$/, '$1'); // Liquid link of the home banner
     if (/^(https?:|mailto:)/.test(href)) continue;
+    if (href.startsWith('/assets/')) { // picture or file of the site: it must exist
+      if (!fs.existsSync(path.join(root, href.split('#')[0]))) fail(rel, `missing file ${href}`);
+      continue;
+    }
     const [file, anchor] = href.split('#');
     const resolved = file ? new URL(file, 'https://site' + url).pathname : url;
     const target = byUrl[resolved];

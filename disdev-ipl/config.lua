@@ -1,7 +1,7 @@
 -- DisDev IPL - every GTA V interior and map state for FiveM (standalone)
 -- By DisDev - Discord: https://discord.gg/DrSNm7w7tP - https://github.com/Skyrise-Off/disdev-ipl
 -- MIT License - see LICENSE. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
--- Version du script : 1.0.0
+-- Version du script : 1.1.0
 
 -- Nothing to change: with this file as it is, every interior of the normal world is loaded with a nice style.
 -- Changes made with the server console command `ipl` (or the exports) are kept in the resource's KVP and are
