@@ -5,12 +5,16 @@
  */
 
 // In-game photos of the places for the /ipl menu (docs/NUI.md 7.8). Same photos and same rules as the site
-// (tools/site/photos.js): photos 1 to 3 are angles of the default style, photo 4 and more show one style each.
-//   originals  docs/studio/photos-ipl/<id>/<n>.webp (1280x720) + rapport.json (style of each photo)
-//   output     disdev-ipl/web/public/photos/<id>/<n>.webp    sharp, for the big picture (1024x576, WebP q62: the big
-//                                                          picture is 694 px wide at 1080p, 925 at 1440p)
-//              disdev-ipl/web/public/photos/<id>/<n>-s.webp  small, for the list card and the style cards only (cover
-//                                                          and style photos; 384x216, WebP q50)
+// (tools/site/photos.js): photos 1 to 3 are angles of the default style, then one photo per other style
+// (photos[n].style), then one photo per value of an option (photos[n].option, made by the "options" mode of the studio
+// photo tool: variant value, decor option, level of a numbered series, tint).
+//   originals  docs/studio/photos-ipl/<id>/<n>.webp (1280x720) + rapport.json (style or option of each photo)
+//   output     disdev-ipl/web/public/photos/<id>/<n>.webp    sharp, angles and styles, for the big picture (1024x576,
+//                                                          WebP q58: 694 px wide at 1080p, 925 at 1440p)
+//              disdev-ipl/web/public/photos/<id>/<n>-s.webp  small, for the list card, the style cards and the
+//                                                          thumbnails of the options (384x216, WebP q50)
+//              disdev-ipl/web/public/photos/<id>/<n>-m.webp  medium, option photos only: the picture shown while the
+//                                                          option is hovered or picked (640x360, WebP q55)
 //              Vite copies public/ into web/build.
 //              disdev-ipl/web/src/photos.generated.ts      (which photos each place has)
 // Places whose photos do not show the place (review verdict "impossible") or that were not photographed get no
@@ -36,8 +40,14 @@ const SRC = resolve(process.argv[2] || join(root, '..', 'docs', 'studio', 'photo
 const OUT = join(root, 'disdev-ipl', 'web', 'public', 'photos');
 const LIST = join(root, 'disdev-ipl', 'web', 'src', 'photos.generated.ts');
 // [suffix, width, height, quality]
-const BIG = ['', 1024, 576, 62];
+const BIG = ['', 1024, 576, 58];
 const SMALL = ['-s', 384, 216, 50];
+const MEDIUM = ['-m', 640, 360, 55];
+// Key of an option photo, the same as the menu (web/src/lib/photos.ts, optionKey): kind|group|value
+const optionKey = (o) => `${o.kind}|${o.group}|${String(o.value)}`;
+const KINDS = new Set(['variant', 'option', 'series', 'tint']);
+// The sizes and qualities used last time (cache in web/node_modules/.cache): a change makes every file again.
+const SIZES = JSON.stringify([BIG, SMALL, MEDIUM]);
 // Verdict "impossible" in the photo review: the photos do not show the place.
 const SKIP = new Set([
   'bounties.fix.base',
@@ -66,6 +76,8 @@ const ids = new Set(JSON.parse(readFileSync(join(root, 'disdev-ipl', 'data', 'in
 }));
 const report = existsSync(join(SRC, 'rapport.json')) ? JSON.parse(readFileSync(join(SRC, 'rapport.json'), 'utf8')).places || {} : {};
 
+const STAMP = join(root, 'disdev-ipl', 'web', 'node_modules', '.cache', 'menu-photos-sizes.json');
+const sameSizes = existsSync(STAMP) && readFileSync(STAMP, 'utf8') === SIZES;
 const list = {};
 let written = 0;
 let bytes = 0;
@@ -79,23 +91,27 @@ for (const id of readdirSync(SRC).sort()) {
   const files = readdirSync(dir).filter((f) => /^\d+\.webp$/.test(f)).map((f) => Number(f.slice(0, -5))).sort((a, b) => a - b);
   if (!files.length) continue;
   const listed = (report[id] && report[id].photos) || [];
-  const entry = { a: [], s: {} };
+  const entry = { a: [], s: {}, o: {} };
   for (const n of files) {
-    const style = listed[n - 1] && listed[n - 1].style;
-    if (n <= 3 || !style) entry.a.push(n);
-    else entry.s[style] = n;
+    const shot = listed[n - 1] || {};
+    if (shot.option) {
+      if (KINDS.has(shot.option.kind)) entry.o[optionKey(shot.option)] = n;
+    } else if (n <= 3 || !shot.style) entry.a.push(n);
+    else entry.s[shot.style] = n;
   }
   if (!entry.a.length) continue; // no angle = no cover: the place keeps its game picture
   mkdirSync(join(OUT, id), { recursive: true });
   const keep = new Set();
   for (const n of files) {
     const input = join(dir, `${n}.webp`);
-    const sizes = n === entry.a[0] || Object.values(entry.s).includes(n) ? [BIG, SMALL] : [BIG];
+    const isOption = Object.values(entry.o).includes(n);
+    if (!isOption && !entry.a.includes(n) && !Object.values(entry.s).includes(n)) continue; // left by an older run
+    const sizes = isOption ? [SMALL, MEDIUM] : n === entry.a[0] || Object.values(entry.s).includes(n) ? [BIG, SMALL] : [BIG];
     for (const [suffix, w, h, q] of sizes) {
       const out = join(OUT, id, `${n}${suffix}.webp`);
       keep.add(`${n}${suffix}.webp`);
       // redone when the original is newer or the size changed
-      const fresh = existsSync(out) && statSync(out).mtimeMs >= statSync(input).mtimeMs && (await sharp(readFileSync(out)).metadata()).width === w;
+      const fresh = existsSync(out) && sameSizes && statSync(out).mtimeMs >= statSync(input).mtimeMs && (await sharp(readFileSync(out)).metadata()).width === w;
       if (!fresh) {
         await sharp(input).resize(w, h, { fit: 'cover' }).webp({ quality: q, effort: 6 }).toFile(out);
         written++;
@@ -104,7 +120,10 @@ for (const id of readdirSync(SRC).sort()) {
     }
   }
   for (const f of readdirSync(join(OUT, id))) if (!keep.has(f)) rmSync(join(OUT, id, f));
-  list[id] = Object.keys(entry.s).length ? entry : { a: entry.a };
+  const out = { a: entry.a };
+  if (Object.keys(entry.s).length) out.s = entry.s;
+  if (Object.keys(entry.o).length) out.o = entry.o;
+  list[id] = out;
 }
 // a place dropped since the last run loses its folder (never a photo left behind in the build)
 if (existsSync(OUT)) for (const id of readdirSync(OUT)) if (!list[id]) rmSync(join(OUT, id), { recursive: true, force: true });
@@ -116,9 +135,13 @@ const header = `/*
  */
 // Generated by tools/menu-photos.mjs: do not edit. In-game photos of each place (web/public/photos/<id>/<n>.webp,
 // small <n>-s.webp for the cover and the style photos):
-// a = angles of the default style (the first one is the cover), s = style value -> photo of that style.
+// a = angles of the default style (the first one is the cover), s = style value -> photo of that style,
+// o = option key (kind|group|value, see web/src/lib/photos.ts) -> photo of that value.
 `;
 const body = Object.entries(list).map(([id, e]) => `  ${JSON.stringify(id)}: ${JSON.stringify(e)},`).join('\n');
-writeFileSync(LIST, `${header}export const PHOTOS: Record<string, { a: number[]; s?: Record<string, number> }> = {\n${body}\n};\n`);
-const count = Object.values(list).reduce((n, e) => n + e.a.length + Object.keys(e.s || {}).length, 0);
-console.log(`menu-photos: ${Object.keys(list).length} places, ${count} photos, ${bytes} bytes (${(bytes / 1048576).toFixed(2)} MB), ${written} files written`);
+writeFileSync(LIST, `${header}export const PHOTOS: Record<string, { a: number[]; s?: Record<string, number>; o?: Record<string, number> }> = {\n${body}\n};\n`);
+const count = Object.values(list).reduce((n, e) => n + e.a.length + Object.keys(e.s || {}).length + Object.keys(e.o || {}).length, 0);
+const options = Object.values(list).reduce((n, e) => n + Object.keys(e.o || {}).length, 0);
+mkdirSync(dirname(STAMP), { recursive: true });
+writeFileSync(STAMP, SIZES);
+console.log(`menu-photos: ${Object.keys(list).length} places, ${count} photos (${options} of options), ${bytes} bytes (${(bytes / 1048576).toFixed(2)} MB), ${written} files written`);

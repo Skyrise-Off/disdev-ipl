@@ -24,13 +24,15 @@ const OUT = path.join(__dirname, '..', '..', 'site', 'assets', 'images', 'places
     const listed = (report[id] && report[id].photos) || [];
     fs.mkdirSync(path.join(OUT, id), { recursive: true });
     for (const f of fs.readdirSync(dir).filter(x => /^\d+\.webp$/.test(x))) {
-      const k = +f.replace('.webp', ''), style = listed[k - 1] && listed[k - 1].style;
-      if (k <= 3 || !style) manifest.angles.push(k); else manifest.styles[style] = k;
+      const k = +f.replace('.webp', ''), shot = listed[k - 1] || {};
+      if (shot.option) continue; // photo of one option value (menu only, tools/menu-photos.mjs)
+      if (k <= 3 || !shot.style) manifest.angles.push(k); else manifest.styles[shot.style] = k;
     }
     manifest.angles.sort((a, b) => a - b);
     fs.writeFileSync(path.join(OUT, id, 'photos.json'), JSON.stringify(manifest) + '\n');
     for (const f of fs.readdirSync(dir).filter(x => /^\d+\.webp$/.test(x))) {
       const n = f.replace('.webp', ''), input = path.join(dir, f);
+      if (!manifest.angles.includes(+n) && !Object.values(manifest.styles).includes(+n)) continue; // option photos: menu only
       fs.mkdirSync(path.join(OUT, id), { recursive: true });
       const isAngle = manifest.angles.includes(+n); // style photos are only shown as cards: no full size for them
       for (const [suffix, w, h, q] of [['card', 640, 360, 70], ['full', 1280, 720, 72]]) {

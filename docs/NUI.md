@@ -385,10 +385,10 @@ whose photos do not show it has none). `tools/menu-photos.mjs` resizes them into
 copies them into `web/build/photos`, covered by `files 'web/build/**/*'`) and writes the list
 `web/src/photos.generated.ts` (`a` = angles taken with the default choices, `s` = style value -> photo of that style):
 
-- `<n>.webp`: sharp, 1024x576 WebP q62, for the big picture of the detail (694 px wide at 1080p, 925 at 1440p) and
+- `<n>.webp`: sharp, 1024x576 WebP q58, for the big picture of the detail (694 px wide at 1080p, 925 at 1440p) and
   of the panel; loaded only when it is the picture on screen (plus the next one of the gallery once it is shown).
 - `<n>-s.webp`: small, 384x216 WebP q50, only for the cover (list card) and the style photos (style cards).
-- 254 places, 1037 photos, 1573 files, 29.9 MB (28.5 MiB).
+- 254 places, 1037 photos, 1573 files, 28.6 MB (27.3 MiB).
 
 No new message, no new callback, no change on the Lua side: a photo is a picture reference `"photo:<id>/<n>"`
 (`web/src/lib/photos.ts`) that the page reads from its own files (only a listed photo gets a URL; never sent to
@@ -412,3 +412,20 @@ No new message, no new callback, no change on the Lua side: a photo is a picture
 - The menu closed loads nothing (no timer, no request).
 
 New texts: `picture_photo`, `picture_photo_of`, `picture_none_option`. Changed: `picture_none` (no longer says « in the game »).
+
+### 7.9 Photos of the option values
+
+Made by the « options » mode of the studio photo tool: each value shown alone (everything else as the catalogue has
+it), from the view where it changes the picture most. `rapport.json` gives `photos[n].option = { kind, group, value }`;
+`tools/menu-photos.mjs` lists them in `photos.generated.ts` as `o`: key `kind|group|value` -> photo number
+(`variant|bed|messy`, `option|booze|true`, `series|cash|12`, `tint||3` for the main tint, `tint|walls|2`).
+
+- Files: `<n>-s.webp` 384x216 q50 (thumbnail of the row, swatch or chip) and `<n>-m.webp` 640x360 q55 (the big
+  picture while the value is hovered or picked, and the larger thumbnail of the panel). No sharp file.
+- Lookups (`web/src/lib/photos.ts`): `optionPhoto`, `seriesPhoto` (level nearest to the quantity on, a tie takes the
+  larger one; quantity 0 = the fullest level), `hasOptionPhotos`.
+- 7.5 is unchanged except where a picture comes from: the photo of the value first, then the game picture
+  (`pictures.options`, `pictures.variants`, `pictures.tints`). Secondary tints have no game picture: thumbnails only
+  when the group has photos (`groupTintShown`). A default variant value or tint has its photo too, so it may add a
+  summary dot (7.5).
+- No new message, no new callback, no new text.

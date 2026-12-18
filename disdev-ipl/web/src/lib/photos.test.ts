@@ -34,13 +34,17 @@ const detail = (id: string, styles: InteriorDetail['styles'], pictures: Interior
   }) as InteriorDetail;
 
 describe('in-game photos', () => {
-  it('every photo of the list is shipped: sharp for all, small for the cover and the style photos', () => {
+  it('every photo of the list is shipped: sharp for the angles and styles, small for the cover, styles and options, medium for the options', () => {
     // every file of web/public/photos (keys only: nothing is loaded)
     const shipped = new Set(Object.keys(import.meta.glob('../../public/photos/*/*.webp')).map((k) => k.replace('../../public/photos/', '')));
     const expected = new Set<string>();
     for (const [id, e] of Object.entries(PHOTOS)) {
       for (const n of [...e.a, ...Object.values(e.s ?? {})]) expected.add(`${id}/${n}.webp`);
       for (const n of [e.a[0], ...Object.values(e.s ?? {})]) expected.add(`${id}/${n}-s.webp`);
+      for (const n of Object.values(e.o ?? {})) {
+        expected.add(`${id}/${n}-s.webp`);
+        expected.add(`${id}/${n}-m.webp`);
+      }
     }
     expect([...expected].filter((f) => !shipped.has(f))).toEqual([]);
     expect([...shipped].filter((f) => !expected.has(f))).toEqual([]);

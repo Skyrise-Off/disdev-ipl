@@ -8,7 +8,8 @@ import { Button, Icon, Segmented, Switch } from '../ui';
 import { useT } from '../lib/locale';
 import { valueLabel } from '../lib/labels';
 import { forStyle, offOnPair, quantityOf, quantityPatch, tintRange } from '../lib/choices';
-import { optionShown, seriesShown, variantShown } from '../lib/pictureChoices';
+import { groupTintShown, optionShown, seriesShown, variantShown } from '../lib/pictureChoices';
+import { hasOptionPhotos } from '../lib/photos';
 import { OptThumb, Section, Swatches, type PictureHooks } from './parts';
 import { asMap, type Choices, type InteriorDetail, type OptionSeries, type Patch } from '../types';
 
@@ -46,6 +47,8 @@ export function MoreOptions({
   if (!hasOptions && !shownRows.variants.length && !detail.tints.length && !shownRows.hidden.length) return null;
   // a thumbnail column when at least one row of the section has a picture (the others keep an empty box)
   const optionThumbs = shownRows.options.some((o) => optionShown(t, detail, o.name)) || shownRows.series.some((s) => seriesShown(t, detail, s));
+  // the photo of a series follows its quantity (0 = the fullest one)
+  const seriesNow = (s: OptionSeries) => seriesShown(t, detail, s, quantityOf(s, choices));
   const pairThumbs = shownRows.variants.some((g) => {
     const pair = offOnPair(g.values, g.allowNone);
     return pair && variantShown(t, detail, g.name, pair.on);
@@ -68,9 +71,9 @@ export function MoreOptions({
                     series={s}
                     choices={choices}
                     onApply={onApply}
-                    thumb={optionThumbs ? <OptThumb shown={seriesShown(t, detail, s)} family={detail.family} /> : null}
-                    onPicked={(on) => pics.picked(on ? seriesShown(t, detail, s) : null)}
-                    onHover={(el) => pics.hover(seriesShown(t, detail, s), el)}
+                    thumb={optionThumbs ? <OptThumb shown={seriesNow(s)} family={detail.family} /> : null}
+                    onPicked={(n) => pics.picked(n > 0 ? seriesShown(t, detail, s, n) : null)}
+                    onHover={(el) => pics.hover(seriesNow(s), el)}
                     onLeave={() => pics.hover(null)}
                   />
                 ))}
@@ -165,6 +168,7 @@ export function MoreOptions({
                       value={tints[g.name] ?? g.default}
                       factory={g.default}
                       family={detail.family}
+                      shownOf={hasOptionPhotos(detail.id, 'tint', g.name) ? (n) => groupTintShown(t, detail, g.name, n) : undefined}
                       onPick={(n) => {
                         onApply({ tints: { [g.name]: n } });
                       }}
@@ -207,7 +211,8 @@ function SeriesRow({
   onApply: (patch: Patch) => void;
   /** thumbnail box of the series (null = the section has no picture) */
   thumb: ReactNode;
-  onPicked: (on: boolean) => void;
+  /** the quantity sent (0 = none) */
+  onPicked: (quantity: number) => void;
   onHover: (anchor: HTMLElement) => void;
   onLeave: () => void;
 }) {
@@ -228,7 +233,7 @@ function SeriesRow({
   const send = (n: number) => {
     window.clearTimeout(timer.current);
     if (n !== server) {
-      onPicked(n > 0);
+      onPicked(n);
       onApply(quantityPatch(series, n));
     } else setDraft(null);
   };

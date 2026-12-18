@@ -9,6 +9,7 @@ import { useT } from '../lib/locale';
 import { valueLabel } from '../lib/labels';
 import { tintRange } from '../lib/choices';
 import { hasAny, styleShown, tintShown } from '../lib/pictureChoices';
+import { hasOptionPhotos } from '../lib/photos';
 import { GamePicture } from './Picture';
 import { MoreOptions } from './MoreOptions';
 import { Section, Swatches, type PictureHooks } from './parts';
@@ -48,7 +49,7 @@ export function Controls({
             value={choices.tint ?? detail.tint.default}
             factory={detail.tint.default}
             family={detail.family}
-            shownOf={hasAny(detail.pictures?.tints) ? (n) => tintShown(t, detail, n) : undefined}
+            shownOf={hasAny(detail.pictures?.tints) || hasOptionPhotos(detail.id, 'tint', '') ? (n) => tintShown(t, detail, n) : undefined}
             onPick={(tint) => actions.apply({ tint })}
             pics={pics}
           />
