@@ -63,4 +63,5 @@ All notable changes of disdev-ipl. Format: [Keep a Changelog](https://keepachang
 - A place switched off by an admin also loses the IPLs the game loaded by itself, and a player who comes later finds its room without its decor (it only worked for the players who were there).
 - CEO offices and their garages and vehicle workshops are found by type: the decor of the Maze Bank West office went to the workshop above it.
 
+[1.1.0]: https://github.com/Skyrise-Off/disdev-ipl/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Skyrise-Off/disdev-ipl/releases/tag/v1.0.0
