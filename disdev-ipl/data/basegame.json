@@ -411,13 +411,13 @@
     "coords": [330.58, -594.55, 44.31], "entry": [330.46, -584.82, 43.32, 0.0], "entryVerified": false, "archetype": null, "radius": 100, "default": true,
     "ipls": {
       "base": [],
-      "byStyle": { "normal": ["rc12b_default", "rc12b_hospitalinterior"], "fixed": ["rc12b_fixed", "rc12b_hospitalinterior"], "destroyed": ["rc12b_destroyed"] }
+      "byStyle": { "normal": ["rc12b_default"], "fixed": ["rc12b_fixed"], "destroyed": ["rc12b_destroyed", "rc12b_hospitalinterior"] }
     },
     "styles": { "default": "normal", "values": ["normal", "fixed", "destroyed"] },
     "tint": null, "options": {}, "timecycles": [], "exclusiveWith": [], "signage": null,
     "sources": ["S1", "S6:bob74_ipl/gtav/pillbox_hospital", "S5:building_controller"],
     "verified": null,
-    "notes": "bob74 only loads rc12b_default. S5 building_controller (building 75): RC12B_Default, RC12B_Destroyed, RC12B_Fixed are the three states. RC12B_HospitalInterior (building 76) is on in state 0 (set back with building 75 state 0 by the agency_heist and act_cinema scripts) and off in the destroyed state: loaded with the normal and fixed styles, as the game does. A server with its own Pillbox MLO disables this place (no archetype check possible). The hospital doors (entity sets Hospitaldoorsanim / Hospitaldoorsfixed of v_hospital) are not handled."
+    "notes": "Normal = rc12b_default alone, as the game (GTA Online) and bob74 load it: the closed hospital, its interior only seen through the glass. S5 building_controller (building 75): RC12B_Default, RC12B_Destroyed, RC12B_Fixed are the three exclusive states of the front; RC12B_HospitalInterior (building 76, MLO v_hospital, \"Destroyed Pillbox Hospital\" in the IPL dump) is the heavily damaged ward Al Di Napoli drives through in Vinewood Souvenirs (S7: open during and just after the mission, boarded up afterwards = Fixed). It belongs to the destroyed style only: loading it with the normal front showed the damaged hospital. A server with its own Pillbox MLO disables this place (no archetype check possible). The hospital doors (entity sets Hospitaldoorsanim / Hospitaldoorsfixed of v_hospital) are not handled."
   },
   {
     "id": "story.house.michael",

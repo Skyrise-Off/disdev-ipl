@@ -60,6 +60,7 @@ const SKIP = new Set([
   'sabotage.world.hangardoor',
   'world.ammunation.littleseoul',
   'world.farm.oneil',
+  'world.hospital.pillbox', // 18/12: the photos show the destroyed ward (old mapping), retake the normal front
   'world.state.cargoplane',
   'world.state.chemgrill',
   'world.state.crimescene',

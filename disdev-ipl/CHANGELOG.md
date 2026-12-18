@@ -10,6 +10,13 @@ All notable changes of disdev-ipl. Format: [Keep a Changelog](https://keepachang
 - Every picture of the menu shows the choice on screen: with a style chosen, the big picture and its arrows show only photos of that style (no arrows when there is one photo); hovering a choice without a picture says "No picture of this option yet" instead of showing something else; the general pictures of the game website (often other places) only show for a place with nothing to choose.
 - Two sizes per photo: a sharp one (1024x576) loaded only for the big picture on screen, a small one for the cards. About 29 MB for 1037 photos; nothing is loaded or run while the menu is closed.
 - Photos of the option values, ready for the menu: a variant value, a decor option, a level of a numbered series or a tint with an in-game photo shows it on its thumbnail and in the big picture while it is hovered or picked (before the game picture); the photo of a series follows its quantity. Secondary tints get thumbnails when they have photos.
+- Debug tool: `/ipldebug dump <id>` (and `ipldump <player> <id>` in the server console) dumps one place wherever the player stands; the IPL list marks the ones the game loaded itself (`G:`).
+
+### Fixed
+
+- Pillbox Hill Medical Center: "Normal" showed the damaged hospital. `rc12b_hospitalinterior` is the ward wrecked in the Al Di Napoli mission: it now belongs to "Destroyed" only (with `rc12b_destroyed`); "Normal" loads `rc12b_default` alone, as the game does, and "Repaired" loads `rc12b_fixed` alone (the boarded-up front). Its menu photos showed that ward and are removed until new ones are taken.
+- World states that start off (Paleto Bay house, Vespucci Beach scaffolding, oil field tanker...): picking a state in the menu did nothing until the place was switched on. A choice made in the menu now switches the place on (one undo puts both back); the `ipl style` console command says when the place is off.
+- A world state switched off again gives back what the game shows on its own: an IPL the game had loaded (the Paleto Bay house, the scaffolding, the Paleto gas station) is no longer removed for good, and a state chosen earlier is not left behind. The IPLs requested by the resource are remembered across a restart of the resource in the same connection.
 
 ## [1.0.0] - 2026-12-16
 

@@ -211,7 +211,6 @@ export const PHOTOS: Record<string, { a: number[]; s?: Record<string, number>; o
   "world.fix.stadium": {"a":[1,2,3]},
   "world.fix.unionvault": {"a":[1,2,3]},
   "world.gate.zancudo": {"a":[1,2,3]},
-  "world.hospital.pillbox": {"a":[1,2,3],"s":{"fixed":4}},
   "world.ship.cargo": {"a":[1,2,3],"s":{"sunk":4}},
   "world.state.golfflags": {"a":[1,2,3],"s":{"none":4}},
   "world.state.paletogas": {"a":[1,2,3],"s":{"destroyed":4}},

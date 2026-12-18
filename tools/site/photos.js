@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path');
 let sharp;
 try { sharp = require('sharp'); } catch { console.error('sharp is missing: npm i sharp, then set NODE_PATH to its node_modules'); process.exit(1); }
 // Places whose photos do not show the place (review docs/studio/photos-ipl-revue.md, verdict "impossible"): they keep the placeholder.
-const SKIP = new Set(['bounties.fix.base', 'chopshop.fix.base', 'drugwars.fix.base', 'mercenaries.fix.legacy', 'moneyfronts.fix.base', 'sabotage.fix.base', 'sabotage.world.hangardoor', 'world.state.cargoplane', 'world.state.chemgrill', 'world.state.crimescene', 'world.state.scaffolding', 'gunrunning.moc.main', 'world.ammunation.littleseoul', 'world.farm.oneil']);
+const SKIP = new Set(['bounties.fix.base', 'chopshop.fix.base', 'drugwars.fix.base', 'mercenaries.fix.legacy', 'moneyfronts.fix.base', 'sabotage.fix.base', 'sabotage.world.hangardoor', 'world.state.cargoplane', 'world.state.chemgrill', 'world.state.crimescene', 'world.state.scaffolding', 'gunrunning.moc.main', 'world.ammunation.littleseoul', 'world.farm.oneil', 'world.hospital.pillbox']);
 const SRC = path.resolve(process.argv[2] || path.join(__dirname, '..', '..', '..', 'docs', 'studio', 'photos-ipl'));
 const OUT = path.join(__dirname, '..', '..', 'site', 'assets', 'images', 'places');
 (async () => {

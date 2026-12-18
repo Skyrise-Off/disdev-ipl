@@ -10,7 +10,8 @@
 --   /ipldebug tp <id>    teleports to one interior (its entry point, a candidate point when a floor is under it,
 --                        else a floor found at its coordinates: client/debug_teleport.lua)
 --   /ipldebug entry      prints the "entry" line of the catalogue for the player's position (F8 console)
---   /ipldebug dump       sends the state of the places around the player to the server console (client/dump.lua)
+--   /ipldebug dump [id]  sends the state of the places around the player (or of one place, wherever the player is)
+--                        to the server console (client/dump.lua)
 --   /ipldebug find <model> [radius]  prints the hideModel/object tags of the closest map object of a model (F8)
 --   /ipldebug pictures [family]  checks the game pictures of the menu, then shows them one by one (client/pictures.lua)
 
@@ -285,8 +286,11 @@ function SUBS.pictures(family)
     DisDevIpl.Pictures.debug(family)
 end
 
-function SUBS.dump()
-    DisDevIpl.Dump.run()
+function SUBS.dump(id)
+    if id and not DisDevIpl.Catalogue.byId[id] then
+        return false
+    end
+    DisDevIpl.Dump.run(id)
 end
 
 function SUBS.find(model, radius)
@@ -318,7 +322,7 @@ function Debug.command(args, allowed)
     end
     local run = SUBS[args[1]]
     if not run or run(args[2], args[3]) == false then
-        say('usage: /ipldebug [next|prev|tp <id>|entry|dump|find <model> [radius]|pictures [family]]')
+        say('usage: /ipldebug [next|prev|tp <id>|entry|dump [id]|find <model> [radius]|pictures [family]]')
     end
 end
 

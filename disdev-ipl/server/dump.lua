@@ -68,22 +68,23 @@ RegisterNetEvent(ServerDump.EVENT, function(lines)
     DisDevIpl.Util.log('---- end of the dump ----')
 end)
 
----Server console only: `ipldump <player id>` asks that player's game for a dump (same as him typing
----/ipldebug dump), when he has the debug access. Lets the team read the state without asking him to type.
+---Server console only: `ipldump <player id> [place id]` asks that player's game for a dump (same as him typing
+---/ipldebug dump [place id]), when he has the debug access. Lets the team read the state without asking him to type.
 RegisterCommand('ipldump', function(src, args)
     if src ~= 0 then
         return
     end
     local n = tonumber(args[1])
     if not n or not GetPlayerName(n) then
-        DisDevIpl.Util.log('usage: ipldump <player id>')
+        DisDevIpl.Util.log('usage: ipldump <player id> [place id]')
         return
     end
     if not DisDevIpl.ServerDebug.grant(n) then
         DisDevIpl.Util.log('player %d has no debug access (convar and ACE command.ipldebug)', n)
         return
     end
-    TriggerClientEvent('disdev-ipl:debug', n, true, { 'dump' })
+    local id = type(args[2]) == 'string' and args[2]:sub(1, DisDevIpl.ServerDebug.MAX_ARG_LEN) or nil
+    TriggerClientEvent('disdev-ipl:debug', n, true, { 'dump', id })
 end, true)
 
 AddEventHandler('playerDropped', function()

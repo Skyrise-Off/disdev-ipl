@@ -497,6 +497,7 @@ return function(t)
         eq(run({ 'option', OFFICE, 'cash', 'on' })[1], OFFICE .. ': option cash on')
         check(run({ 'option', OFFICE, 'cash', 'maybe' })[1]:find('usage', 1, true))
         eq(run({ 'disable', OFFICE })[1], OFFICE .. ': disabled')
+        check(run({ 'style', OFFICE, 'rich' })[1]:find('the place is off: ipl enable', 1, true), 'hint when off')
         check(run({ 'enable', KORTZ })[1]:find('3889', 1, true) == nil, 'build 3889 ok')
         eq(run({ 'reset', OFFICE })[1], OFFICE .. ': back to its default')
         eq(run({ 'reset', 'all' })[1], 'every console and API change removed')
@@ -538,6 +539,103 @@ return function(t)
         Stubs.bagChange('disdev-ipl', g2)
         check(w.ipls['ex_dt1_02_office_01a'] and not w.ipls['ex_dt1_02_office_02b'])
         check(w.ipls['rc12b_destroyed'] and not w.ipls['rc12b_default'])
+    end)
+
+    -- A world state off by default whose first style is loaded by the game itself (Paleto Bay house, 18/12)
+    local STATE = 'world.state.sample'
+    local function stateFiles()
+        local f = Stubs.sampleFiles()
+        f['data/index.json'] = '{ "files": ["sample.json", "state.json"] }'
+        f['data/state.json'] = Stubs.Json.encode({
+            {
+                id = STATE,
+                name = 'World state (sample)',
+                family = 'world',
+                group = 'world',
+                dlc = 'basegame',
+                minBuild = 1,
+                coords = { -162.1, 6430.4, 35.5 },
+                radius = 60,
+                default = false,
+                ipls = { base = {}, byStyle = { normal = { 'sample_norm' }, destroyed = { 'sample_dest' } } },
+                styles = { default = 'normal', values = { 'normal', 'destroyed' } },
+                options = {},
+                exclusiveWith = {},
+                sources = { 'sample' },
+            },
+        })
+        return f
+    end
+
+    ---Client started on a world where the game already loaded `gameIpls`.
+    local function clientOnGame(global, gameIpls, kvp)
+        local w = Stubs.env('client', { files = stateFiles(), kvp = kvp })
+        for _, name in ipairs(gameIpls) do
+            w.ipls[name] = true
+        end
+        GlobalState['disdev-ipl'] = global
+        local start = w.threads[1]
+        w.threads = {}
+        start()
+        return w
+    end
+
+    local function stateGlobal(setup)
+        server({ files = stateFiles() })
+        if setup then
+            setup(DisDevIpl.Api)
+        end
+        return GlobalState['disdev-ipl']
+    end
+
+    test('client: a world state turned off gives the game its own IPL back (no hole, no leftover)', function()
+        local off = stateGlobal()
+        local destroyed = stateGlobal(function(Api)
+            Api.SetEnabled(STATE, true)
+            Api.SetStyle(STATE, { style = 'destroyed' })
+        end)
+        local normal = stateGlobal(function(Api)
+            Api.SetEnabled(STATE, true)
+        end)
+        local w = clientOnGame(off, { 'sample_norm' })
+        check(w.ipls['sample_norm'] and not w.ipls['sample_dest'], 'off: the game decides')
+        Stubs.bagChange('disdev-ipl', destroyed)
+        check(w.ipls['sample_dest'] and not w.ipls['sample_norm'], 'destroyed: the normal house removed')
+        Stubs.bagChange('disdev-ipl', off)
+        check(w.ipls['sample_norm'], 'off again: the game house is back')
+        check(not w.ipls['sample_dest'], 'off again: the destroyed one is gone')
+        Stubs.bagChange('disdev-ipl', normal)
+        check(w.ipls['sample_norm'] and not w.ipls['sample_dest'], 'normal')
+        Stubs.bagChange('disdev-ipl', off)
+        check(w.ipls['sample_norm'], 'normal then off: the game house stays (it was never ours)')
+    end)
+
+    test('client: after a restart of the resource, its own IPLs are not taken for the game ones', function()
+        local off = stateGlobal()
+        local destroyed = stateGlobal(function(Api)
+            Api.SetEnabled(STATE, true)
+            Api.SetStyle(STATE, { style = 'destroyed' })
+        end)
+        local normal = stateGlobal(function(Api)
+            Api.SetEnabled(STATE, true)
+        end)
+        local w = clientOnGame(destroyed, { 'sample_norm' })
+        check(w.ipls['sample_dest'] and not w.ipls['sample_norm'])
+        -- restart: same connection, the world keeps what the first run loaded and removed
+        local world = {}
+        for name in pairs(w.ipls) do
+            world[#world + 1] = name
+        end
+        local w2 = clientOnGame(normal, world, w.kvp)
+        check(w2.ipls['sample_norm'] and not w2.ipls['sample_dest'], 'destroyed of the first run removed')
+        Stubs.bagChange('disdev-ipl', off)
+        check(w2.ipls['sample_norm'], 'the game house is still known as the game one')
+        check(not w2.ipls['sample_dest'], 'the destroyed house of the first run is not given back')
+        -- another connection (other server id): the saved list is ignored
+        _G.GetPlayerServerId = function()
+            return 7
+        end
+        eq(next(DisDevIpl.Apply.readOursBefore()), nil, 'nothing kept from another connection')
     end)
 
     test('client: an interior switched off while the player is there loses its entity sets at once', function()

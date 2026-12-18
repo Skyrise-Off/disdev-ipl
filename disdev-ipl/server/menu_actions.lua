@@ -110,6 +110,24 @@ local function refuse(reason, detail)
     return false, reason, detail
 end
 
+---A choice made in the menu on a place that is off turns it on, so the world shows what was picked (a world state
+---such as the Paleto Bay house starts off: picking "Destroyed" alone used to change nothing). Left off when an
+---exclusive place is on (turning it on would switch that one off: the switch asks first). Returns true when turned on.
+---@param entry table
+---@return boolean
+function Menu.turnOnWithChoice(entry)
+    if S().isEnabled(entry) or not S().switchable(entry) then
+        return false
+    end
+    for _, otherId in ipairs(entry.exclusiveWith) do
+        local other = DisDevIpl.Catalogue.byId[otherId]
+        if other and S().isEnabled(other) then
+            return false
+        end
+    end
+    return DisDevIpl.Api.SetEnabled(entry.id, true) == true
+end
+
 local Actions = {}
 Menu.Actions = Actions
 
@@ -134,9 +152,10 @@ function Actions.apply(src, data)
     if not ok then
         return refuse(reason, detail)
     end
+    local turnedOn = Menu.turnOnWithChoice(entry)
     local undo = keepUndo(src, items)
     if undo then
-        logChange(src, entry.id, Menu.describePatch(data.patch))
+        logChange(src, entry.id, Menu.describePatch(data.patch) .. (turnedOn and ', enabled' or ''))
     end
     return true, nil, nil, { choices = S().effective(entry), summary = Menu.summary(entry), undo = undo }
 end

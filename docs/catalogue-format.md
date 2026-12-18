@@ -47,8 +47,8 @@ loaded by default (`default: true`, the default style, the IPLs of that style), 
 MLO: nothing is left out "to be safe". A server with its own MLO at the same place disables that place
 (`Config.Disabled` in `config.lua`, the switch of the `/ipl` menu, or `SetEnabled(id, false)`), and the archetype check already leaves a
 place alone when it sees another MLO there. Only mission and event states (destroyed, cutscene, seasonal) start off.
-Example: `world.hospital.pillbox` loads `rc12b_hospitalinterior` with the normal and fixed styles (building 76 of
-`building_controller`, on in the game's state 0); replace it with your MLO by disabling this place.
+Example: `world.hospital.pillbox` loads `rc12b_default` in its normal style, as the game does (the damaged ward
+`rc12b_hospitalinterior` belongs to the destroyed style only); replace it with your MLO by disabling this place.
 
 ## Fields
 

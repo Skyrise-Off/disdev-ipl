@@ -144,10 +144,16 @@ local function addSets(out, entry, plan, handle, playerInterior)
     addList(out, 'sets not as planned: ', mismatch)
 end
 
+---Every IPL of the place: P = planned (chosen), G = loaded by the game itself (Apply.gameIpls), then 1 / 0 active.
 local function addIpls(out, entry, plan)
     local ipls = {}
     for _, name in ipairs(DisDevIpl.Util.sortedKeys(DisDevIpl.Choices.allIpls(entry))) do
-        ipls[#ipls + 1] = ('%s%s=%d'):format(plan.ipls[name] and 'P:' or '', name, yes(IsIplActive(name)) and 1 or 0)
+        ipls[#ipls + 1] = ('%s%s%s=%d'):format(
+            plan.ipls[name] and 'P:' or '',
+            A().gameIpls[name] and 'G:' or '',
+            name,
+            yes(IsIplActive(name)) and 1 or 0
+        )
     end
     addList(out, 'ipls: ', ipls)
 end
@@ -201,9 +207,10 @@ local function addPlace(out, entry, playerInterior)
     addObjects(out, entry.id)
 end
 
----Every line of the dump for the player's position.
+---Every line of the dump for the player's position, or for one place wherever the player is.
+---@param id? string place of the catalogue (the places around the player when nil)
 ---@return string[]
-function Dump.collect()
+function Dump.collect(id)
     local ped = PlayerPedId()
     local pos = GetEntityCoords(ped)
     local playerInterior = GetInteriorFromEntity(ped)
@@ -219,16 +226,21 @@ function Dump.collect()
     out[#out + 1] = ('GetInteriorAtCoords(player) = %s'):format(describe(GetInteriorAtCoords(pos.x, pos.y, pos.z)))
     local others = GlobalState['disdev-ipl:others']
     out[#out + 1] = ('other IPL resources: %s'):format(type(others) == 'table' and table.concat(others, ',') or 'none')
-    local places = DisDevIpl.Watcher.inside(pos.x, pos.y, pos.z)
-    for _, id in ipairs(Dump.ALWAYS) do
-        local entry = DisDevIpl.Catalogue.byId[id]
-        local c = entry and entry.coords
-        if c and #(pos - vector3(c.x, c.y, c.z)) < 200.0 then
-            places[id] = entry
+    local places = {}
+    if id then
+        places[id] = DisDevIpl.Catalogue.byId[id]
+    else
+        places = DisDevIpl.Watcher.inside(pos.x, pos.y, pos.z)
+        for _, always in ipairs(Dump.ALWAYS) do
+            local entry = DisDevIpl.Catalogue.byId[always]
+            local c = entry and entry.coords
+            if c and #(pos - vector3(c.x, c.y, c.z)) < 200.0 then
+                places[always] = entry
+            end
         end
     end
-    for _, id in ipairs(DisDevIpl.Util.sortedKeys(places)) do
-        addPlace(out, places[id], playerInterior)
+    for _, placeId in ipairs(DisDevIpl.Util.sortedKeys(places)) do
+        addPlace(out, places[placeId], playerInterior)
     end
     local now = GetGameTimer()
     out[#out + 1] = ('== last writes to interiors (%d kept)'):format(#A().history)
@@ -239,8 +251,9 @@ function Dump.collect()
 end
 
 ---Collects the dump and sends it to the server console (the server checks the access again).
-function Dump.run()
-    local ok, lines = pcall(Dump.collect)
+---@param id? string one place of the catalogue (the places around the player when nil)
+function Dump.run(id)
+    local ok, lines = pcall(Dump.collect, id)
     if not ok then
         lines = { 'dump failed: ' .. tostring(lines) }
     end

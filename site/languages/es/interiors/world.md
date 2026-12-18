@@ -79,7 +79,7 @@ cards_places:
   - title: "Pillbox Hill Medical Center"
     url: "/es/places/pillbox-hill-medical-center.html"
     text: "Base game"
-    image: "/assets/images/places/world.hospital.pillbox/1-card.webp"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/a7/PillboxHillMedicalCenter-GTAV.png/revision/latest/scale-to-width-down/480"
   - title: "Cargo ship (Port of Los Santos)"
     url: "/es/places/cargo-ship-port-of-los-santos.html"
     text: "Base game"

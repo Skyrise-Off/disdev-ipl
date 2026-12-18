@@ -20,6 +20,66 @@ Apply.loadedIpls = Apply.loadedIpls or {} -- [ipl] = true when requested by this
 Apply.conflicts = Apply.conflicts or {} -- [id] = true: another interior is streamed there (custom MLO)
 Apply.applied = Apply.applied or {} -- [id] = { interior, choices, tints } while the player is inside
 Apply.removedIpls = Apply.removedIpls or {} -- [ipl] = true when removed for an active interior (ipls.remove)
+-- [ipl] = true: loaded by the game itself (or another script) before this resource requested or removed it. Never
+-- removed when no longer wanted, given back when no active place forbids it any more (a world state turned off after
+-- "Destroyed" shows the game's normal house again, not a hole).
+Apply.gameIpls = Apply.gameIpls or {}
+-- IPLs this resource had requested before a restart in the same session (client KVP): still active, but not the game's
+Apply.oursBefore = nil
+Apply.OURS_KVP = 'loaded-ipls'
+
+---Reads the IPLs requested before a restart of the resource, kept only for the same connection (same server id,
+---game timer not gone back): after a reconnect the game has loaded its map again.
+---@return table<string, boolean>
+function Apply.readOursBefore()
+    local ok, data = pcall(json.decode, GetResourceKvpString(Apply.OURS_KVP) or '')
+    local set = {}
+    if
+        ok
+        and type(data) == 'table'
+        and data.id == GetPlayerServerId(PlayerId())
+        and type(data.t) == 'number'
+        and data.t <= GetGameTimer()
+        and type(data.names) == 'table'
+        and type(data.game) == 'table'
+    then
+        for _, name in ipairs(data.game) do
+            if type(name) == 'string' then
+                Apply.gameIpls[name] = true
+            end
+        end
+        for _, name in ipairs(data.names) do
+            if type(name) == 'string' and not Apply.gameIpls[name] then
+                set[name] = true
+            end
+        end
+    end
+    return set
+end
+
+---Keeps the IPLs requested by this resource and the game's own ones it touched, for a restart in the same session
+---(read by readOursBefore).
+function Apply.saveOurs()
+    SetResourceKvp(
+        Apply.OURS_KVP,
+        json.encode({
+            id = GetPlayerServerId(PlayerId()),
+            t = GetGameTimer(),
+            names = DisDevIpl.Util.sortedKeys(Apply.loadedIpls),
+            game = DisDevIpl.Util.sortedKeys(Apply.gameIpls),
+        })
+    )
+end
+
+---Was this IPL loaded by the game (or another script), not by this resource before a restart?
+---@param name string
+---@return boolean
+local function gameLoaded(name)
+    if not Apply.oursBefore then
+        Apply.oursBefore = Apply.readOursBefore()
+    end
+    return not Apply.oursBefore[name] and IsIplActive(name) and true or false
+end
 Apply.history = Apply.history or {} -- last HISTORY_MAX writes to interiors (debug dump, client/dump.lua)
 Apply.HISTORY_MAX = 30
 
@@ -204,10 +264,15 @@ end
 ---@param pace? fun() called after each new request (the start spreads its hundreds of requests over many frames)
 function Apply.syncIpls(pace)
     local wanted, forbidden, removed, held = Apply.iplPlan()
+    local changed = false
     for name in pairs(wanted) do
         if not Apply.loadedIpls[name] then
+            if gameLoaded(name) then
+                Apply.gameIpls[name] = true
+            end
             RequestIpl(name)
             Apply.loadedIpls[name] = true
+            changed = true
             if pace then
                 pace()
             end
@@ -216,14 +281,30 @@ function Apply.syncIpls(pace)
     local dropped = {} -- ours: never given back by the last loop, even if the game still reports them as active
     for name in pairs(Apply.loadedIpls) do
         if not wanted[name] and not held[name] then
-            RemoveIpl(name)
+            if not Apply.gameIpls[name] then
+                RemoveIpl(name)
+                dropped[name] = true
+            end
             Apply.loadedIpls[name] = nil
-            dropped[name] = true
+            changed = true
         end
     end
     for name in pairs(forbidden) do
-        if IsIplActive(name) then
+        if not dropped[name] and IsIplActive(name) then
+            if not Apply.gameIpls[name] and gameLoaded(name) then
+                Apply.gameIpls[name] = true
+                changed = true
+            end
             RemoveIpl(name)
+        end
+    end
+    if changed then
+        Apply.saveOurs()
+    end
+    -- the game's own IPLs come back once nothing forbids or removes them
+    for name in pairs(Apply.gameIpls) do
+        if not forbidden[name] and not removed[name] and not Apply.removedIpls[name] and not IsIplActive(name) then
+            RequestIpl(name)
         end
     end
     for name, kind in pairs(removed) do

@@ -136,6 +136,10 @@ end
 ---Changes the choices of one interior and answers one line.
 local function setStyle(id, choices, success)
     local ok, reason, detail = DisDevIpl.State.setStyle(id, choices)
+    local entry = ok and DisDevIpl.Catalogue.byId[id]
+    if entry and not DisDevIpl.State.isEnabled(entry) then
+        success = success .. (' (the place is off: ipl enable %s shows it)'):format(id)
+    end
     return { result(id, ok, reason, detail, ('%s: %s'):format(id, success)) }
 end
 
